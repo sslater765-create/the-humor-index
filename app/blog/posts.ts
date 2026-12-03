@@ -5,6 +5,57 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'five-more-movies-princess-bride-christmas-vacation': {
+    title: "Five More Movies: Christmas Vacation Beats Elf by Seven Points, The Princess Bride Goes Top Ten",
+    description: "We scored every joke in The Princess Bride, Christmas Vacation, Clueless, Game Night and Wayne's World. One goes top ten, one settles the Christmas argument, and one of the fastest films we've scored lands near the bottom.",
+    date: '2026-12-03',
+    category: 'Analysis',
+    content: `
+The movie board is now 35 films and 8,737 scored jokes. The five new ones: a fairy tale that half the internet can quote, the Christmas movie that isn't Elf, a teen comedy to set against Mean Girls, a recent studio comedy, and the first Saturday Night Live film.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 8 | [The Princess Bride](/movies/the-princess-bride/) (1987) | 92.6 | 191 | 1.96 | The Second Floor |
+| 19 | [Christmas Vacation](/movies/christmas-vacation/) (1989) | 87.1 | 207 | 2.21 | The Rotation |
+| 20 | [Clueless](/movies/clueless/) (1995) | 86.9 | 276 | 2.99 | The Bench |
+| 28 | [Game Night](/movies/game-night/) (2018) | 83.1 | 315 | 3.15 | The Waiver Wire |
+| 31 | [Wayne's World](/movies/waynes-world/) (1992) | 82.0 | 226 | 2.40 | The Waiver Wire |
+
+## The Princess Bride: No. 8, on craft
+
+The Princess Bride is the fourth slowest film on the board, 1.96 jokes a minute. It ranks 8th anyway, one place ahead of [Young Frankenstein](/movies/young-frankenstein/), which drops to 9th. The reason is how well the jokes are built: they average 7.68 for craft, second of 35 behind only [Monty Python and the Holy Grail](/movies/monty-python-and-the-holy-grail/).
+
+It gets better as it goes. The first reel, the grandfather and the setup, scores 89.2; the last one, from Miracle Max to the end, scores 98.1. The busiest five minutes are 70 to 75, the Miracle Max scene: 18 jokes.
+
+Its top joke is Inigo's "I want my father back, you son of a bitch," which scored a perfect 10 for impact. It is the ninth joke on the whole movie board to do that. Vizzini's land war in Asia speech is second, "Anybody want a peanut?" third, and "You keep using that word" fourth.
+
+## Christmas Vacation vs. Elf
+
+If you are picking one Christmas comedy this month, the numbers say Christmas Vacation. It scores 87.1 and ranks 19th; [Elf](/movies/elf/) scores 80.2 and ranks 34th of 35. They sit two tiers apart, so this is not a coin flip.
+
+It isn't about volume. The two films have almost the same number of jokes (207 and 204) at almost the same pace (2.21 and 2.14 a minute). Christmas Vacation's are better on both measures: 7.28 against 7.00 for craft, 7.27 against 6.94 for impact. The films also end differently. Elf's last reel is its weakest at 74.0. Christmas Vacation's last reel is its best at 92.0, because that is where Clark's rant about his boss is.
+
+That rant is the film's top joke. Next come Cousin Eddie on how Ruby Sue's crossed eyes got fixed ("She falls in a well, her eyes go cross") and Clark's answer when Eddie asks if he's surprised ("If I woke up tomorrow with my head sewn to the carpet..."). "The shitter was full" is fifth. The best stretch is minutes 60 to 65, Aunt Bethany's wrapped-up cat and her grace at the dinner table: 23 jokes in five minutes.
+
+## Clueless vs. Mean Girls
+
+The two teen comedies are nearly identical in volume. Clueless has 276 jokes at 2.99 a minute; [Mean Girls](/movies/mean-girls/) has 280 at 3.01. Mean Girls ranks 10th and Clueless 20th, and the gap is all in the grades: 7.41 against 7.31 for craft and 7.30 against 7.06 for impact.
+
+Clueless starts strong. Its first reel, Cher's debate speech ("it does not say RSVP on the Statue of Liberty") through the report-card negotiation, scores 92.2. Then it tapers: 86.4, 88.9, 83.5. Mean Girls holds above 86 all the way through.
+
+## Game Night: fast, and graded low
+
+Game Night is the third fastest film we've scored, 3.15 jokes a minute, behind only What We Do in the Shadows and Step Brothers. It ranks 28th, because it is 28th for craft and 30th for impact. Lots of jokes, few big ones. The top joke is Annie's "You slept with Bill Nye the Science Guy?", and Jesse Plemons's Gary, appearing at the window to say "Good evening," is third.
+
+## Wayne's World: 31st
+
+Wayne's World scores 82.0, just behind [21 Jump Street](/movies/21-jump-street/). Its craft is 29th of 35 and its impact 33rd. The middle of the film is the problem: the third reel scores 77.4, the lowest reel of the five new films. The top joke is Wayne on Benjamin as an ice cream flavor; the Bohemian Rhapsody car scene is second. The scorer grades dialogue, so a scene that is mostly headbanging is probably undercounted.
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking, every joke and each film's Laugh Map.
+`,
+  },
   'five-more-movies-naked-gun-shaun-young-frankenstein': {
     title: "Five More Movies: The Naked Gun Edges Airplane!, Shaun Beats Hot Fuzz, Happy Gilmore Comes Last",
     description: "We scored every joke in The Naked Gun, Shaun of the Dead, Young Frankenstein, What We Do in the Shadows and Happy Gilmore. Two settle old arguments, one lands in the top ten, and one finishes 30th of 30.",
