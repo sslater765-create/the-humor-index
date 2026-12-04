@@ -33,7 +33,9 @@ const nextConfig = {
   trailingSlash: true,
   experimental: {
     // The search API reads the joke index from disk at runtime; ship it with that function.
-    outputFileTracingIncludes: { '/api/search': ['./public/data/search-index.json', './public/data/movies/*.json'] },
+    // The index lives in search-data/, not public/data: every other function traces
+    // public/data wholesale, and the 57 MB file pushed them past Vercel's 250 MB limit.
+    outputFileTracingIncludes: { '/api/search': ['./search-data/search-index.json', './public/data/movies/*.json'] },
   },
   images: {
     formats: ['image/avif', 'image/webp'],
