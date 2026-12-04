@@ -101,8 +101,18 @@ export const getMovies = cache(async (): Promise<MovieSummary[]> => {
 });
 
 export const getMovie = cache(async (slug: string): Promise<MovieDetail | null> => {
-  const d = read<MovieDetail>(`${slug}.json`);
-  if (!d) return null;
+  const raw = read<MovieDetail>(`${slug}.json`);
+  if (!raw) return null;
+  // Mask slurs once, here, so no page or payload can render the raw word. The
+  // joke is flagged so featurable() still keeps it out of headlines.
+  const { maskSlurs, featurable } = await import('./movieText');
+  const jokes = raw.jokes.map((j) => {
+    if (featurable(j)) return j;
+    const out: Record<string, unknown> = { ...j, sensitive: true };
+    for (const [k, v] of Object.entries(j)) if (typeof v === 'string') out[k] = maskSlurs(v);
+    return out as unknown as MovieJoke;
+  });
+  const d = { ...raw, jokes };
   const rank = (await getMovies()).find(m => m.slug === slug)?.rank;
   return { ...d, rank };
 });

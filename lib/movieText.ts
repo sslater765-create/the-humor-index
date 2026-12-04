@@ -14,7 +14,8 @@ const SLUR = /\bnigg(?:er|a)s?\b/gi;
 export function maskSlurs(s: string): string {
   return s.replace(SLUR, (w) => w[0] + '-'.repeat(w.length - 1));
 }
-export function featurable(j: { text: string }): boolean {
+export function featurable(j: { text: string; sensitive?: boolean }): boolean {
+  if (j.sensitive) return false;
   SLUR.lastIndex = 0;
   return !SLUR.test(j.text);
 }
