@@ -2,6 +2,7 @@
 // download all of it to every visitor's phone before the box would accept input.
 import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs';
+import zlib from 'zlib';
 import path from 'path';
 
 export const runtime = 'nodejs';
@@ -18,7 +19,8 @@ const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 function load() {
   if (INDEX) return;
-  const raw = fs.readFileSync(path.join(process.cwd(), 'search-data', 'search-index.json'), 'utf-8');
+  // Stored gzipped (11 MB vs 57 MB) so this function stays under Vercel's 250 MB bundle limit.
+  const raw = zlib.gunzipSync(fs.readFileSync(path.join(process.cwd(), 'search-data', 'search-index.json.gz'))).toString('utf-8');
   const data = JSON.parse(raw) as CompactJoke[];
   // Movies: every joke from each published film, tagged mv=<slug>. s/e are 0
   // and et holds the film-time timestamp. Titles go in as suggestions.
