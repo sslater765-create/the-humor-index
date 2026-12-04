@@ -18,7 +18,7 @@ const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 function load() {
   if (INDEX) return;
-  const raw = fs.readFileSync(path.join(process.cwd(), 'public', 'data', 'search-index.json'), 'utf-8');
+  const raw = fs.readFileSync(path.join(process.cwd(), 'search-data', 'search-index.json'), 'utf-8');
   const data = JSON.parse(raw) as CompactJoke[];
   // Movies: every joke from each published film, tagged mv=<slug>. s/e are 0
   // and et holds the film-time timestamp. Titles go in as suggestions.

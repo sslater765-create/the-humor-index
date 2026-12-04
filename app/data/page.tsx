@@ -20,7 +20,6 @@ const FILES = [
   { path: '/data/top-jokes.json', name: 'top-jokes.json', desc: 'The highest-scoring individual lines across every scored show.' },
   { path: '/data/comedy-dna.json', name: 'comedy-dna.json', desc: 'Per-show joke-type fingerprints (18 comedic dimensions).' },
   { path: '/data/recommendations.json', name: 'recommendations.json', desc: '"If you like X": nearest-neighbour show recommendations.' },
-  { path: '/data/search-index.json', name: 'search-index.json', desc: 'Searchable index of scored jokes with show/episode references.' },
   { path: '/data/movies/index.json', name: 'movies/index.json', desc: 'Movie leaderboard: Humor Index, jokes per minute, craft, impact, runtime.' },
   { path: '/data/running-gags.json', name: 'running-gags.json', desc: 'Every running gag per show with its stat line: GP, J, Avg, Hit%, LAR, trend, first appearance and best hit.' },
   { path: '/data/signature-lines.json', name: 'signature-lines.json', desc: 'Fan-favorite lines per show and where the scorer ranked each one, including the ones it missed.' },
