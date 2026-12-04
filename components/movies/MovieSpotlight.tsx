@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { getMovies, getMovie, getMovieQueue, bestLine, jokeLines, lineSpeaker, shortTitle, TMDB_IMG } from '@/lib/movies';
+import { getMovies, getMovie, getMovieQueue, bestLine, jokeLines, lineSpeaker, featurable, shortTitle, TMDB_IMG } from '@/lib/movies';
 import { formatIndex } from '@/lib/scoring';
 import MiniLaughMap from './MiniLaughMap';
 
@@ -17,7 +17,7 @@ export default async function MovieSpotlight() {
   const queue = await getMovieQueue();
   const leader = details[0];
   const leadJoke = leader
-    ? [...leader.jokes].sort((a, b) => b.score - a.score).find(j => jokeLines(j.text, j.characters).some(l => !l.note && l.speaker))
+    ? [...leader.jokes].filter(featurable).sort((a, b) => b.score - a.score).find(j => jokeLines(j.text, j.characters).some(l => !l.note && l.speaker))
     : undefined;
   const totalJokes = movies.reduce((s, m) => s + m.total_jokes, 0);
 

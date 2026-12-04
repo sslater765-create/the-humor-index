@@ -342,9 +342,9 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
             </span>
           </summary>
           <p className="text-sm text-brand-text-secondary leading-relaxed max-w-2xl mt-3 mb-3">
-            Yes, The Simpsons and Curb are missing from the ranking on purpose. These shows were fully scored, but on
-            our earlier model, so their numbers aren’t comparable with the list above and they stay unranked. We are
-            not rescoring older shows for now; new shows come first. Friends, Sunny and Community gained 8 to 14 points when they moved to the
+            Yes, The Simpsons, Futurama, Taxi and The Fresh Prince are missing from the ranking on purpose. These shows were fully scored, but on
+            our earlier model, so their numbers aren’t comparable with the list above and they stay unranked until
+            they are rescored. Friends, Sunny, Community and Curb gained 7 to 14 points when they moved to the
             current model; applied here, that puts {sortedPending.map(s => `${s.name.replace(/^The /, '')} at ${estimateText(s.humor_index)}`).join(', ')}.
             Estimates, not scores.
           </p>

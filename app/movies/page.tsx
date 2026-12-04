@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { getMovies, getMovieQueue, getMovie, getMovieBoard, bestLine, jokeLines, lineSpeaker, shortTitle, filmTime, laughMapNotes, TMDB_IMG, type MovieJoke } from '@/lib/movies';
+import { getMovies, getMovieQueue, getMovie, getMovieBoard, bestLine, jokeLines, lineSpeaker, featurable, shortTitle, filmTime, laughMapNotes, TMDB_IMG, type MovieJoke } from '@/lib/movies';
 import MiniLaughMap from '@/components/movies/MiniLaughMap';
 import type { MovieRowExtra, MovieTier } from '@/components/movies/MoviesTable';
 import { boardTiers } from '@/lib/boardTiers';
@@ -27,7 +27,7 @@ export default async function MoviesPage() {
   const details = await Promise.all(movies.map(m => getMovie(m.slug)));
   // Each film's headline line: its best-scoring joke that reads as a spoken line.
   const lead = (jokes: MovieJoke[]) => {
-    const sorted = [...jokes].sort((a, b) => b.score - a.score);
+    const sorted = [...jokes].filter(featurable).sort((a, b) => b.score - a.score);
     const j = sorted.find(x => jokeLines(x.text, x.characters).some(l => !l.note && l.speaker)) ?? sorted[0];
     return j;
   };

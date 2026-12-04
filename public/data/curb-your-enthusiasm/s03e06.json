@@ -4,39 +4,97 @@
   "season": 3,
   "episode_number": 6,
   "title": "The Special Section",
-  "humor_index": 84.0,
-  "jpm": 0.98,
-  "avg_craft": 7.25,
-  "avg_impact": 7.21,
-  "total_jokes": 31,
-  "war": 38.1,
-  "dominant_joke_types": "[\"character_comedy\", \"cringe_discomfort\", \"escalation\"]",
-  "standout_joke_ids": "[4, 6, 27]",
+  "humor_index": 89.6,
+  "jpm": 2.03,
+  "avg_craft": 7.33,
+  "avg_impact": 7.31,
+  "total_jokes": 64,
+  "war": 84.5,
+  "dominant_joke_types": "[\"character_comedy\", \"escalation\", \"irony_sarcasm\"]",
+  "standout_joke_ids": "[64, 56, 7]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "Let me take out Gino's balls in a plastic bag... The balls will never read. They're not gonna read as well. Balls will read. Why won't balls read?",
+      "text": "Opening scene of Larry David on a movie set playing a mob boss, screaming obscenities at subordinates \u2014 revealed to be a film shoot when 'Cut!' is called",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "misdirection",
+        "character_comedy"
+      ],
+      "setup": "Cold open plays as a straight mob scene \u2014 Larry screaming intimidating threats, money being thrown, heightened menace",
+      "punchline": "'And cut!' \u2014 the entire aggressive scene was a movie performance, completely subverting the expectation that this is real Larry behavior",
+      "craft_total": 7.58,
+      "impact_score": 7.33,
+      "quotability": 4.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Classic cold-open misdirection. The reveal that Larry is acting in a Scorsese film recontextualizes his screaming and aggression as performance, which also sets up the entire episode's subplot. Strong structural move \u2014 the audience thinks they're seeing Larry being Larry, then it flips. Rewatch bonus because knowing it's a movie set makes the aggression even funnier on second viewing."
+    },
+    {
+      "index": 2,
+      "text": "'I'm scared of heights, boss.' \u2014 the mob subordinate actor breaks the scene with an absurd personal confession mid-threatening moment",
+      "characters": [
+        "Actor (subordinate)"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "The mob boss scene is at peak intensity \u2014 Larry as the boss is about to physically confront a subordinate",
+      "punchline": "The subordinate actor breaks character with 'I'm scared of heights, boss' \u2014 a completely incongruous, mundane personal phobia mid-intimidation",
+      "craft_total": 6.66,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect economy \u2014 five words that completely deflate the tension of a climactic mob confrontation with an utterly irrelevant personal limitation. The non-sequitur logic (heights have nothing to do with what's happening) is the entire joke. Works because of its brevity and the total tonal mismatch."
+    },
+    {
+      "index": 3,
+      "text": "Larry proposes pulling out 'Gino's balls in a plastic bag' as a prop to heighten the threat of violence in the scene",
+      "characters": [
+        "Larry",
+        "Director (Scorsese stand-in)"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Director is discussing how to make the threat of violence more effective in the next take",
+      "punchline": "Larry's creative solution is to literally produce a severed man's testicles in a plastic bag as a prop \u2014 casually pitched as a reasonable directing note",
+      "craft_total": 7.44,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Deeply Larry David \u2014 the pitch is delivered with complete earnestness, as if this is a sensible, professional suggestion. The horror is in the casual matter-of-factness. 'Gino's balls' implies a whole backstory of mob violence treated as a prop-department problem. Character integration is excellent: only Larry would propose this as a practical fix. The director's confused pushback ('The balls will never read') and then Larry's confident counter ('Balls will read') escalates the absurdity magnificently."
+    },
+    {
+      "index": 4,
+      "text": "'The balls will never read. They're not gonna read as well.' / 'Balls will read. Why won't balls read?'",
       "characters": [
         "Larry",
         "Director"
       ],
       "joke_types": [
         "absurdist",
-        "character_comedy"
+        "escalation"
       ],
-      "setup": "Director discussing prop logistics for mob scene",
-      "punchline": "Larry's earnest defense of severed testicles as readable cinematic props",
-      "craft_total": 7.45,
-      "impact_score": 7.83,
-      "quotability": 8.5,
+      "setup": "The director pushes back on the severed-testicles prop idea",
+      "punchline": "The argument devolves into a deadpan debate about whether testicles in a bag are visually legible on camera \u2014 both men treating it as a serious cinematography question",
+      "craft_total": 7.94,
+      "impact_score": 8.25,
+      "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Larry David moment - taking absurd film logistics completely seriously. The repetition of 'balls will read' is peak character comedy."
+      "explanation": "One of the episode's best jokes. The word 'read' as film-industry jargon ('will it read on camera') applied to severed genitalia in a bag is brilliantly wrong. Both parties debating this with professional seriousness \u2014 'Why won't balls read?' \u2014 is peak Curb. The comedy comes from the collision of technical filmmaking vocabulary with grotesque content. Highly quotable, strong originality, earned through the escalating absurdity of the scene."
     },
     {
-      "index": 2,
-      "text": "You know, 'Seinfeld,' we did two takes and we were done.",
+      "index": 5,
+      "text": "'You know, Seinfeld, we did two takes and we were done.' \u2014 Larry name-drops his own famous show to complain about the director doing too many takes",
       "characters": [
         "Larry"
       ],
@@ -44,497 +102,1059 @@
         "meta_self_referential",
         "character_comedy"
       ],
-      "setup": "Director wants multiple takes",
-      "punchline": "Larry comparing current situation to his more efficient past show",
-      "craft_total": 6.68,
-      "impact_score": 6.33,
+      "setup": "Larry is frustrated the director wants two more takes",
+      "punchline": "Larry invokes his own legendary TV show as a standard of efficiency, using it as leverage in a petty argument about production pace",
+      "craft_total": 7.69,
+      "impact_score": 7.67,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Larry move - invoking his past success to complain about present circumstances."
+      "explanation": "Perfect character integration \u2014 only Larry David, playing a version of himself, would drop 'Seinfeld' as a credential in a petty argument with his director. The self-aggrandizement masked as a production note is very true to the character. The name-drop lands because it's deployed for the pettiest possible reason."
     },
     {
-      "index": 3,
-      "text": "It's hard to take anything you say seriously right now. You just look crazy.",
+      "index": 6,
+      "text": "Larry tells Cheryl his mother is sick and he can't get a callback \u2014 'It's hard to take anything you say seriously right now. You just look crazy.'",
       "characters": [
         "Cheryl",
         "Larry"
       ],
       "joke_types": [
-        "visual_gag",
+        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Larry in mob movie costume/makeup worrying about his father",
-      "punchline": "Cheryl's deadpan observation about his appearance undermining his concern",
-      "craft_total": 6.96,
-      "impact_score": 6.5,
-      "quotability": 6.0,
+      "setup": "Larry is expressing genuine concern about not hearing from his father while his mother is sick \u2014 an emotionally sincere moment",
+      "punchline": "Cheryl undercuts his emotional vulnerability by pointing out he's still in full mob-movie costume/makeup and simply looks ridiculous",
+      "craft_total": 7.23,
+      "impact_score": 7.17,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good visual comedy setup - the absurdity of Larry's appearance contrasting with serious family concern."
+      "explanation": "Good visual-comedy-via-dialogue moment. The audience has to infer Larry is still in mob costume/wild hair/whatever the film role requires, and Cheryl's flat, logical observation ('you just look crazy') deflates his emotional seriousness perfectly. Economy is strong \u2014 she says it simply, doesn't belabor it."
     },
     {
-      "index": 4,
-      "text": "Is she dead? Er, yeah. Dead, dead, she's dead.",
+      "index": 7,
+      "text": "Larry's father slowly, obliquely reveals Larry's mother has died \u2014 'nobody goes on forever and ever and ever. You're not gonna go on, I'm not gonna go on...' / 'Is she dead?' / 'Er, yeah. Dead, dead, she's dead.'",
       "characters": [
         "Larry",
-        "Father"
+        "Larry's Father"
       ],
       "joke_types": [
         "cringe_discomfort",
-        "dark_subversive"
+        "deadpan_understatement"
       ],
-      "setup": "Father's rambling, evasive explanation about Larry's mother",
-      "punchline": "The casual, almost stuttered delivery of devastating news",
-      "craft_total": 7.89,
-      "impact_score": 8.83,
-      "quotability": 8.0,
+      "setup": "Larry's father has been nervously stalling and speaking in circles about his mother's condition \u2014 'she got sicker,' 'we had to bring her back,' 'she did warn me'",
+      "punchline": "The father's rambling philosophical musing about mortality ('nobody goes on forever') forces Larry to bluntly ask 'Is she dead?' \u2014 answered with the bizarrely redundant 'Dead, dead, she's dead'",
+      "craft_total": 8.42,
+      "impact_score": 8.67,
+      "quotability": 9.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Masterful dark comedy - the repetitive 'dead, dead, she's dead' makes the horrible news almost comical in its bluntness."
+      "explanation": "One of the episode's standout moments. The father's inability to say the word 'dead' directly \u2014 instead meandering through philosophical evasions \u2014 until Larry is forced to ask it plainly is exquisitely structured. Then 'Dead, dead, she's dead' as the confirmation is both funny and devastating. The triple repetition ('dead, dead, she's dead') reads as the father finally saying it once he's been given permission, and the redundancy is both comic and painfully human. This is earned through a long, carefully paced build. Exceptional character work."
     },
     {
-      "index": 5,
-      "text": "Let's see, the funeral was on Monday... so she had to die on...",
+      "index": 8,
+      "text": "'And she didn't want me to bother you.' / 'What does that mean?' \u2014 Larry's father explains the mother's dying wish was not to interrupt Larry's New York trip",
+      "characters": [
+        "Larry",
+        "Larry's Father"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Larry has just learned his mother is dead; he's in shock",
+      "punchline": "The father's explanation \u2014 the mother literally asked not to be informed because Larry was 'in New York having a good time' \u2014 is so absurdly considerate it becomes a dark joke about Jewish maternal guilt inverted",
+      "craft_total": 7.87,
+      "impact_score": 7.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The Jewish mother trope \u2014 overwhelming self-sacrifice to avoid inconveniencing her son \u2014 taken to its terminal extreme. She literally died rather than bother him. It's dark and funny because it's a recognizable cultural pattern elevated to absurdist heights. Character-specific: this only works with Larry David's specific cultural milieu."
+    },
+    {
+      "index": 9,
+      "text": "'The last words she said to me: If anything happens to me, you don't bother Larry. Don't spoil his trip in New York.' \u2014 the father recounts mother's dying wishes",
       "characters": [
         "Larry's Father"
       ],
       "joke_types": [
         "dark_subversive",
-        "absurdist"
+        "escalation"
       ],
-      "setup": "Larry asks when his mother died",
-      "punchline": "Father works backward from funeral date like solving a math problem",
-      "craft_total": 7.43,
-      "impact_score": 7.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Larry is furious he wasn't called about his mother's death",
+      "punchline": "The father reveals the mother's literal dying words were specifically about not bothering Larry \u2014 she used her last moments to protect his vacation",
+      "craft_total": 8.25,
+      "impact_score": 8.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliant dark humor in treating death as a logistical scheduling issue"
+      "explanation": "The escalation of the Jewish-mother self-sacrifice joke reaches its apex here. That a woman's final words on earth were essentially 'don't tell Larry' \u2014 not expressing love, not saying goodbye, but performing one last act of consideration for her son \u2014 is simultaneously deeply funny and genuinely moving. It's an extraordinary comedic concept: guilt-free maternal martyrdom. The specificity ('Don't spoil his trip in New York') makes it funnier than a vague version would be."
     },
     {
-      "index": 6,
-      "text": "The last words she said to me, 'If anything happens to me, you don't bother Larry. Don't spoil his trip in New York.'",
+      "index": 10,
+      "text": "Cousin Andy arrives to offer condolences: 'I'm sorry I missed it. Had I been informed, I may have been able to attend my mother's funeral.'",
       "characters": [
-        "Father"
+        "Larry",
+        "Andy (cousin)"
       ],
       "joke_types": [
         "irony_sarcasm",
-        "cringe_discomfort"
+        "deadpan_understatement"
       ],
-      "setup": "Larry's outrage at missing the funeral",
-      "punchline": "The absurd selflessness that caused the problem",
-      "craft_total": 8.21,
-      "impact_score": 8.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Curb logic - the mother's considerate last words create the very situation that would horrify her."
-    },
-    {
-      "index": 7,
-      "text": "Your mother didn't say not to call Andy. She said not to call you, that's all she ever said.",
-      "characters": [
-        "Father"
-      ],
-      "joke_types": [
-        "escalation",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry realizing his cousin Andy was called and attended",
-      "punchline": "The specific exclusion of only Larry makes it worse",
-      "craft_total": 7.61,
-      "impact_score": 7.5,
-      "quotability": 6.0,
+      "setup": "Andy arrives offering sympathy; he flew in from New York for the funeral",
+      "punchline": "Larry's deadpan response makes the absurdity of his situation (not being invited to his own mother's funeral) land with maximum dryness",
+      "craft_total": 7.79,
+      "impact_score": 8.0,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great escalation - making Larry's exclusion seem deliberate and personal rather than general consideration."
+      "explanation": "Larry's understatement here is perfectly calibrated. He doesn't explode \u2014 he makes a dry, almost formal observation about the information asymmetry that caused him to miss his mother's funeral. The word 'may' is doing tremendous work: 'may have been able to attend' rather than 'would have attended' adds an extra layer of Curb-style social commentary. Highly quotable."
     },
     {
-      "index": 8,
-      "text": "Abe Lincoln, he's Jewish. He got 'shot in the temple.'",
+      "index": 11,
+      "text": "Andy describes the funeral: 'It was beautiful. Very well attended, rabbi spoke beautifully... like a friend.'",
       "characters": [
         "Andy"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "running_gag"
+        "cringe_discomfort",
+        "irony_sarcasm"
       ],
-      "setup": "Reference to Uncle Harold's famous joke at funeral",
-      "punchline": "The terrible pun about Lincoln being shot in the temple/Jewish temple",
-      "craft_total": 4.73,
-      "impact_score": 4.67,
-      "quotability": 5.0,
+      "setup": "Larry has just expressed devastation at missing his mother's funeral",
+      "punchline": "Andy enthusiastically recounts how wonderful the funeral was \u2014 to the person who wasn't there \u2014 with no apparent awareness of how painful this is",
+      "craft_total": 6.21,
+      "impact_score": 6.33,
+      "quotability": 4.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic dad joke/groan-worthy pun. Works as character detail but not sophisticated humor."
-    },
-    {
-      "index": 9,
-      "text": "That bat mitzvah, oh, God. Is there anything worse? Can you think of anything worse?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Being reminded about Julie Blum's bat mitzvah",
-      "punchline": "Larry's dramatic overreaction to a normal social obligation",
-      "craft_total": 6.81,
-      "impact_score": 6.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Pure Larry - turning minor social events into existential crises. Good character moment."
-    },
-    {
-      "index": 10,
-      "text": "Larry's mother just passed away. And we're going to take some time with that.",
-      "characters": [
-        "Cheryl"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry wanting to cancel dinner plans",
-      "punchline": "Using his mother's death as excuse immediately after learning about it",
-      "craft_total": 7.49,
-      "impact_score": 7.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant cringe comedy - Larry immediately exploiting his tragedy for social convenience, delivered through Cheryl's diplomatic phrasing."
-    },
-    {
-      "index": 11,
-      "text": "My mom died. Yeah. So I'm just not gonna be doing much for a while.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
-        "cringe_discomfort"
-      ],
-      "setup": "Phone call with Michael about lunch",
-      "punchline": "Larry's matter-of-fact deployment of his mother's death as social shield",
-      "craft_total": 7.38,
-      "impact_score": 7.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good callback to the social excuse pattern, showing Larry getting comfortable with using his tragedy."
+      "explanation": "Functional cringe comedy \u2014 the oblivious person describing the great event to the person who was excluded. Works as a beat in the larger sequence but isn't particularly inventive on its own. Standard sitcom social-obliviousness gag."
     },
     {
       "index": 12,
-      "text": "Well... my mother died. Tell Julie good luck, sorry I can't be there. And mazeltov.",
+      "text": "Larry points out: 'I noticed you called Andy in New York, and he flew in.' \u2014 revealing the father called the cousin but not Larry",
       "characters": [
-        "Larry"
+        "Larry",
+        "Larry's Father"
       ],
       "joke_types": [
-        "callback",
-        "character_comedy"
+        "escalation",
+        "cringe_discomfort"
       ],
-      "setup": "Calling to cancel bat mitzvah attendance",
-      "punchline": "The incongruous 'mazeltov' after using death as excuse",
-      "craft_total": 6.86,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Nice character touch - Larry maintaining Jewish social niceties even while using death as excuse."
+      "setup": "The father has been defending his decision not to call Larry with the mother's dying wishes",
+      "punchline": "Larry catches that his father called his cousin Andy (also in New York) for the funeral, completely destroying the 'I didn't want to bother you' justification",
+      "craft_total": 8.01,
+      "impact_score": 8.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Structurally brilliant. Larry's detective-like observation exposes the 'she said not to bother you' logic as selectively applied \u2014 the father called Andy in New York without hesitation. The father's response ('Your mother didn't say not to call Andy. She said not to call you, that's all she ever said.') is both a logical defense and an inadvertent escalation of the wound. This is excellent Curb construction: the comedic reveal that makes the situation worse by explaining it."
     },
     {
       "index": 13,
-      "text": "He saw me at the Improv screaming at the audience one night in New York... he thought I could play this tough Jew",
+      "text": "Andy pivots to chide Larry for not calling him during his New York trip: 'Why didn't you call me when you were there? It would have been nice if you called.'",
       "characters": [
+        "Andy",
         "Larry"
       ],
       "joke_types": [
-        "observational",
-        "character_comedy"
+        "cringe_discomfort",
+        "escalation"
       ],
-      "setup": "Friend asks how Larry got the movie role",
-      "punchline": "Scorsese cast him based on seeing him genuinely angry at a comedy club",
-      "craft_total": 7.68,
-      "impact_score": 8.0,
-      "quotability": 7.0,
+      "setup": "Larry has just been told his father called Andy to attend the funeral Larry was excluded from",
+      "punchline": "Andy uses the moment to pivot to his own grievance \u2014 that Larry didn't call him socially while in New York \u2014 completely ignoring the magnitude of what Larry is going through",
+      "craft_total": 7.94,
+      "impact_score": 8.17,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great meta-humor about Larry's real personality landing him acting roles - 'tough Jew' is perfectly specific"
+      "explanation": "Good Curb beat \u2014 the social grievance about a missed call is comically trivial against the backdrop of Larry learning about his mother's death and missed funeral. The oblivious pivot from 'your mother died' to 'you should've called me' is a recognizable and uncomfortable social dynamic."
     },
     {
       "index": 14,
-      "text": "Lonely, lonely... Lonely... Just keep repeating it.",
+      "text": "Larry argues 'If I can't see you, there's no point in calling!' \u2014 defending his position that phone calls without plans to meet are pointless",
       "characters": [
-        "Jeff",
-        "Larry"
+        "Larry",
+        "Andy"
       ],
       "joke_types": [
-        "absurdist",
-        "character_comedy"
+        "character_comedy",
+        "observational"
       ],
-      "setup": "Larry asking for a meditation mantra",
-      "punchline": "Jeff giving him 'lonely' as a mantra, the opposite of meditative peace",
-      "craft_total": 7.08,
+      "setup": "Andy thinks Larry should have called him just to say hello while in New York",
+      "punchline": "Larry articulates his genuine, idiosyncratic philosophy: a call without intent to meet is meaningless \u2014 an absurd-but-internally-consistent Larry David social rule",
+      "craft_total": 7.29,
       "impact_score": 6.75,
-      "quotability": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good absurdist humor - the anti-mantra that would make meditation worse, not better."
+      "explanation": "Classic Larry David social philosophy \u2014 he has a rigid, internally logical rule about social interaction that most people would find bizarre. His total commitment to this position, even while his father and cousin are both staring at him in disbelief, is very true to the character. Good character integration."
     },
     {
       "index": 15,
-      "text": "Who's gonna stop us? Nobody. It's totally applicable.",
+      "text": "Larry's father recounts Andy's Uncle Harold telling 'his famous joke' at the funeral: 'Abe Lincoln, he's Jewish. He got shot in the temple.'",
       "characters": [
-        "Jeff"
+        "Larry's Father",
+        "Andy"
       ],
       "joke_types": [
-        "escalation",
-        "absurdist"
+        "setup_punchline",
+        "dark_subversive"
       ],
-      "setup": "Larry asking if you can share mantras",
-      "punchline": "Jeff's confident dismissal of mantra protocol rules",
-      "craft_total": 6.95,
-      "impact_score": 6.25,
+      "setup": "The father is describing who was at the funeral and what happened; Andy anticipates the punchline before it's delivered ('About the temple, I know, I know')",
+      "punchline": "The pun: Lincoln was shot 'in the temple' (the theater box) but also 'in the temple' (the Jewish house of worship) \u2014 a terrible, beloved family joke told at a funeral",
+      "craft_total": 5.52,
+      "impact_score": 5.83,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation of the absurd mantra logic - treating spiritual practice like sharing property."
+      "explanation": "The pun itself is old and not particularly clever, but the joke-within-a-joke framing (Uncle Harold always tells this joke; Andy knows it's coming; it was told at a funeral) adds layers. The humor is partly about the social ritual of the groaner family joke that everyone anticipates. The 'dark_subversive' tag applies because it's a Lincoln assassination joke told at a Jewish funeral."
     },
     {
       "index": 16,
-      "text": "I kind of need to be alone with my own thoughts. Oh, absolutely. Jeez, bless your heart.",
+      "text": "'Beautiful service, sorry about your loss. Where's Larry?' \u2014 the father casually reads aloud from condolence notes that also inquire about Larry's absence",
       "characters": [
-        "Larry",
-        "Ed"
+        "Larry's Father"
       ],
       "joke_types": [
-        "callback",
-        "cringe_discomfort"
+        "cringe_discomfort",
+        "escalation"
       ],
-      "setup": "Ed wanting to do 'stop-and-chat' about his daughter",
-      "punchline": "Larry using mother's death to escape social interaction, Ed's immediate sympathetic response",
-      "craft_total": 6.93,
-      "impact_score": 7.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Another iteration of the death-as-social-escape pattern, showing how effectively it works."
-    },
-    {
-      "index": 17,
-      "text": "My mother had a tattoo on her ass? On her right buttock, yes, sir.",
-      "characters": [
-        "Larry",
-        "Cemetery Manager"
-      ],
-      "joke_types": [
-        "escalation",
-        "cringe_discomfort"
-      ],
-      "setup": "Learning about tattoo disqualifying burial",
-      "punchline": "The specific anatomical detail making it more absurd",
-      "craft_total": 7.78,
-      "impact_score": 8.33,
+      "setup": "The father is warmly recounting how many people attended and sent condolences",
+      "punchline": "The condolence notes apparently contain a 'where's Larry?' \u2014 meaning the absence of the deceased's own son was notable enough to be mentioned in the sympathy cards",
+      "craft_total": 7.82,
+      "impact_score": 8.0,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent escalation - each detail makes the situation more absurd. Larry's incredulous repetition is perfect."
+      "explanation": "Excellent economy \u2014 the father delivers this in one breath, treating 'where's Larry' as a natural extension of the condolence note. The implication that Larry's absence was so conspicuous people wrote about it in sympathy cards is a perfect compression of Larry's humiliation. The rhythm of the line ('Beautiful service, sorry about your loss. Where's Larry?') is very funny and quotable."
+    },
+    {
+      "index": 17,
+      "text": "Michael Adler, who hasn't spoken to Larry in five years, calls to invite him to lunch immediately upon hearing of the mother's death",
+      "characters": [
+        "Larry",
+        "Larry's Father"
+      ],
+      "joke_types": [
+        "observational",
+        "irony_sarcasm"
+      ],
+      "setup": "The father lists who called; Michael Adler called and 'wants to have lunch'",
+      "punchline": "Larry immediately clocks that someone who hasn't been in contact for five years is using the death as a social re-entry opportunity",
+      "craft_total": 7.2,
+      "impact_score": 7.0,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Sharp social observation \u2014 using a death as a pretext to reconnect after a long estrangement is a recognizable and slightly crass social behavior. Larry's instant suspicion is justified and funny."
     },
     {
       "index": 18,
-      "text": "She saw a tattoo parlor. She said, 'Hey, let's do it.' Your parents had tattoos. With our names.",
+      "text": "\"Michael Adler called. He wants to have lunch with you... I haven't spoken with this guy in five years. What does he want to have lunch with me for?\"",
       "characters": [
-        "Father"
+        "Cheryl",
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Cheryl is reading Larry the condolence calls and messages",
+      "punchline": "Larry immediately pivots from grief to suspicion about Michael Adler's motives for calling after five years",
+      "craft_total": 6.23,
+      "impact_score": 5.5,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's social paranoia is consistent with his character, but this is a relatively minor beat \u2014 more setup for the phone call gag that follows than a standalone joke."
+    },
+    {
+      "index": 19,
+      "text": "Larry reacts to the bat mitzvah invitation: 'That bat mitzvah, oh, God. Is there anything worse? Can you think of anything worse?'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Cheryl mentions his suit is ready and he'll need it for Julie Blum's bat mitzvah",
+      "punchline": "Larry's disproportionate horror at attending a bat mitzvah \u2014 'is there anything worse?' \u2014 delivered while his mother has just died",
+      "craft_total": 6.17,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Larry David social complaint \u2014 his dread of obligatory social events is a character staple. The joke works because of the irony that he's asking 'is there anything worse?' when the answer is 'your mother just died and you missed her funeral.' Not particularly original but well-executed."
+    },
+    {
+      "index": 20,
+      "text": "Larry hears the bat mitzvah mentioned and immediately says 'No, that's not happening. Cancel it.' \u2014 using his mother's death to escape a social obligation he dreaded",
+      "characters": [
+        "Larry"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Explanation of how Larry's proper Jewish mother got tattoo",
-      "punchline": "The romantic spontaneity completely at odds with her character",
-      "craft_total": 7.52,
-      "impact_score": 7.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "setup": "Larry was just dreading the bat mitzvah obligation",
+      "punchline": "He immediately recognizes his mother's death as a legitimate excuse to cancel \u2014 the grief is real, but so is his opportunistic relief",
+      "craft_total": 7.57,
+      "impact_score": 7.83,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great character revelation - the prim mother having a wild romantic moment that now causes religious problems."
+      "explanation": "Good Curb beat \u2014 Larry discovering a social silver lining to his mother's death. The character is simultaneously grieving and calculating social escape routes. His immediate 'no, that's not happening' cuts right to the opportunism."
     },
     {
-      "index": 19,
-      "text": "I can't imagine my parents making love. I can't imagine you making love",
+      "index": 21,
+      "text": "Cheryl calls to cancel Saturday dinner: 'Larry's mother just passed away. And we're going to take some time with that.' \u2014 Larry listens with an approving expression",
+      "characters": [
+        "Cheryl",
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry has told Cheryl to cancel the Mandel dinner; she's on the phone doing so",
+      "punchline": "Cheryl delivers the cancellation with appropriate solemnity while Larry listens with approval \u2014 using genuine grief as a social escape mechanism, performed with practiced dignity",
+      "craft_total": 7.76,
+      "impact_score": 8.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The comedy is in Larry's approving reaction to Cheryl's well-crafted excuse \u2014 he's essentially coaching a performance from offscreen. 'We're going to take some time with that' is delivered with more gravity than the situation demands, which is itself funny."
+    },
+    {
+      "index": 22,
+      "text": "Larry uses his mother's death to escape the bat mitzvah: 'Unfortunately, we're not gonna be able to make it. Well... my mother died. Tell Julie good luck, sorry I can't be there. And mazeltov.'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry is canceling the bat mitzvah obligation he dreaded",
+      "punchline": "He ends with 'mazeltov' \u2014 a congratulatory expression \u2014 immediately after announcing his mother's death, showing that his mind has already moved past the death to the social transaction",
+      "craft_total": 7.68,
+      "impact_score": 7.83,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The 'mazeltov' at the end is the perfect button. Larry announces his mother's death and in the same breath wishes them mazel tov on the bat mitzvah \u2014 the tonal collision between mourning and celebration in a single word is brilliantly economical. It captures his social obliviousness and his transactional relationship with grief simultaneously. Highly quotable, strong structure."
+    },
+    {
+      "index": 23,
+      "text": "Larry explains he got the Scorsese role because Scorsese saw him 'screaming at the audience one night in New York' at the Improv",
+      "characters": [
+        "Larry",
+        "Friend"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Friend is amazed Larry landed a Scorsese film role",
+      "punchline": "The explanation \u2014 Scorsese witnessed Larry's genuine rage at an audience member and cast him as 'a tough Jew' \u2014 is both believable and absurd given what we know about Larry",
+      "craft_total": 7.21,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good meta-character moment \u2014 the idea that Larry's authentic aggressive social behavior got him hired for a mob movie is funny and consistent with the show's premise. 'He thought I could play this tough Jew' is a quietly great line."
+    },
+    {
+      "index": 24,
+      "text": "'Maybe I should hang out by his house and scream and yell' \u2014 friend's joke about replicating Larry's casting success",
+      "characters": [
+        "Friend (Richard Lewis)"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Larry just explained Scorsese cast him by witnessing his genuine rage",
+      "punchline": "Richard Lewis suggests the logical extension: if screaming got Larry a Scorsese film, he should try it too",
+      "craft_total": 6.17,
+      "impact_score": 5.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Decent callback joke from Richard Lewis. Not the most inventive punchline but lands reasonably in context."
+    },
+    {
+      "index": 25,
+      "text": "Larry asks where to get a mantra \u2014 'I'm not gonna... I have to sign up for a yoga class or a mantra class?' \u2014 Richard Lewis responds 'You could say anything you want. Give yourself your own mantra.'",
+      "characters": [
+        "Larry",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "observational",
+        "character_comedy"
+      ],
+      "setup": "Larry wants to meditate to calm down; asks where mantras come from",
+      "punchline": "Richard Lewis's answer that you can just make one up deflates the mystical pretension of meditation rituals",
+      "craft_total": 7.52,
+      "impact_score": 7.17,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional observational humor about meditation culture. Sets up the mantra subplot but isn't particularly original on its own."
+    },
+    {
+      "index": 26,
+      "text": "Larry asks if he can have Richard Lewis's mantra \u2014 'Is that allowed?' / 'Who's gonna stop us?' \u2014 Lewis shares his mantra 'Ji ya'",
+      "characters": [
+        "Larry",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Larry wants to use Lewis's actual meditation mantra rather than getting his own",
+      "punchline": "The concept of 'borrowing' someone's spiritual mantra is treated as a simple transaction \u2014 'who's gonna stop us?' \u2014 stripping meditation of all mysticism",
+      "craft_total": 7.57,
+      "impact_score": 7.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Setup for the 'Ji ya' running gag. The logic of 'borrowing' a mantra is inherently absurd and the casual exchange of it ('Who's gonna stop us?') is a good beat. Rewatch bonus because 'ji ya' pays off multiple times."
+    },
+    {
+      "index": 27,
+      "text": "Larry spots Ed Swindell across the store: 'This guy, Ed Swindell. He's spotted me. He's gonna want to do a stop-and-chat. Don't go, don't go.'",
+      "characters": [
+        "Larry",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry and Richard Lewis are having a conversation in a store",
+      "punchline": "Larry immediately identifies an acquaintance from across the room as a 'stop-and-chat' threat and desperately tries to get Lewis not to abandon him",
+      "craft_total": 7.61,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The 'stop-and-chat' is a classic Curb Your Enthusiasm concept \u2014 naming and dreading the obligatory social encounter. Larry's panic at the sight of an approaching acquaintance is very true to the character and to universal social anxiety. The term 'stop-and-chat' is itself quotable and has become associated with the show."
+    },
+    {
+      "index": 28,
+      "text": "Richard Lewis immediately abandons Larry: 'Oh my God, I got a lot of shopping to do. Have a blast.'",
+      "characters": [
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "character_comedy"
+      ],
+      "setup": "Larry begs Lewis not to leave him alone with the approaching stop-and-chat man",
+      "punchline": "Lewis abandons Larry instantly with zero loyalty \u2014 'Have a blast' \u2014 leaving him to face the social ordeal alone",
+      "craft_total": 7.1,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good reaction beat \u2014 'Have a blast' as a farewell when Lewis clearly knows exactly what he's doing (abandoning his friend to social purgatory) is funny in its cheerful cruelty. The speed of the desertion is part of the joke."
+    },
+    {
+      "index": 29,
+      "text": "Larry uses his mother's death to escape the stop-and-chat: 'You know, my mother... just died. I kind of need to be alone with my own thoughts.'",
+      "characters": [
+        "Larry",
+        "Ed Swindell"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry is trapped in the dreaded stop-and-chat with Ed, who is describing his daughter shopping",
+      "punchline": "Larry deploys the mother's death again \u2014 this time as an escape from a boring conversation rather than a cancellation call \u2014 and Ed immediately backs away with apologies",
+      "craft_total": 7.23,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The running pattern of using the mother's death as a social escape weapon continues with great escalation \u2014 now he's using it mid-conversation to escape a living person who is right in front of him. 'I kind of need to be alone with my own thoughts' is delivered with perfect solemnity. The callback structure makes it funnier than the individual instance."
+    },
+    {
+      "index": 30,
+      "text": "Cemetery manager informs Larry his mother was 'moved to a special section' \u2014 a section for 'villains, the suicides, the gentiles from mixed marriages'",
+      "characters": [
+        "Larry",
+        "Cemetery Manager"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "escalation"
+      ],
+      "setup": "Larry arrives at the cemetery to find his mother's grave and is told she was moved",
+      "punchline": "The 'special section' is a Jewish cemetery euphemism for the section of the dishonored dead \u2014 his mother has been classified alongside villains and suicides",
+      "craft_total": 7.44,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The 'special section' concept is a great Curb premise \u2014 bureaucratic institutional logic applied to something deeply personal and sacred. The list ('villains, the suicides, the gentiles from mixed marriages') is itself funny in its specificity and gradation. This is the episode's central comedic engine and it's well-constructed."
+    },
+    {
+      "index": 31,
+      "text": "Cemetery manager reveals the reason for the disqualification: Larry's mother had a tattoo \u2014 'on the right cheek of her right buttock if you will'",
+      "characters": [
+        "Cemetery Manager",
+        "Larry"
+      ],
+      "joke_types": [
+        "misdirection",
+        "escalation"
+      ],
+      "setup": "The manager explains the shammas found something disqualifying when examining the body",
+      "punchline": "The disqualifying mark is a tattoo \u2014 specifically on her right buttock \u2014 an entirely unexpected and undignified revelation about Larry's late mother",
+      "craft_total": 7.8,
+      "impact_score": 8.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional comedic premise. The idea that Larry's mother \u2014 a traditional Jewish woman whose dying wish was not to bother her son \u2014 has a secret tattoo on her ass is both hilarious and perfectly constructed as a plot complication. The prim 'right cheek of her right buttock if you will' from the manager adds to the comedy through bureaucratic euphemism. This is the episode's core comedic concept and it's executed with real craft."
+    },
+    {
+      "index": 32,
+      "text": "Larry: 'My mother had a tattoo on her ass?'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "character_comedy"
+      ],
+      "setup": "The manager has just revealed the tattoo's location with clinical precision",
+      "punchline": "Larry's restatement \u2014 stripping away the manager's euphemism to blunt English \u2014 is the natural reaction beat that lands the reveal",
+      "craft_total": 7.54,
+      "impact_score": 8.25,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The reaction beat is the punchline here \u2014 Larry's flat, incredulous restatement in plain English ('on her ass') versus the manager's 'right buttock' is a classic comedy pairing. High economy and quotability; the line itself is simple but it's the right response in the right context."
+    },
+    {
+      "index": 33,
+      "text": "Larry argues 'So what if she did have a tattoo, so what?' \u2014 the cemetery manager quotes Leviticus and Maimonides to justify the disqualification",
+      "characters": [
+        "Larry",
+        "Cemetery Manager"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry tries to argue the tattoo shouldn't matter",
+      "punchline": "The manager responds with Leviticus and Maimonides \u2014 bringing ancient religious scholarship to bear on Larry's mother's ass tattoo \u2014 presented with complete bureaucratic seriousness",
+      "craft_total": 7.14,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good institutional-absurdity comedy \u2014 the collision of ancient sacred text and a tattoo on a Jewish grandmother's backside. The manager's total humorlessness in invoking Maimonides elevates the joke."
+    },
+    {
+      "index": 34,
+      "text": "\"So what if she did have a tattoo, so what?\" / Cemetery manager quotes Leviticus and invokes Maimonides",
+      "characters": [
+        "Larry",
+        "Cemetery Manager"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry tries to dismiss the tattoo as irrelevant",
+      "punchline": "The manager produces a formal theological-legal argument citing Leviticus and Maimonides with complete bureaucratic conviction",
+      "craft_total": 6.73,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The bureaucratic invocation of Maimonides as final authority on a butt tattoo is funny \u2014 ancient religious authority applied to contemporary absurdity. The manager's straight-faced delivery of 'found by Maimonides... many, many years ago, of course' as if that settles it is a good straight-man move."
+    },
+    {
+      "index": 35,
+      "text": "Larry reveals two things his father didn't tell him: that his mother died AND that she had a tattoo",
       "characters": [
         "Larry"
       ],
       "joke_types": [
         "escalation",
-        "cringe_discomfort"
+        "character_comedy"
       ],
-      "setup": "Father reminisces about romantic tattoos",
-      "punchline": "Larry's expanding horror at parental sexuality",
-      "craft_total": 7.34,
-      "impact_score": 7.17,
-      "quotability": 7.0,
+      "setup": "Larry is processing the full scope of what his father withheld",
+      "punchline": "'That's two things you didn't tell me' \u2014 Larry tallies up his grievances like a ledger, treating mortality and tattoo secrecy as equivalent omissions",
+      "craft_total": 7.47,
+      "impact_score": 7.5,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation from general discomfort to personal attack on his father's sexuality"
+      "is_callback": 1,
+      "explanation": "Perfect Larry David line \u2014 the inventory of grievances ('that's two things') is very funny because it treats his mother's death and her secret tattoo as parallel, equal withholdings. The accounting mentality applied to personal devastation is very true to the character. Highly quotable."
     },
     {
-      "index": 20,
-      "text": "There's no good Chinese food in LA. A country of one billion people couldn't send one good chef to Los Angeles.",
+      "index": 36,
+      "text": "\"It's the stupidest, stupidest thing I ever heard of.\" / \"I agree with you totally.\" / \"Never heard of anything so insane.\" / \"I have heard of it.\"",
+      "characters": [
+        "Larry",
+        "Nat"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "reaction_beat"
+      ],
+      "setup": "Larry and Nat are united in outrage about the special section",
+      "punchline": "Nat agrees completely with Larry's outrage \u2014 then admits he actually has heard of it. The father knew this rule existed.",
+      "craft_total": 7.71,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The pivot from 'I agree with you totally' to 'I have heard of it' in four words is a perfect deadpan gut-punch. The implication \u2014 that Nat knew of this rule and presumably knew about the tattoo and still didn't tell anyone \u2014 deepens his comedy of willful ignorance. The rhythm of the exchange is excellent."
+    },
+    {
+      "index": 37,
+      "text": "Larry's father reveals the backstory of the tattoo: 'We were just married. We walked down the boardwalk over there. She saw a tattoo parlor. She said, Hey, let's do it.' \u2014 it was a romantic gesture with their names",
+      "characters": [
+        "Larry's Father"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "misdirection"
+      ],
+      "setup": "Larry is horrified his traditional Jewish mother had a tattoo; asks when she got it",
+      "punchline": "The tattoo is revealed to be a youthful romantic act \u2014 newlyweds on a boardwalk \u2014 which is both sweet and completely at odds with the image of a proper Jewish grandmother",
+      "craft_total": 7.28,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character-enriching joke \u2014 the reveal humanizes the late mother (young, romantic, impulsive) while deepening the comedy of her burial predicament. The boardwalk backstory is charming and unexpected."
+    },
+    {
+      "index": 38,
+      "text": "'I can't imagine my parents making love. I can't imagine you making love.'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "The father describes the tattoo as a romantic gesture \u2014 'with our names... a show of love'",
+      "punchline": "Larry's response is not emotional but visceral disgust at imagining his parents as sexual beings \u2014 then extends the disgust to himself",
+      "craft_total": 6.63,
+      "impact_score": 6.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The 'can't imagine parents having sex' joke is well-worn territory but the pivot to 'I can't imagine you making love' \u2014 directed presumably at himself \u2014 is a slightly fresher angle. Functional but not distinctive."
+    },
+    {
+      "index": 39,
+      "text": "Larry's father complains about the turkey: 'No, I had turkey for lunch. / Well, I'm sorry to say, but... / What am I gonna do, order Chinese food in LA?'",
+      "characters": [
+        "Larry's Father",
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Cheryl offers turkey for dinner; Larry's father just had turkey for lunch",
+      "punchline": "His instinct is to complain about Chinese food in LA as the alternative \u2014 the conversation about where to find good Chinese food in LA erupts",
+      "craft_total": 6.02,
+      "impact_score": 5.5,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Setup for the Chinese food riff. The 'doubled up on turkey' beat is mild but sets up the more interesting debate that follows."
+    },
+    {
+      "index": 40,
+      "text": "'Right, 'cause all the good Chinese cooks went to New York. A country of one billion people couldn't send one good chef to Los Angeles.'",
       "characters": [
         "Larry"
       ],
       "joke_types": [
         "observational",
-        "escalation"
+        "irony_sarcasm"
       ],
-      "setup": "Defending his choice to not order Chinese food",
-      "punchline": "The absurd scale of his complaint about Chinese food availability",
-      "craft_total": 7.67,
-      "impact_score": 7.17,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Classic Larry escalation - turning minor food preference into sweeping demographic impossibility. The population statistic makes it absurdist perfection."
-    },
-    {
-      "index": 21,
-      "text": "A country of one billion people couldn't send one good chef to Los Angeles",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Larry's Chinese food theory",
-      "punchline": "Taking the logic to ridiculous demographic extreme",
-      "craft_total": 6.99,
-      "impact_score": 6.67,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Excellent escalation showing Larry's ability to take minor complaints to absurd logical extremes"
-    },
-    {
-      "index": 22,
-      "text": "You can't be an East Indian-giver",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "wordplay_pun"
-      ],
-      "setup": "Lewis wants the mantra back",
-      "punchline": "Racially specific variation on 'Indian giver'",
-      "craft_total": 6.69,
-      "impact_score": 6.25,
+      "setup": "Larry's father claims there's no good Chinese food in LA",
+      "punchline": "Larry's mock-indignant reductio ad absurdum: a billion-person nation couldn't produce a single competent chef for the second-largest American city",
+      "craft_total": 7.17,
+      "impact_score": 6.83,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Decent wordplay but relies on outdated terminology - typical Larry cultural insensitivity"
+      "explanation": "Good observational line \u2014 the 'one billion people' argument is a funny logical construction. Not the episode's sharpest moment but a solid, quotable riff. The comedic logic is clean."
     },
     {
-      "index": 23,
-      "text": "Splitting it? What is this, a timeshare in the Hamptons? You don't split a mantra.",
+      "index": 41,
+      "text": "Larry proposes bribing the gravedigger to illegally move his mother's body from the special section",
+      "characters": [
+        "Larry",
+        "Larry's Father"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "escalation"
+      ],
+      "setup": "Larry has been told there's nothing that can be done about his mother's placement in the special section",
+      "punchline": "His solution: 'I'm gonna try and pay off the gravedigger' \u2014 casually proposing to bribe a cemetery employee to illegally exhume his mother's body",
+      "craft_total": 7.3,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Curb escalation \u2014 when institutional channels fail Larry, he immediately goes to crime. The bribe-the-gravedigger plan is simultaneously absurd and believable as a Larry David solution. The father's enthusiasm ('I think it's a great idea') while Cheryl is clearly alarmed adds to it."
+    },
+    {
+      "index": 42,
+      "text": "Larry meditating: 'Ji ya, ji ya, ji ya...' \u2014 cut to him calling Richard Lewis to ask for the mantra back",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "absurdist"
+        "running_gag",
+        "callback"
       ],
-      "setup": "Richard Lewis wanting to share the mantra",
-      "punchline": "Larry comparing spiritual practice to real estate investment",
-      "craft_total": 7.11,
-      "impact_score": 7.17,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant analogy joke - reducing mystical practice to crass materialism. The Hamptons reference is perfectly Larry."
+      "setup": "Larry has been given the 'Ji ya' mantra and is apparently using it",
+      "punchline": "The meditation is working \u2014 which makes his next move (calling to take it back or reclaim it) even more absurd",
+      "craft_total": 6.35,
+      "impact_score": 6.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Transitional joke that moves the mantra subplot forward. The image of Larry David meditating with a borrowed mantra is funny in itself."
     },
     {
-      "index": 24,
-      "text": "It strikes me as being a tad... homosexual.",
+      "index": 43,
+      "text": "Richard Lewis calls to get his mantra back: 'I'm calling to see... maybe I could get it back.' \u2014 Larry: 'Get it back? What is that? You gave it to me?'",
       "characters": [
-        "Larry"
+        "Larry",
+        "Richard Lewis"
       ],
       "joke_types": [
         "character_comedy",
-        "cringe_discomfort"
+        "absurdist"
       ],
-      "setup": "Discussing sharing a mantra",
-      "punchline": "Larry's completely illogical homophobic reasoning",
-      "craft_total": 6.5,
-      "impact_score": 6.0,
-      "quotability": 4.0,
+      "setup": "Larry is meditating with the gifted mantra and is interrupted by Richard Lewis calling",
+      "punchline": "Lewis wants the mantra back \u2014 he gave it to Larry and now regrets it \u2014 framing a spiritual practice as a returnable gift",
+      "craft_total": 7.13,
+      "impact_score": 6.83,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dated humor relying on homophobic assumptions. Shows Larry's character flaws but not sophisticated comedy."
-    },
-    {
-      "index": 25,
-      "text": "You know, it was just that I've been going through a rough time, what with my mother and all. I didn't even have a chance to say good-bye.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
-        "cringe_discomfort"
-      ],
-      "setup": "Cheryl rejecting Larry's sexual advances",
-      "punchline": "Larry immediately pivoting to emotional manipulation using his mother's death",
-      "craft_total": 7.58,
-      "impact_score": 7.67,
-      "quotability": 5.0,
-      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Brilliant cringe moment - Larry weaponizing genuine grief for sexual purposes. Shows how low he'll sink."
+      "explanation": "The concept of mantra regret \u2014 'I changed my mind, I'd like to get it back' \u2014 is a great absurdist premise. Treating a meditation mantra like a borrowed item creates a funny collision between the sacred/spiritual and the petty/transactional."
     },
     {
-      "index": 26,
-      "text": "I only got four shovels. Asshole.",
-      "characters": [
-        "Gravedigger",
-        "Larry"
-      ],
-      "joke_types": [
-        "reaction_beat",
-        "escalation"
-      ],
-      "setup": "Larry's group arriving to dig up the grave",
-      "punchline": "Gravedigger calling Larry an asshole for not bringing enough shovels",
-      "craft_total": 7.09,
-      "impact_score": 7.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character moment - even the corrupt gravedigger finds Larry annoying. Shows universal irritation with Larry."
-    },
-    {
-      "index": 27,
-      "text": "Ji ya, ji ya, ji ya, I made it out of clay. And when it's dry and ready, oh, ji ya I will play",
+      "index": 44,
+      "text": "Larry: 'You can't be an East Indian-giver.' \u2014 riffing on 'Indian giver' applied to a mantra from Indian meditation tradition",
       "characters": [
         "Larry"
       ],
       "joke_types": [
         "wordplay_pun",
-        "callback"
+        "character_comedy"
       ],
-      "setup": "Larry meditating with the mantra while digging",
-      "punchline": "The mantra accidentally forming the dreidel song",
-      "craft_total": 8.16,
+      "setup": "Lewis wants to take back the mantra he gave Larry",
+      "punchline": "Larry's variation on 'Indian giver' \u2014 'East Indian-giver' \u2014 links the idiom to the cultural origin of the mantra in a quick, clever wordplay",
+      "craft_total": 8.05,
       "impact_score": 8.33,
       "quotability": 9.0,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Masterful callback that creates accidental wordplay. The mantra morphing into the dreidel song is perfect Jewish comedy synchronicity."
+      "explanation": "One of the episode's sharpest wordplay jokes. 'East Indian-giver' is a brilliantly economical construction \u2014 it takes a familiar (if problematic) idiom and upgrades it with contextual specificity in three words. The joke only works because the mantra comes from Indian meditation culture, so the pun is actually logical. High originality, excellent economy, strong structure. Genuinely clever."
     },
     {
-      "index": 28,
-      "text": "You know what it means? 'Fuck me.' Fuck me! Fuck you!",
+      "index": 45,
+      "text": "'My essence screams of this mantra' \u2014 Larry defending his claim to 'Ji ya'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Lewis argues he had the mantra first",
+      "punchline": "Larry's defense \u2014 'my essence screams of this mantra' \u2014 is grandiose spiritual nonsense delivered with total sincerity after perhaps a few days of meditation",
+      "craft_total": 7.39,
+      "impact_score": 7.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character line \u2014 Larry's immediate and total investment in a mantra he received five minutes ago ('my essence screams') is very funny and consistent with his all-or-nothing personality."
+    },
+    {
+      "index": 46,
+      "text": "Lewis suggests splitting the mantra; Larry: 'What is this, a timeshare in the Hamptons? You don't split a mantra.'",
+      "characters": [
+        "Larry",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Larry won't give back the mantra; Lewis suggests sharing it",
+      "punchline": "Larry's rebuttal \u2014 'What is this, a timeshare in the Hamptons?' \u2014 applies real-estate negotiation logic to a spiritual possession",
+      "craft_total": 7.77,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Very good line. The 'timeshare in the Hamptons' comparison is a funny, specific, class-conscious analogy for a mantra-sharing arrangement. Good economy and quotability. The specificity of 'the Hamptons' (not just 'a timeshare') makes it funnier."
+    },
+    {
+      "index": 47,
+      "text": "Lewis suggests splitting the mantra is 'a tad... homosexual' \u2014 both men then anxiously clarify they are not homosexual",
+      "characters": [
+        "Richard Lewis",
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "awkward_silence"
+      ],
+      "setup": "Larry has proposed splitting the mantra like a timeshare",
+      "punchline": "Lewis's objection to sharing a mantra is that it seems 'homosexual' \u2014 both men then immediately and earnestly clarify their heterosexuality",
+      "craft_total": 7.29,
+      "impact_score": 7.5,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The weakest joke in the mantra subplot. The 'is this gay?' anxiety about sharing a mantra is an older comedy register that feels less fresh than the rest of the episode's material. The characters' over-earnest clarification ('I know I'm not a homosexual') adds some self-aware comedy but doesn't fully redeem the premise."
+    },
+    {
+      "index": 48,
+      "text": "\"It strikes me as being a tad... homosexual.\" \u2014 Lewis's objection to sharing a mantra",
+      "characters": [
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Larry proposes splitting the mantra; Lewis objects",
+      "punchline": "Lewis's objection to mantra-sharing is that it's somehow gay \u2014 a completely illogical but very character-specific anxiety",
+      "craft_total": 6.4,
+      "impact_score": 6.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Lewis's neurotic homophobia about mantra-sharing is funny as a character beat and the 'a tad... homosexual' phrasing is good, but the joke is a bit dated in its structure. Works better as a character moment than as a standalone gag."
+    },
+    {
+      "index": 49,
+      "text": "Larry agrees to share the mantra and Lewis relents by saying 'my mother just died' \u2014 Larry: 'Yeah, yeah, yeah.' [dismissive]",
+      "characters": [
+        "Richard Lewis",
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Lewis is pushing back on sharing; Larry says 'my mother just died'",
+      "punchline": "Larry's deployed his mother's death so many times as a social tool that when he uses it on Lewis \u2014 genuinely this time, in the context of real grief \u2014 Lewis's 'yeah, yeah, yeah' and immediate capitulation plays as both funny and slightly callous",
+      "craft_total": 7.42,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good callback \u2014 'my mother just died' has been used so often in this episode as a social escape hatch that its use in genuine emotional context lands with an ironic resonance. Lewis's 'yeah, yeah, yeah' \u2014 almost rolling his eyes \u2014 reflects both the character's familiarity with Larry's manipulation AND the episode's running joke about the death-as-tool pattern."
+    },
+    {
+      "index": 50,
+      "text": "Larry says 'Good night' to Cheryl, clearly expecting sex; Cheryl says 'Good night? Really, good night?' then 'Good night.'",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "reaction_beat"
+      ],
+      "setup": "Larry says good night casually; Cheryl's incredulous response suggests Larry is missing something expected",
+      "punchline": "Cheryl repeats it back in disbelief \u2014 she expected intimacy and Larry is apparently oblivious \u2014 then she gives up",
+      "craft_total": 5.93,
+      "impact_score": 5.75,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good economical beat \u2014 the entire exchange communicates missed expectations and marital dynamics in just a few words. The rhythm (Larry: 'Good night.' Cheryl: 'Good night? Really, good night?' pause 'Good night.') is well-constructed."
+    },
+    {
+      "index": 51,
+      "text": "Larry tries to initiate sex; Cheryl declines because she just showered: 'I don't feel like getting into all that right now.' Larry uses the mother's death as leverage: 'You know, it was just that I've been going through a rough time, what with my mother and all.'",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Cheryl has refused Larry's advances because she just showered and is tired",
+      "punchline": "Larry deploys his mother's death as a seduction tool \u2014 using genuine grief as emotional leverage to get sex \u2014 the most cynical use of the death-as-tool pattern yet",
+      "craft_total": 6.99,
+      "impact_score": 7.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The apex of the episode's running gag \u2014 using his mother's death to get sex. This is the most darkly funny deployment of the pattern. The escalation from 'cancel dinner' to 'get out of a conversation' to 'get sex' is perfectly constructed. The delivery would be a perfect blend of genuine pathos and blatant manipulation. Strong character integration: this is exactly what Larry David would do."
+    },
+    {
+      "index": 52,
+      "text": "Larry approaches the gravedigger at the cemetery: 'Meet me at the grave. 8:00 tonight.' / 'You better bring some friends to help.' / 'Help what?' / 'Dig.'",
+      "characters": [
+        "Larry",
+        "Gravedigger"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "dark_subversive"
+      ],
+      "setup": "Larry has found the gravedigger to execute his bribe plan",
+      "punchline": "'Dig.' \u2014 the one-word punchline delivered flatly makes the illegal exhumation plan sound like the most unremarkable request imaginable",
+      "craft_total": 7.76,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One-word punchlines are very hard to write and this one lands beautifully. The entire sinister scheme of bribing someone to illegally exhume a body is compressed into the single word 'Dig.' delivered with complete matter-of-factness. Perfect economy."
+    },
+    {
+      "index": 53,
+      "text": "Gravedigger greets Larry at the special section: 'Welcome to the special section.'",
+      "characters": [
+        "Gravedigger"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "dark_subversive"
+      ],
+      "setup": "Larry arrives at the cemetery at night for the clandestine exhumation",
+      "punchline": "The gravedigger's hospitality-industry greeting for the section of the dishonored dead \u2014 'Welcome to the special section' \u2014 treats it like a resort area",
+      "craft_total": 6.41,
+      "impact_score": 6.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good callback with a tone-twist \u2014 the gravedigger says it cheerfully, like a ma\u00eetre d'. The deadpan hospitality framing of a section for villains and suicides is funny."
+    },
+    {
+      "index": 54,
+      "text": "Larry distributes cash to the gravediggers: 'Here you go, gentlemen. Enjoy your work.' \u2014 gravedigger who brought Larry has no shovel: 'I only got four shovels.' Larry: 'Asshole.'",
+      "characters": [
+        "Larry",
+        "Gravedigger"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Larry has assembled a crew of gravediggers for his illegal exhumation; he pays them out",
+      "punchline": "The logistics break down immediately \u2014 the gravedigger miscounted shovels, Larry gets his own hands dirty (or rather, is left without a shovel), and his response is simply 'Asshole'",
+      "craft_total": 7.01,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good beat \u2014 'Enjoy your work' as a farewell to hired illegal gravediggers is funny, then the immediate practical failure (not enough shovels) followed by Larry's characteristically blunt 'Asshole' is a solid payoff."
+    },
+    {
+      "index": 55,
+      "text": "\"Hey, what about you?\" \"I only got four shovels.\" \"Asshole.\"",
+      "characters": [
+        "Nat (Larry's father)",
+        "Gravedigger",
+        "Larry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Larry has distributed shovels to the diggers but one person is left out",
+      "punchline": "The gravedigger's completely reasonable explanation \u2014 only four shovels \u2014 met with Larry's flat \"Asshole\"",
+      "craft_total": 7.36,
+      "impact_score": 7.25,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect economy. The gravedigger's reasonable answer (four shovels, can't help it) logically shouldn't merit 'asshole' \u2014 but Larry's immediate, flat reaction is perfectly in character and the rhythm of the joke is excellent."
+    },
+    {
+      "index": 56,
+      "text": "Larry, while apparently digging up his mother's grave, spontaneously begins singing 'Ji ya, ji ya, ji ya, I made it out of clay / And when it's dry and ready, oh ji ya I will play'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "running_gag",
+        "absurdist"
+      ],
+      "setup": "Larry is in the middle of an illegal late-night gravedigging operation",
+      "punchline": "He begins singing a song built around the mantra \u2014 combining 'Ji ya' with the Hanukkah song 'I Have a Little Dreidel' \u2014 the most absurd possible use of a meditation mantra",
+      "craft_total": 8.43,
+      "impact_score": 8.83,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the best moments in the episode and arguably one of the best in the series. The collision of three elements \u2014 an illegal body exhumation, a borrowed meditation mantra, and a parody of the Hanukkah dreidel song \u2014 is a stroke of comedic genius. 'Ji ya I made it out of clay' perfectly mirrors 'I have a little dreidel, I made it out of clay.' The specificity of the dreidel-song structure makes this transcend mere absurdism into something genuinely inspired. The juxtaposition (sacred ritual of burial, sacred practice of meditation, sacred holiday tradition \u2014 all three simultaneously desecrated) is extraordinary. This is the episode's comedic peak."
+    },
+    {
+      "index": 57,
+      "text": "\"Ji ya, ji ya, ji ya, I made it out of clay / And when it's dry and ready, oh ji ya I will play\" \u2014 Larry unconsciously begins singing to the Hanukkah song tune",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "running_gag"
+      ],
+      "setup": "Larry is meditating with 'ji ya' at the grave",
+      "punchline": "The mantra's phonetic similarity to 'dreidel' causes Larry to start inadvertently singing the Hanukkah dreidel song",
+      "craft_total": 8.38,
+      "impact_score": 8.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the episode's best gags. The mantra 'ji ya' bleeding into the dreidel song at a Jewish cemetery during an illicit body exhumation ties together multiple threads: the mantra running gag, the Jewish cultural context of the entire episode, and Larry's inability to achieve inner peace. The specific lyrics 'I made it out of clay' sung at a grave are darkly perfect."
+    },
+    {
+      "index": 58,
+      "text": "Richard Lewis arrives unannounced at Larry's door: 'A bit of a pop-in, huh?' / Lewis: 'No call?' / Larry: 'No. Happy?'",
+      "characters": [
+        "Larry",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "running_gag",
+        "irony_sarcasm"
+      ],
+      "setup": "Lewis shows up at Larry's door without calling",
+      "punchline": "Lewis has violated the 'no-call pop-in' social rule Larry holds sacred \u2014 and Larry immediately clocks it and challenges him, but Lewis is unrepentant",
+      "craft_total": 7.26,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Curb social-rule violation \u2014 Larry's specific grievances about pop-ins and unannounced visitors are a character staple. 'No. Happy?' is a defiant one-liner that works well. The setup is familiar Curb territory but executed efficiently."
+    },
+    {
+      "index": 59,
+      "text": "Lewis reveals the mantra 'Ji ya' means 'Fuck me' \u2014 Larry: 'Fuck me!' Lewis: 'Fuck you!'",
       "characters": [
         "Richard Lewis",
         "Larry"
@@ -543,71 +1163,114 @@
         "callback",
         "escalation"
       ],
-      "setup": "Richard discovering the mantra's meaning",
-      "punchline": "The innocent meditation word being profane, leading to mutual cursing",
-      "craft_total": 7.89,
+      "setup": "Lewis has discovered from a meditation expert what their shared mantra actually means",
+      "punchline": "'Ji ya' means 'Fuck me' \u2014 meaning Larry has been wandering around, digging up graves, using his grief to get sex, all while chanting 'Fuck me' at himself",
+      "craft_total": 8.49,
       "impact_score": 8.5,
-      "quotability": 8.0,
+      "quotability": 9.5,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Excellent payoff to the mantra storyline. The innocent meditation becoming accidental profanity is perfect comedy irony."
+      "explanation": "The best single comedic payoff in the episode. The 'Ji ya' callback lands with perfect structural completeness \u2014 the mantra has been building through the entire episode, used seriously during meditation, in a song during a grave robbery, as a source of argument and negotiation. The reveal that it means 'Fuck me' is both hilarious on its own AND retroactively funnier applied to every prior use. 'Fuck me' as Larry's subconscious mantra while he botches his mother's death and funeral is thematically perfect. Then 'Fuck you!' from Lewis is the ideal button \u2014 simple, earned, and echoes the opening mob scene's profanity. Near-perfect callback structure."
     },
     {
-      "index": 29,
-      "text": "Sometimes I like to pretend that I'm deaf and I try to imagine what it would be like... not to be able to hear them. It's not so bad.",
+      "index": 60,
+      "text": "Larry sitting peacefully with someone outdoors: 'Sometimes I like to pretend that I'm deaf and I try to imagine what it would be like not to be able to hear them [the birds].' / 'It's not so bad.'",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "dark_subversive",
-        "character_comedy"
+        "deadpan_understatement",
+        "absurdist"
       ],
-      "setup": "Peaceful moment discussing bird sounds",
-      "punchline": "Larry's characteristically dark take on disability",
-      "craft_total": 7.88,
-      "impact_score": 7.5,
+      "setup": "Larry and someone are sitting outside enjoying a pleasant moment, commenting on birdsong",
+      "punchline": "Larry's version of enjoying nature is to imaginatively remove it \u2014 he simulates deafness to test whether he'd miss the birds \u2014 concludes 'it's not so bad'",
+      "craft_total": 7.71,
+      "impact_score": 7.33,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Larry darkness - taking a beautiful moment and finding the morbid angle. Perfect character consistency."
+      "explanation": "Understated but genuinely good character observation. Rather than enjoying the birdsong, Larry immediately stress-tests his enjoyment by simulating its absence. 'It's not so bad' as the conclusion \u2014 essentially 'I wouldn't miss this' \u2014 is a funny deflation of the nature moment. Very true to Larry's contrarian, compulsive need to analyze experience rather than have it."
     },
     {
-      "index": 30,
-      "text": "I was in this movie, and they gave me this counterfeit money... My mother died...",
+      "index": 61,
+      "text": "Police arrive at Larry's door to arrest him for passing counterfeit bills \u2014 the movie prop money from the Scorsese film",
       "characters": [
-        "Larry"
+        "Larry",
+        "Police Officers",
+        "Cheryl"
       ],
       "joke_types": [
-        "callback",
-        "escalation"
+        "escalation",
+        "callback"
       ],
-      "setup": "Being arrested for counterfeit bills",
-      "punchline": "Larry's two-part defense: movie explanation followed by mother's death",
-      "craft_total": 6.78,
-      "impact_score": 6.67,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Final deployment of the mother's death excuse, showing Larry still trying to use it even when arrested."
-    },
-    {
-      "index": 31,
-      "text": "Ji ya!",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
-        "escalation"
-      ],
-      "setup": "Being arrested for counterfeit money from the movie",
-      "punchline": "Larry's meditation mantra as his final exclamation under arrest",
-      "craft_total": 7.6,
+      "setup": "Larry has been living his life using the prop money from his film role",
+      "punchline": "The counterfeit movie prop money has circulated into the real economy, and the police have traced it back to Larry \u2014 his film role has resulted in his arrest",
+      "craft_total": 7.47,
       "impact_score": 7.67,
       "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Perfect episode ending callback. The mantra that caused so much trouble becomes Larry's final word in defeat."
+      "explanation": "Excellent episode-closing callback. The Scorsese movie subplot \u2014 opened in the first scene with Larry throwing movie prop money \u2014 closes with that money having been spent and traced as counterfeit. The cold open's prop money (literally thrown around in the opening scene) has now resulted in Larry's arrest. Structurally very satisfying: the episode begins with Larry playing a criminal throwing money and ends with him being arrested for passing the same money. Strong architecture."
+    },
+    {
+      "index": 62,
+      "text": "Larry tries to explain to police: 'I was in this movie and they gave me this counterfeit money.' \u2014 Officer: 'I understand.' \u2014 Larry: 'No, I'll give you real money.' \u2014 Officer: 'Relax your arms, sir.'",
+      "characters": [
+        "Larry",
+        "Police Officers"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "escalation"
+      ],
+      "setup": "Larry is being arrested; his explanation sounds absurd even though it's true",
+      "punchline": "The completely true defense ('I was in a movie and they gave me fake money') sounds exactly like what a counterfeiter would say \u2014 the police's calm professionalism ('Relax your arms, sir') against Larry's increasingly frantic explanations is the cringe engine",
+      "craft_total": 6.55,
+      "impact_score": 6.33,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good cringe beat \u2014 the innocent man with an unbelievable true story being treated with procedural calm. 'Relax your arms, sir' repeated as Larry gets more agitated is well-executed."
+    },
+    {
+      "index": 63,
+      "text": "Police are not there about the grave-robbing \u2014 they're there about counterfeit bills Larry was using as movie props",
+      "characters": [
+        "Police Officers",
+        "Larry"
+      ],
+      "joke_types": [
+        "misdirection",
+        "callback"
+      ],
+      "setup": "Police arrive at Larry's door \u2014 audience assumes it's about the illegal body exhumation",
+      "punchline": "The police are actually there about counterfeit bills \u2014 from the movie prop money Larry was throwing around in the opening scene",
+      "craft_total": 7.83,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Brilliant episode-long callback. The counterfeit movie money from the opening scene \u2014 which the audience has completely forgotten \u2014 returns as the reason for Larry's arrest. This is excellent Curb architecture: the police arrive when you expect grave-robbing consequences, but the actual crime is from 28 minutes earlier. Double misdirection with a cold-open callback. Exceptional structure."
+    },
+    {
+      "index": 64,
+      "text": "Larry, being led away by police, says: 'My mother died.' \u2014 Officer: 'I'm very sorry.' \u2014 Larry: 'Ji ya!'",
+      "characters": [
+        "Larry",
+        "Police Officer"
+      ],
+      "joke_types": [
+        "callback",
+        "escalation"
+      ],
+      "setup": "Larry is being arrested; he has used 'my mother died' throughout the episode as a social escape tool",
+      "punchline": "He attempts the death-card one more time on the arresting officers \u2014 it fails, the officer politely acknowledges it without releasing him \u2014 then Larry shouts 'Ji ya!' as his final word",
+      "craft_total": 9.03,
+      "impact_score": 9.5,
+      "quotability": 10.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The perfect episode closer and arguably the best-constructed joke in the episode. It simultaneously pays off BOTH of the episode's main running gags in a single moment: 'my mother died' (the social escape card) fails for the first time \u2014 the police are unmoved \u2014 and then 'Ji ya' (meaning 'Fuck me') is shouted as Larry is led away in handcuffs. 'Ji ya' as the final word of the episode, now that we know what it means, is the show saying 'this entire situation is a giant Fuck Me.' The two callbacks colliding in the final three seconds is exceptional structural comedy writing. This earns its near-perfect score."
     }
   ],
   "imdb_rating": 8.2,

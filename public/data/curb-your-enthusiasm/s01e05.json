@@ -4,1028 +4,1652 @@
   "season": 1,
   "episode_number": 5,
   "title": "Interior Decorator",
-  "humor_index": 78.0,
-  "jpm": 1.92,
-  "avg_craft": 6.94,
-  "avg_impact": 6.91,
-  "total_jokes": 53,
-  "war": 49.0,
-  "dominant_joke_types": "[\"escalation\", \"character_comedy\", \"cringe_discomfort\"]",
-  "standout_joke_ids": "[45, 52, 43]",
+  "humor_index": 90.4,
+  "jpm": 3.04,
+  "avg_craft": 7.38,
+  "avg_impact": 7.23,
+  "total_jokes": 84,
+  "war": 109.6,
+  "dominant_joke_types": "[\"character_comedy\", \"deadpan_understatement\", \"cringe_discomfort\"]",
+  "standout_joke_ids": "[78, 66, 68]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "Melissa Winnaker, or Winoker. -Marissa. -That'll do it. Winokur.",
+      "text": "Larry holds the elevator for a stranger, who walks ahead of him and beats him to the doctor's sign-in sheet \u2014 the entire episode's catastrophe is set in motion by Larry's own elevator etiquette",
       "characters": [
-        "Receptionist",
+        "Larry",
+        "Marissa Winokur"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Larry performs a small act of social courtesy \u2014 holding the elevator \u2014 expecting no consequence",
+      "punchline": "That act of kindness directly causes every disaster that follows: being seen late, missing Diane Keaton, the finger injury, etc.",
+      "craft_total": 8.21,
+      "impact_score": 7.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "On first watch this is a mundane moment, but structurally it's the foundational joke of the entire episode \u2014 Larry's social grace destroys his life. The rewatch bonus is enormous because you see the entire Rube Goldberg machine click into place. Character integration is nearly perfect: only Larry David would stew over holding an elevator for someone. It earns its high craft score as an architectural joke rather than a one-liner."
+    },
+    {
+      "index": 2,
+      "text": "Larry argues with the receptionist that his 11:30 appointment should supersede Marissa's 11:45 sign-in because appointment time should govern, not arrival time",
+      "characters": [
+        "Larry",
+        "Receptionist"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Larry has a valid-ish logical argument about appointment scheduling",
+      "punchline": "He escalates it into a full public grievance in a quiet doctor's waiting room, alienating everyone around him",
+      "craft_total": 7.25,
+      "impact_score": 7.0,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "This is classic Curb \u2014 Larry has a point that most people would privately agree with, but his inability to let it go in a public space is what generates the comedy. The character integration is excellent: this is specifically a Larry David complaint. The slow escalation in a room where everyone is pointedly not engaging works extremely well."
+    },
+    {
+      "index": 3,
+      "text": "\"What is it, like a bakery? You pick a number, the first number goes? Why don't you have a ticket? We can all take numbers.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "observational",
+        "character_comedy"
+      ],
+      "setup": "Receptionist explains the first-come-first-served policy as if it's reasonable",
+      "punchline": "Larry compares a doctor's office to a deli counter with remarkable specificity and genuine indignation",
+      "craft_total": 7.62,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The bakery/deli analogy is a sharp, specific, quotable image. It captures the absurdity of the policy through a mundane comparison that's both funny and oddly correct. Larry's mock-reasonable suggestion ('Why don't you have a ticket?') deepens the comedy. This is the episode's first truly quotable line."
+    },
+    {
+      "index": 4,
+      "text": "\"I get it. It's no Swiss picnic for me, either.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Receptionist tells Larry he's probably having a bad day and in pain",
+      "punchline": "Larry agrees using the oddly specific, slightly wrong idiom 'Swiss picnic' instead of 'picnic'",
+      "craft_total": 7.63,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Swiss picnic' is a small, perfect improv gem \u2014 it's the kind of Larry-ism that sounds like a malapropism but might be intentional. The slight wrongness of the phrase is funnier than the correct version. Economy score is high because it's four words doing a lot of work."
+    },
+    {
+      "index": 5,
+      "text": "Larry turns to the waiting room patients and editorializes about the policy \u2014 the patients stonewall him in collective awkward silence",
+      "characters": [
+        "Larry",
+        "Waiting Room Patients"
+      ],
+      "joke_types": [
+        "awkward_silence",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry has just had a losing argument with the receptionist and turns to the waiting room for validation",
+      "punchline": "The patients refuse to engage, sitting in silent judgment; one patient eventually says they heard him but 'feel like it's not really necessary to comment'",
+      "craft_total": 6.85,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The waiting room non-response is a great cringe beat. The specific line 'it's not really necessary to comment at this particular time' is a hilariously precise and passive-aggressive social rebuff. It's not just silence \u2014 someone speaks only to announce they're choosing not to speak."
+    },
+    {
+      "index": 6,
+      "text": "\"No, we heard it. We just feel like it's not really necessary to comment at this particular time.\"",
+      "characters": [
+        "Waiting Room Patient"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry appeals to the waiting room for solidarity after his policy rant",
+      "punchline": "A patient delivers a formally worded non-comment that is itself a devastating comment",
+      "craft_total": 7.44,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "This is one of the episode's funniest lines. The bureaucratic formality of 'at this particular time' applied to a waiting room standoff is perfect. It says everything while pretending to say nothing. The structure is airtight: the setup is the expectation of either silence or agreement, the punchline is a speech act that is simultaneously polite and brutally dismissive."
+    },
+    {
+      "index": 7,
+      "text": "\"No comment until the time limit is up.\"",
+      "characters": [
+        "Waiting Room Patient"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "absurdist"
+      ],
+      "setup": "Patient has just explained they won't comment",
+      "punchline": "A second patient doubles down with an even more legalistic non-sequitur about a 'time limit'",
+      "craft_total": 7.04,
+      "impact_score": 6.75,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A quick escalation on the previous joke \u2014 the idea of a 'time limit' on commenting is funny precisely because it makes no sense in context. It's a good second beat but is weaker than its predecessor since the surprise has already been used."
+    },
+    {
+      "index": 8,
+      "text": "\"What do you have to say, nothing? People at doctor's offices can't talk, is that a rule?\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "cringe_discomfort"
+      ],
+      "setup": "The waiting room has collectively refused to engage with Larry",
+      "punchline": "Larry's response to being socially frozen out is to call it out loudly, deepening his own social isolation",
+      "craft_total": 7.16,
+      "impact_score": 6.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's inability to read the room \u2014 literally turning the room's silence into a new complaint \u2014 is perfect character comedy. The character integration is high because this is exactly what Larry David would do. The joke structure follows a satisfying pattern of compounding social errors."
+    },
+    {
+      "index": 9,
+      "text": "Larry tracks down Marissa in the hallway to relitigate the elevator/sign-in sequence, citing the elevator hold as a chit she should have honored",
+      "characters": [
+        "Larry",
+        "Marissa Winokur"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Larry approaches a stranger in a medical hallway to demand social credit for holding the elevator",
+      "punchline": "He constructs an elaborate moral ledger \u2014 held elevator \u2192 let her out first \u2192 she signed in ahead of him \u2014 as if these create binding social contracts",
+      "craft_total": 7.61,
+      "impact_score": 7.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "This is a great Curb sequence because Larry is both completely wrong socially and completely coherent internally. His logic \u2014 courtesy creates obligation \u2014 is the precise Larry David worldview. The character integration is near-perfect. The rewatch bonus comes from knowing this interaction seeds the entire episode."
+    },
+    {
+      "index": 10,
+      "text": "\"What were you doing in there for 40 minutes? What was going on in there? What, were you chatting? Talking about old times?\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry is furious that Marissa's appointment ran long",
+      "punchline": "He confronts her directly with increasingly absurd accusations about her behavior in the exam room",
+      "craft_total": 7.06,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Talking about old times' is the killer escalation \u2014 the idea that a patient is reminiscing with their doctor like they're old friends at a reunion is a lovely absurdist image. The escalating specificity of 'chatting\u2026 talking about old times' is good improv structure."
+    },
+    {
+      "index": 11,
+      "text": "\"It's not right. You're in a doctor's office, don't chitchat. Don't ask him how his day was. You know, let him examine you, you go out.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "observational",
+        "character_comedy"
+      ],
+      "setup": "Larry has interrogated Marissa about her long appointment",
+      "punchline": "He delivers a fully formed social policy on the proper conduct of a medical appointment, as if he's been workshopping this",
+      "craft_total": 7.23,
+      "impact_score": 6.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's manifesto on proper doctor's office behavior is excellent character comedy with observational roots. 'Let him examine you, you go out' has the rhythm and conviction of a Larry David credo. It's funny because it's not entirely wrong \u2014 it just shouldn't be said to a stranger in a hallway."
+    },
+    {
+      "index": 12,
+      "text": "\"Mr. Dobb, Lurry Dobb.\" / \"That's Larry David.\"",
+      "characters": [
+        "Nurse",
+        "Larry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry is mid-confrontation with Marissa when the nurse calls his name",
+      "punchline": "The nurse butchers both his first and last name; Larry corrects her flatly while still in the middle of his social crusade",
+      "craft_total": 6.55,
+      "impact_score": 6.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A quick, clean bit \u2014 'Lurry Dobb' is a funny butchering, and Larry's flat correction 'That's Larry David' is a good deadpan. Brief but effective. The timing (interrupting his complaint) adds to it."
+    },
+    {
+      "index": 13,
+      "text": "\"That's very special, isn't it?\" \u2014 Larry sarcastically comments on finally being called after his ordeal",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "deadpan_understatement"
+      ],
+      "setup": "After the entire waiting room saga, Larry is finally called in",
+      "punchline": "His bitter sarcasm \u2014 delivered presumably to no one, or to Marissa \u2014 lands as a perfect coda to the sequence",
+      "craft_total": 6.5,
+      "impact_score": 5.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A compact bit of punctuation on the waiting room arc. 'That's very special' is classic Larry deadpan but doesn't reach quotable status on its own. Functions well as a closing beat on the sequence."
+    },
+    {
+      "index": 14,
+      "text": "\"What's this, another half hour now?\" \u2014 Larry asks the nurse if he'll wait another 30 minutes in the exam room",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry is finally escorted to the exam room",
+      "punchline": "He immediately starts the grievance clock on the next phase of waiting",
+      "craft_total": 6.03,
+      "impact_score": 5.25,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A functional button on the scene \u2014 Larry can't not complain. It's consistent character work but not especially inventive."
+    },
+    {
+      "index": 15,
+      "text": "Larry asks the doctor about the waiting room policy the moment the exam starts, before addressing his medical issue",
+      "characters": [
+        "Larry",
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "cringe_discomfort"
+      ],
+      "setup": "Patient enters exam room with an injured finger",
+      "punchline": "First order of business is policy grievance, not medical care",
+      "craft_total": 7.4,
+      "impact_score": 7.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Larry treating the exam room as an appeals court for his waiting room grievance is very funny. The doctor's response \u2014 'You're the first person who hasn't liked it' \u2014 is a great straight-man line because it's both plausible and absolutely what Larry needs to hear least."
+    },
+    {
+      "index": 16,
+      "text": "Larry name-drops Diane Keaton to his doctor as a reason he can't wait",
+      "characters": [
+        "Larry",
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry is trying to justify his impatience to the doctor",
+      "punchline": "The name-drop is both impressive and completely irrelevant to the medical situation, and the doctor's 'Good for you, Larry' is perfectly condescending",
+      "craft_total": 6.21,
+      "impact_score": 5.83,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Good for you, Larry' has the gentle condescension of a parent humoring a child. The rewatch bonus comes from knowing the Diane Keaton thread will get much more complicated. Functional setup for a larger story beat."
+    },
+    {
+      "index": 17,
+      "text": "\"Did she say anything?\" / \"No. She read it, though. I saw her reading it.\"",
+      "characters": [
+        "Larry",
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Larry asks if the doctor's wife (a lawyer) said anything about his script after reading it",
+      "punchline": "The doctor's response \u2014 confirming only that she physically read it, nothing more \u2014 is a masterpiece of unhelpful specificity",
+      "craft_total": 7.81,
+      "impact_score": 7.75,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best lines. 'No. She read it, though. I saw her reading it.' is perfectly constructed: the negative answer, then a 'but,' then the most useless possible elaboration stated with complete confidence. The economy is extraordinary \u2014 maximum information delivered with minimum words, all of it being carefully nothing. It plants the seed for the billing subplot without telegraphing it. The deadpan delivery is crucial, and this reads as a genuinely improvisational gem."
+    },
+    {
+      "index": 18,
+      "text": "Larry's finger was injured in a fight over a bracelet with Richard Lewis outside a jewelry store",
+      "characters": [
+        "Larry",
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Doctor asks how Larry hurt his finger",
+      "punchline": "The explanation \u2014 a fight over a bracelet with a comedian friend in front of a jewelry store \u2014 is so specific and undignified that the mundanity IS the joke",
+      "craft_total": 7.47,
+      "impact_score": 7.33,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The specificity of 'in front of a jewelry store' and 'over some bracelet' elevates this above a generic 'I got in a fight.' The rewatch bonus applies because this injury gets re-injured later when Larry fights the interior decorator. Good setup for a running gag."
+    },
+    {
+      "index": 19,
+      "text": "\"It's a plastic knife. Were you at a picnic when you hurt yourself?\"",
+      "characters": [
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry's wife made him a splint out of a plastic knife",
+      "punchline": "Doctor asks if the injury occurred at a picnic \u2014 the most logical explanation for nearby plastic cutlery",
+      "craft_total": 7.63,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Clean, well-structured medical comedy. The doctor's picnic inference is funny because it's the most reasonable conclusion anyone could draw, and the economy of 'were you at a picnic' is sharp. Good straight-man line from the doctor."
+    },
+    {
+      "index": 20,
+      "text": "\"Lose the splint, unless you saved the fork and you got yourself a pair.\"",
+      "characters": [
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "wordplay_pun"
+      ],
+      "setup": "Doctor has diagnosed the plastic knife splint",
+      "punchline": "He suggests Larry could make it a full plastic cutlery set by finding the matching fork",
+      "craft_total": 7.63,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Got yourself a pair' is a genuinely clever bit of wordplay \u2014 a 'pair' of plastic utensils as an absurd medical recommendation. The doctor breaking from professional seriousness to make this joke is funny, and the line is tight enough to be quotable."
+    },
+    {
+      "index": 21,
+      "text": "\"Do I have to pay for this?\" \u2014 Larry questions whether he owes a copay after a 30-second exam",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Doctor dismisses Larry with a quick diagnosis and minimal treatment",
+      "punchline": "Larry's first instinct is to question whether such a brief interaction warrants payment",
+      "craft_total": 6.55,
+      "impact_score": 5.83,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A compact character moment \u2014 Larry's cheapness and his transactional view of services is on display. Functions well as a tag on the exam scene."
+    },
+    {
+      "index": 22,
+      "text": "Larry tries to leave the parking garage without $3 for the attendant and ends up owing her money on a promise",
+      "characters": [
+        "Larry",
+        "Joanna (Parking Attendant)"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "escalation"
+      ],
+      "setup": "Larry has no cash for a $3 parking fee",
+      "punchline": "He negotiates a promise to pay $5 on Friday while the attendant eyes him with deep suspicion, launching a money subplot that spirals for the rest of the episode",
+      "craft_total": 6.81,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The setup for one of the episode's funniest running gags. The specific detail of the attendant saying 'This is my own money' \u2014 meaning the $3 comes out of her pocket \u2014 raises the stakes perfectly. 'I recognize your face' at the end is a good button that pays off beautifully later."
+    },
+    {
+      "index": 23,
+      "text": "\"I'll give you $5 back on Friday, I promise.\" / \"Do you promise?\" / \"I promise.\" / \"Will you be here on Friday?\"",
+      "characters": [
+        "Larry",
+        "Joanna"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Larry is trying to leave without paying",
+      "punchline": "The formal promise ritual \u2014 promise, counter-promise, verification of attendance \u2014 is an absurd legal proceeding over $3",
+      "craft_total": 6.93,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The ritualized seriousness of the promise exchange is very funny \u2014 it treats $3 with the gravity of a legal contract. Good escalation of the previous beat."
+    },
+    {
+      "index": 24,
+      "text": "\"Hey, I remember your face!\" \u2014 Joanna calls after Larry as he leaves",
+      "characters": [
+        "Joanna"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "running_gag"
+      ],
+      "setup": "Larry has finally secured his freedom after the $3 negotiation",
+      "punchline": "Joanna's parting shot \u2014 a threat disguised as an observation \u2014 perfectly closes the garage scene",
+      "craft_total": 7.16,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Four words that do tremendous work. 'I remember your face' is simultaneously an accusation, a threat, and a character moment for Joanna. The economy score is high because it's hard to do more with fewer words. Excellent button to the scene and sets up the callback payoff perfectly."
+    },
+    {
+      "index": 25,
+      "text": "\"Let me tell you something, my days of elevator etiquette are over. I'm not holding doors anymore, not letting women out first anymore.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "callback"
+      ],
+      "setup": "Larry arrives late to meet Jeff, having missed Diane Keaton",
+      "punchline": "His conclusion from the entire morning's ordeal is to swear off basic social courtesy forever",
+      "craft_total": 8.07,
+      "impact_score": 8.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "This is the episode's thesis statement delivered as a joke. The logic is impeccable Larry David: one act of courtesy led to this catastrophe, therefore: no more courtesy. 'My days of elevator etiquette are over' is a quotable, specific declaration that perfectly encapsulates Larry's worldview. Character integration is near-perfect \u2014 this is the Curb philosophy crystallized. The callback structure gives it added weight. This is the episode's best single line."
+    },
+    {
+      "index": 26,
+      "text": "\"She said, 'I don't know if I can work with someone who's late.'\"",
+      "characters": [
+        "Jeff"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry asks what Diane Keaton said when she left",
+      "punchline": "Her complaint \u2014 that she won't work with someone who's late \u2014 is delivered as a devastating verdict on Larry's one genuine attempt at social grace",
+      "craft_total": 6.48,
+      "impact_score": 6.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "A satisfying payoff on the morning's chain of causation. Works best in context \u2014 Keaton has no idea that Larry's lateness stems from a good deed. The irony is rich."
+    },
+    {
+      "index": 27,
+      "text": "\"I'm writing like Tarzan.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Jeff suggests Larry write Diane Keaton a note to apologize",
+      "punchline": "Larry references his injured finger making writing difficult with this odd, specific Tarzan comparison",
+      "craft_total": 6.92,
+      "impact_score": 6.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'Like Tarzan' is a funny, specific, slightly unexpected image for bad handwriting. It's the kind of non-sequitur that sounds improvised and lands because of its specificity. Good economy."
+    },
+    {
+      "index": 28,
+      "text": "Larry reacts to discovering an interior decorator has been hired without his knowledge \u2014 'He's surprised. You don't tell him?'",
+      "characters": [
+        "Larry",
+        "Cheryl",
+        "Carmen (Decorator)"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry arrives home to find a stranger has been given authority over his house",
+      "punchline": "His reaction \u2014 a barely suppressed panic while Carmen cheerfully announces he's 'in good hands' \u2014 sets up another Larry vs. social norms conflict",
+      "craft_total": 6.02,
+      "impact_score": 5.5,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A functional cringe setup \u2014 Larry discovering major domestic decisions have been made without him. Not the episode's strongest material but necessary context."
+    },
+    {
+      "index": 29,
+      "text": "\"Relax, you are in good hands, believe me.\" / \"Am I, really? I've heard that many times.\"",
+      "characters": [
+        "Carmen",
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Carmen assures Larry she's trustworthy",
+      "punchline": "Larry's weary 'I've heard that many times' implies a history of people who've been in charge of his well-being and failed him",
+      "craft_total": 6.49,
+      "impact_score": 5.75,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's weary response is very much in his register \u2014 the exhausted skeptic who has been disappointed too many times. Functions well but doesn't rise above competent."
+    },
+    {
+      "index": 30,
+      "text": "\"You have more skin color than I thought you would.\" / \"Really?\" / \"Really, you're not so pale. I thought you will be so pale.\"",
+      "characters": [
+        "Carmen",
         "Larry"
       ],
       "joke_types": [
         "cringe_discomfort",
-        "observational"
-      ],
-      "setup": "Larry trying to give correct name pronunciation",
-      "punchline": "Complete failure to get the name right despite multiple attempts",
-      "craft_total": 5.7,
-      "impact_score": 5.25,
-      "quotability": 3.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good cringe comedy - the harder he tries, the worse it gets"
-    },
-    {
-      "index": 2,
-      "text": "What is it, like a bakery? You pick a number... the first number goes?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
         "character_comedy"
       ],
-      "setup": "Larry is frustrated by the doctor's office first-come-first-served policy despite having an earlier appointment",
-      "punchline": "Compares a medical office to a bakery with number tickets",
-      "craft_total": 7.27,
-      "impact_score": 6.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Classic Larry observation that turns a mundane situation absurd while being perfectly logical"
-    },
-    {
-      "index": 3,
-      "text": "Why even give out the appointments? For this policy, you don't need appointments.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Receptionist explains their first-come-first-served policy",
-      "punchline": "Larry points out the logical inconsistency of having appointments at all",
-      "craft_total": 7.74,
+      "setup": "Carmen meets Larry for the first time",
+      "punchline": "Her first observation is about his complexion \u2014 a bizarrely candid assessment that lands as cringe because Larry must receive it with grace",
+      "craft_total": 7.48,
       "impact_score": 7.25,
       "quotability": 6.5,
-      "rewatch_bonus": 1,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Larry's relentless logic applied to an illogical system - pure character comedy"
+      "explanation": "Carmen's directness about Larry's skin color is a funny bit of social transgression \u2014 it's the kind of thing people think and never say. 'I thought you will be so pale' is funnier because of the ESL construction and the implied research into Larry's paleness."
     },
     {
-      "index": 4,
-      "text": "It's no Swiss picnic for me, either.",
+      "index": 31,
+      "text": "\"I'm a very vivacious man.\"",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "wordplay_pun",
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Carmen says Larry is 'not so pale'",
+      "punchline": "Larry's response \u2014 claiming to be 'vivacious' as a rebuttal to any insinuation of paleness \u2014 is a funny, slightly wrong word choice",
+      "craft_total": 7.46,
+      "impact_score": 7.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Vivacious' is not a word most men apply to themselves, and it's especially not a word associated with Larry David. The gap between the word and the man is the entire joke. Perfect economy \u2014 four words, one of which is doing all the heavy lifting. This is a small gem."
+    },
+    {
+      "index": 32,
+      "text": "\"Boo on earth tones, that is so pass\u00e9.\" / \"I'm a pastel man.\"",
+      "characters": [
+        "Carmen",
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Carmen and Cheryl discuss interior design color schemes",
+      "punchline": "Larry inserts himself decisively as 'a pastel man' \u2014 a declaration of interior design identity that is funny coming from Larry David",
+      "craft_total": 6.79,
+      "impact_score": 6.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'I'm a pastel man' is a good quick line \u2014 the absolute conviction with which Larry announces his interior design philosophy is funny. 'Boo on earth tones' from Carmen is also sharp and characterful."
+    },
+    {
+      "index": 33,
+      "text": "Diane Keaton's voicemail message cuts out before she finishes her phone number",
+      "characters": [
+        "Larry",
+        "Jeff",
+        "Cheryl",
+        "Carmen"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Everyone rushes to hear Diane Keaton's message, which includes her personal phone number",
+      "punchline": "The cell signal dies at the last digit \u2014 the most consequential possible moment for the signal to drop",
+      "craft_total": 7.28,
+      "impact_score": 7.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic sitcom mechanism \u2014 the dropped call at the worst possible moment \u2014 but executed with good timing. 'The signal failed, that's what that's called' is a funny bit of Jeff mansplaining the obvious. The setup (everyone gathered around the phone) gives it good theatrical energy."
+    },
+    {
+      "index": 34,
+      "text": "Larry asks Jeff's agent friend for Diane Keaton's number; she refuses because Keaton is a client despite Keaton having just left it on her machine",
+      "characters": [
+        "Larry",
+        "Agent Friend"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "irony_sarcasm"
+      ],
+      "setup": "Diane Keaton literally just left her number on the machine for Larry",
+      "punchline": "The agent refuses to repeat it on grounds of client confidentiality \u2014 a policy that makes no sense given the number was just publicly broadcast",
+      "craft_total": 7.51,
+      "impact_score": 7.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's argument here is airtight \u2014 the number was given to him, it just failed to transmit \u2014 and the agent's refusal to honor obvious intent in favor of technical policy is a great inversion of the waiting room argument where Larry was the one arguing for policy over reality. Satisfying ironic symmetry."
+    },
+    {
+      "index": 35,
+      "text": "\"She doesn't have to know you gave it to me because she left it on my machine.\" / \"I can't give it to you.\" / \"She's given me her number!\"",
+      "characters": [
+        "Larry",
+        "Agent Friend"
+      ],
+      "joke_types": [
+        "escalation",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry is trying to get Keaton's number through logical argument",
+      "punchline": "His final exasperated 'She's given me her number!' \u2014 which is technically true but practically false \u2014 is a great escalation",
+      "craft_total": 7.31,
+      "impact_score": 7.25,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's argument is funny because it is exactly right \u2014 Keaton did give him the number, it just didn't work. His mounting frustration with the agent's inflexible loyalty to privacy norms he doesn't share mirrors his frustration with the doctor's office policy earlier."
+    },
+    {
+      "index": 36,
+      "text": "Larry tries to pay Joanna through the building receptionist; a 'no money from people' policy blocks him",
+      "characters": [
+        "Larry",
+        "Building Receptionist"
+      ],
+      "joke_types": [
+        "running_gag",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry wants to give money to the garage attendant but can't find her; he asks the building receptionist to relay it",
+      "punchline": "Yet another office policy prevents him from doing a good thing \u2014 the receptionist won't accept money from visitors on behalf of staff",
+      "craft_total": 7.26,
+      "impact_score": 7.0,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The episode is now riffing on the theme of policies preventing Larry from doing the right thing \u2014 a beautiful structural callback to the morning's doctor's office disaster. 'You can't give your friend money? That's a strange policy' is a great line because the building receptionist and Joanna aren't friends at all, and the whole thing escalates from there."
+    },
+    {
+      "index": 37,
+      "text": "\"Just tell her it's from the bald guy with the glasses.\" / \"The bald man with the glasses is you?\" / \"Unfortunately, that's me.\" / \"It's a good look.\"",
+      "characters": [
+        "Larry",
+        "Building Receptionist"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry tells the receptionist to identify him as 'the bald guy with the glasses'",
+      "punchline": "The receptionist confirms this description; Larry resignedly confirms it's him; the receptionist unexpectedly compliments the look",
+      "craft_total": 7.62,
+      "impact_score": 7.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's sharpest exchanges. Larry self-identifying as 'the bald guy with the glasses' is funny on its own \u2014 but the receptionist's sincere 'It's a good look' and Larry's beat before 'Yeah, thanks' is a perfect three-part exchange. The rhythm is immaculate. Larry accepting the compliment with flat resignation ('Yeah, thanks') is exactly right. This is high-quality character comedy with terrific economy."
+    },
+    {
+      "index": 38,
+      "text": "Larry runs into Joanna in the elevator and realizes she's the same person he just tried to pay through the receptionist",
+      "characters": [
+        "Larry",
+        "Joanna"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "Larry has just left elaborate instructions to pay Joanna through the receptionist",
+      "punchline": "He immediately encounters her in the elevator \u2014 the elaborate workaround was completely unnecessary",
+      "craft_total": 7.56,
+      "impact_score": 7.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Perfect comic timing \u2014 the workaround immediately rendered pointless. The fact that this is in an elevator (the site of the original transgression that started the episode) is a nice structural touch. Good situation comedy mechanics."
+    },
+    {
+      "index": 39,
+      "text": "\"I'll straighten everything out. I'm a master of supplication.\"",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "wordplay_pun"
+      ],
+      "setup": "Lawyer tells Larry that Diane Keaton is angry he missed the meeting and didn't return her call",
+      "punchline": "Larry's self-description as 'a master of supplication' \u2014 using an unusually formal/archaic word \u2014 is both funny and probably accurate given Larry's personality",
+      "craft_total": 6.84,
+      "impact_score": 6.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The word choice 'supplication' is funny because it's unusually grand for the situation and also slightly self-aware \u2014 Larry knows he begs and negotiates, he's just reframing it as a skill. It's also probably untrue, which makes it funnier."
+    },
+    {
+      "index": 40,
+      "text": "Larry receives a $1,500 bill from his lawyer for reading his script",
+      "characters": [
+        "Larry",
+        "Lawyer (Dr. Lynch's wife)"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Larry brings up a bill he received",
+      "punchline": "It's $1,500 for his lawyer reading his script \u2014 a service no one asked for and everyone assumes was complimentary",
+      "craft_total": 7.86,
+      "impact_score": 8.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The setup was planted twenty minutes earlier with the doctor's throwaway line about his wife reading the script. The payoff \u2014 a formal $1,500 bill \u2014 is a great escalation and pays off beautifully on that earlier innocuous detail. The structure between setup and payoff is very good Curb writing."
+    },
+    {
+      "index": 41,
+      "text": "\"Wait a second, you read my script? Then you charge me for reading my script?\"",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Receptionist tries to calm Larry down saying he's having a bad day",
-      "punchline": "Larry's mangled idiom - mixing 'no picnic' with something Swiss",
-      "craft_total": 6.5,
-      "impact_score": 6.33,
+      "setup": "Larry has just been told his lawyer billed him for reading his screenplay",
+      "punchline": "He processes the transaction aloud \u2014 restating it to confirm its absurdity \u2014 and his disbelief builds into outrage in real time",
+      "craft_total": 7.08,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's incredulous restatement lands because he's right \u2014 it IS absurd. The comedic structure here is simple but effective: state the absurd fact, have Larry restate it even more incredulously, then have the lawyer confirm it calmly."
+    },
+    {
+      "index": 42,
+      "text": "\"You know what? Quite frankly, I should have read it, because it needs work.\"",
+      "characters": [
+        "Lawyer"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "escalation"
+      ],
+      "setup": "Larry is objecting to being billed for the unsolicited reading",
+      "punchline": "The lawyer pivots to insulting the script's quality as justification for charging him \u2014 a double injury",
+      "craft_total": 7.68,
+      "impact_score": 7.67,
       "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Amusing malapropism that feels authentic to Larry's character"
+      "explanation": "Excellent escalation \u2014 just when Larry thinks the conversation can't get worse, the lawyer adds an insult to the injury by critiquing his work. 'Quite frankly, I should have read it' is a great line because it makes no logical sense (she did read it) but perfect emotional sense (she means Larry should be grateful). The structure of bill + insult + bill for notes is a beautiful three-step escalation."
     },
     {
-      "index": 5,
-      "text": "No comment until the time limit is up.",
+      "index": 43,
+      "text": "\"I am not interested in your creative input about anything.\"",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "observational",
-        "cringe_discomfort"
+        "character_comedy",
+        "deadpan_understatement"
       ],
-      "setup": "Other patients stay silent when Larry tries to get them to agree about the policy",
-      "punchline": "Larry's bizarre interpretation that they can't speak until some imaginary time limit",
-      "craft_total": 6.9,
-      "impact_score": 6.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
+      "setup": "Lawyer says the script needs work",
+      "punchline": "Larry's flat, total dismissal of her input is delivered with the finality of a verdict",
+      "craft_total": 7.69,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Absurd Larry logic trying to make sense of social awkwardness"
+      "explanation": "Larry's total dismissal is very funny and very Larry. 'I am not interested in your creative input about anything' has good economy and character specificity \u2014 the absolute zero tolerance for unsolicited notes is classic Larry David. 'About anything' is the key escalation word."
     },
     {
-      "index": 6,
-      "text": "People at doctor's offices can't talk, is that a rule?",
+      "index": 44,
+      "text": "\"I'm gonna take those notes, and I'm gonna shove them up my own ass.\"",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "observational",
-        "cringe_discomfort"
-      ],
-      "setup": "Waiting room patients continue to ignore Larry's attempts at conversation",
-      "punchline": "Larry genuinely wondering if there's an official rule about not talking",
-      "craft_total": 6.63,
-      "impact_score": 6.0,
-      "quotability": 5.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect encapsulation of Larry's inability to read social cues"
-    },
-    {
-      "index": 7,
-      "text": "It's not right. You're in a doctor's office, don't chitchat. Don't ask him how his day was. You know, let him examine you, you go out.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
+        "dark_subversive",
         "character_comedy"
       ],
-      "setup": "Larry confronts the woman who took 40 minutes with the doctor",
-      "punchline": "His militant stance on doctor visit efficiency",
+      "setup": "Lawyer says she'll bill Larry for notes too",
+      "punchline": "Larry's response \u2014 to shove the notes up his OWN ass, not hers \u2014 is a deliberately self-directed escalation",
+      "craft_total": 8.38,
+      "impact_score": 8.67,
+      "quotability": 9.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's funniest lines precisely because of the self-direction. The normal version of this insult would be 'shove them up your ass' \u2014 but Larry directing it at himself is a perfect subversion. It's angry, absurd, and self-defeating all at once, which is quintessential Larry. The originality is high because this exact construction is unexpected. It earns its 8+ score: it's the kind of line people quote immediately after hearing it."
+    },
+    {
+      "index": 45,
+      "text": "\"That sarcasm is not working for me at all.\"",
+      "characters": [
+        "Lawyer"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry delivers the 'shove them up my own ass' line",
+      "punchline": "The lawyer characterizes it as 'sarcasm' \u2014 a clinical misreading that is funnier than the correct description would be",
+      "craft_total": 7.57,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The lawyer's response \u2014 treating Larry's outburst as a rhetorical device that failed \u2014 is funny because it completely undervalues the comedic content of his declaration. 'Is not working for me' has good economy."
+    },
+    {
+      "index": 46,
+      "text": "\"I'll tell you what's not working for me: you.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Lawyer says Larry's sarcasm isn't working for her",
+      "punchline": "Larry mirrors the phrasing back at her as a dismissal",
+      "craft_total": 7.32,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The structural elegance of turning her phrase back on her is satisfying. 'I'll tell you what's not working for me: you' is a quotable, economical line. The pause before 'you' is crucial."
+    },
+    {
+      "index": 47,
+      "text": "\"You're gonna have a tough time collecting the $1,500. I suggest you talk to my new lawyer.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry has just fired his lawyer",
+      "punchline": "He immediately invokes a 'new lawyer' to fight the bill \u2014 implying a new lawyer will cost more than $1,500 \u2014 without registering the irony",
       "craft_total": 7.41,
       "impact_score": 7.33,
       "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Larry's obsession with efficiency applied to healthcare - very in character"
+      "explanation": "The circular comedy of fighting a lawyer bill by hiring a new lawyer is perfect Larry logic. 'Try calling my new lawyer' is said with complete confidence and no apparent awareness of the absurdity. Good button on the scene."
     },
     {
-      "index": 8,
-      "text": "Mr. Dobb, Lurry Dobb.",
+      "index": 48,
+      "text": "\"Lexus man! I see you! Don't you try to run away! You try not to pay me!\"",
+      "characters": [
+        "Joanna"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "Larry exits the building and is accosted by Joanna",
+      "punchline": "She accuses him of trying to skip out on the $3 debt \u2014 she's tracked him to the street",
+      "craft_total": 7.27,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'Lexus man!' is a great character-specific insult \u2014 she's identified Larry not by name but by his status symbol. The energy of 'Don't you try to run away!' for a $3 debt is delightfully disproportionate and perfectly in character for Joanna. The escalation from parking garage standoff to street pursuit is excellent."
+    },
+    {
+      "index": 49,
+      "text": "\"I know that face, that honest glasses face. It's the face of a liar!\"",
+      "characters": [
+        "Joanna"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Larry protests that he isn't lying",
+      "punchline": "Joanna delivers her verdict: his 'honest glasses face' is precisely the face of a liar",
+      "craft_total": 7.96,
+      "impact_score": 8.17,
+      "quotability": 9.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's best lines. 'The honest glasses face \u2014 it's the face of a liar!' is a genuinely original formulation. The idea that the visual signifier of honesty (glasses, somehow) is itself a marker of deceit is both absurdist and culturally resonant. It's specific to Larry in a way that makes it land as a character observation, and it's the kind of line that becomes a fan-favorite quote. The structure is perfect: the setup ('that honest glasses face') subverted by the punchline ('face of a liar'). Earns its 8+ score with no hesitation."
+    },
+    {
+      "index": 50,
+      "text": "\"I know that face, that honest glasses face. It's the face of a liar!\"",
+      "characters": [
+        "Joanna"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry protests his honesty to Joanna",
+      "punchline": "\"That honest glasses face \u2014 it's the face of a liar!\" \u2014 the inversion of the stereotype that glasses convey trustworthiness, delivered with complete conviction",
+      "craft_total": 8.05,
+      "impact_score": 8.25,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "\"The honest glasses face \u2014 it's the face of a liar!\" is one of the great lines in this episode. It subverts the clich\u00e9 that glasses suggest intelligence/honesty by declaring that Larry's particular honest-looking face is actually a liar's tell. The specificity of 'honest glasses face' as a category is original and very funny. High quotability. This is a genuine 8+ joke."
+    },
+    {
+      "index": 51,
+      "text": "\"Liar, liar, pants on fire!\"",
+      "characters": [
+        "Joanna"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry protests his innocence on the street",
+      "punchline": "Joanna drops into a children's taunt \u2014 the most undignified possible escalation for a public confrontation",
+      "craft_total": 6.7,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The juxtaposition of an adult confrontation over money and a playground chant is funny precisely because of the childish escalation. Coming immediately after the 'honest glasses face' line, it sustains the momentum of Joanna's attack."
+    },
+    {
+      "index": 52,
+      "text": "\"What do you think, I was born yesterday? Come on, buddy, cough it up!\"",
+      "characters": [
+        "Joanna"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry tries to explain his innocence",
+      "punchline": "Joanna deploys another idiom \u2014 'born yesterday' \u2014 followed by the gangster-movie command 'cough it up'",
+      "craft_total": 6.94,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Cough it up, buddy' has energy and character but is a step down from the previous two Joanna lines. Still a good beat in the sequence."
+    },
+    {
+      "index": 53,
+      "text": "\"Got change for a $20?\" / \"I don't have anything, because I gave my last $3 to you!\"",
+      "characters": [
+        "Larry",
+        "Joanna"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "Larry has finally paid Joanna after her street ambush",
+      "punchline": "He immediately asks for change for a $20 from the same woman he just paid \u2014 Joanna furiously points out the financial trail",
+      "craft_total": 7.5,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Larry asking his accuser for change the moment after paying her is a perfect Curb beat. 'I gave my last $3 to you!' is the punchline \u2014 Joanna is now technically broke because of her moral stand. Good escalation and callback mechanics."
+    },
+    {
+      "index": 54,
+      "text": "\"You got $30 from me now!\" \u2014 Larry tallies the total he's been extracted for over a $3 debt",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "The $3 debt has spiraled through the episode to $30",
+      "punchline": "Larry's outraged accounting \u2014 $30 total for a $3 debt \u2014 is a perfect absurdist escalation",
+      "craft_total": 7.35,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The $3-to-$30 escalation is a great Curb running gag payoff. The specificity of Larry keeping track of the exact amount is very much in character, and the number is funny because it's both specific and completely disproportionate."
+    },
+    {
+      "index": 55,
+      "text": "Larry runs into Joanna again at the parking kiosk \u2014 he's now given her $20 directly but needs his $10 back from the receptionist",
+      "characters": [
+        "Larry",
+        "Joanna"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "Larry has just seen Joanna and given her a $20 bill directly",
+      "punchline": "He now needs the $10 he gave the receptionist to relay back \u2014 meaning he needs to UN-do his good deed bureaucratically",
+      "craft_total": 7.42,
+      "impact_score": 7.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The cascading consequences of Larry's money management is a structurally elegant running gag. Each attempt to do the right thing creates a new problem. Good Curb architecture."
+    },
+    {
+      "index": 56,
+      "text": "\"This is why I don't do favors for people.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "callback"
+      ],
+      "setup": "Larry is in a standoff about getting his $10 relay money back after already paying Joanna directly",
+      "punchline": "His conclusion \u2014 perfectly mirroring the morning's elevator-etiquette lesson \u2014 is to never do favors",
+      "craft_total": 7.58,
+      "impact_score": 7.25,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "This is the episode's thematic statement compressed into one line. 'This is why I don't do favors for people' is the Larry David philosophy perfectly expressed \u2014 and it's earned by the entire episode's escalating consequences of trying to do the right thing. Character integration: 9/10. Economy: 9/10. The line works as a callback to the elevator etiquette speech, as a character moment, and as a genuinely quotable bit of Larry wisdom. Earns 8+."
+    },
+    {
+      "index": 57,
+      "text": "Larry asks Joanna if he can borrow $2.20 for parking after the entire money saga",
+      "characters": [
+        "Larry",
+        "Joanna"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry has extracted himself from the money dispute but can't exit the parking garage",
+      "punchline": "He asks the person he just fought with over money to lend him money for parking",
+      "craft_total": 7.57,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The apex of the money running gag \u2014 Larry asking his accuser for a loan is a perfect Curb escalation. It's both completely illogical (she'll never lend him money) and completely in character for Larry to ask anyway. The gall is the joke. Earns 8+ because it's the ideal endpoint for this subplot."
+    },
+    {
+      "index": 58,
+      "text": "\"You have a beautiful car, but no money for parking. This is the second time you don't have money for parking.\"",
+      "characters": [
+        "Joanna"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry is trying to borrow $2.20 from Joanna for parking",
+      "punchline": "Joanna's observation \u2014 connecting the Lexus to the habitual lack of parking money \u2014 is a sharp piece of class commentary",
+      "craft_total": 7.13,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Joanna's class observation \u2014 rich man, no cash \u2014 is a sharp, economical insight that works as both comedy and mild social commentary. 'Beautiful car, no money for parking' is quotable and characterful."
+    },
+    {
+      "index": 59,
+      "text": "Larry asks a random stranger in the parking garage to lend him $2.20, then upgrades the ask to $5",
+      "characters": [
+        "Larry",
+        "Stranger"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "escalation"
+      ],
+      "setup": "Larry has no money and needs $2.20 for parking",
+      "punchline": "He cold-approaches a stranger, fails to get the exact amount, then immediately escalates to asking for $5 \u2014 'maybe make it a $5'",
+      "craft_total": 6.62,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Maybe make it a $5' is a perfect Larry move \u2014 unable to get exact change, he immediately asks for more. The brazenness of escalating the ask to someone who hasn't even agreed to the original amount is very funny."
+    },
+    {
+      "index": 60,
+      "text": "Larry spots a lamp in Diane Keaton's home that he recognizes \u2014 it's Carmen's",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "visual_gag"
+      ],
+      "setup": "Larry is waiting in Diane Keaton's home, looking around",
+      "punchline": "He recognizes a lamp \u2014 implying Carmen is also working for Diane Keaton, and that firing Carmen has consequences beyond his own home",
+      "craft_total": 7.22,
+      "impact_score": 6.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "A great visual/structural reveal \u2014 the lamp silently connects the Carmen subplot to the Keaton subplot. The rewatch bonus is high because on rewatch the lamp is the first sign that everything is about to go wrong. The structure of using a physical object as a plot connector is excellent writing. The 'That lamp looks very familiar' line is well-timed before Keaton enters."
+    },
+    {
+      "index": 61,
+      "text": "Carmen confronts Larry at Diane Keaton's house demanding payment after being fired",
+      "characters": [
+        "Larry",
+        "Carmen"
+      ],
+      "joke_types": [
+        "escalation",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry has recognized Carmen's lamp at Keaton's house; Carmen enters unexpectedly",
+      "punchline": "The fired decorator shows up at Larry's most important meeting to demand a check \u2014 in front of his potential collaborator",
+      "craft_total": 7.47,
+      "impact_score": 7.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The structural convergence \u2014 Carmen, Keaton, and Larry all in one place \u2014 is very good Curb plotting. The timing (right before Keaton comes downstairs) is perfect dramatic irony. Carmen's argument about loyalty and reputation, stated loudly in Keaton's home, is a great cringe escalation."
+    },
+    {
+      "index": 62,
+      "text": "\"I don't carry checks on me.\" / \"Stop that!\" / \"Give me my money!\" \u2014 Carmen and Larry physically fight in Diane Keaton's home",
+      "characters": [
+        "Larry",
+        "Carmen"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "cringe_discomfort"
+      ],
+      "setup": "Carmen is demanding a check; Larry says he doesn't have one",
+      "punchline": "The argument escalates to a physical altercation \u2014 in Diane Keaton's living room",
+      "craft_total": 7.88,
+      "impact_score": 8.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry physically fighting his interior decorator in Diane Keaton's house while she's about to come downstairs is peak Curb. The impact score is high because the audience can see the full disaster unfolding in real time. 'Larry, you're an animal!' is a great button. The character integration is excellent \u2014 only Larry David would manage to have a physical altercation on the day of his most important Hollywood meeting."
+    },
+    {
+      "index": 63,
+      "text": "\"Hi, Diane.\" \u2014 Larry greets Keaton after the brawl, presumably disheveled and in mid-confrontation",
+      "characters": [
+        "Larry",
+        "Diane Keaton"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry has just had a physical fight with Carmen in Keaton's living room",
+      "punchline": "His completely calm, casual greeting to Diane as she comes downstairs \u2014 as if nothing happened \u2014 is the punchline to the entire sequence",
+      "craft_total": 7.7,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Two words do everything. After the entire escalating disaster of the episode \u2014 elevator courtesy, waiting room policy, missed meetings, money fights, the decorator brawl \u2014 'Hi, Diane' delivered in complete deadpan is the perfect absurdist punchline. It's the entire episode's thesis: Larry creates chaos and greets consequences with flat normalcy. The structure is flawless (the longest buildup to the shortest possible punchline), the character integration is perfect, and the economy can't be beaten (two words). This is the episode's comedic peak. Earns the highest scores."
+    },
+    {
+      "index": 64,
+      "text": "Larry, having just destroyed his Diane Keaton meeting, begs strangers on the street for change \u2014 escalating to a quarter",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "The Keaton meeting has presumably gone badly; Larry is on the street",
+      "punchline": "He's reduced to asking strangers for a quarter \u2014 the endpoint of the entire day's financial devolution from Lexus owner to panhandler",
+      "craft_total": 7.76,
+      "impact_score": 8.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The arc from Lexus driver to street panhandler is a satisfying comedy of degradation. 'You can't spare a quarter?' is the low point in a day that started with Larry having an iPhone and a Lexus. Good running gag endpoint."
+    },
+    {
+      "index": 65,
+      "text": "Larry asks to hold the elevator \u2014 a direct callback to the opening",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "callback",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry had sworn off elevator etiquette after the morning's disaster",
+      "punchline": "Despite his vow, he asks someone to hold the elevator \u2014 completing the circular structure of the episode",
+      "craft_total": 7.48,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The circular callback \u2014 Larry asking to hold the elevator after vowing to never again practice elevator etiquette \u2014 is structurally near-perfect. It implies he's learned nothing, which is the entire Larry David thesis. The structure score is high because this is exactly the right closing note: a promise broken immediately, suggesting the cycle will repeat forever. Earns 8+ on structure and earned_vs_cheap alone."
+    },
+    {
+      "index": 66,
+      "text": "Larry approaches an elevator and calls 'Hold the elevator, please?' \u2014 the episode's final beat",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "callback",
+        "irony_sarcasm"
+      ],
+      "setup": "Earlier in the episode, Larry declared 'my days of elevator etiquette are over' after being burned by holding the elevator",
+      "punchline": "The final shot is Larry asking someone ELSE to hold the elevator for HIM \u2014 the exact courtesy he renounced, now requested from others",
+      "craft_total": 8.4,
+      "impact_score": 8.75,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The perfect structural bookend to the episode. Larry explicitly declared 'my days of elevator etiquette are over \u2014 I'm not holding doors anymore' \u2014 a sweeping life policy change. The final image is him doing the exact thing he renounced, but now as the recipient. It crystallizes the episode's thesis: social courtesies are a trap Larry cannot escape because he still needs them from others. Structurally near-perfect (9.5), brilliant economy (two words undoing an entire rant), and deeply character-specific. One of the best episode closers in the series."
+    },
+    {
+      "index": 67,
+      "text": "Episode closes with James Bond 'Goldfinger' theme playing as the doctor examines Larry's re-injured finger",
+      "characters": [
+        "Dr. Lynch",
+        "Larry"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "visual_gag"
+      ],
+      "setup": "Larry has returned to the doctor with a now-fractured finger",
+      "punchline": "The grandiose Bond theme scoring a mundane re-examination of a sore finger is a tonal absurdist joke",
+      "craft_total": 7.33,
+      "impact_score": 7.25,
+      "quotability": 4.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The Bond theme applied to 'bad finger' is a visual/aural gag built on the pun \u2014 'Goldfinger' / 'bad finger.' It's a clever bit of meta humor but requires knowing the original song title. The rewatch bonus is for catching the pun. Moderate craft, modest impact for comedy-savvy viewers."
+    },
+    {
+      "index": 68,
+      "text": "Return to doctor's office \u2014 Marissa Winokur is AGAIN seen before Larry despite a new policy designed specifically for him",
+      "characters": [
+        "Larry",
+        "Nurse",
+        "Marissa Winokur"
+      ],
+      "joke_types": [
+        "callback",
+        "running_gag"
+      ],
+      "setup": "Larry previously fought for appointment-time-based scheduling; the office changed its policy based on his complaint",
+      "punchline": "He arrives to find the same woman being seen first under the new system \u2014 the policy change helped her, not him",
+      "craft_total": 8.41,
+      "impact_score": 8.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the best structural jokes in the episode. Larry gets the policy changed \u2014 a genuine victory \u2014 and it immediately benefits the same woman he was fighting for the original policy. The specificity of it being Marissa Winokur again is perfect. The irony is complete: Larry was right about the policy, the policy was changed for him, and it still doesn't help him. This is high-quality Curb writing: earned, structurally elegant, character-specific, and genuinely surprising despite being logical in retrospect. Earns 8+."
+    },
+    {
+      "index": 69,
+      "text": "\"One person complains, everything gets changed?\" \u2014 Marissa objects to the policy change",
+      "characters": [
+        "Marissa Winokur",
+        "Nurse"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Marissa learns the policy was changed based on Larry's complaint",
+      "punchline": "Her outrage at one person's complaint changing everything is exactly what Larry expressed in the opening \u2014 she's become Larry",
+      "craft_total": 7.88,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The meta-irony of Marissa expressing Larry's exact grievance from the beginning of the episode is a beautiful structural joke. She has become him. This is the kind of callback that earns its laugh through accumulated context \u2014 it's not just a reference, it's a complete role reversal. Earns 8+."
+    },
+    {
+      "index": 70,
+      "text": "\"So it's not about the policy at all. It's more just about you going first?\" / \"Exactly. That's a good policy, me first.\"",
+      "characters": [
+        "Nurse",
+        "Larry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Nurse asks if Larry's complaint was really about the policy or just about going first",
+      "punchline": "Larry enthusiastically endorses the 'me first' policy as an abstract principle",
+      "craft_total": 8.16,
+      "impact_score": 8.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "\"That's a good policy, me first\" is the episode's funniest and most Larry David line. It strips away all pretense \u2014 all the logical arguments about appointments and scheduling were just Larry wanting to go first. The honesty is both appalling and refreshing. Character integration is nearly perfect (9.5): this line could only come from Larry David. The economy is flawless. The nurse's straight-man question perfectly sets up the revelation. This is among the best Larry David moments of Season 1 \u2014 it crystallizes his entire worldview in four words. Earns top scores."
+    },
+    {
+      "index": 71,
+      "text": "Larry tells the new waiting patient about the policy change with great authority \u2014 'That's fascinating, I didn't know that. No, it's true.'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry turns to a new patient and volunteers information about the scheduling policy",
+      "punchline": "He explains his own impact on the policy with mock-amazement, pretending not to know something he engineered",
+      "craft_total": 7.27,
+      "impact_score": 6.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry playing innocent about the policy change he caused is a good character beat. 'That's fascinating, I didn't know that. No, it's true.' has a funny rhythm of self-amazement. Modest but effective."
+    },
+    {
+      "index": 72,
+      "text": "\"Congratulations, she emerges.\" \u2014 Larry to Marissa Winokur as she finally exits the exam room",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Marissa exits the exam room after a long appointment",
+      "punchline": "Larry's grandiloquent 'she emerges' is a callback to his original complaint about her long appointment \u2014 he's still timing her",
+      "craft_total": 7.63,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'Congratulations, she emerges' is a great two-word callback \u2014 the sarcasm is perfectly calibrated and the word 'emerges' has a funny grandeur for describing someone leaving a doctor's office. Good economy and character specificity. Earns 8 on craft."
+    },
+    {
+      "index": 73,
+      "text": "\"Lassie Maven?\" \u2014 Nurse mispronounces Larry's name again",
       "characters": [
         "Nurse"
       ],
       "joke_types": [
-        "physical_slapstick",
-        "character_comedy"
+        "callback",
+        "running_gag"
       ],
-      "setup": "Nurse calls Larry in for his appointment",
-      "punchline": "Completely mangles his very simple name",
-      "craft_total": 5.94,
-      "impact_score": 5.5,
-      "quotability": 6.5,
+      "setup": "Larry is waiting to be called; the nurse calls a name",
+      "punchline": "His name is mangled again (compare 'Lurry Dobb' from the first visit) \u2014 same character, same incompetence",
+      "craft_total": 6.79,
+      "impact_score": 6.75,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Simple but effective - the mundane incompetence Larry constantly encounters"
+      "is_callback": 1,
+      "explanation": "'Lassie Maven' is a funnier mispronunciation than 'Lurry Dobb' \u2014 it's completely unrecognizable as 'Larry David.' The callback to the opening visit's name mangling is a good running gag with escalated incompetence. 'Lassie' in particular is inspired."
     },
     {
-      "index": 9,
-      "text": "Did she say anything? No. She read it, though. I saw her reading it.",
+      "index": 74,
+      "text": "\"Just like that?\" / \"Just like that. M.D.: 'Makes Decisions.'\"",
       "characters": [
-        "Doctor"
+        "Larry",
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "wordplay_pun"
+      ],
+      "setup": "Larry expresses mild surprise that the doctor changed his office policy so easily",
+      "punchline": "The doctor unpacks the MD abbreviation as 'Makes Decisions' \u2014 a self-aggrandizing non sequitur",
+      "craft_total": 7.65,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'M.D.: Makes Decisions' is a clever bit of egotism. The doctor's pride in his decisiveness, expressed through a pun on his title, is both characterful and quotable. Good compact wordplay."
+    },
+    {
+      "index": 75,
+      "text": "\"You're fighting interior decorators?\"",
+      "characters": [
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry says his re-injured finger came from a fight with an interior decorator",
+      "punchline": "The doctor's deadpan clarification \u2014 confirming this absurd fact \u2014 is funnier than any elaboration would be",
+      "craft_total": 7.62,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Four words doing maximum work. The juxtaposition of 'fighting' with 'interior decorators' (plural \u2014 suggesting a pattern) is very funny. The doctor's acceptance of this as a simple medical fact is perfect straight-man behavior. Callback to the Richard Lewis fight makes this a running gag payoff."
+    },
+    {
+      "index": 76,
+      "text": "\"And I also had an altercation in the hall with one of your patients.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "callback",
+        "deadpan_understatement"
+      ],
+      "setup": "Doctor notes this is Larry's second fight",
+      "punchline": "Larry matter-of-factly adds the hallway confrontation with Marissa as a third grievance",
+      "craft_total": 7.15,
+      "impact_score": 6.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Larry's calm enumeration of his fights \u2014 Richard Lewis, Carmen, and 'one of your patients' \u2014 as a list is very funny. The dry delivery of 'altercation in the hall with one of your patients' is characteristically underplayed."
+    },
+    {
+      "index": 77,
+      "text": "\"When's the next fight? Maybe I'd like to see it.\"",
+      "characters": [
+        "Dr. Lynch"
       ],
       "joke_types": [
         "deadpan_understatement",
-        "awkward_silence"
+        "character_comedy"
       ],
-      "setup": "Larry asks if the doctor's wife said anything about his script",
-      "punchline": "The doctor's painfully neutral non-answer that reveals nothing while confirming she read it",
-      "craft_total": 6.89,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfectly awkward way to not give feedback while making it clear the script was bad"
-    },
-    {
-      "index": 10,
-      "text": "It's a plastic knife. Were you at a picnic when you hurt yourself?",
-      "characters": [
-        "Doctor"
-      ],
-      "joke_types": [
-        "observational",
-        "deadpan_understatement"
-      ],
-      "setup": "Larry explains his wife made him a splint",
-      "punchline": "Doctor's dry observation about the makeshift medical equipment",
-      "craft_total": 6.61,
-      "impact_score": 6.5,
-      "quotability": 7.5,
+      "setup": "Larry has disclosed his fighting history",
+      "punchline": "The doctor expresses professional interest in attending Larry's next fight",
+      "craft_total": 7.26,
+      "impact_score": 7.0,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great deadpan delivery highlighting the absurdity of using cutlery as medical supplies"
+      "explanation": "Good straight-man line from the doctor. 'Maybe I'd like to see it' treats Larry's brawling as entertainment, which is both funny and gently insightful about Larry's lifestyle. Good economy."
     },
     {
-      "index": 11,
-      "text": "Lose the splint, unless you saved the fork and you got yourself a pair.",
+      "index": 78,
+      "text": "Doctor refuses to treat Larry's fractured finger until Larry pays his wife's $1,500 script-reading bill and his own doctor's bill \u2014 in advance",
       "characters": [
-        "Doctor"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "escalation"
-      ],
-      "setup": "Doctor commenting on Larry's plastic knife splint",
-      "punchline": "Suggests keeping the utensil theme going with a fork",
-      "craft_total": 6.9,
-      "impact_score": 6.67,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Clever escalation of the cutlery joke with good wordplay on 'pair'"
-    },
-    {
-      "index": 12,
-      "text": "-l don't think l have any money. -Did you look in your little change thing?",
-      "characters": [
-        "Larry",
-        "Parking Attendant"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry at parking garage without money",
-      "punchline": "Attendant asking about his 'little change thing' - infantilizing him",
-      "craft_total": 6.05,
-      "impact_score": 6.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good cringe moment - being talked to like a child over $3"
-    },
-    {
-      "index": 13,
-      "text": "l'll give you $5 back on Friday, l promise. -Do you promise? -l promise. -Will you be here on Friday?",
-      "characters": [
-        "Larry",
-        "Parking Attendant"
+        "Dr. Lynch",
+        "Larry"
       ],
       "joke_types": [
         "escalation",
-        "cringe_discomfort"
+        "callback"
       ],
-      "setup": "Larry desperately trying to negotiate parking payment",
-      "punchline": "The attendant's increasingly specific questions about his promises",
-      "craft_total": 6.45,
-      "impact_score": 6.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation of the negotiation showing both characters' desperation"
-    },
-    {
-      "index": 14,
-      "text": "Hey, I remember your face!",
-      "characters": [
-        "Parking Attendant"
-      ],
-      "joke_types": [
-        "callback",
-        "escalation"
-      ],
-      "setup": "Larry leaves after borrowing $3 for parking",
-      "punchline": "Attendant's ominous parting shot that sets up future conflict",
-      "craft_total": 6.77,
-      "impact_score": 6.67,
+      "setup": "Doctor has diagnosed a hairline fracture",
+      "punchline": "He announces he won't treat it until Larry settles both his wife's disputed bill AND his own bill, upfront",
+      "craft_total": 8.33,
+      "impact_score": 8.83,
       "quotability": 7.0,
       "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect setup for the parking garage escalation later - economical and ominous"
-    },
-    {
-      "index": 15,
-      "text": "Let me tell you something, my days of elevator etiquette are over. I'm not holding doors anymore, not letting women out first anymore.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Larry explaining why he was late to meet Diane Keaton",
-      "punchline": "His dramatic declaration to abandon all courtesy",
-      "craft_total": 7.68,
-      "impact_score": 7.83,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Perfect Larry character moment - taking a minor inconvenience and making it a life philosophy change"
+      "explanation": "A magnificent escalation and callback. The doctor using Larry's fractured finger as leverage for his wife's disputed legal bill is a perfect Curb convergence \u2014 the medical and legal subplots collide. 'That's the way we're gonna do this' is a great line. The structure is elegant: everything Larry tried to avoid paying has now been weaponized against his medical care. Earns 8+."
     },
     {
-      "index": 16,
-      "text": "I'm writing like Tarzan.",
+      "index": 79,
+      "text": "\"That's some courtesy. I'd like to get courtesy like that from everybody. I'll be in the poorhouse.\"",
       "characters": [
         "Larry"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "character_comedy"
-      ],
-      "setup": "Jeff suggests Larry write a note to Diane Keaton",
-      "punchline": "Larry's injured finger makes his handwriting primitive",
-      "craft_total": 6.78,
-      "impact_score": 6.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Vivid and economical way to describe impaired handwriting"
-    },
-    {
-      "index": 17,
-      "text": "You have more skin color than I thought you would.",
-      "characters": [
-        "Carmen"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
-      ],
-      "setup": "Carmen the interior decorator meets Larry for the first time",
-      "punchline": "Bizarre and inappropriate comment about Larry's complexion",
-      "craft_total": 6.21,
-      "impact_score": 6.83,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfectly awkward introduction that immediately establishes the character's inappropriate boundary crossing"
-    },
-    {
-      "index": 18,
-      "text": "I'm a very vivacious man.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Carmen commenting on Larry's skin tone",
-      "punchline": "Larry's deadpan, incongruous self-description",
-      "craft_total": 7.57,
-      "impact_score": 7.5,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant character moment - Larry using completely wrong adjective with perfect confidence"
-    },
-    {
-      "index": 19,
-      "text": "I'm a pastel man.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Carmen asking what Larry wants to stimulate him decoratively",
-      "punchline": "Larry's unexpected commitment to soft colors",
-      "craft_total": 6.96,
-      "impact_score": 6.67,
-      "quotability": 8.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Funny contrast between Larry's personality and his decorating preferences"
-    },
-    {
-      "index": 20,
-      "text": "The stupid cell phone. The signal failed, that's what that's called.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "They can't hear the end of Diane Keaton's phone number on the voicemail",
-      "punchline": "Larry's obvious explanation of basic cell phone technology",
-      "craft_total": 6.11,
-      "impact_score": 5.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Larry explaining the obvious as if it's technical knowledge"
-    },
-    {
-      "index": 21,
-      "text": "Let me explain something to you. I can't give you everything about her.",
-      "characters": [
-        "Jeff"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "misdirection"
-      ],
-      "setup": "Larry desperately wants Diane Keaton's phone number that she left on his machine",
-      "punchline": "Jeff's weirdly possessive and inappropriate phrasing about his client relationship",
-      "craft_total": 6.79,
-      "impact_score": 6.75,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Jeff's boundary issues made inappropriately territorial"
-    },
-    {
-      "index": 22,
-      "text": "Let me explain something to you. l can't give you everything about her. l mean, Larry, that's a standard thing.",
-      "characters": [
-        "Carmen"
-      ],
-      "joke_types": [
-        "absurdist",
-        "escalation"
-      ],
-      "setup": "Carmen defending his privacy policy",
-      "punchline": "'Everything about her' - as if a phone number equals total personal information",
-      "craft_total": 6.22,
-      "impact_score": 6.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good absurdist escalation of the privacy concern"
-    },
-    {
-      "index": 23,
-      "text": "l'm gonna give her $10. l'm giving her $7 more, all right?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Larry repaying $3 debt",
-      "punchline": "Overpaying by more than double and announcing it like a grand gesture",
-      "craft_total": 6.2,
-      "impact_score": 6.25,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Shows Larry's guilt over small debts leading to overcompensation"
-    },
-    {
-      "index": 24,
-      "text": "Just tell her that it's from the bald guy with the glasses.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "Larry trying to get the receptionist to give money to the parking attendant",
-      "punchline": "Larry's matter-of-fact self-description",
-      "craft_total": 6.95,
-      "impact_score": 6.75,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Larry's unselfconscious acknowledgment of his appearance"
-    },
-    {
-      "index": 25,
-      "text": "-lt's policy. -What kind of policy? For parking we take the money, but not from--",
-      "characters": [
-        "Lawyer Receptionist",
-        "Larry"
-      ],
-      "joke_types": [
-        "absurdist",
-        "observational"
-      ],
-      "setup": "Larry trying to give money to parking attendant via receptionist",
-      "punchline": "Arbitrary policy about what money they can handle",
-      "craft_total": 6.35,
-      "impact_score": 6.33,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good absurdist bureaucracy moment - arbitrary rules make no sense"
-    },
-    {
-      "index": 26,
-      "text": "Unfortunately, that's me. It's a good look.",
-      "characters": [
-        "Larry",
-        "Receptionist"
-      ],
-      "joke_types": [
-        "irony_sarcasm"
-      ],
-      "setup": "Receptionist confirms Larry is the bald guy with glasses",
-      "punchline": "Larry's self-deprecating agreement followed by receptionist's polite lie",
-      "craft_total": 6.81,
-      "impact_score": 6.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Nice beat of Larry's self-awareness and social pleasantries"
-    },
-    {
-      "index": 27,
-      "text": "I'm sorry, I didn't know it was you.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
-        "reaction_beat"
-      ],
-      "setup": "Larry encounters the parking attendant again and apparently doesn't hold the elevator",
-      "punchline": "Larry's weak excuse after his earlier declaration about ending elevator etiquette",
-      "craft_total": 6.81,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect callback showing Larry immediately breaking his own rule when caught"
-    },
-    {
-      "index": 28,
-      "text": "I'll sit by the door, in case you come after me, and I can run out.",
-      "characters": [
-        "Marissa"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "escalation"
-      ],
-      "setup": "The woman from the doctor's office shows up at Larry's lawyer meeting",
-      "punchline": "She genuinely fears physical violence from Larry",
-      "craft_total": 6.93,
-      "impact_score": 6.83,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Escalates Larry's reputation for conflict to actual fear of violence"
-    },
-    {
-      "index": 29,
-      "text": "Because l took so long in your husband's office that day... he kept me waiting for 45 minutes because of his ridiculous... waiting policy that he has",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
-        "escalation"
-      ],
-      "setup": "Larry explaining why he was late",
-      "punchline": "Circular blame game - her long appointment caused his lateness",
-      "craft_total": 6.83,
-      "impact_score": 6.67,
-      "quotability": 4.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Good callback tying the episode's events together logically"
-    },
-    {
-      "index": 30,
-      "text": "Right. It's for reading your script.",
-      "characters": [
-        "Lawyer's Wife"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "escalation"
-      ],
-      "setup": "Larry questions a $1500 bill thinking he was paid up",
-      "punchline": "She's billing him for reading his script as a favor",
-      "craft_total": 6.95,
-      "impact_score": 6.83,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant escalation - turning a professional courtesy into a billable service is peak lawyer absurdity"
-    },
-    {
-      "index": 31,
-      "text": "Wait a second, you read my script? -Right, that's-- -Then you charge me for reading my script?",
-      "characters": [
-        "Larry",
-        "Marissa"
-      ],
-      "joke_types": [
-        "escalation",
-        "observational"
-      ],
-      "setup": "Larry processing the absurdity",
-      "punchline": "His incredulous breakdown of the logical impossibility",
-      "craft_total": 6.78,
-      "impact_score": 7.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent Larry logic - breaking down the absurdity step by step"
-    },
-    {
-      "index": 32,
-      "text": "You know what? Quite frankly, I should have read it, because it needs work.",
-      "characters": [
-        "Lawyer's Wife"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "escalation"
-      ],
-      "setup": "Larry objects to being charged for script reading",
-      "punchline": "She insults his script while justifying her bill",
-      "craft_total": 7.38,
-      "impact_score": 7.33,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect double insult - charges him money then tells him his work is bad"
-    },
-    {
-      "index": 33,
-      "text": "You know what? Quite frankly, l should have read it, because it needs work.",
-      "characters": [
-        "Marissa"
-      ],
-      "joke_types": [
-        "escalation",
-        "cringe_discomfort"
-      ],
-      "setup": "Marissa defending her bill",
-      "punchline": "Adding insult to injury by criticizing the script",
-      "craft_total": 6.98,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect escalation - not only charging him but insulting his work"
-    },
-    {
-      "index": 34,
-      "text": "I'm gonna take those notes, and I'm gonna shove them up my own ass.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Lawyer's wife says she's also billing for notes on his script",
-      "punchline": "Larry's bizarrely self-directed threat",
-      "craft_total": 7.43,
-      "impact_score": 7.83,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Hilariously misdirected anger - threatening to harm himself instead of her"
-    },
-    {
-      "index": 35,
-      "text": "Lexus man! I see you! Don't you try to run away!",
-      "characters": [
-        "Parking Attendant"
-      ],
-      "joke_types": [
-        "callback",
-        "escalation"
-      ],
-      "setup": "Larry encounters the parking attendant in the garage again",
-      "punchline": "She recognizes him by his car and treats him like a criminal",
-      "craft_total": 7.26,
-      "impact_score": 7.67,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Great escalation of the parking conflict with perfect character voice"
-    },
-    {
-      "index": 36,
-      "text": "I know that face, that honest glasses face. It's the face of a liar!",
-      "characters": [
-        "Parking Attendant"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Larry insists he's not lying about not recognizing her",
-      "punchline": "Her dramatic denunciation of his trustworthy appearance",
-      "craft_total": 7.2,
-      "impact_score": 7.67,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant contrast between Larry's innocent appearance and her accusation - perfectly written character voice"
-    },
-    {
-      "index": 37,
-      "text": "Liar, liar, pants on fire!",
-      "characters": [
-        "Parking Attendant"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Parking attendant is furious with Larry for trying to avoid her",
-      "punchline": "Adult woman using children's playground taunt",
-      "craft_total": 7.18,
-      "impact_score": 7.0,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfectly absurd escalation - infantile insult in adult financial dispute"
-    },
-    {
-      "index": 38,
-      "text": "$30 you got from me!",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry has now paid the parking attendant $20 after already giving someone $10 for her",
-      "punchline": "Larry's exasperated accounting of his overpayment",
-      "craft_total": 6.98,
-      "impact_score": 7.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Good escalation showing how Larry's attempts to be honest keep costing him more"
-    },
-    {
-      "index": 39,
-      "text": "This is why I don't do favors for people.",
-      "characters": [
-        "Receptionist"
       ],
       "joke_types": [
         "irony_sarcasm",
-        "escalation"
-      ],
-      "setup": "Larry's complex money arrangement has created chaos at the parking garage",
-      "punchline": "Receptionist's regret at trying to help Larry",
-      "craft_total": 7.02,
-      "impact_score": 6.83,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect encapsulation of how Larry's presence complicates everyone's life"
-    },
-    {
-      "index": 40,
-      "text": "You have a beautiful car, but no money for parking. This is the second time you don't have money for parking.",
-      "characters": [
-        "Parking Attendant"
-      ],
-      "joke_types": [
-        "observational",
         "character_comedy"
       ],
-      "setup": "Larry still can't pay for parking despite driving a Lexus",
-      "punchline": "Her astute observation about this recurring pattern",
-      "craft_total": 7.03,
-      "impact_score": 7.17,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Great character insight - Larry's priorities are completely backwards"
-    },
-    {
-      "index": 41,
-      "text": "Did she have an attitude, or is it my imagination? She had an attitude. Big time.",
-      "characters": [
-        "Larry",
-        "Jeff"
-      ],
-      "joke_types": [
-        "observational",
-        "reaction_beat"
-      ],
-      "setup": "Diane Keaton's assistant was cold to Larry and Jeff",
-      "punchline": "Jeff immediately confirming Larry's perception",
-      "craft_total": 6.37,
-      "impact_score": 6.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Nice beat of social awareness - Larry actually reading a situation correctly for once"
-    },
-    {
-      "index": 42,
-      "text": "That lamp looks very familiar.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "setup_punchline"
-      ],
-      "setup": "Larry is waiting in Diane Keaton's house",
-      "punchline": "He recognizes furniture, setting up the Carmen reveal",
-      "craft_total": 7.25,
-      "impact_score": 7.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Good setup for the Carmen revelation - creates anticipation"
-    },
-    {
-      "index": 43,
-      "text": "When she told me a 'Larry' kept her waiting, I should have known it was you.",
-      "characters": [
-        "Carmen"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Carmen appears at Diane Keaton's house as her decorator",
-      "punchline": "Reveals Larry's reputation precedes him",
-      "craft_total": 7.76,
-      "impact_score": 7.83,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect plot convergence - multiple storylines colliding with Larry's reputation"
-    },
-    {
-      "index": 44,
-      "text": "Larry, you're an animal!",
-      "characters": [
-        "Diane Keaton"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "escalation"
-      ],
-      "setup": "Larry and Carmen are fighting over money in Diane Keaton's house",
-      "punchline": "Diane Keaton's horrified reaction to Larry's behavior",
-      "craft_total": 6.78,
+      "setup": "Doctor says his wife read Larry's script 'as a professional courtesy'",
+      "punchline": "Larry's response \u2014 imagining universal 'professional courtesy' bankrupting him \u2014 is a dry escalation",
+      "craft_total": 7.39,
       "impact_score": 7.33,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect culmination - Diane Keaton seeing Larry at his absolute worst"
+      "explanation": "'I'll be in the poorhouse' is a great line \u2014 Larry extending the professional courtesy concept to its logical extreme (everyone bills him for unsolicited services) and landing on the poorhouse is a sharp piece of absurdist escalation."
     },
     {
-      "index": 45,
-      "text": "Hi, Diane.",
+      "index": 80,
+      "text": "\"Do you care about the finger?\"",
       "characters": [
-        "Larry"
+        "Dr. Lynch"
       ],
       "joke_types": [
         "deadpan_understatement",
-        "reaction_beat"
+        "setup_punchline"
       ],
-      "setup": "Larry has just been in a physical altercation in Diane Keaton's living room",
-      "punchline": "His casual greeting as if nothing happened",
-      "craft_total": 8.19,
-      "impact_score": 8.83,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Larry moment - completely oblivious to how inappropriate his casual greeting is after violence"
-    },
-    {
-      "index": 46,
-      "text": "You can't spare a quarter?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry is desperately asking strangers for change",
-      "punchline": "His incredulity that someone won't give him a quarter",
-      "craft_total": 6.75,
-      "impact_score": 6.75,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Shows how far Larry has fallen - from Lexus owner to quarter beggar"
-    },
-    {
-      "index": 47,
-      "text": "Do you have any change on you? Just a quarter? You can't spare a quarter?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Larry on street needing money",
-      "punchline": "Progressively smaller requests showing his desperation",
-      "craft_total": 7.47,
-      "impact_score": 7.75,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation showing Larry's fall from privileged to desperate"
-    },
-    {
-      "index": 48,
-      "text": "l don't understand. What's going on? l came in before her, l signed in the sheet. You'll be happy to know they've changed policy.",
-      "characters": [
-        "Larry",
-        "Receptionist"
-      ],
-      "joke_types": [
-        "callback",
-        "irony_sarcasm"
-      ],
-      "setup": "Larry back at doctor's office, same situation reversed",
-      "punchline": "Policy changed because of his earlier complaint",
-      "craft_total": 7.4,
-      "impact_score": 7.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Brilliant circular structure - Larry's complaint backfires when situation reverses"
-    },
-    {
-      "index": 49,
-      "text": "That's a good policy, me first, that's the policy. From now on, you know what we'll have in this office? The 'You First' policy.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Larry realizes the policy change only benefits him today",
-      "punchline": "His shameless embrace of pure selfishness as official policy",
-      "craft_total": 7.74,
-      "impact_score": 7.83,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant character moment - Larry's complete lack of shame about his selfishness"
-    },
-    {
-      "index": 50,
-      "text": "Let me tell you something, okay, John? I didn't ask her to read that script. She read the script. She didn't have to read it.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Doctor demands payment for his wife's script reading fee",
-      "punchline": "Larry's logical but futile argument about unsolicited services",
-      "craft_total": 7.29,
-      "impact_score": 7.33,
+      "setup": "Larry says he doesn't care about the lawyer's notes",
+      "punchline": "The doctor cuts to the chase \u2014 does Larry care about the broken finger being treated? Because that's the leverage",
+      "craft_total": 7.32,
+      "impact_score": 7.0,
       "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect Larry logic applied to an absurd situation - he's right but powerless"
-    },
-    {
-      "index": 51,
-      "text": "Who gives a shit? I didn't ask her to read it. I don't want her notes. I don't care about her notes. I don't need them.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Doctor mentions his wife made notes on Larry's script",
-      "punchline": "Larry's emphatic rejection of unwanted feedback",
-      "craft_total": 7.22,
-      "impact_score": 7.5,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great escalation showing Larry's frustration with unsolicited professional services"
+      "explanation": "Five words that distill the entire power dynamic. 'Do you care about the finger?' is a perfect deadpan threat \u2014 clinical, calm, and devastating. The economy is nearly perfect. The doctor using his Hippocratic role as a negotiating position is a great dark subversive beat."
     },
     {
-      "index": 52,
-      "text": "Here's what'll happen with that, pal of mine. Her money up-front, my money now, then we look at the finger. How do you feel about that? 'Cause that's the game we're playing now.",
+      "index": 81,
+      "text": "\"Do you care about the finger?\" \u2014 Dr. Lynch using the injury as literal leverage",
       "characters": [
-        "Doctor"
+        "Dr. Lynch"
       ],
       "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Larry refuses to pay the script reading fees",
-      "punchline": "Doctor's gangster-like ultimatum over medical care",
-      "craft_total": 7.65,
-      "impact_score": 8.0,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect escalation - doctor becoming a mob boss over billing disputes"
-    },
-    {
-      "index": 53,
-      "text": "Not embarrassed for me.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "character_comedy",
+        "dark_subversive",
         "deadpan_understatement"
       ],
-      "setup": "Doctor says Larry should be embarrassed by the situation",
-      "punchline": "Larry clarifying he's embarrassed for the doctor, not himself",
-      "craft_total": 7.04,
-      "impact_score": 6.25,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
+      "setup": "Larry has refused to pay the script-reading bill and doesn't want Barbara's notes",
+      "punchline": "The doctor's calm 'do you care about the finger?' \u2014 using medical need as blackmail \u2014 is delivered with the same cheerful professionalism as the rest of the appointment",
+      "craft_total": 8.06,
+      "impact_score": 8.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Larry moment - completely turning moral responsibility around"
+      "explanation": "Five words that do enormous work. The question is polite, clinical, and a complete threat. Dr. Lynch's character \u2014 avuncular professional who is secretly retaliating for his wife \u2014 is crystallized in this single question. Economy is 9.5 \u2014 there's no better way to say it in fewer words. Dark, perfectly in-character, and sets up the ultimatum beautifully."
+    },
+    {
+      "index": 82,
+      "text": "\"Do you need a couple of minutes? 'Cause I got some patients I could look at out there.\"",
+      "characters": [
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry is processing the financial ultimatum",
+      "punchline": "Doctor offers to see other patients while Larry decides whether to pay up \u2014 a callback to the very waiting room policy that started everything",
+      "craft_total": 7.76,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "A beautiful structural callback \u2014 the doctor's offer to 'look at other patients out there' perfectly mirrors the waiting room policy dispute from the beginning of the episode. Larry fought the entire morning to be seen first; now the doctor is threatening to send him back to the waiting room. The circular irony is excellent, and 'some patients I could look at out there' is said with the same cheerful indifference as the original policy explanation. Earns 8+."
+    },
+    {
+      "index": 83,
+      "text": "\"You know what? This is embarrassing.\" / \"Yeah. You should be embarrassed.\" / \"Not embarrassed for me.\"",
+      "characters": [
+        "Larry",
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry says the situation is embarrassing",
+      "punchline": "The doctor agrees Larry should be embarrassed; Larry clarifies he meant the doctor should be embarrassed \u2014 and walks out",
+      "craft_total": 7.85,
+      "impact_score": 7.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's sharpest three-line exchanges. The structure is perfect: Larry \u2192 Doctor agrees \u2192 Larry reversal. 'Not embarrassed for me' is a great exit line that completely wrong-foots the doctor. The economy of three short lines delivering a complete character moment and a satisfying exit is excellent. Earns 8+: this is professional-grade sitcom writing."
+    },
+    {
+      "index": 84,
+      "text": "\"Give me a few minutes, I'll be back, and we'll fix it.\" / \"Hey, you're gonna get miles.\"",
+      "characters": [
+        "Larry",
+        "Dr. Lynch"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Larry has agreed to pay the doctor's terms (presumably by credit card)",
+      "punchline": "His parting thought: at least he'll get credit card miles on the payment",
+      "craft_total": 7.99,
+      "impact_score": 8.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect button on the final scene. After being financially humiliated \u2014 forced to pay disputed bills under medical duress \u2014 Larry's consolation is credit card miles. The optimism is both pathetic and very Larry. 'You're gonna get miles' is said with genuine satisfaction, which makes it funnier. Great economy and character integration."
     }
   ],
   "imdb_rating": 8.3,

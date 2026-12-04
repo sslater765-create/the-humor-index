@@ -123,7 +123,7 @@ export function shortTitle(title: string): string {
   return t.length >= 4 ? t : title;
 }
 
-export { jokeLines, bestLine, lineParts, lineSpeaker, type Line } from './movieText';
+export { jokeLines, bestLine, lineParts, lineSpeaker, maskSlurs, featurable, type Line } from './movieText';
 
 export interface LaughMapNotes {
   peak: LaughBin;
@@ -228,12 +228,13 @@ export interface MovieGameJoke {
  * make sense, are left out.
  */
 export const getMovieGameJokes = cache(async (): Promise<MovieGameJoke[]> => {
-  const { jokeLines } = await import('./movieText');
+  const { jokeLines, featurable } = await import('./movieText');
   const out: MovieGameJoke[] = [];
   for (const s of await getMovies()) {
     const d = await getMovie(s.slug);
     if (!d) continue;
     for (const j of d.jokes) {
+      if (!featurable(j)) continue;
       const lines = jokeLines(j.text, j.characters).filter(l => !l.note);
       if (lines.length !== 1 || !lines[0].speaker) continue;
       const text = lines[0].line.replace(/\s+/g, ' ').trim();

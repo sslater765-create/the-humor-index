@@ -143,14 +143,15 @@ export default async function MethodologyPage() {
           <h2 className="font-serif text-3xl text-brand-text-primary mb-4 leading-tight">The earlier-model adjustment</h2>
           <div className="space-y-3 text-sm text-brand-text-secondary leading-relaxed">
             <p>
-              Five shows (Curb Your Enthusiasm, The Simpsons, Futurama, Taxi and The Fresh Prince of Bel-Air) were scored on our earlier
-              model. Moving a show to the current model has raised its score every time: Friends by 13.9, Sunny by 8.3, Community by 14.0.
+              Four shows (The Simpsons, Futurama, Taxi and The Fresh Prince of Bel-Air) were scored on our earlier
+              model. Moving a show to the current model has raised its score every time: Friends by 13.9, Sunny by 8.3, Community by 14.0,
+              Curb Your Enthusiasm by 7.4.
               Like a pollster’s house effect, that is a property of the instrument, not of the shows.
             </p>
             <p>
-              On the leaderboard these five appear at their published score plus the average gain (12.1 points), marked ≈, with the
+              On the leaderboard these four appear at their published score plus the average gain (10.9 points), marked ≈, with the
               range from the smallest to the largest gain underneath. They sit where that estimate puts them but take no rank and join no
-              tier: three rescores are too few to know a given show’s gain, and the range is 5.7 points wide.
+              tier: four rescores are too few to know a given show’s gain, and the range is 6.6 points wide.
             </p>
           </div>
         </section>
@@ -622,7 +623,7 @@ export default async function MethodologyPage() {
               },
               {
                 title: 'No audience data',
-                desc: 'We don\'t use ratings, streaming numbers, or social media sentiment in the score itself. Across the 1,575 episodes on our current model, the Humor Index correlates with IMDb audience ratings at r = 0.09 (it was −0.005 on 591 episodes under the earlier model): a weak relationship. They measure different things; see where they disagree most on the Index vs IMDb ranking.',
+                desc: 'We don\'t use ratings, streaming numbers, or social media sentiment in the score itself. Across the 1,695 episodes on our current model, the Humor Index correlates with IMDb audience ratings at r = 0.08 (it was −0.005 on 591 episodes under the earlier model): a weak relationship. They measure different things; see where they disagree most on the Index vs IMDb ranking.',
               },
               {
                 title: 'Only scripted comedy',

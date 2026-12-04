@@ -4,57 +4,258 @@
   "season": 1,
   "episode_number": 2,
   "title": "Ted And Mary",
-  "humor_index": 77.8,
-  "jpm": 1.41,
-  "avg_craft": 7.03,
-  "avg_impact": 6.77,
-  "total_jokes": 37,
-  "war": 33.3,
-  "dominant_joke_types": "[\"character_comedy\", \"escalation\", \"observational\"]",
-  "standout_joke_ids": "[28, 8, 27]",
+  "humor_index": 79.0,
+  "jpm": 2.7,
+  "avg_craft": 6.84,
+  "avg_impact": 6.71,
+  "total_jokes": 71,
+  "war": 55.0,
+  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"escalation\"]",
+  "standout_joke_ids": "[54, 66, 71]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "You gonna do that little wiggle step again? That was cute.",
+      "text": "Larry needs a spare to win for the team, and everyone watches in anticipation",
       "characters": [
-        "Ted"
+        "Larry",
+        "Cheryl",
+        "Ted",
+        "Mary"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Larry is told he needs to get a spare to win the game for the team, creating high-stakes comedic pressure",
+      "punchline": "He fails \u2014 'No!' \u2014 the gutter ball (inferred from the groan), undercutting his attempt at heroism",
+      "craft_total": 6.03,
+      "impact_score": 5.5,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic setup where the whole team pins hope on the least reliable person. The 'No!' payoff works because it's so sudden and definitive. Functional Curb cold-open comedy \u2014 Larry fails at something mundane \u2014 but not especially inventive."
+    },
+    {
+      "index": 2,
+      "text": "\"You gonna do that little wiggle step again? That was cute.\"",
+      "characters": [
+        "Ted",
+        "Larry"
       ],
       "joke_types": [
         "character_comedy",
         "observational"
       ],
-      "setup": "Larry is about to bowl for the team",
-      "punchline": "Ted mockingly comments on Larry's bowling form with condescending cuteness",
-      "craft_total": 6.42,
-      "impact_score": 5.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
+      "setup": "Larry is about to bowl, trying to focus",
+      "punchline": "Ted (inferred) mocks Larry's bowling approach with affectionate condescension, calling it 'cute' \u2014 which Larry finds irritating enough to issue a silence warning",
+      "craft_total": 5.91,
+      "impact_score": 5.0,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Ted's condescending tone while trying to be encouraging establishes his character as obliviously irritating"
+      "explanation": "Mild joke establishing Ted as an over-enthusiastic, oblivious personality who rubs Larry the wrong way. 'Cute' applied to a grown man's bowling move is a small but effective character note."
     },
     {
-      "index": 2,
-      "text": "No!",
+      "index": 3,
+      "text": "\"I'm not gonna count this if I hear any talking at all.\"",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "reaction_beat",
-        "cringe_discomfort"
+        "character_comedy",
+        "deadpan_understatement"
       ],
-      "setup": "Larry needs a spare to win, everyone's watching",
-      "punchline": "Larry's devastated reaction to missing the spare",
-      "craft_total": 5.75,
-      "impact_score": 5.5,
-      "quotability": 2.0,
+      "setup": "Ted has been warmly ribbing Larry about his wiggle step",
+      "punchline": "Larry's disproportionate, formal decree \u2014 as if he's a referee \u2014 reveals how seriously he takes this inconsequential moment",
+      "craft_total": 6.47,
+      "impact_score": 5.75,
+      "quotability": 4.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Simple but effective moment of Larry's competitive disappointment"
+      "explanation": "Very much a Larry David moment \u2014 petty rule-making in a social setting. The self-importance is pitch-perfect character comedy. Works better in delivery than on the page."
     },
     {
-      "index": 3,
-      "text": "I don't know if I can spend another evening with these people.",
+      "index": 4,
+      "text": "\"I think he's mad.\"",
+      "characters": [
+        "Ted",
+        "Mary"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry has just issued his formal no-talking decree with obvious irritation",
+      "punchline": "Ted (or Mary) states the blindingly obvious with bemused calm, as if Larry's reaction is puzzling and alien to them",
+      "craft_total": 5.74,
+      "impact_score": 5.5,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Four-word understatement that perfectly encapsulates the Ted/Mary dynamic vs. Larry. Lands on economy alone. The cheerful obliviousness is consistent with Ted's character as established."
+    },
+    {
+      "index": 5,
+      "text": "Larry confides to Cheryl: \"I don't know if I can spend another evening with these people.\" Then immediately accepts the Paul Simon luxury box invitation.",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry just said he can't bear another evening with Ted and Mary",
+      "punchline": "He's immediately shown accepting their luxury box concert invitation, exposing his rank opportunism",
+      "craft_total": 6.67,
+      "impact_score": 6.25,
+      "quotability": 4.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Classic Curb structural joke: Larry's hypocrisy is exposed almost instantly. The gap between his private feelings and his social behavior is the engine of the whole show, and this is a crisp, early illustration. The speed of the reversal is what makes it land."
+    },
+    {
+      "index": 6,
+      "text": "Larry's shoes have been taken from the bowling alley \u2014 the shoe mix-up ordeal begins",
+      "characters": [
+        "Larry",
+        "Bowling Alley Attendant"
+      ],
+      "joke_types": [
+        "escalation",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry goes to retrieve his shoes from the bowling alley counter",
+      "punchline": "His shoes are gone \u2014 someone else took them \u2014 triggering a prolonged, increasingly absurd recovery effort",
+      "craft_total": 6.5,
+      "impact_score": 6.0,
+      "quotability": 3.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The inciting incident of the episode's B-plot chain. Works as the seed of a Curb escalation \u2014 a mundane injustice that Larry will not let go. The specificity of 'brown shoes with tan laces and bubbles on the soles' is good comic texture."
+    },
+    {
+      "index": 7,
+      "text": "\"What kind of guy would take somebody else's shoes? / A guy that has these shoes.\"",
+      "characters": [
+        "Larry",
+        "Bowling Alley Attendant"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry asks a rhetorical moral question about who would steal someone's shoes",
+      "punchline": "The attendant answers completely literally and without moral judgment \u2014 it's the guy who ended up with these shoes",
+      "craft_total": 7.37,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Tight, clean joke. The deflation of Larry's moral outrage with pure literal logic is very Curb. Economy is excellent \u2014 the punchline is six words. Quotable in the sense that the form (rhetorical question answered literally) is a Curb signature."
+    },
+    {
+      "index": 8,
+      "text": "\"That was fun. And we managed to get a Paul Simon concert out of it.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry just suffered the humiliating ordeal of losing his shoes at the bowling alley",
+      "punchline": "He immediately frames the entire evening as a net positive because he scored a free luxury box concert",
+      "craft_total": 6.27,
+      "impact_score": 5.67,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's transactional worldview neatly summarized \u2014 the shoe humiliation is a small price for a luxury box. His score-keeping mentality is core Larry David and this line delivers it concisely."
+    },
+    {
+      "index": 9,
+      "text": "\"I must've made quite an impression tonight to get that Paul Simon invitation. / Your bowling skills were shining through.\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "setup_punchline"
+      ],
+      "setup": "Larry self-aggrandizes about the impression he made on Ted and Mary",
+      "punchline": "Cheryl deadpans that his spectacular gutter ball was presumably the winning move",
+      "craft_total": 6.46,
+      "impact_score": 6.0,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Callback to the opening gutter ball, now used to puncture Larry's vanity. Cheryl's deadpan delivery is essential. The gap between Larry's self-image and reality is the whole show's engine."
+    },
+    {
+      "index": 10,
+      "text": "\"She's really great. / Yeah. / I really love her, she was terrific. / Yeah, she was really great. / Him, I can kind of take him or leave him.\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Larry and Cheryl are effusively praising Ted and Mary as a couple, building warmth and symmetry",
+      "punchline": "After multiple rounds of mutual praise for both, Larry casually drops that Ted specifically he could take or leave \u2014 shattering the diplomatic facade",
+      "craft_total": 7.46,
+      "impact_score": 7.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Well-constructed rhythm joke. The repeated mutual praise builds false parity, then Larry's aside destroys it. The structure is clean \u2014 establish the socially appropriate behavior, then reveal the private truth. Very Larry: he can't resist the honest assessment even when it's socially pointless to voice it."
+    },
+    {
+      "index": 11,
+      "text": "\"Everything's heaven with him. The piece of gum he had, 'Oh, this is heaven.' Had to taste a chocolate bar. 'I'm in heaven.' The parking space is 'heaven.' It's all 'heaven.'\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry is explaining why he finds Ted slightly odd",
+      "punchline": "His impression of Ted's relentless, escalating enthusiasm applied to increasingly mundane things \u2014 gum, chocolate, a parking space",
+      "craft_total": 7.24,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Funny Larry impression/parody of Ted Danson's character, and funnier still because Ted IS a jovial, enthusiastic presence in real life (meta-layer). The escalating mundanity \u2014 gum \u2192 chocolate \u2192 parking space \u2014 is well-ordered. Sets up the later 'heaven' callback payoff."
+    },
+    {
+      "index": 12,
+      "text": "\"You didn't hear any of this, but he asked lots of questions about my personal hygiene, too. I'm not gonna even tell you what they were, but really personal.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry is characterizing Ted as a bit eccentric",
+      "punchline": "He reveals Ted asked invasive personal hygiene questions \u2014 but then refuses to elaborate, making the mystery worse (and funnier)",
+      "craft_total": 7.22,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The joke within a joke: the revelation is funny, but the refusal to elaborate makes it funnier because imagination fills in the blanks. Classic Curb technique of implying something too strange to say aloud. Ted asking about personal hygiene is a perfect character detail for someone who is enthusiastic about everything."
+    },
+    {
+      "index": 13,
+      "text": "\"It must be hell living with Ted Danson. That's got to be hard.\"",
       "characters": [
         "Larry"
       ],
@@ -62,668 +263,1163 @@
         "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Ted and Mary just invited them to a Paul Simon concert",
-      "punchline": "Larry immediately complains about spending time with them despite accepting the invitation",
-      "craft_total": 6.78,
-      "impact_score": 6.0,
+      "setup": "Larry has established Ted's relentless positivity \u2014 the 'heaven' gag",
+      "punchline": "He inverts the 'heaven' rhetoric with 'hell,' suggesting that being around someone this chipper is its own punishment",
+      "craft_total": 7.15,
+      "impact_score": 7.0,
       "quotability": 7.0,
       "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Larry David hypocrisy - accepts social invitation while immediately regretting it"
-    },
-    {
-      "index": 4,
-      "text": "Those aren't mine. No, they gotta be. They're not my shoes.",
-      "characters": [
-        "Larry",
-        "Bowling Alley Employee"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "absurdist"
-      ],
-      "setup": "Getting shoes back at bowling alley",
-      "punchline": "Employee insists wrong shoes must be Larry's despite Larry knowing they're not his",
-      "craft_total": 6.75,
-      "impact_score": 6.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Sets up the shoe mix-up plot with classic service industry stubbornness"
-    },
-    {
-      "index": 5,
-      "text": "What kind of guy would take somebody else's shoes? A guy that has these shoes.",
-      "characters": [
-        "Larry",
-        "Bowling Alley Employee"
-      ],
-      "joke_types": [
-        "observational",
-        "deadpan_understatement"
-      ],
-      "setup": "Larry asking about the type of person who'd steal shoes",
-      "punchline": "Employee's matter-of-fact response about the shoe thief's footwear situation",
-      "craft_total": 7.35,
-      "impact_score": 7.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant circular logic delivered deadpan - very quotable"
-    },
-    {
-      "index": 6,
-      "text": "Everything's heaven with him. The piece of gum he had, 'Oh, this is heaven.' Had to taste a chocolate bar. 'I'm in heaven.' The parking space is 'heaven.' It's all 'heaven.'",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Larry explaining why Ted is strange",
-      "punchline": "Escalating list of mundane things Ted calls 'heaven'",
-      "craft_total": 7.25,
-      "impact_score": 7.17,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent character observation with escalating rhythm, very quotable Ted Danson critique"
-    },
-    {
-      "index": 7,
-      "text": "He asked lots of questions about my personal hygiene, too. I'm not gonna even tell you what they were... but really personal.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
-      ],
-      "setup": "Larry is listing Ted's odd behaviors",
-      "punchline": "The implication that Ted asked inappropriate hygiene questions",
-      "craft_total": 7.08,
-      "impact_score": 6.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Creates uncomfortable humor through implication and Larry's discomfort"
-    },
-    {
-      "index": 8,
-      "text": "It must be hell living with Ted Danson. That's got to be hard.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "meta_self_referential"
-      ],
-      "setup": "Discussing Ted's overly positive attitude",
-      "punchline": "Larry uses 'hell' to describe living with someone who calls everything 'heaven'",
-      "craft_total": 8.22,
-      "impact_score": 8.17,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Perfect wordplay callback to the 'heaven' complaint, plus meta-humor about celebrity guest"
+      "explanation": "Elegant callback: having established Ted's 'heaven' rhetoric, Larry delivers the antonym as payoff. Economy is very good \u2014 it's one sentence. Also has a meta-layer since Ted Danson is literally Ted Danson, playing a fictionalized version of himself, which gives the line an extra sting."
     },
     {
-      "index": 9,
-      "text": "Why couldn't you be friends with her? Because she's a woman.",
+      "index": 14,
+      "text": "\"The shame is that I could never be friends with her, you know? / Why couldn't you be friends with her? / Because she's a woman.\"",
       "characters": [
         "Larry",
         "Cheryl"
       ],
       "joke_types": [
         "setup_punchline",
-        "observational"
-      ],
-      "setup": "Cheryl asks why Larry can't be friends with Mary",
-      "punchline": "Larry's matter-of-fact explanation about gender barriers",
-      "craft_total": 7.23,
-      "impact_score": 6.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Larry social observation, though fairly predictable"
-    },
-    {
-      "index": 10,
-      "text": "If we're gonna be making friends with them... I'd just as soon be friends with her. You can be friends with him. And you could get the personal hygiene questions, okay?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
         "character_comedy"
       ],
-      "setup": "Larry proposing they split up friendship duties",
-      "punchline": "Passing off Ted's weird personal questions to Cheryl",
-      "craft_total": 7.62,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good callback to earlier mention of Ted's inappropriate questions"
-    },
-    {
-      "index": 11,
-      "text": "Heaven, it was heaven.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
-        "irony_sarcasm"
-      ],
-      "setup": "Larry talking to Mary on the phone about bowling",
-      "punchline": "Larry ironically using Ted's signature phrase",
-      "craft_total": 7.28,
-      "impact_score": 7.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Larry mockingly adopting Ted's language, good callback timing"
-    },
-    {
-      "index": 12,
-      "text": "I don't think.... They don't let me into certain states, actually. Why not? I'm incorrigible.",
-      "characters": [
-        "Larry",
-        "Mary's Mother"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Mary's mother invites Larry to Arkansas",
-      "punchline": "Larry's absurd claim about being banned from states",
-      "craft_total": 7.53,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Absurd Larry David self-aggrandizement about his troublemaking"
-    },
-    {
-      "index": 13,
-      "text": "Barneys salespeople, they're practically psychic.",
-      "characters": [
-        "Salesperson"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Salesperson correctly guesses Larry's jacket size",
-      "punchline": "Over-the-top claim about Barneys staff abilities",
-      "craft_total": 5.95,
-      "impact_score": 5.25,
-      "quotability": 6.0,
+      "setup": "Larry has been extolling Mary's virtues at length \u2014 her inner beauty, her Clinton connections, etc.",
+      "punchline": "His explanation for why they can't be friends is simply 'because she's a woman' \u2014 an absurdly reductive, delivered-with-full-sincerity social rule",
+      "craft_total": 7.7,
+      "impact_score": 7.67,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Mild retail humor about pushy salespeople"
-    },
-    {
-      "index": 14,
-      "text": "Twins.",
-      "characters": [
-        "Mary"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry and Mary both buying the same jacket",
-      "punchline": "Mary's enthusiastic comment about their matching outfits",
-      "craft_total": 5.67,
-      "impact_score": 5.67,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Sets up future awkwardness about matching clothes"
+      "explanation": "Classic Larry social theorem delivered with complete earnestness. The buildup of genuine admiration makes the punchline land harder \u2014 his 'rule' about opposite-sex friendships is simultaneously retrograde and oddly logical in his own framework. Economy is excellent; Cheryl's straight-man 'why?' is the perfect setup."
     },
     {
       "index": 15,
-      "text": "Nothing gives me more pleasure than cracking an egg. Nothing. I'll make you some omelets. I will flip you out.",
+      "text": "\"If we're gonna be making friends with them, I'd just as soon be friends with her. You can be friends with him. And you could get the personal hygiene questions, okay?\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "callback",
+        "character_comedy"
+      ],
+      "setup": "Larry has drawn his social rule about opposite-sex friendships",
+      "punchline": "He divvies up friendship duties, offloading Ted (and his hygiene questions) onto Cheryl",
+      "craft_total": 6.67,
+      "impact_score": 6.5,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Callback to the hygiene questions works well as a button on this sequence. Larry's transactional approach to friendship ('you get him, I get her') is funny and in character. The hygiene callback adds a nice extra layer."
+    },
+    {
+      "index": 16,
+      "text": "Larry on the phone with Mary says \"Heaven, it was heaven\" \u2014 echoing Ted's catchphrase",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "callback",
+        "character_comedy"
+      ],
+      "setup": "Larry has spent the entire car ride home mocking Ted's relentless 'heaven' rhetoric",
+      "punchline": "He now unconsciously uses the exact same word when speaking to Mary \u2014 having absorbed Ted's linguistic tic",
+      "craft_total": 7.36,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "This is the best structural joke in the episode. Larry savaged Ted's 'heaven' habit in private, then immediately uses it himself on the phone with Mary \u2014 perfect, wordless hypocrisy. We're only getting Larry's side, so the audience has to clock it themselves, making it even more satisfying. No laugh track tells you to laugh; you catch it. Very high rewatch value."
+    },
+    {
+      "index": 17,
+      "text": "\"No, the whole thing. By the way, I still have his $10.\"",
       "characters": [
         "Larry"
       ],
       "joke_types": [
         "character_comedy",
-        "escalation"
+        "observational"
       ],
-      "setup": "Larry claiming he loves to cook",
-      "punchline": "Absurdly passionate description of egg-cracking",
-      "craft_total": 7.47,
-      "impact_score": 7.33,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
+      "setup": "Larry is mid-call raving to Mary about what a wonderful evening they had",
+      "punchline": "In the middle of the gushing, Larry pivots to making sure the $10 debt is accounted for \u2014 the warm social moment punctured by petty bookkeeping",
+      "craft_total": 6.66,
+      "impact_score": 6.17,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Larry's ridiculous overstatement about mundane cooking tasks"
+      "explanation": "Classic Larry move \u2014 social grace immediately punctured by petty money-consciousness. The $10 owed by Ted (from earlier shoe change) becomes a running thread. The mid-compliment pivot is a small but effective character beat."
     },
     {
-      "index": 16,
-      "text": "That is so sexy. Mary! I'm sorry. We're friends, I can say that. No big deal. I know, I'm sorry. I'm just very old-fashioned about that kind of.... No, Larry, honey, that's my water.",
+      "index": 18,
+      "text": "Larry somehow ends up agreeing to go shopping at Barneys with Mary \u2014 a man who refuses to shop with his own wife",
+      "characters": [
+        "Larry",
+        "Mary"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry is on the phone with Mary, who mentions she's going to Barneys",
+      "punchline": "Larry \u2014 who won't go shopping with Cheryl \u2014 immediately volunteers to join Mary, exposing his social opportunism and attraction to Mary's company",
+      "craft_total": 6.74,
+      "impact_score": 6.67,
+      "quotability": 3.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Structurally this is the same joke as #5 (Larry's private position vs. public behavior) but applied to a new situation. It plants the seed for the Cheryl confrontation later, so it's doing plot work too. The irony lands because we just heard him say he could never be friends with a woman."
+    },
+    {
+      "index": 19,
+      "text": "\"They don't let me into certain states, actually. / Why not? / I'm incorrigible.\"",
+      "characters": [
+        "Larry",
+        "Mary's Mother"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Mary's mother from Arkansas invites Larry to visit, saying 'you must come'",
+      "punchline": "Larry claims certain states don't permit his entry because he is 'incorrigible' \u2014 delivered with total deadpan seriousness",
+      "craft_total": 7.44,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the best lines in the episode. The deadpan self-diagnosis of 'incorrigible' as a legal status \u2014 delivered as though it were perfectly reasonable \u2014 is very funny. Economy is near-perfect. The word choice of 'incorrigible' (usually applied to children or criminals) is exactly right. Quotable and very Larry."
+    },
+    {
+      "index": 20,
+      "text": "\"You love to shop? You're the only man I know who loves to shop. / Your daddy certainly didn't!\"",
       "characters": [
         "Mary",
+        "Mary's Mother"
+      ],
+      "joke_types": [
+        "observational",
+        "character_comedy"
+      ],
+      "setup": "Larry has enthusiastically declared his love of shopping",
+      "punchline": "Mary's mother's aside about her late/absent husband reinforces the abnormality of Larry's claim while adding a family-specific comic touch",
+      "craft_total": 5.7,
+      "impact_score": 5.17,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Mild comedy from Mary's mother's folksy commentary. The 'Your daddy certainly didn't!' is a bit of a stock sitcom beat \u2014 the folksy elder's aside. Functional but not particularly original."
+    },
+    {
+      "index": 21,
+      "text": "\"I bet you're a 42. / See, Barneys salespeople, they're practically psychic.\"",
+      "characters": [
+        "Larry",
+        "Mary",
+        "Barneys Salesperson"
+      ],
+      "joke_types": [
+        "observational",
+        "deadpan_understatement"
+      ],
+      "setup": "The Barneys salesman confidently guesses Larry's jacket size",
+      "punchline": "Larry (or Mary) responds with mock-reverence, calling Barneys salespeople 'practically psychic' \u2014 playing on the well-known trope of high-end store staff and their cultivated sense of superior taste",
+      "craft_total": 5.63,
+      "impact_score": 5.17,
+      "quotability": 3.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Light observational comedy about upscale retail. The salesman's self-assurance and the buyer's capitulation is a recognizable social dynamic. Nothing especially sharp but it moves the scene along."
+    },
+    {
+      "index": 22,
+      "text": "\"Twins.\" \u2014 Larry and Mary discover they've bought the same jacket",
+      "characters": [
+        "Larry",
+        "Mary"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "deadpan_understatement"
+      ],
+      "setup": "Mary worries aloud about them having the same coat; the Barneys salesperson says she'd be 'so honored'",
+      "punchline": "Larry simply says 'Twins.' \u2014 a word that also foreshadows the bag-swap mix-up to come",
+      "craft_total": 6.04,
+      "impact_score": 5.33,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One-word joke with maximum economy. Also plants the seed for Ted's callback later ('Mary's got the same one'). The visual of Larry and Mary in matching jackets is inherently funny given the social situation."
+    },
+    {
+      "index": 23,
+      "text": "Larry asks the shoe department about his stolen shoes, describing them as 'brown... like a soccer shoe... black bubbles on the bottom' \u2014 and the salesman immediately identifies them as Campers",
+      "characters": [
+        "Larry",
+        "Barneys Salesperson"
+      ],
+      "joke_types": [
+        "observational",
+        "escalation"
+      ],
+      "setup": "Larry is trying to replace his stolen bowling-alley shoes and fumbles to describe them without knowing the brand",
+      "punchline": "His vague description ('black bubbles on the bottom') is enough \u2014 they're Campers \u2014 turning the whole shoe saga into a brand-name joke",
+      "craft_total": 6.55,
+      "impact_score": 6.33,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Callback to the shoe saga, now escalating: not only did someone steal his shoes, now we know they're a specific brand (Campers) which will complicate things further. The salesman's instant recognition is a small comedy of consumer expertise."
+    },
+    {
+      "index": 24,
+      "text": "\"You look so buff in it. / No, honey, you're handsome in that.\"",
+      "characters": [
+        "Mary",
+        "Mary's Mother"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry is trying on a blue zippered shirt and fishing for compliments",
+      "punchline": "Both women offer unsolicited, enthusiastic flattery \u2014 Mary calls him 'buff,' her mother calls him 'handsome' \u2014 the comedy being that Larry is clearly lapping up female attention he would never get from Cheryl",
+      "craft_total": 5.08,
+      "impact_score": 4.5,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Mild comedy \u2014 Larry basking in flattery is a background joke, more character texture than a proper punchline. Works in context but doesn't land as a standalone moment."
+    },
+    {
+      "index": 25,
+      "text": "\"I am so blown away by how amazing were you today at Barneys. I've never seen a man take to shopping the way our Larry took to shopping.\"",
+      "characters": [
+        "Mary"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry has gone shopping with another man's wife",
+      "punchline": "Mary's praise for Larry's shopping prowess, while innocent on her end, is a perfect setup for Cheryl's incoming grievance \u2014 a man praised for the exact thing his wife has been trying to get him to do for years",
+      "craft_total": 6.18,
+      "impact_score": 6.0,
+      "quotability": 4.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The joke is structural: Larry volunteers to shop with a near-stranger but won't for his wife. Mary's oblivious praise is the pivot point for the Cheryl confrontation to come. Good situational irony."
+    },
+    {
+      "index": 26,
+      "text": "\"Cook. I shop and I cook. / You don't cook, Larry.\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry is on a roll claiming domestic virtues (shopping) in front of Mary, inflating his credentials",
+      "punchline": "Cheryl instantly deflates his claim \u2014 'You don't cook, Larry' \u2014 the audience gaining access to the true domestic situation",
+      "craft_total": 6.48,
+      "impact_score": 6.0,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic sitcom humiliation beat, but executed with Curb precision: Larry performs virtue, Cheryl immediately exposes the lie. The timing ('I shop AND I cook' followed instantly by 'You don't cook, Larry') is very good."
+    },
+    {
+      "index": 27,
+      "text": "\"Nothing gives me more pleasure than cracking an egg. Nothing. I'll make you some omelets. I will flip you out.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Larry has just been caught lying about cooking; he doubles down",
+      "punchline": "His specific fixation on the pleasure of egg-cracking \u2014 'Nothing gives me more pleasure than cracking an egg' \u2014 is so specific and odd that it becomes genuinely funny. 'I will flip you out' is an accidental pun.",
+      "craft_total": 7.27,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The specificity of 'cracking an egg' as life's greatest pleasure is brilliantly odd \u2014 it's the kind of absurdly precise claim that feels true to this character. 'I will flip you out' is a great accidental double entendre (omelets/flip). Classic Larry doubling down on a lie with excessive specificity."
+    },
+    {
+      "index": 28,
+      "text": "\"That is so sexy. / Mary! / I'm sorry. / We're friends, I can say that. / No big deal. / I know, I'm sorry. / I'm just very old-fashioned about that kind of....\"",
+      "characters": [
+        "Mary",
+        "Mary's Mother",
+        "Larry"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Larry has claimed cooking is his great passion; Mary says 'that is so sexy'",
+      "punchline": "Mary's mother immediately chastises her ('Mary!'); Mary apologizes; Larry magnanimously says 'no big deal' \u2014 but his old-fashioned discomfort is the real punchline",
+      "craft_total": 6.93,
+      "impact_score": 7.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good layered cringe beat: Mary's flirtation, the mother's correction, Larry's attempt to be cool about it while simultaneously revealing he isn't. His 'I'm very old-fashioned about that kind of...' is the tell. The beat works in ensemble and sets up Cheryl's reaction."
+    },
+    {
+      "index": 29,
+      "text": "\"No, Larry, honey, that's my water.\" \u2014 Larry drinks Mary's mother's water glass",
+      "characters": [
+        "Mary's Mother",
         "Larry"
       ],
       "joke_types": [
         "cringe_discomfort",
         "escalation"
       ],
-      "setup": "Mary calls Larry's cooking sexy",
-      "punchline": "Awkward backtracking followed by Larry drinking from her glass",
-      "craft_total": 7.15,
-      "impact_score": 6.83,
-      "quotability": 6.0,
+      "setup": "Larry is in the middle of the flirtatious/awkward lunch exchange",
+      "punchline": "Larry absent-mindedly drinks from the wrong glass \u2014 a small social transgression \u2014 but one that, as we learn later, will cost him the Paul Simon concert",
+      "craft_total": 7.57,
+      "impact_score": 7.33,
+      "quotability": 4.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Multi-layered awkwardness that sets up later consequences"
+      "explanation": "In the moment, a small cringe beat. In retrospect, the most consequential moment in the episode \u2014 Larry losing the Paul Simon concert over a sip of someone else's water. The disproportion between the act and the consequence is the core Curb formula. Gets a rewatch bonus for being the pivot."
     },
     {
-      "index": 17,
-      "text": "That's bizarre, don't you think? Why? I've never been able to get you to go shopping before.",
+      "index": 30,
+      "text": "Cheryl sees Larry come home with multiple Barneys shopping bags \u2014 visual gag of a man who 'doesn't shop' carrying an armload of bags",
       "characters": [
-        "Cheryl",
-        "Larry"
+        "Larry",
+        "Cheryl"
       ],
       "joke_types": [
-        "character_comedy",
-        "observational"
+        "visual_gag",
+        "irony_sarcasm"
       ],
-      "setup": "Larry went shopping with Mary",
-      "punchline": "Cheryl pointing out Larry's shopping hypocrisy",
-      "craft_total": 6.72,
-      "impact_score": 6.33,
-      "quotability": 6.0,
+      "setup": "Cheryl has presumably never seen Larry come home with shopping bags",
+      "punchline": "\"I've never seen you with shopping bags before. What made you decide to go shopping?\" \u2014 the visual precedes and amplifies the dialogue",
+      "craft_total": 6.56,
+      "impact_score": 6.5,
+      "quotability": 3.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good marital dynamics humor about Larry's selective enthusiasm"
+      "explanation": "The visual of Larry laden with Barneys bags is the setup; Cheryl's 'I've never seen you with shopping bags before' the confirmation. The joke is entirely in the gap between his stated inability to shop and what he's literally holding."
     },
     {
-      "index": 18,
-      "text": "So, a shopping spree with the girls, Larry?",
-      "characters": [
-        "Ted"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "observational"
-      ],
-      "setup": "Ted seeing Larry with shopping bags",
-      "punchline": "Ted's emasculating comment about Larry's shopping trip",
-      "craft_total": 6.68,
-      "impact_score": 6.67,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Ted's casual emasculation of Larry's shopping enthusiasm"
-    },
-    {
-      "index": 19,
-      "text": "Maybe you just figured wrong.",
+      "index": 31,
+      "text": "\"I was in the kitchen this morning reading the paper and Mary called. And she said she was going to Barneys and I thought, what the hell, I needed some stuff, so I met her there.\"",
       "characters": [
         "Larry"
-      ],
-      "joke_types": [
-        "deadpan_understatement"
-      ],
-      "setup": "Ted suggesting Larry isn't a sports guy",
-      "punchline": "Larry's simple but pointed comeback",
-      "craft_total": 6.53,
-      "impact_score": 5.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Clean, economical comeback to Ted's assumption"
-    },
-    {
-      "index": 20,
-      "text": "Call Mary first, figure out what to wear.",
-      "characters": [
-        "Ted"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Ted is saying goodbye about the Paul Simon concert",
-      "punchline": "His suggestion that Larry coordinate outfits with Mary",
-      "craft_total": 7.12,
-      "impact_score": 6.75,
-      "quotability": 7.0,
+      "setup": "Cheryl asks what made Larry decide to go shopping",
+      "punchline": "His matter-of-fact recounting exposes the absurdity: he spontaneously agreed to shop with another man's wife, something he refuses to do with Cheryl",
+      "craft_total": 5.89,
+      "impact_score": 5.5,
+      "quotability": 3.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Ted's sly dig at Larry's fashion coordination with his wife"
+      "explanation": "Larry's obliviousness to why this is strange is the joke \u2014 he genuinely sees nothing inappropriate. The deadpan recounting of a socially bizarre choice as though perfectly reasonable is very Larry."
     },
     {
-      "index": 21,
-      "text": "How can they be your shoes? How can they be? Because that guy gave them to you by mistake the other day.",
+      "index": 32,
+      "text": "\"That's bizarre, don't you think? / Why? / I've never been able to get you to go shopping before.\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "setup_punchline"
+      ],
+      "setup": "Larry calls his own decision to go shopping with Mary 'bizarre'",
+      "punchline": "He doesn't realize why it's bizarre until Cheryl spells it out \u2014 and even then he scrambles to defend himself ('I'll go shopping. Any time you want to go shopping, you let me know.')",
+      "craft_total": 6.61,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry calling his own behavior 'bizarre' and then being confused when Cheryl agrees is a great beat. His over-correction ('I'll go shopping! Any time you want!') is classic defensive Larry."
+    },
+    {
+      "index": 33,
+      "text": "\"Also, her mother was there, too. I forgot to mention that.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry has just had a tense back-and-forth with Cheryl about going shopping with Mary \u2014 she's clearly uncomfortable",
+      "punchline": "He buries the lede entirely: oh, by the way, he was with two women, not one. The afterthought delivery makes it land harder.",
+      "craft_total": 7.29,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect comic timing. The reveal that the mother was there is meant to be exculpatory \u2014 look, it was innocent! \u2014 but the afterthought delivery ('I forgot to mention that') makes it sound even more suspicious. Larry genuinely thinks this helps but it doesn't. Great structural beat."
+    },
+    {
+      "index": 34,
+      "text": "Ted arrives at the door to swap shopping bags and says: \"That's a nice jacket. / Mary's got the same one.\"",
+      "characters": [
+        "Ted",
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "callback",
+        "irony_sarcasm"
+      ],
+      "setup": "Ted has innocently come to return bags that got switched at Barneys",
+      "punchline": "He casually reveals that he noticed Larry and Mary bought matching jackets \u2014 in front of Cheryl \u2014 without understanding how this looks",
+      "craft_total": 7.01,
+      "impact_score": 7.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect cringe callback: the matching jackets, innocent at Barneys, now surface in front of Cheryl via Ted's oblivious disclosure. Ted's breezy 'Mary's got the same one' is devastating in context. This is the Curb machine at work \u2014 information revealing itself at the worst moment."
+    },
+    {
+      "index": 35,
+      "text": "\"I didn't notice that.\" \u2014 Larry's reaction to learning Mary wore the matching jacket",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "deadpan_understatement"
+      ],
+      "setup": "Ted has revealed he thinks Mary wore the matching jacket on the day Larry bought it",
+      "punchline": "Larry's flat denial 'I didn't notice that' \u2014 in front of Cheryl \u2014 is so transparently self-protective that it functions as a confession",
+      "craft_total": 6.53,
+      "impact_score": 6.17,
+      "quotability": 3.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's attempt to seem oblivious reads as the opposite. The audience sees the lie and knows Cheryl sees it too. Good reaction beat."
+    },
+    {
+      "index": 36,
+      "text": "\"Heaven, just heaven.\" \u2014 Ted says this as he leaves",
+      "characters": [
+        "Ted"
+      ],
+      "joke_types": [
+        "callback",
+        "character_comedy"
+      ],
+      "setup": "Ted is wrapping up his brief visit",
+      "punchline": "He casually deploys 'heaven' \u2014 his verbal tic \u2014 which Larry mocked at length in the car",
+      "craft_total": 7.43,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Third deployment of the 'heaven' running gag \u2014 now from Ted himself, confirming the tic is real and not exaggerated by Larry. The running gag is now fully established. Gets a high character integration score because it could only be Ted saying this in this show."
+    },
+    {
+      "index": 37,
+      "text": "\"So, a shopping spree with the girls, Larry? / Where were you? You should've come.\"",
+      "characters": [
+        "Ted",
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Ted teases Larry about his shopping trip with Mary and her mother",
+      "punchline": "Larry, completely missing the social cue, sincerely invites Ted to join next time \u2014 not understanding that the joke is on him",
+      "craft_total": 6.11,
+      "impact_score": 5.83,
+      "quotability": 3.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's oblivious sincerity in inviting Ted to join next time is in character but a mild beat. The best part is 'where were you? You should've come' \u2014 genuinely clueless."
+    },
+    {
+      "index": 38,
+      "text": "\"Maybe you just figured wrong.\"",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Ted says he figured Larry was more of a sports guy",
+      "punchline": "Larry's flat, undefensive retort \u2014 'Maybe you just figured wrong' \u2014 is a perfect deadpan",
+      "craft_total": 6.79,
+      "impact_score": 6.25,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Five words, complete economy. Larry refusing to be embarrassed and simply correcting the record is very much his character. Good deadpan."
+    },
+    {
+      "index": 39,
+      "text": "\"Right, you know what? Call Mary first, figure out what to wear.\" \u2014 Ted's parting shot about the Paul Simon concert",
+      "characters": [
+        "Ted"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Larry and Ted make plans to go to the Paul Simon concert",
+      "punchline": "Ted's teasing suggestion to 'call Mary first, figure out what to wear' \u2014 implying they'll want to coordinate their matching jackets \u2014 is a dig that lands in front of Cheryl",
+      "craft_total": 6.8,
+      "impact_score": 6.83,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Ted gets the last word, and it's a good one \u2014 the matching jacket callback delivered as an innocent suggestion that is, in context, a needle. Ted's cheerful obliviousness makes it funnier; we don't know if he means it as a jab or not."
+    },
+    {
+      "index": 40,
+      "text": "\"The guy must be in with my shoes. / What shoes?\" \u2014 Cheryl has completely forgotten the shoe saga",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "running_gag",
+        "reaction_beat"
+      ],
+      "setup": "Larry has been obsessed with his missing shoes since the bowling alley; it's been the sub-plot of the episode",
+      "punchline": "Cheryl's 'What shoes?' reveals she has either not been listening or the whole ordeal has been so below her radar that she's forgotten entirely",
+      "craft_total": 6.22,
+      "impact_score": 5.5,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Larry has been obsessing over shoes for the entire episode and Cheryl asks 'what shoes?' \u2014 a perfect deflation of his fixation. The asymmetry of importance (huge to Larry, invisible to Cheryl) is the joke."
+    },
+    {
+      "index": 41,
+      "text": "Larry confronts the shoe thief at the bowling alley \u2014 the man is wearing Larry's shoes and is unbothered",
       "characters": [
         "Larry",
         "Shoe Thief"
       ],
       "joke_types": [
-        "absurdist",
-        "cringe_discomfort"
+        "cringe_discomfort",
+        "escalation"
       ],
-      "setup": "Confronting the guy wearing Larry's shoes",
-      "punchline": "Guy's bewildered response to Larry's obvious logic",
-      "craft_total": 7.08,
-      "impact_score": 6.83,
-      "quotability": 6.0,
+      "setup": "Larry has been summoned back to the bowling alley; the attendant has found the shoe thief",
+      "punchline": "The thief is there in Larry's shoes, unbothered \u2014 'Nice shoes. / Thanks. / I think they're mine.'",
+      "craft_total": 6.55,
+      "impact_score": 6.17,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good cringe comedy about obvious social transgression"
-    },
-    {
-      "index": 22,
-      "text": "What's weird is that you'd take shoes that don't belong to you and put them on.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Discussing what's weird about the shoe situation",
-      "punchline": "Larry's logical breakdown of the real problem",
-      "craft_total": 7.37,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Classic Larry logic applied to social transgression"
-    },
-    {
-      "index": 23,
-      "text": "That would be, that'd be kind of weird. No, that's gonna be weird for you now, after I get the shoes back.",
-      "characters": [
-        "Shoe Thief",
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Discussion of what would be weird",
-      "punchline": "Larry predicting the guy's future weirdness",
-      "craft_total": 7.25,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation of the absurd shoe logic"
-    },
-    {
-      "index": 24,
-      "text": "Or even weirder that you left without even your shoes.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Larry already called the guy weird",
-      "punchline": "Larry doubling down with an even stranger accusation",
-      "craft_total": 7.3,
-      "impact_score": 7.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Larry escalation - making a reasonable point in the most antagonistic way possible"
-    },
-    {
-      "index": 25,
-      "text": "I used desalter liquid with a scrub brush... and then I used a deodorizer spray. They smell like new shoes.",
-      "characters": [
-        "Shoe Cleaner"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry getting his shoes cleaned after stranger wore them",
-      "punchline": "Elaborate cleaning process described in detail",
-      "craft_total": 6.43,
-      "impact_score": 6.33,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good cringe about the necessity of shoe fumigation"
-    },
-    {
-      "index": 26,
-      "text": "You asked me to waive the deposit and I did that for you. You looked like an honest person and I trusted your face.",
-      "characters": [
-        "Barneys Salesperson"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "Larry canceling shoe order",
-      "punchline": "Salesperson's manipulative guilt trip",
-      "craft_total": 6.8,
-      "impact_score": 6.33,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good retail manipulation tactics humor"
-    },
-    {
-      "index": 27,
-      "text": "I am not a shoe whore.",
-      "characters": [
-        "Barneys Salesperson"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Larry offering to pay commission",
-      "punchline": "Salesperson's indignant response",
-      "craft_total": 7.37,
-      "impact_score": 7.67,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Unexpectedly specific and quotable indignation from salesperson"
-    },
-    {
-      "index": 28,
-      "text": "A lie is a gesture, it's a courtesy. It's a little respect. This is very disrespectful.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Ted and Mary haven't called about the concert",
-      "punchline": "Larry's philosophy on polite lying",
-      "craft_total": 8.52,
-      "impact_score": 8.33,
-      "quotability": 9.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant Larry David social philosophy - perfectly crafted and quotable"
-    },
-    {
-      "index": 29,
-      "text": "And I went.... Like that.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry explaining drinking from Mary's mother's glass",
-      "punchline": "Larry's dismissive gesture about the incident",
-      "craft_total": 6.87,
-      "impact_score": 6.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good callback moment revealing why they weren't invited"
+      "explanation": "The thief's breezy 'Thanks' to 'Nice shoes' \u2014 before realizing who he's talking to \u2014 is a great beat. His complete lack of guilt or embarrassment sets up the even funnier philosophical debate that follows."
     },
     {
-      "index": 30,
-      "text": "I can't believe you're even acting like you don't know why we're not invited.",
+      "index": 42,
+      "text": "\"That's weird. / What's weird? / That he would give me those shoes? / No, that's not weird. What's weird is that you would put them on.\"",
       "characters": [
-        "Cheryl"
+        "Larry",
+        "Shoe Thief"
       ],
       "joke_types": [
-        "reaction_beat",
+        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Larry's obliviousness about the water glass incident",
-      "punchline": "Cheryl's exasperated reaction to Larry's cluelessness",
-      "craft_total": 7.02,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good straight-man reaction to Larry's social blindness"
-    },
-    {
-      "index": 31,
-      "text": "I can't believe you're even acting like you don't know why we're not invited.",
-      "characters": [
-        "Cheryl"
-      ],
-      "joke_types": [
-        "reaction_beat",
-        "character_comedy"
-      ],
-      "setup": "Larry acts confused about why they weren't invited",
-      "punchline": "Cheryl's exasperated response to his obliviousness",
-      "craft_total": 6.88,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Cheryl's frustration with Larry's self-deception"
-    },
-    {
-      "index": 32,
-      "text": "You know, it's kind of half-jacket, half-shirt, half-man, half-beast.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Larry returning the jacket to Barneys",
-      "punchline": "Escalating description of the jacket's confusing nature",
-      "craft_total": 7.28,
-      "impact_score": 7.17,
+      "setup": "The shoe thief is trying to establish that he wasn't wrong to take the shoes because the attendant gave them to him",
+      "punchline": "Larry correctly identifies the actual moral failure: not that he received wrong shoes, but that he PUT THEM ON knowing they weren't his",
+      "craft_total": 7.94,
+      "impact_score": 8.33,
       "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good escalation from practical to mythological description"
+      "explanation": "This is classic Curb social philosophy. Larry's distinction between 'being given wrong shoes' (innocent mistake) and 'putting them on' (inexcusable) is both logically correct and delivered with Larry's particular moral outrage. The escalating weirdness \u2014 'or even weirder that you left without even your shoes' \u2014 adds another layer. The shoe thief's calm counterclaims make it funnier. A standout moment."
     },
     {
-      "index": 33,
-      "text": "You know, it's kind of half-jacket, half-shirt, half-man, half-beast.",
+      "index": 43,
+      "text": "\"They're comfortable shoes. / I know they are. / He gave them to me. What was he thinking? / He's a little nutty, isn't he? / Yeah. / He's a little crazy. / He's just a little crazy. / Those are comfortable shoes. / I'm glad you liked them.\"",
+      "characters": [
+        "Larry",
+        "Shoe Thief"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry has gotten his point across about the weirdness of putting on someone else's shoes",
+      "punchline": "The shoe thief circles back to 'they're comfortable shoes' \u2014 his only real defense \u2014 and Larry gamely agrees: 'I know they are.' Both parties end up bonding over shoe comfort rather than resolving the moral question.",
+      "craft_total": 6.87,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The deflation of the confrontation into mutual appreciation for Campers is very Curb \u2014 big moral standoff ends in shoe smalltalk. 'I'm glad you liked them' is a great closer on this sequence."
+    },
+    {
+      "index": 44,
+      "text": "The bowling alley attendant has cleaned the shoes with 'desalter liquid,' a 'scrub brush,' and 'deodorizer spray' \u2014 they 'smell like new shoes'",
+      "characters": [
+        "Larry",
+        "Bowling Alley Attendant"
+      ],
+      "joke_types": [
+        "observational",
+        "escalation"
+      ],
+      "setup": "Larry retrieves his shoes from the attendant after the thief standoff",
+      "punchline": "The attendant has gone to absurd lengths to sanitize the shoes \u2014 desalter, scrub brush, deodorizer \u2014 as if decontaminating a biohazard",
+      "craft_total": 6.38,
+      "impact_score": 6.17,
+      "quotability": 3.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The elaborate decontamination protocol is funny because it implies the attendant takes the shoe-wearing-by-a-stranger situation as seriously as Larry does. 'All fumigated? / Perfect.' \u2014 small but adds texture."
+    },
+    {
+      "index": 45,
+      "text": "Larry picks up his shoes from the bowling alley and they've been 'fully fumigated' \u2014 the alley worker used desalter liquid, a scrub brush, and deodorizer spray",
+      "characters": [
+        "Larry",
+        "Bowling Alley Worker"
+      ],
+      "joke_types": [
+        "escalation",
+        "observational"
+      ],
+      "setup": "Larry's shoes were worn by a stranger for days",
+      "punchline": "The elaborate decontamination process \u2014 'desalter liquid,' 'scrub brush,' 'deodorizer spray' \u2014 implicitly acknowledges just how disgusting the situation was, while the worker presents it with clinical pride",
+      "craft_total": 6.13,
+      "impact_score": 5.75,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The clinical detail of the decontamination is funny because it makes explicit what was implied \u2014 a stranger wore these shoes for days and they needed industrial cleaning. 'They smell like new shoes' as the triumphant conclusion is a nice button."
+    },
+    {
+      "index": 46,
+      "text": "\"That's great. I still haven't heard from Ted and Mary. / We don't know where to go, where to pick up the tickets, we don't know anything. / It's Thursday and I'm concerned.\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Smokey has gotten Larry floor seats to Paul Simon; this should be great news",
+      "punchline": "Larry immediately pivots to anxiety about Ted and Mary's concert invite, unable to enjoy the floor seats because of the social uncertainty around the other Paul Simon night",
+      "craft_total": 6.69,
+      "impact_score": 6.25,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry has FLOOR SEATS to Paul Simon and is still stressed about not being called by Ted and Mary for a different Paul Simon night. The anxiety spiral is classic Larry \u2014 he can't be satisfied. 'It's Thursday and I'm concerned' is a lovely, specific line."
+    },
+    {
+      "index": 47,
+      "text": "'Smokey got me floor seats to Paul Simon.' / 'You're kidding, really?' / 'Yep.' / 'That's great. I still haven't heard from Ted and Mary.'",
+      "characters": [
+        "Larry",
+        "Assistant"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry just resolved his shoe crisis and should be happy",
+      "punchline": "His friend has obtained floor seats to Paul Simon, which should be great news \u2014 but Larry immediately pivots to concern about Ted and Mary's luxury box, revealing his social anxiety is now completely overriding his ability to enjoy alternatives",
+      "craft_total": 6.85,
+      "impact_score": 6.67,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry has floor seats to Paul Simon \u2014 most people would be thrilled. But the luxury box and what Ted and Mary's silence means is consuming him. The 'I still haven't heard from Ted and Mary' as a response to good news is very character-specific Larry neurosis."
+    },
+    {
+      "index": 48,
+      "text": "\"You ordered shoes. / The shoes! / How you doing? / Good. / They haven't come in yet, but as soon as they do....\" \u2014 The Barneys salesman Danny appears at the bowling alley",
+      "characters": [
+        "Larry",
+        "Danny (Barneys Salesperson)"
+      ],
+      "joke_types": [
+        "running_gag",
+        "callback"
+      ],
+      "setup": "Larry is at the bowling alley picking up his recovered shoes",
+      "punchline": "The Barneys salesman Danny materializes at the bowling alley \u2014 reality colliding absurdly \u2014 to deliver the update that the ordered shoes haven't come in",
+      "craft_total": 6.58,
+      "impact_score": 6.67,
+      "quotability": 4.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The surprise appearance of Danny the Barneys salesman at the bowling alley is a good Curb coincidence \u2014 the kind of collision of plot threads the show specializes in. It also sets up the shoe-commission confrontation."
+    },
+    {
+      "index": 49,
+      "text": "\"You looked like an honest person and I trusted your face.\"",
+      "characters": [
+        "Danny"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry says he doesn't need the shoes he ordered because he got his originals back",
+      "punchline": "Danny's passive-aggressive 'I trusted your face' \u2014 weaponizing the idea of physiognomic honesty to maximize guilt",
+      "craft_total": 7.03,
+      "impact_score": 7.25,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Very funny line. 'I trusted your face' is an absurd standard of professional judgment, and its deployment here is both pompous and hilarious. The line is the kind of thing that could only exist in improv \u2014 it has the specificity of an in-the-moment escalation. Very quotable."
+    },
+    {
+      "index": 50,
+      "text": "\"How much is the commission? I'll pay it. / That is so insulting. How dare you? / That's not a 'How dare you.' What do you mean, dare?\"",
+      "characters": [
+        "Larry",
+        "Danny"
+      ],
+      "joke_types": [
+        "escalation",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry tries to solve the problem practically by offering to pay the commission",
+      "punchline": "Danny is offended by the solution \u2014 'I am not a shoe whore' \u2014 escalating a reasonable offer into a moral outrage",
+      "craft_total": 7.38,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "\"I am not a shoe whore\" is the standout line of this sequence and arguably the episode's most quotable moment. Larry's attempt at a rational solution is turned into an affront to Danny's professional dignity. The logic is impeccable from Danny's perspective, which makes the absurdity sharper. Classic Curb escalation: the more Larry tries to fix things, the worse they get."
+    },
+    {
+      "index": 51,
+      "text": "'I'm the solution to the problem, okay?' / 'You cannot buy your way out of this situation.' / 'People like you are the problem.' / 'I'm the solution.'",
+      "characters": [
+        "Larry",
+        "Danny (Barneys Shoe Salesman)"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Danny has told Larry he can't just pay his way out of this moral situation",
+      "punchline": "Larry insists he IS the solution \u2014 'I'm the solution to the problem, okay?' \u2014 which is technically true (he's offering money) but completely misses Danny's point about dignity",
+      "craft_total": 7.52,
+      "impact_score": 7.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's 'I'm the solution' is good because he's not wrong by his own logic \u2014 but his inability to understand that some problems aren't about money is very character-specific. The repeated insistence 'I'm the solution' becomes funnier each time."
+    },
+    {
+      "index": 52,
+      "text": "\"What kind of people invite you to go to a concert and then they don't call you?... They know they invited us to the concert. They're obviously deliberately not calling. / Do you know how awkward that is?\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry hasn't heard from Ted and Mary about the Paul Simon concert",
+      "punchline": "Larry's moral indignation is pitched at maximum \u2014 'What kind of people' \u2014 over the most minor social uncertainty",
+      "craft_total": 7.0,
+      "impact_score": 6.83,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's social anxiety rendered as moral philosophy \u2014 the people who don't call are categorically 'what kind of people.' His certainty that they're 'deliberately not calling' is funny paranoia. Character-dependent."
+    },
+    {
+      "index": 53,
+      "text": "\"At least lie to us. / Right, something. / Call us and lie. / A lie is a gesture, it's a courtesy. It's a little respect. This is very disrespectful.\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry is spiraling about not being called about the concert",
+      "punchline": "His conclusion that a lie would be more respectful than silence \u2014 'a lie is a gesture, it's a courtesy' \u2014 is a perfectly Larry-ian social inversion",
+      "craft_total": 7.43,
+      "impact_score": 7.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the best moments in the episode. 'A lie is a gesture, it's a courtesy. It's a little respect.' is genuine Larry David social philosophy \u2014 counterintuitive but argued with total sincerity, and in a weird way, it's completely correct. It captures the entire worldview of the show in three sentences. This is the kind of line that defined Curb Your Enthusiasm as a series. Very high quotability and character integration \u2014 only Larry David's specific moral universe produces this logic."
+    },
+    {
+      "index": 54,
+      "text": "'At least lie to us. Right, something. Call us and lie.' / 'A lie is a gesture, it's a courtesy. It's a little respect. This is very disrespectful.'",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "observational",
+        "character_comedy"
+      ],
+      "setup": "Larry is catastrophizing about not being called about the concert",
+      "punchline": "He delivers a philosophical defense of lying as an act of social courtesy \u2014 'a lie is a gesture, it's a courtesy, it's a little respect' \u2014 with absolute conviction",
+      "craft_total": 8.27,
+      "impact_score": 8.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's most quotable and philosophically interesting moments. The idea that lying can be more respectful than silence is a genuine, defensible social argument that Larry makes with complete sincerity. This is Curb at its most Larry \u2014 an absurd premise that actually makes sense on reflection. 'A lie is a gesture, it's a courtesy, it's a little respect' is a near-perfect formulation. Very high character integration because this exact philosophical position is uniquely Larry David. Would rank among the episode's top 3 moments."
+    },
+    {
+      "index": 55,
+      "text": "Larry reveals the reason they might not be invited: he accidentally drank from Mary's mother's water glass at lunch",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Larry has been agonizing over why Ted and Mary haven't called \u2014 did they offend them somehow?",
+      "punchline": "He sheepishly reveals he drank from the wrong glass and did a wide-eyed reaction \u2014 a tiny, inadvertent social transgression that (apparently) cost them the concert",
+      "craft_total": 7.55,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "This is the best structural moment in the episode. The water glass sip \u2014 which we saw and dismissed as a minor cringe beat \u2014 turns out to be the reason they might be uninvited to the concert. The disproportion (sipping wrong water = losing luxury box seats) is the Curb formula at its finest. The callback lands because we didn't know the stakes when it happened. Cheryl's 'I can't believe you're even acting like you don't know why we're not invited' is the perfect reactive line. High craft and impact."
+    },
+    {
+      "index": 56,
+      "text": "'And I went.... Like that.' [Larry mimes his reaction to being corrected about the water glass]",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "escalation",
-        "absurdist"
+        "physical_slapstick",
+        "reaction_beat"
       ],
-      "setup": "Larry is returning the jacket to Barneys",
-      "punchline": "His escalating description of the garment",
-      "craft_total": 7.33,
-      "impact_score": 7.67,
-      "quotability": 8.0,
+      "setup": "Larry is narrating his water glass faux pas to Cheryl",
+      "punchline": "His re-enactment of the moment \u2014 'And I went.... Like that' \u2014 is a physical beat that presumably shows him doing a mortified/guilty facial expression or gesture. The pause before 'like that' amplifies the impact.",
+      "craft_total": 7.98,
+      "impact_score": 8.25,
+      "quotability": 5.0,
       "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant escalation from describing clothing to mythological creatures"
+      "is_callback": 1,
+      "explanation": "The physical re-enactment is a classic Curb beat \u2014 Larry performing his own awkwardness to narrate a past embarrassment. The ellipsis before 'like that' is the joke, implying a specific but unspeakable expression of caught-out guilt. Very character-specific."
     },
     {
-      "index": 34,
-      "text": "I know your little game, and I'm not playing it.",
+      "index": 57,
+      "text": "\"I can't believe you're even acting like you don't know why we're not invited. / I didn't think of it. / Unbelievable. Of course they're not gonna call us. Mary's mother? / What's wrong with you?\"",
       "characters": [
-        "Barneys Salesperson"
+        "Cheryl",
+        "Larry"
       ],
       "joke_types": [
+        "reaction_beat",
         "escalation"
       ],
-      "setup": "Larry trying to return the jacket",
-      "punchline": "Salesperson's paranoid accusation",
-      "craft_total": 7.08,
-      "impact_score": 7.0,
+      "setup": "Larry has floated the water glass incident as a possible reason",
+      "punchline": "Cheryl's incredulity that Larry genuinely hadn't connected the dots is the kicker \u2014 she saw it immediately, he literally didn't",
+      "craft_total": 7.29,
+      "impact_score": 7.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Cheryl's 'Mary's mother? What's wrong with you?' is a great reactive kicker. The comedy here is in the gap between Cheryl's instant comprehension and Larry's genuine obliviousness \u2014 he is both the cause of the problem and the last to understand it."
+    },
+    {
+      "index": 58,
+      "text": "'I can't believe you're even acting like you don't know why we're not invited. Of course they're not gonna call us. Mary's mother? What's wrong with you?'",
+      "characters": [
+        "Cheryl"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "character_comedy"
+      ],
+      "setup": "Larry has finally confessed about the water glass",
+      "punchline": "Cheryl's reaction is not sympathy but pure exasperated judgment \u2014 'What's wrong with you?' \u2014 confirming that the whole episode's catastrophe was Larry's social obliviousness causing him to drink from an older Southern woman's water glass",
+      "craft_total": 6.86,
+      "impact_score": 7.25,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Cheryl's 'Mary's mother? What's wrong with you?' is a great button to the revelation \u2014 'Mary's mother' said as its own standalone sentence implies that drinking from the glass of Mary Steenburgen's mother is specifically the worst category of offense. The escalating horror in Cheryl's response is very well-calibrated."
+    },
+    {
+      "index": 59,
+      "text": "\"I really wanted to go to that concert. / So did I, I like Paul Simon.\"",
+      "characters": [
+        "Larry",
+        "Cheryl"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "They've just established that Larry's water glass mishap has probably cost them the Paul Simon concert",
+      "punchline": "The deflation into mutual, plaintive 'we like Paul Simon' \u2014 pathetic but human \u2014 is a good button on the sequence",
+      "craft_total": 6.74,
+      "impact_score": 6.67,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The understated resignation \u2014 'So did I, I like Paul Simon' \u2014 is a good way to end the spiral. It doesn't overstay its welcome. The simplicity is appropriate."
+    },
+    {
+      "index": 60,
+      "text": "Cut to: Larry and Cheryl watching Paul Simon perform 'Still Crazy After All These Years' \u2014 from the floor, having gotten those seats from Smokey",
+      "characters": [
+        "Larry",
+        "Cheryl",
+        "Paul Simon"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "visual_gag"
+      ],
+      "setup": "Larry was devastated about missing the Ted/Mary luxury box Paul Simon concert",
+      "punchline": "He ends up at the SAME Paul Simon concert anyway \u2014 on the floor \u2014 a resolution that is almost too convenient and yet entirely earned by the shoe-saga subplot",
+      "craft_total": 7.43,
+      "impact_score": 7.5,
+      "quotability": 4.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The structural payoff of the episode: Larry gets to the concert anyway. The song choice 'Still Crazy After All These Years' is itself a wink \u2014 perfectly appropriate for a Larry David episode. The visual of him there anyway, without the luxury box, is satisfying structural comedy."
+    },
+    {
+      "index": 61,
+      "text": "Larry tries to return the half-jacket/half-shirt at Barneys \u2014 Danny refuses: \"I know your little game, and I'm not playing it.\"",
+      "characters": [
+        "Larry",
+        "Danny"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "Larry has decided he doesn't want the jacket he bought with Mary and tries to return it",
+      "punchline": "Danny refuses, convinced Larry is running some kind of retail scam \u2014 'I know your little game' \u2014 when Larry genuinely just wants to return a jacket",
+      "craft_total": 6.91,
+      "impact_score": 6.83,
       "quotability": 6.5,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good callback to earlier shoe incident creating paranoia"
+      "explanation": "Danny has decided Larry is a serial retail con artist based on the shoe commission incident. 'I know your little game' is perfectly absurd \u2014 Larry's game is literally just wanting to return a jacket. The escalation of a salesman's grievance into conspiracy theory is very funny."
     },
     {
-      "index": 35,
-      "text": "Sunday night? We thought it was last night. No, we went last night. He's playing three nights, Friday, Saturday, Sunday.",
+      "index": 62,
+      "text": "Larry tries to return the half-jacket/half-shirt at Barneys, describes it as 'kind of half-jacket, half-shirt, half-man, half-beast'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "character_comedy"
+      ],
+      "setup": "Larry is returning the jacket he bought with Mary, calling it a 'half-jacket, half-shirt'",
+      "punchline": "He extends the description to 'half-man, half-beast' \u2014 adding a third unexpected element that breaks the pattern",
+      "craft_total": 7.09,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The 'half-man, half-beast' escalation of the jacket description is a clever absurdist extension \u2014 the item's ambiguous nature becomes Larry's own ambiguous identity. The rule of three works well here."
+    },
+    {
+      "index": 63,
+      "text": "\"I did a favor for you and you messed me over once. I won't let it happen again. / When did I mess you over? / I don't know what you're talking about. / You're so innocent.\"",
+      "characters": [
+        "Danny",
+        "Larry"
+      ],
+      "joke_types": [
+        "escalation",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry protests his innocence in the shoe-commission affair",
+      "punchline": "Danny's 'You're so innocent' dripping with sarcasm \u2014 he is 100% convinced Larry is a retail predator",
+      "craft_total": 6.67,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Danny's paranoia fully revealed. 'You're so innocent' as a withering sarcastic dismissal of genuine innocence is funny \u2014 the more Larry protests, the guiltier he looks to Danny."
+    },
+    {
+      "index": 64,
+      "text": "Mary shows up at Barneys \u2014 again \u2014 while Larry is trying to return the jacket",
       "characters": [
         "Larry",
         "Mary"
       ],
       "joke_types": [
-        "misdirection",
-        "irony_sarcasm"
+        "running_gag",
+        "escalation"
       ],
-      "setup": "The concert mix-up is revealed",
-      "punchline": "They were invited to a different night all along",
-      "craft_total": 7.22,
-      "impact_score": 7.0,
-      "quotability": 6.0,
+      "setup": "Larry is in the middle of his failed jacket-return showdown with Danny",
+      "punchline": "Mary materializes \u2014 she's also at Barneys with a zipper problem \u2014 turning Larry's private embarrassment public",
+      "craft_total": 5.87,
+      "impact_score": 5.33,
+      "quotability": 3.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good plot reversal that recontextualizes their paranoia"
+      "explanation": "Classic Curb coincidence: Larry is caught doing the thing he doesn't want to be caught doing (returning the jacket associated with their shopping trip). Mary's arrival is well-timed and sets up the concert revelation."
     },
     {
-      "index": 36,
-      "text": "Bill and Hillary flew in this morning... and this evening was the only time they could all get together.",
+      "index": 65,
+      "text": "\"I've got a zipper problem. I was gonna bring it over there. / I thought you were taking it back. I was gonna say, are you crazy? / I love this thing.\"",
       "characters": [
-        "Concert Usher"
+        "Mary",
+        "Larry"
       ],
       "joke_types": [
-        "escalation",
-        "absurdist"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Explaining where Ted and Mary are",
-      "punchline": "Casual name-dropping of the Clintons",
-      "craft_total": 6.92,
-      "impact_score": 7.0,
-      "quotability": 6.0,
+      "setup": "Larry was trying to return the jacket; Mary thinks he's there to have it repaired",
+      "punchline": "He instantly abandons the return story \u2014 'I love this thing' \u2014 to maintain face in front of Mary",
+      "craft_total": 6.82,
+      "impact_score": 6.83,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Callback to Mary's Clinton connections, shows Larry was displaced by celebrities"
+      "is_callback": 0,
+      "explanation": "Larry's social chameleon behavior \u2014 trying to return the jacket one moment, declaring he loves it the next \u2014 is funny and consistent with his social cowardice. His desperation to seem cool in front of Mary overrides everything."
     },
     {
-      "index": 37,
-      "text": "I guess it's you and me, huh? Guess so.",
+      "index": 66,
+      "text": "Larry asks Mary about the concert \u2014 'You invited us to the concert and then never called us about it.' / 'The Paul Simon concert? You're coming with us tomorrow night.' / 'Sunday night? We thought it was last night.'",
+      "characters": [
+        "Larry",
+        "Mary"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Larry has worked himself into a spiral of anxiety and moral outrage about being ghosted on the Paul Simon concert",
+      "punchline": "The whole thing was a misunderstanding \u2014 the concert is Sunday, not Friday. They were never uninvited. The Cheryl fight, the spiral, all of it was for nothing.",
+      "craft_total": 7.9,
+      "impact_score": 8.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect Curb reversal: the entire second half of the episode's anxiety was based on a misunderstanding. The reveal is structurally excellent \u2014 Larry's paranoia was completely unfounded, which both vindicates Ted and Mary and makes Larry's behavior even more damaging. Also, he already went to the concert (floor seats), so he went twice. Great payoff."
+    },
+    {
+      "index": 67,
+      "text": "Larry asks Mary directly: 'You invited us to the concert and then never called us about it.' / 'The Paul Simon concert? You're coming with us tomorrow night.'",
+      "characters": [
+        "Larry",
+        "Mary Steenburgen"
+      ],
+      "joke_types": [
+        "misdirection",
+        "setup_punchline"
+      ],
+      "setup": "Larry has been catastrophizing about being snubbed from the concert for two days",
+      "punchline": "Mary has no idea what he's talking about \u2014 they're expected Sunday night. Larry simply had the wrong night.",
+      "craft_total": 7.07,
+      "impact_score": 7.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The main reversal of the episode. Larry's entire anxiety spiral \u2014 including the water glass confession, the concert paranoia, the 'lie is a gesture' speech \u2014 was based on a misunderstanding about which Friday (there were three nights). The reveal is structurally excellent because it simultaneously (1) resolves the tension, (2) makes Larry's behavior look even more absurd in retrospect, and (3) renders the water glass confession unnecessary. High structure score because the reveal lands perfectly and recontextualizes everything."
+    },
+    {
+      "index": 68,
+      "text": "\"You thought that we'd forgotten you. / I thought that. / We would never do that.\" \u2014 Larry's shame upon realizing his paranoia was unfounded",
+      "characters": [
+        "Larry",
+        "Mary"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "cringe_discomfort"
+      ],
+      "setup": "Mary reveals they were always planning to bring Larry and Cheryl to the Sunday concert",
+      "punchline": "Larry's 'I thought that' \u2014 delivered with sheepish admission \u2014 is the full humiliation of a man who raged about being ghosted when he was simply confused about a date",
+      "craft_total": 6.84,
+      "impact_score": 6.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The stripped-down admission 'I thought that' carries the weight of everything Larry put himself (and Cheryl) through. The understatement of the moment is very Curb \u2014 no grand mea culpa, just a quiet 'yep, I was wrong.' Very good reaction beat."
+    },
+    {
+      "index": 69,
+      "text": "\"Where's Ted and Mary? / Bill and Hillary flew in this morning and this evening was the only time they could all get together.\"",
+      "characters": [
+        "Larry",
+        "Concert Companion"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "Larry arrives at the Sunday Paul Simon concert expecting Ted and Mary to be there",
+      "punchline": "Ted and Mary are with Bill and Hillary Clinton \u2014 a callback to Mary's 'we both knew the governor' joke \u2014 and can't make it",
+      "craft_total": 7.36,
+      "impact_score": 7.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect callback: Mary's Clinton connection, established as a throwaway joke, pays off by literally taking Ted and Mary away from the Paul Simon concert. The escalation is satisfying \u2014 the Clintons outrank Paul Simon. Also retroactively validates the earlier joke."
+    },
+    {
+      "index": 70,
+      "text": "\"Where's your wife? / Allen and Pam from Philadelphia, her cousins, flew in. / So she couldn't come.\"",
+      "characters": [
+        "Larry",
+        "Concert Companion"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Ted and Mary aren't there; Larry turns to find out about Cheryl",
+      "punchline": "Cheryl also isn't there \u2014 her cousins flew in from Philadelphia \u2014 leaving Larry alone at the concert",
+      "craft_total": 6.98,
+      "impact_score": 7.0,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The piling-on is classic Curb: not only is Ted missing, Cheryl is too. Larry has orchestrated the entire episode's social anxiety around this concert and ends up alone. The deflation is clean."
+    },
+    {
+      "index": 71,
+      "text": "\"I guess it's you and me, huh? / Guess so.\" \u2014 Larry ends up at the luxury box Paul Simon concert alone with Mary's mother from Arkansas",
       "characters": [
         "Larry",
         "Mary's Mother"
       ],
       "joke_types": [
-        "cringe_discomfort",
-        "awkward_silence"
+        "setup_punchline",
+        "irony_sarcasm"
       ],
-      "setup": "Larry alone at concert with Mary's elderly mother",
-      "punchline": "Awkward resignation to their pairing",
-      "craft_total": 6.75,
-      "impact_score": 6.83,
-      "quotability": 5.0,
+      "setup": "Larry's entire social maneuvering was aimed at attending the Paul Simon concert with Ted and Mary in the luxury box",
+      "punchline": "He ends up there with only Mary's mother \u2014 the woman whose water he accidentally drank, the woman who (presumably) got them uninvited in the first place",
+      "craft_total": 8.06,
+      "impact_score": 8.33,
+      "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Perfect ending callback - Larry stuck with the woman whose water he drank"
+      "explanation": "The best joke in the episode and one of the strongest single-episode structural payoffs in early Curb. Larry has: (1) spent an evening he could barely tolerate with Ted and Mary, (2) offended Mary's mother by drinking her water, (3) gone shopping with another man's wife, (4) had a fight with Cheryl, (5) gone to Paul Simon on floor seats from Smokey, (6) anxiously awaited the luxury box invite, (7) confronted Mary at Barneys \u2014 and after all of that, he ends up in the luxury box alone with the one person who set all of this in motion. The disproportion between effort and outcome, the perfect irony of his companion being the water-glass woman, and the laconic 'Guess so' are all exactly right. This is the show's formula executed to perfection."
     }
   ],
   "imdb_rating": 7.5,

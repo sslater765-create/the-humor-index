@@ -4,96 +4,136 @@
   "season": 4,
   "episode_number": 7,
   "title": "The Surrogate",
-  "humor_index": 82.1,
-  "jpm": 1.61,
-  "avg_craft": 7.12,
-  "avg_impact": 7.09,
-  "total_jokes": 53,
-  "war": 58.6,
-  "dominant_joke_types": "[\"character_comedy\", \"observational\", \"escalation\"]",
-  "standout_joke_ids": "[37, 43, 35]",
+  "humor_index": 91.5,
+  "jpm": 2.46,
+  "avg_craft": 7.52,
+  "avg_impact": 7.39,
+  "total_jokes": 81,
+  "war": 117.9,
+  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"callback\"]",
+  "standout_joke_ids": "[81, 63, 36]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "Can you spare a little change for an old buccaneer?",
+      "text": "Larry hums/sings 'puffy shirt, puffy shirt' \u2014 a reference to a classic Seinfeld episode",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "character_comedy",
-        "absurdist"
+        "meta_self_referential",
+        "callback"
       ],
-      "setup": "Larry in pirate costume continuing the bit",
-      "punchline": "Asking for change like a homeless person but as a buccaneer",
-      "craft_total": 7.14,
-      "impact_score": 7.0,
+      "setup": "Cold open with no context, Larry apparently watching something on TV",
+      "punchline": "The words reveal he's watching a 'Seinfeld' rerun \u2014 Larry David referencing his own most famous episode",
+      "craft_total": 7.88,
+      "impact_score": 7.33,
       "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good character work, Larry's commitment to absurd scenarios"
+      "explanation": "Smart cold open: Larry watching and reenacting a Seinfeld episode is instantly funny meta commentary \u2014 the creator of Seinfeld watching Seinfeld. Economy is perfect, no explanation needed. Character integration is very high because only Larry David could do this joke."
     },
     {
       "index": 2,
-      "text": "Don't answer it. I don't want to talk to her... I'm not here.",
+      "text": "Larry quotes the 'puffy shirt' pirate as a buccaneer asking for change",
       "characters": [
-        "Larry",
-        "Cheryl"
+        "Larry"
       ],
       "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
+        "meta_self_referential",
+        "character_comedy"
       ],
-      "setup": "Phone rings after they watch a show",
-      "punchline": "Larry desperately avoiding a phone call from someone who always calls",
-      "craft_total": 7.01,
-      "impact_score": 6.33,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Larry avoidance behavior, relatable social awkwardness"
+      "setup": "Larry is watching Seinfeld and playfully reenacting the episode",
+      "punchline": "He does the pirate voice \u2014 'Can you spare a little change for an old buccaneer?' \u2014 performing his own creation back at himself",
+      "craft_total": 6.84,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Extension of joke #1 \u2014 Larry performing the pirate line adds another layer of meta-comedy. Works best for viewers who know the original Seinfeld episode. Character integration is high: Larry is essentially doing fan impersonation of his own work."
     },
     {
       "index": 3,
-      "text": "I can't believe this woman has to call after every single show... Every... I mean, does it ever end with this lady?",
+      "text": "Larry says earnestly, 'You know, it's really not a bad-looking shirt' about the puffy shirt",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "observational",
-        "character_comedy"
+        "irony_sarcasm",
+        "meta_self_referential"
       ],
-      "setup": "Woman calls with over-the-top praise after watching show",
-      "punchline": "Larry's exasperation at predictable fan behavior",
-      "craft_total": 6.52,
-      "impact_score": 6.0,
+      "setup": "He's been mocking/performing the puffy shirt episode",
+      "punchline": "He sincerely defends the shirt, implying he actually thinks it looked fine \u2014 turning the original joke on its head",
+      "craft_total": 7.36,
+      "impact_score": 6.67,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character observation about celebrity interactions"
+      "explanation": "The earnest defense of the shirt is funny because it retroactively suggests the original Seinfeld plot was much ado about nothing. Deadpan delivery makes this land. Brief and economical."
     },
     {
       "index": 4,
-      "text": "You would entrust me that? A gift for a baby?",
+      "text": "Larry and Jeff both panic as a phone rings after the episode, and Larry says 'Don't answer it. I don't want to talk to her.'",
       "characters": [
-        "Larry"
+        "Larry",
+        "Jeff"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "reaction_beat"
+      ],
+      "setup": "Episode ends; they both say 'good show' in a rote way",
+      "punchline": "Immediately the phone rings and Larry panics \u2014 revealing this call is a recurring, dreaded occurrence that ruins the post-episode ritual",
+      "craft_total": 6.88,
+      "impact_score": 6.33,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The panic at an apparently routine call is a great quick character beat \u2014 Larry's social avoidance is on immediate display. The 'good show' ritual followed instantly by dread is well-structured contrast."
+    },
+    {
+      "index": 5,
+      "text": "Jeff relays Marilyn's enthusiastic message: 'Tell him it was one of my favorite episodes. It made me laugh so hard. I swear, it gets better every time I see it.' Then: 'I can't believe this woman has to call after every single show.'",
+      "characters": [
+        "Larry",
+        "Jeff"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Larry avoided the call because he dreads Marilyn's post-episode calls",
+      "punchline": "The message is so earnest and flattering it makes Larry's avoidance even funnier \u2014 this is an adoring fan he's dodging. 'Does it ever end with this lady?'",
+      "craft_total": 7.12,
+      "impact_score": 6.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The punchline that the dreaded caller is an enthusiastic superfan (not a complainer) makes Larry's avoidance absurd and perfectly on-brand. His misanthropy is funnier when aimed at genuine affection."
+    },
+    {
+      "index": 6,
+      "text": "Larry is asked to pick up a baby shower gift. 'You would entrust me that? A gift for a baby?' \u2014 delivered with genuine offended disbelief",
+      "characters": [
+        "Larry",
+        "Cheryl"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Cheryl asks Larry to buy a baby shower gift",
-      "punchline": "Larry's incredulous reaction to being trusted with such responsibility",
-      "craft_total": 6.81,
-      "impact_score": 6.17,
-      "quotability": 6.0,
+      "setup": "Cheryl asks Larry to pick up a present since he'll be near a toy store",
+      "punchline": "Larry treats this as an affront to his dignity \u2014 insulted that she'd think he could handle such a simple task, while also probably being right that he can't",
+      "craft_total": 6.38,
+      "impact_score": 5.5,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Larry self-awareness about his social incompetence"
+      "explanation": "Classic Larry self-awareness paradox \u2014 he knows he's unreliable but takes offense that she'd acknowledge it. Good character integration. The episode then proves her right, which retroactively makes this funnier."
     },
     {
-      "index": 5,
-      "text": "Get a doll for Betty. It's her baby shower. Well, what about the surrogate? Get her anything?",
+      "index": 7,
+      "text": "Larry asks 'What about the surrogate? Get her anything?' and argues 'The surrogate is a person, too. She's having the baby. The surrogate's standing there like an idiot and has nothing to open?'",
       "characters": [
         "Larry",
         "Cheryl"
@@ -102,211 +142,234 @@
         "observational",
         "character_comedy"
       ],
-      "setup": "Instructions to buy gift for Betty's baby shower",
-      "punchline": "Larry immediately identifies social awkwardness of surrogate situation",
-      "craft_total": 7.21,
-      "impact_score": 6.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Larry finding social complications others miss"
-    },
-    {
-      "index": 6,
-      "text": "The surrogate's standing there like an idiot and has nothing to open? What's the surrogate etiquette?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry worrying about surrogate at baby shower",
-      "punchline": "Reducing complex emotional situation to etiquette question",
-      "craft_total": 7.42,
-      "impact_score": 7.0,
+      "setup": "Cheryl says the shower is for Betty, the intended mother, not the surrogate",
+      "punchline": "Larry's social-contract obsession leads him to genuinely champion the surrogate's feelings \u2014 which is weirdly touching but also a classic Larry tangent that will cause chaos later",
+      "craft_total": 7.77,
+      "impact_score": 7.5,
       "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliant Larry logic - reducing emotional complexity to social rules"
-    },
-    {
-      "index": 7,
-      "text": "Because the dog bit your penis? Yes.",
-      "characters": [
-        "Larry",
-        "Charlie"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Charlie explaining why he can't do something",
-      "punchline": "Casually confirming dog bit his penis",
-      "craft_total": 7.37,
-      "impact_score": 8.0,
-      "quotability": 8.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Absurd situation delivered with perfect economy and matter-of-fact tone"
+      "explanation": "This is the episode's inciting comic premise: Larry's hyper-awareness of social fairness \u2014 usually deployed for pettiness \u2014 here gets applied to the surrogate question. 'Standing there like an idiot' is a great specific image. The logic is impeccable in Larry's universe, and it plants the seed for the episode's climax. Very strong Curb DNA."
     },
     {
       "index": 8,
-      "text": "That magazine collection, you really need to do something about that... just making an observation.",
-      "characters": [
-        "Receptionist",
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "cringe_discomfort"
-      ],
-      "setup": "Receptionist addressing Larry about magazines",
-      "punchline": "Passive-aggressive complaint disguised as helpful observation",
-      "craft_total": 6.26,
-      "impact_score": 5.83,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good setup for Larry's magazine rant, realistic workplace passive-aggression"
-    },
-    {
-      "index": 9,
-      "text": "What are you doing, stealing your magazines from garbage cans? I have never seen such a collection of shit in my life.",
+      "text": "'What's the surrogate etiquette?' \u2014 Larry asks with complete sincerity",
       "characters": [
         "Larry"
       ],
       "joke_types": [
         "observational",
-        "escalation"
+        "deadpan_understatement"
       ],
-      "setup": "Doctor's office has old magazines",
-      "punchline": "Larry's over-the-top accusation about garbage can theft",
-      "craft_total": 7.16,
+      "setup": "Larry has been earnestly arguing about whether the surrogate deserves a gift",
+      "punchline": "He frames his bizarre social concern as a question of 'etiquette' \u2014 the most Larry David possible framing",
+      "craft_total": 7.74,
       "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Larry escalation from minor annoyance to extreme accusation"
-    },
-    {
-      "index": 10,
-      "text": "'People' magazine. 'Tom Cruise is 40!' 'Emilio Estevez is 40!' 'Good for them, they're 40!'",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "absurdist"
-      ],
-      "setup": "Larry reading old magazine headlines",
-      "punchline": "Mock celebration of celebrities reaching mundane milestone",
-      "craft_total": 7.51,
-      "impact_score": 7.5,
       "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great observational comedy about celebrity culture and aging"
+      "explanation": "Four words that perfectly encapsulate Larry David's entire worldview. The word 'etiquette' applied to this unprecedented social situation is delightfully absurd yet earnest. High quotability \u2014 'surrogate etiquette' is exactly the kind of phrase Curb generates that enters the lexicon. Great economy."
+    },
+    {
+      "index": 9,
+      "text": "Larry on the phone: 'Because the dog bit your penis?' / 'Yes.' \u2014 matter-of-fact exchange",
+      "characters": [
+        "Larry",
+        "Charlie (on phone)"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "dark_subversive"
+      ],
+      "setup": "Larry calls someone named Charlie, and Charlie explains he 'can't do anything' right now",
+      "punchline": "The reason is delivered as an utterly banal fact: a dog bit his penis. Larry processes this as routine information.",
+      "craft_total": 7.79,
+      "impact_score": 8.17,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The deadpan delivery of 'Because the dog bit your penis?' is perfect Curb. The structure is brilliant: Larry asks what seems like a ridiculous clarifying question, the 'Yes' makes it real. Maximum shock with minimum words. The monosyllabic confirmation 'Yes' is the whole joke."
+    },
+    {
+      "index": 10,
+      "text": "Charlie says 'It's not ready. I'm not ready.' about his penis \u2014 delivered apologetically as though discussing a delayed project",
+      "characters": [
+        "Charlie"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Larry has established the dog-bite situation",
+      "punchline": "Charlie treats his penis recovery like a schedule \u2014 'not ready' \u2014 with the professional detachment of someone rescheduling a meeting",
+      "craft_total": 7.08,
+      "impact_score": 6.75,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good extension of the previous beat. 'I'm not ready' applied to a bitten penis is funny in its clinical distance. The euphemistic non-euphemism (he never says the word penis again) is elegant."
     },
     {
       "index": 11,
-      "text": "It sounds like you're reading a lot of these magazines you don't like... you got a lot of that stuff memorized.",
+      "text": "Larry critiques the waiting room magazine collection unprompted to the nurse \u2014 'That magazine collection, you really need to do something about that. I'm not complaining. I'm just making an observation.'",
       "characters": [
-        "Nurse"
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry arrives at the doctor's office and immediately \u2014 before anything medical \u2014 has a complaint",
+      "punchline": "He prefaces it as 'not complaining' while unmistakably complaining, perfectly capturing his self-deceived social style",
+      "craft_total": 7.28,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'I'm not complaining, I'm just making an observation' is quintessential Larry \u2014 the total inability to recognize himself as the annoying person. Character integration is very high. This also sets up the later payoff when the magazines are improved."
+    },
+    {
+      "index": 12,
+      "text": "Larry reads aloud from old waiting room magazines as he walks: 'Ladies Home Journal from 2001.' 'People magazine \u2014 Tom Cruise is 40! Emilio Estevez is 40!' 'Good for them, they're 40!'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Larry has established his complaint about old magazines",
+      "punchline": "He riffs on specific outdated headlines, escalating his grievance with absurd specificity. 'Emilio Estevez is 40' is a gloriously random choice.",
+      "craft_total": 7.02,
+      "impact_score": 6.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The specific choice of 'Emilio Estevez is 40' as the exemplar of outdated celebrity news is inspired \u2014 not the obvious Tom Hanks or Brad Pitt, but Emilio Estevez, which is funnier for being less famous. The escalating mock-celebration 'Good for them, they're 40!' shows Larry performing outrage with genuine comic invention."
+    },
+    {
+      "index": 13,
+      "text": "Doctor points out Larry has the magazine content memorized. 'It sounds like you're reading a lot of these magazines you don't like.' / 'It was right on the cover.' 'You got a lot of that stuff memorized.'",
+      "characters": [
+        "Larry",
+        "Dr. Jack"
       ],
       "joke_types": [
         "irony_sarcasm",
         "reaction_beat"
       ],
-      "setup": "Larry complaining about magazines in detail",
-      "punchline": "Nurse pointing out he's clearly reading them thoroughly",
-      "craft_total": 7.28,
-      "impact_score": 7.0,
-      "quotability": 6.0,
+      "setup": "Larry has been loudly complaining about reading old magazines",
+      "punchline": "The doctor catches that Larry has absorbed all this content he claims to hate \u2014 turning the complaint back on him",
+      "craft_total": 7.14,
+      "impact_score": 6.83,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good comeback that exposes Larry's hypocrisy"
+      "is_callback": 1,
+      "explanation": "A satisfying reversal \u2014 the person complaining about magazines clearly read all of them. It's the perfect Curb gotcha: Larry's hypocrisy exposed by a straight man. Efficient and well-structured."
     },
     {
-      "index": 12,
-      "text": "We were going along great, and you kind of spiked a little there.",
+      "index": 14,
+      "text": "Larry demands 'Give me a Golf magazine or something.' Then suggests 'The Nation' \u2014 'Do you read Nation? It's a fabulous magazine.' Doctor: 'I have read Nation. That's a good one.'",
       "characters": [
+        "Larry",
         "Dr. Jack"
       ],
       "joke_types": [
-        "deadpan_understatement",
-        "character_comedy"
+        "character_comedy",
+        "absurdist"
       ],
-      "setup": "Doctor explaining test results to Larry",
-      "punchline": "Casual understatement of potential heart problem",
-      "craft_total": 6.35,
-      "impact_score": 5.75,
+      "setup": "Larry has been complaining about bad magazines",
+      "punchline": "His specific prescription \u2014 Golf, then The Nation \u2014 is an absurd combination that reveals his eclectic, pretentious taste. The doctor earnestly validating The Nation extends the joke.",
+      "craft_total": 6.47,
+      "impact_score": 5.5,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Medical understatement creates tension and humor"
+      "explanation": "The juxtaposition of Golf and The Nation as Larry's preferred reading is a character detail that's funny in its specificity. Becomes a setup for the later payoff when magazines are actually replaced."
     },
     {
-      "index": 13,
-      "text": "I'm gonna give you a device called a heart halter.",
+      "index": 15,
+      "text": "Doctor can't give Larry a clean bill of health due to a slight 'abnormality' \u2014 Larry: 'Believe me, there's nothing wrong with me. I'm fine.' (repeatedly)",
       "characters": [
+        "Larry",
         "Dr. Jack"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry is trying to get medical clearance for a Broadway show",
+      "punchline": "Larry's insistence he's fine while wearing medical monitoring equipment and having failed a stress test is the essence of his denial-based character",
+      "craft_total": 6.41,
+      "impact_score": 5.83,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional character comedy \u2014 Larry's refusal to accept medical reality is consistent with his personality. Not particularly original but sets up the heart halter plot."
+    },
+    {
+      "index": 16,
+      "text": "Doctor installs the heart halter on Larry with nurse Renee's help \u2014 Larry stands there being wired up and protests the whole time",
+      "characters": [
+        "Larry",
+        "Dr. Jack",
+        "Renee"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "cringe_discomfort"
+      ],
+      "setup": "Doctor insists Larry must wear a heart monitoring device for 24 hours",
+      "punchline": "The physical indignity of being wired up against his will, with Renee (who he'll soon hear about from his friend) doing the wiring \u2014 dramatic irony the audience will recognize shortly",
+      "craft_total": 6.28,
+      "impact_score": 5.75,
+      "quotability": 3.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "More setup than joke \u2014 the visual of Larry being wired up while protesting is mildly funny, and the dramatic irony of Renee being the nurse is a nice plant. Functional scene-building."
+    },
+    {
+      "index": 17,
+      "text": "Larry's friend asks if he's ever been with an African-American woman, to which Larry says 'Yes. Twice.' Friend: 'What, the same one twice?' Larry: 'Two different ones.' 'Same time?' 'No, same time... two different ones.'",
+      "characters": [
+        "Larry",
+        "Jeff"
       ],
       "joke_types": [
         "setup_punchline",
         "wordplay_pun"
       ],
-      "setup": "Doctor prescribing medical device",
-      "punchline": "Heart halter sounds like horse equipment",
-      "craft_total": 5.63,
-      "impact_score": 5.33,
-      "quotability": 5.0,
+      "setup": "Friend is asking Larry a sensitive question before revealing his own romantic situation",
+      "punchline": "The 'same time' confusion creates a double entendre \u2014 meaning simultaneously vs. the same time period \u2014 and the stumbling clarification makes it worse/funnier",
+      "craft_total": 7.19,
+      "impact_score": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Mild wordplay setup for visual gag, but not strongly crafted"
+      "explanation": "Classic Curb miscommunication bit. The accidental innuendo of 'same time' and Larry's stumbling clarification is nicely constructed. The rhythm of the exchange \u2014 short punchy lines \u2014 is well-paced."
     },
     {
-      "index": 14,
-      "text": "Have you ever made it with an African-American? Yes. Twice. What, the same one twice? Two different ones. Same time? No, same time... two different ones.",
-      "characters": [
-        "Jeff",
-        "Larry"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "misdirection"
-      ],
-      "setup": "Jeff asking about Larry's sexual experience",
-      "punchline": "Larry's confusion about 'same time' meaning",
-      "craft_total": 6.83,
-      "impact_score": 6.83,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Decent misdirection joke but relies on sexual content"
-    },
-    {
-      "index": 15,
-      "text": "Big? They could put the Chicago fire out with this. It was... it was a joke. It was like from another planet.",
+      "index": 18,
+      "text": "Jeff describes seeing an NBA player's penis in the locker room: 'They could put the Chicago fire out with this. It was... it was a joke. It was like from another planet.'",
       "characters": [
         "Jeff"
       ],
       "joke_types": [
-        "observational",
+        "dark_subversive",
         "escalation"
       ],
-      "setup": "Jeff describing basketball player's anatomy",
-      "punchline": "Increasingly absurd comparisons",
-      "craft_total": 6.93,
-      "impact_score": 7.33,
-      "quotability": 7.0,
+      "setup": "Jeff went to a Knicks game, saw a forward in the locker room",
+      "punchline": "The escalating descriptions of size \u2014 'big,' 'huge,' 'could put the Chicago fire out,' 'from another planet' \u2014 each more absurd than the last",
+      "craft_total": 7.12,
+      "impact_score": 7.67,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation but relies on crude humor"
+      "explanation": "'They could put the Chicago fire out with this' is a genuinely inventive, escalating hyperbole. The structure \u2014 each description topping the last \u2014 is well-executed. 'From another planet' as the final escalation is a good landing. High impact because the room would erupt at the image."
     },
     {
-      "index": 16,
-      "text": "Larry's practical suggestion: 'You need to see a guard. Did you see a guard? You can't tell by a forward. They're too big, out of proportion.'",
+      "index": 19,
+      "text": "Larry: 'He's a big guy. He's a forward. You need to see a guard. Did you see a guard? You can't tell by a forward. They're too big, out of proportion.'",
       "characters": [
         "Larry"
       ],
@@ -314,465 +377,627 @@
         "absurdist",
         "character_comedy"
       ],
-      "setup": "Jeff's intimidation about size expectations",
-      "punchline": "Larry applying statistical analysis to intimate concerns",
-      "craft_total": 7.68,
-      "impact_score": 7.5,
-      "quotability": 8.5,
+      "setup": "Jeff describes seeing a huge NBA player's genitals",
+      "punchline": "Larry responds with analytical basketball expertise \u2014 suggesting the sample was methodologically flawed because forwards are physically larger overall, so you need a guard for accurate data",
+      "craft_total": 8.59,
+      "impact_score": 9.0,
+      "quotability": 9.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Larry logic - applying rational analysis to irrational fears with basketball expertise"
-    },
-    {
-      "index": 17,
-      "text": "I could see how it could be a concern... maybe I can step in... if you're too intimidated to go through with it, I could try.",
-      "characters": [
-        "Larry",
-        "Jeff"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry expressing sexual insecurity",
-      "punchline": "Larry offering to have sex with Jeff's date",
-      "craft_total": 7.28,
-      "impact_score": 7.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character moment showing Larry's inappropriate problem-solving"
-    },
-    {
-      "index": 18,
-      "text": "A good friend doesn't do that... I'd rather go to Tiffany's and get you a bowl.",
-      "characters": [
-        "Jeff"
-      ],
-      "joke_types": [
-        "deadpan_understatement",
-        "irony_sarcasm"
-      ],
-      "setup": "Larry's inappropriate offer",
-      "punchline": "Jeff preferring expensive gift to sexual favor",
-      "craft_total": 7.52,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good straight-man response with unexpected comparison"
-    },
-    {
-      "index": 19,
-      "text": "Yeah, I'm not the valet. Oh, I'm sor... It is possible for black people to have other jobs.",
-      "characters": [
-        "Man",
-        "Larry"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
-      ],
-      "setup": "Larry hands keys to black man",
-      "punchline": "Man calling out racist assumption",
-      "craft_total": 7.13,
-      "impact_score": 7.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Curb cringe moment exposing unconscious bias"
+      "explanation": "One of the best jokes in the episode. Larry's application of statistical rigor and basketball analytics to the question of penis size is a perfect fusion of his two character traits: pedantic obsessiveness and social obliviousness. 'You can't tell by a forward \u2014 they're too big, out of proportion' is an extraordinary line. It could only come from Larry David. Comparable to the 8.0 anchor in its quotability and originality, and exceeds it in character integration. This is what 8.5+ looks like."
     },
     {
       "index": 20,
-      "text": "So you automatically think the black man is the valet, huh?",
-      "characters": [
-        "Wanda"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "escalation"
-      ],
-      "setup": "Wanda witnessing Larry's mistake",
-      "punchline": "Direct confrontation about racial profiling",
-      "craft_total": 6.9,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Escalates the cringe with character who won't let it go"
-    },
-    {
-      "index": 21,
-      "text": "You would have asked him for a stock tip or... where do you golf?",
-      "characters": [
-        "Wanda"
-      ],
-      "joke_types": [
-        "observational",
-        "irony_sarcasm"
-      ],
-      "setup": "Wanda explaining difference in treatment",
-      "punchline": "Contrasting assumptions made about white men in suits",
-      "craft_total": 7.72,
-      "impact_score": 7.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Sharp social commentary delivered as comedy, exposes racial double standard perfectly"
-    },
-    {
-      "index": 22,
-      "text": "You've slept with a lot of white men and black men, I'm sure. Is there any discernible difference?",
+      "text": "Jeff says he could 'step in' to sleep with Renee if Larry is too intimidated. 'If you want to, you know... if you're too intimidated to go through with it, I could try.' Larry: 'A good friend doesn't do that. You don't have intercourse with someone who your friend doesn't screw.'",
       "characters": [
         "Larry",
-        "Wanda"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
-      ],
-      "setup": "Larry asking inappropriate personal question",
-      "punchline": "Assuming Wanda has extensive sexual experience",
-      "craft_total": 6.92,
-      "impact_score": 7.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Larry inappropriate question, good cringe factor"
-    },
-    {
-      "index": 23,
-      "text": "Why would you ask me something like that, Larry? My friend wants to know.",
-      "characters": [
-        "Wanda",
-        "Larry"
+        "Jeff"
       ],
       "joke_types": [
         "character_comedy",
-        "cringe_discomfort"
+        "irony_sarcasm"
       ],
-      "setup": "Wanda's appropriate outrage",
-      "punchline": "Larry blaming friend for inappropriate question",
-      "craft_total": 6.43,
-      "impact_score": 6.25,
-      "quotability": 5.0,
+      "setup": "Larry has expressed intimidation about sleeping with Renee",
+      "punchline": "Jeff's 'generous' offer is nakedly self-serving, and Larry's moral objection \u2014 'you don't have intercourse with someone your friend doesn't screw' \u2014 creates a bizarre new social rule",
+      "craft_total": 7.49,
+      "impact_score": 7.33,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Larry's typical deflection technique, in character but predictable"
+      "explanation": "Larry's articulation of this bro code principle \u2014 'you don't have intercourse with someone who your friend doesn't screw' \u2014 is delightfully convoluted. The formal language ('have intercourse') makes it funnier. Jeff's thin pretense of generosity is exposed by Larry's moral clarity."
     },
     {
-      "index": 24,
-      "text": "What is that? What the fuck? What are you doing? It's a bug, a bug. I had a bug on me.",
+      "index": 21,
+      "text": "Jeff: 'Why? It would be a nice 10th anniversary present for me.' Larry: 'I'd rather go to Tiffany's and get you a bowl.'",
       "characters": [
-        "Wanda",
-        "Larry"
+        "Larry",
+        "Jeff"
       ],
       "joke_types": [
-        "physical_slapstick",
-        "awkward_silence"
-      ],
-      "setup": "Larry swatting at something during conversation",
-      "punchline": "Awkward physical interruption of tense moment",
-      "craft_total": 6.47,
-      "impact_score": 6.33,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Physical comedy break in tense conversation, decent timing"
-    },
-    {
-      "index": 25,
-      "text": "I need a black man to get my car. Is there a black man in the area who wants to take my valet ticket?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
+        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Larry trying to prove he's not racist",
-      "punchline": "Making it infinitely worse with over-correction",
-      "craft_total": 7.46,
+      "setup": "Jeff claims sleeping with Renee would be his anniversary present",
+      "punchline": "'I'd rather go to Tiffany's and get you a bowl' \u2014 the domestic specificity of 'a bowl' as the alternative gift is perfectly banal and funny",
+      "craft_total": 7.71,
       "impact_score": 7.67,
       "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Larry escalation - trying to fix racism with more racism"
+      "explanation": "'I'd rather go to Tiffany's and get you a bowl' is a great line. The specificity of 'a bowl' \u2014 not jewelry, not something impressive, just a bowl \u2014 is inspired. It's Larry's way of dismissing Jeff while also being weirdly generous. High quotability and economy."
     },
     {
-      "index": 26,
-      "text": "What's the race on this doll? It's biracial. Biracial? Really?",
+      "index": 22,
+      "text": "Larry tries to hand his car keys to a Black man outside who is not the valet. Man: 'Yeah, I'm not the valet.' Larry: 'Oh, I'm sor\u2014' Man: 'It is possible for Black people to have other jobs.'",
       "characters": [
         "Larry",
-        "Store clerk"
+        "Black man (non-valet)"
       ],
       "joke_types": [
-        "observational",
-        "character_comedy"
+        "cringe_discomfort",
+        "irony_sarcasm"
       ],
-      "setup": "Larry examining baby doll",
-      "punchline": "Treating doll's race as product specification",
-      "craft_total": 6.69,
-      "impact_score": 6.5,
-      "quotability": 6.0,
+      "setup": "Larry approaches a man standing near the valet area",
+      "punchline": "The man's withering response \u2014 'It is possible for Black people to have other jobs' \u2014 is devastating and funny",
+      "craft_total": 7.49,
+      "impact_score": 7.67,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Larry's clinical approach to social issues creates humor"
+      "explanation": "Perfect Curb cringe setup. The victim's response is pitch-perfect \u2014 not rage, just weary, articulate devastation. 'It is possible for Black people to have other jobs' is a highly quotable line. The escalating humiliation ('You fucked up') caps it well. Wanda's witness role is key."
     },
     {
-      "index": 27,
-      "text": "The toy store clerk's explanation of the biracial doll and Larry's follow-up questions about Asian-white dolls",
+      "index": 23,
+      "text": "Wanda witnesses the incident and mocks Larry: 'So you automatically think the black man is the valet, huh?' Larry defends himself: 'He had on a white shirt and a red tie and a vest. He's standing by the valet sign. It's an honest mistake.'",
       "characters": [
         "Larry",
-        "Toy Store Clerk"
-      ],
-      "joke_types": [
-        "absurdist",
-        "observational"
-      ],
-      "setup": "Larry shopping for baby gift",
-      "punchline": "Larry's overly analytical approach to doll demographics",
-      "craft_total": 6.99,
-      "impact_score": 6.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Larry turning simple toy purchase into sociological inquiry"
-    },
-    {
-      "index": 28,
-      "text": "If somebody's Asian, and they marry a white person, are they making sort of a half-Asian, half-white doll too?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "escalation"
-      ],
-      "setup": "Larry learning about biracial dolls",
-      "punchline": "Taking concept to logical extreme with other races",
-      "craft_total": 6.88,
-      "impact_score": 6.25,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Larry's systematic thinking applied inappropriately to social issues"
-    },
-    {
-      "index": 29,
-      "text": "It's a mulatto. No good? Biracial is what we call it, usually.",
-      "characters": [
-        "Larry",
-        "Guest"
+        "Wanda"
       ],
       "joke_types": [
         "cringe_discomfort",
         "character_comedy"
       ],
-      "setup": "Larry presenting gift at baby shower",
-      "punchline": "Using outdated racial term in front of group",
-      "craft_total": 6.95,
-      "impact_score": 7.5,
+      "setup": "Wanda watched Larry's humiliation from nearby",
+      "punchline": "Larry's defense is painfully specific and logical, which makes it simultaneously reasonable and more damning",
+      "craft_total": 7.68,
+      "impact_score": 7.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Larry's defense is both completely logical (the man was dressed like a valet and standing by the valet sign) and totally ineffective. Wanda's presence as a Black woman who witnessed it maximizes Larry's discomfort. The 'honest mistake' repeated insistence is good character work."
+    },
+    {
+      "index": 24,
+      "text": "Wanda: 'Anytime I see a black man in a tie and a suit, I think, Hey, you must park cars for a living.'",
+      "characters": [
+        "Wanda"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry says he would have given car keys to a white man in the same outfit",
+      "punchline": "Wanda's sarcastic mirror \u2014 she'd assume a white man was asking for a stock tip or wanted to golf",
+      "craft_total": 7.65,
+      "impact_score": 7.67,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Larry social faux pas, good setup and payoff"
+      "explanation": "Wanda's sarcastic articulation of the racial double standard is sharp. The stock tip/golf callback to white professional stereotypes is an effective mirror joke. Well-constructed and character-specific to Wanda's direct, withering comedic style."
     },
     {
-      "index": 30,
-      "text": "That's actually for the surrogate.",
+      "index": 25,
+      "text": "Larry: 'You would have asked him for a stock tip or... where do you golf?' / Wanda: 'Oh, yeah, right.'",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "observational"
+      ],
+      "setup": "Larry tries to prove he'd stereotype white men too",
+      "punchline": "His examples \u2014 stock tip, golf \u2014 inadvertently prove Wanda's point about white professional stereotypes, undercutting his defense perfectly",
+      "craft_total": 6.76,
+      "impact_score": 6.25,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's oblivious self-incrimination is well-executed. His 'defense' perfectly illustrates Wanda's point, which he doesn't realize. Classic Curb structure: the more Larry talks, the worse it gets."
+    },
+    {
+      "index": 26,
+      "text": "Larry asks Wanda: 'You've slept with a lot of white men and black men, I'm sure. Is there any discernible difference?' Wanda reacts with shock. Larry: 'Let me rephrase that.'",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Larry has just been embarrassed about racial assumptions; they've made peace somewhat",
+      "punchline": "He immediately asks the most inappropriate possible follow-up question \u2014 the penis size question he's been fixated on all scene \u2014 to a woman he barely knows",
+      "craft_total": 8.21,
+      "impact_score": 8.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect Curb escalation: Larry has just barely survived one racial embarrassment and immediately creates a worse one. The rephrasing attempt ('Let me rephrase that') followed by essentially repeating the same question is a classic cringe double-down. 'You've slept with a lot of white men and black men, I'm sure' \u2014 the 'I'm sure' is doing enormous comedic work. The structure is impeccable: embarrassment \u2192 apparent recovery \u2192 worse embarrassment."
+    },
+    {
+      "index": 27,
+      "text": "Larry 'rephrases' the question about racial differences in bed by saying 'Is there any discernible difference between a white man and a black man... you know...' and then trailing off into silence",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "awkward_silence",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry promised to rephrase his inappropriate question",
+      "punchline": "The 'rephrase' is exactly the same question, just slower and with more trailing silence \u2014 the silence IS the joke",
+      "craft_total": 7.76,
+      "impact_score": 8.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The rephrase-that-isn't-a-rephrase is a masterclass in comic structure. Larry says 'let me rephrase that' as though he recognizes the inappropriateness, then asks the exact same question with more painful deliberateness. The trailing 'you know...' into silence is funnier than any explicit punchline could be. The gap between the promise of a rephrase and the delivery is the whole joke."
+    },
+    {
+      "index": 28,
+      "text": "Larry suddenly slaps at himself \u2014 'It's a bug, a bug. I had a bug on me.' \u2014 after the deeply uncomfortable silence with Wanda",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "callback",
-        "cringe_discomfort"
+        "physical_slapstick",
+        "reaction_beat"
       ],
-      "setup": "Second gift revealed",
-      "punchline": "Awkward reminder of surrogate situation",
-      "craft_total": 6.98,
-      "impact_score": 6.75,
+      "setup": "Deeply uncomfortable silence following Larry's repeated inappropriate question",
+      "punchline": "Larry breaks the silence by suddenly flailing at a bug \u2014 a physical interruption of maximum awkwardness",
+      "craft_total": 6.85,
+      "impact_score": 6.67,
       "quotability": 5.0,
       "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good physical comedy beat that breaks the cringe tension perfectly. The randomness of a bug attack as Larry's escape from his own social catastrophe is well-timed. Wanda's 'What the fuck?!' reaction is essential."
+    },
+    {
+      "index": 29,
+      "text": "After the valet incident, Larry at the valet stand: 'Is there a black man around here to... is there a black man in the area who wants to take my valet ticket?'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry has been scolded for giving his keys to a non-valet Black man",
+      "punchline": "His overcorrection \u2014 now explicitly asking for a Black man to take his valet ticket \u2014 is both the logical response to the scolding and a whole new mistake",
+      "craft_total": 7.84,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Payoff to earlier surrogate gift debate"
+      "explanation": "Larry's overcorrection is a brilliant comedic spiral: embarrassed about a racial assumption, he now specifically seeks a Black valet \u2014 which is itself problematic. 'Is there a black man in the area who wants to take my valet ticket?' is delivered with complete earnestness. It's the perfect Curb loop: solution becomes new problem."
+    },
+    {
+      "index": 30,
+      "text": "Larry asks the toy store employee 'What's the race on this doll?' \u2014 the employee answers 'It's biracial.'",
+      "characters": [
+        "Larry",
+        "Toy store employee"
+      ],
+      "joke_types": [
+        "observational",
+        "absurdist"
+      ],
+      "setup": "Larry is buying a baby shower gift and there's only one doll left",
+      "punchline": "'What's the race on this doll?' \u2014 asking about a doll's racial identity with the seriousness of a legal inquiry",
+      "craft_total": 7.71,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'What's the race on this doll?' is a great Curb question \u2014 practical, earnest, and revealing of Larry's hyper-consciousness about race (now fully awakened by the valet incident). The formal phrasing 'What's the race on' \u2014 as if checking a data field \u2014 is nicely absurd."
     },
     {
       "index": 31,
-      "text": "Larry's extended metaphor about scripts as babies that writers lose to other writers",
+      "text": "Larry: 'So they make this doll specifically for mixed couples? For black and white couples? They make a doll for their kids? ... If somebody's Asian, and they marry a white person, are they making sort of a half-Asian, half-white doll too? See what I'm getting at?'",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "absurdist",
+        "escalation"
+      ],
+      "setup": "He's learned the doll is biracial",
+      "punchline": "Larry turns it into an absurdist taxonomy of racial doll permutations, escalating to the Asian example with 'See what I'm getting at?' \u2014 as if he's making a serious commercial observation",
+      "craft_total": 7.26,
+      "impact_score": 6.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry's extension into an entire market-research inquiry about racial doll demographics is characteristically Larry \u2014 turning a simple purchase into an intellectual exercise. 'See what I'm getting at?' as though the confused employee is following his logic is a good closer. The escalation to half-Asian doll is a nice specific absurd step."
+    },
+    {
+      "index": 32,
+      "text": "At the baby shower, Betty opens the doll: 'Oh, it says meow' \u2014 and all attention is drawn to the doll making a cat sound",
+      "characters": [
+        "Betty"
+      ],
+      "joke_types": [
+        "absurdist",
+        "setup_punchline"
+      ],
+      "setup": "Larry bought a biracial doll as a baby shower gift",
+      "punchline": "The doll says 'meow' \u2014 an unexpected, random detail that shouldn't be funny but is because of its complete incongruity with the moment",
+      "craft_total": 6.5,
+      "impact_score": 6.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A baby doll that says 'meow' is a small absurdist detail that works as a minor laugh. Not deeply crafted but effectively random in a way that undercuts the ceremony of the moment."
+    },
+    {
+      "index": 33,
+      "text": "Betty opens the gift and says 'It's a mulatto.' \u2014 a party guest corrects her: 'Biracial is what we call it, usually.'",
+      "characters": [
+        "Betty",
+        "Party guest"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "cringe_discomfort"
+      ],
+      "setup": "Betty opens the biracial doll at her shower",
+      "punchline": "Betty uses the outdated/offensive term 'mulatto,' and a guest provides the correction \u2014 a mini cringe moment that plants a word Larry will later use",
+      "craft_total": 6.87,
+      "impact_score": 6.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good setup for later payoff when Larry himself uses 'mulatto.' The correction establishes the word as problematic, so its recurrence is funnier. Also characterizes the party's social milieu."
+    },
+    {
+      "index": 34,
+      "text": "Larry reveals the second gift: 'That's actually for the surrogate.' \u2014 stunned silence, then 'Oh.'",
+      "characters": [
+        "Larry",
+        "Party guests"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "cringe_discomfort"
+      ],
+      "setup": "Everyone assumed the second gift was also for the baby/mother",
+      "punchline": "Larry presents it as a gift for the surrogate \u2014 a beat of total silence as the room absorbs this unprecedented gesture",
+      "craft_total": 8.08,
+      "impact_score": 8.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect payoff for the episode's inciting question about surrogate etiquette. The silence that follows 'That's actually for the surrogate' is the punchline \u2014 nobody knows what to make of this. The hostess's flustered 'Well, that's it, gang. Um, why don't we have some coffee?' is the tell. This is excellent structural comedy \u2014 a 10-minute setup paid off with a single line and a room's confused silence."
+    },
+    {
+      "index": 35,
+      "text": "Hostess, flustered by the gift for the surrogate, tries to end the gift-giving portion with 'Well, that's it, gang. Um, why don't we have some coffee or some dessert?' \u2014 a beat \u2014 then 'Because that's it. That's all the gifts. Thank you guys for coming.'",
+      "characters": [
+        "Hostess"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry has derailed the baby shower by producing a gift for the surrogate",
+      "punchline": "The hostess tries to restore normalcy but her forced cheerfulness barely conceals her confusion \u2014 'That's all the gifts. Thank you guys for coming' sounds like she wants everyone to leave",
+      "craft_total": 7.28,
+      "impact_score": 7.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good cringe follow-through. The hostess's stilted wrap-up \u2014 'Thank you guys for coming' at what sounds like an abrupt dismissal \u2014 conveys the social disruption without overplaying it."
+    },
+    {
+      "index": 36,
+      "text": "Larry talks to the surrogate about being a writer and uses the metaphor of a script being like a baby \u2014 'She said, don't let him touch my baby' \u2014 while the surrogate looks increasingly distressed",
       "characters": [
         "Larry",
         "Surrogate"
       ],
       "joke_types": [
         "irony_sarcasm",
-        "escalation"
+        "cringe_discomfort"
       ],
-      "setup": "Larry talking to the surrogate about his writing career",
-      "punchline": "Larry unknowingly describing surrogate motherhood while talking to actual surrogate",
-      "craft_total": 8.07,
-      "impact_score": 7.75,
+      "setup": "Larry is chatting with the surrogate and explaining what it's like to have your creative work taken away",
+      "punchline": "He uses the exact language of surrogacy/giving up a baby ('take your baby,' 'give it to somebody else,' 'you never see the baby again') about a script \u2014 to a woman who is literally doing that with an actual baby",
+      "craft_total": 8.77,
+      "impact_score": 9.17,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "This is the best sustained comic construction in the episode. Larry unwittingly delivers an extended monologue to a surrogate using the exact metaphorical language of surrogacy ('they take your baby from you,' 'give your baby to somebody else,' 'you never see the baby again') while talking about a screenplay. The double meaning is perfect \u2014 every sentence lands on both levels simultaneously. Character integration is maximal: only Larry David, as a writer who created Seinfeld and 'gave' it to NBC, could make this joke. The construction is rare in its duration and precision. This is what 8.5+ looks like."
+    },
+    {
+      "index": 37,
+      "text": "Surrogate says 'That's part of your job. That's what you signed up for. You knew you had to give it away.' \u2014 talking about writing, but clearly also about surrogacy",
+      "characters": [
+        "Surrogate"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "misdirection"
+      ],
+      "setup": "Larry is lamenting having his script taken",
+      "punchline": "The surrogate's response applies perfectly and with devastating irony to both the script situation AND her own surrogacy \u2014 she's giving Larry unwitting advice about herself",
+      "craft_total": 8.52,
+      "impact_score": 8.75,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Brilliant ironic scene where Larry inadvertently influences the surrogate through oblivious metaphor"
+      "explanation": "The surrogate telling Larry 'that's what you signed up for, you knew you had to give it away' is extraordinary because she's inadvertently describing her own situation and reaching her own emotional revelation. The double-meaning structure here is as good as anything in the episode. It earns its 8.5 by being structurally impeccable \u2014 the same words carrying two complete, opposite meanings simultaneously, and the punchline being that this conversation is what prompts the surrogate to keep the baby."
     },
     {
-      "index": 32,
-      "text": "You never see the baby again, and it's your baby. And they give it to another writer. And that writer doesn't let you even look at your baby.",
+      "index": 38,
+      "text": "At the Producers rehearsal, someone greets Larry: 'No way out. It was shocking, outrageous, insulting, and I loved every minute of it.'",
+      "characters": [
+        "Theater person",
+        "Larry"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry arrives at the Producers rehearsal",
+      "punchline": "The description 'shocking, outrageous, insulting, and I loved every minute of it' works as both a review of The Producers and a perfect description of Curb Your Enthusiasm itself",
+      "craft_total": 7.35,
+      "impact_score": 6.75,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Light meta-commentary \u2014 the description applies to both the show within the show and the show itself. The self-referential quality is a rewatch bonus but doesn't quite land as a standalone punchline."
+    },
+    {
+      "index": 39,
+      "text": "Larry at the Producers rehearsal: other actor has script in hand; producer says 'You don't have it under your belt yet? We open in three and a half weeks.'",
+      "characters": [
+        "Larry",
+        "Mel Brooks",
+        "Producer"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry is in rehearsals for The Producers; he still needs the script",
+      "punchline": "His difficulty memorizing lines is treated as a known character flaw that everyone around him has accepted as an ongoing situation",
+      "craft_total": 7.07,
+      "impact_score": 7.0,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Light character comedy \u2014 Larry's incompetence as a Broadway actor is a season-long thread. Functional but not outstanding in isolation."
+    },
+    {
+      "index": 40,
+      "text": "Larry still doesn't know his lines for a show opening in three and a half weeks. 'Every time you work, he always has the scripts?' / 'Yes, every time.' / 'I'll be fine. I have a little problem memorizing stuff.'",
+      "characters": [
+        "Larry",
+        "Broadway colleagues"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Everyone is comparing their preparedness for The Producers",
+      "punchline": "Larry casually admits he still needs his scripts while presenting it as a minor quirk",
+      "craft_total": 6.46,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character beat \u2014 Larry's cavalier attitude toward preparedness is consistent with his self-assurance. 'I have a little problem memorizing stuff' delivered without concern is funny in its understatement."
+    },
+    {
+      "index": 41,
+      "text": "Brooks says Larry gets 'winded' after 'three shuffle-ball chains.' Larry immediately challenges him to a race: 'You wanna race me? You want to go to the parking lot?'",
+      "characters": [
+        "Larry",
+        "Mel Brooks"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Larry's heart halter has revealed he might have a health issue",
+      "punchline": "Larry's immediate masculine pride response is to challenge Mel Brooks to a parking lot race",
+      "craft_total": 7.08,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry challenging Mel Brooks to a parking lot footrace is a great absurd image \u2014 two Jewish comedy legends apparently ready to sprint in a parking lot. The specificity of 'shuffle-ball chains' (a tap-dancing step) makes it funnier. 'I'll go right now' escalates the commitment."
+    },
+    {
+      "index": 42,
+      "text": "Larry: 'I don't need sneakers...' while apparently willing to race barefoot or in dress shoes",
       "characters": [
         "Larry"
       ],
       "joke_types": [
-        "escalation",
-        "cringe_discomfort"
+        "character_comedy",
+        "deadpan_understatement"
       ],
-      "setup": "Continuing baby metaphor",
-      "punchline": "Escalating the inappropriate metaphor",
-      "craft_total": 7.58,
-      "impact_score": 7.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
+      "setup": "Someone tells Larry to put sneakers on before the race",
+      "punchline": "Larry dismisses the need for sneakers \u2014 his competitive pride overrides practical considerations",
+      "craft_total": 6.33,
+      "impact_score": 5.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Escalates the cringe perfectly, Larry completely oblivious to context"
+      "explanation": "Minor escalation beat on the race challenge. The 'I don't need sneakers' is a small laugh extension of the main joke."
     },
     {
-      "index": 33,
-      "text": "After three shuffle-ball chains, he's winded.",
+      "index": 43,
+      "text": "Larry: 'Did I just spit on you?' \u2014 mid-conversation, suddenly noticing he may have inadvertently spit on someone",
       "characters": [
-        "Mel Brooks"
+        "Larry"
       ],
       "joke_types": [
-        "observational",
+        "character_comedy",
+        "awkward_silence"
+      ],
+      "setup": "Larry is in animated conversation about his stress test",
+      "punchline": "The abrupt self-aware check \u2014 'Did I just spit on you?' \u2014 mid-topic switch is a perfect Larry non sequitur",
+      "craft_total": 7.2,
+      "impact_score": 6.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the most Larry David lines in the episode. The mid-sentence pivot to 'Did I just spit on you?' is exactly his social hyper-awareness deployed at the wrong moment. Economy is near-perfect \u2014 six words, completely unpredicted. High quotability and very character-specific."
+    },
+    {
+      "index": 44,
+      "text": "Irving (David's father) looking at Spain photos asks: 'Are those genitals? What is that on that bull?'",
+      "characters": [
+        "Irving Schwimmer"
+      ],
+      "joke_types": [
+        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Larry claiming he's healthy",
-      "punchline": "Mel Brooks pointing out Larry's poor fitness",
-      "craft_total": 6.65,
+      "setup": "Larry's friend's dad is looking at vacation photos from Spain, apparently showing a bull",
+      "punchline": "The elderly man zeroes in on what appears to be bull genitalia in the photo and asks about it with confusion",
+      "craft_total": 6.58,
       "impact_score": 6.5,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good comedy from guest star, economical insult"
+      "explanation": "Good quick gag \u2014 the elderly man's innocent fixation on bull genitalia in vacation photos is classically absurd. 'Are those genitals? What is that on that bull?' is a funny specific question. Brief and effective."
     },
     {
-      "index": 34,
-      "text": "Are those genitals? What is that on that bull?",
-      "characters": [
-        "Irving"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "cringe_discomfort"
-      ],
-      "setup": "Looking at vacation photos",
-      "punchline": "Elderly man shocked by anatomical accuracy",
-      "craft_total": 6.23,
-      "impact_score": 6.33,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Mild visual gag, relies on prudishness for humor"
-    },
-    {
-      "index": 35,
-      "text": "Oh, hi, Mr. Schwimmer. Uh, this is Larry David. I just want to say... you fucking asshole! What's your fucking problem, you prick?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "misdirection",
-        "escalation"
-      ],
-      "setup": "Larry calling to apologize",
-      "punchline": "Road rage interrupts, creates angry voicemail",
-      "craft_total": 7.74,
-      "impact_score": 8.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Great misdirection joke, perfect timing for explosive payoff"
-    },
-    {
-      "index": 36,
-      "text": "Oh, my heart! What are you doing? What is this?",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Road rage situation escalating",
-      "punchline": "Larry faking heart attack with monitoring device",
-      "craft_total": 7.96,
-      "impact_score": 8.25,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation using setup device, Larry's self-preservation instincts"
-    },
-    {
-      "index": 37,
-      "text": "Larry faking a heart attack to escape road rage confrontation",
+      "index": 45,
+      "text": "Larry: 'You told him about the whole cashew-raisin thing, right?' \u2014 apparently Larry previously criticized David's father about some cashew-to-raisin ratio",
       "characters": [
         "Larry",
-        "Road Rage Driver"
+        "David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "They're recounting their interaction with David's father Irving",
+      "punchline": "Larry has apparently already lodged a 'constructive criticism' complaint about Irving's cashew-to-raisin ratio with David as intermediary \u2014 classic Larry social meddling",
+      "craft_total": 7.5,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The cashew-raisin complaint is a perfect Curb detail \u2014 Larry has taken time out of his life to formally criticize someone's nut-to-raisin ratio. 'Mr. Constructive Criticism' as David's nickname for Larry is excellent. The specificity of cashew-raisin as the grievance makes it funnier than any grander complaint."
+    },
+    {
+      "index": 46,
+      "text": "David says 'He was so unfriendly. Of course I said something.' Larry: 'He's putting four cashews in a bag. He deserves some constructive criticism.' David: 'I don't feel comfortable with you calling my dad.'",
+      "characters": [
+        "Larry",
+        "David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry wants to call David's father to apologize",
+      "punchline": "The layers: Larry wants to apologize for his initial criticism, but can't stop re-litigating the cashew ratio even as he's trying to make peace",
+      "craft_total": 7.52,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'He's putting four cashews in a bag. He deserves some constructive criticism.' delivered with absolute moral conviction is perfect Larry. He's simultaneously trying to apologize and justifying his original complaint. 'I don't feel comfortable with you calling my dad' as a full-grown adult's concern is funny in its helplessness."
+    },
+    {
+      "index": 47,
+      "text": "Larry accidentally leaves an enraged voicemail on Irving Schwimmer's answering machine \u2014 'Oh, hi, Mr. Schwimmer. Uh, this is Larry David. I just want to say... you fucking asshole! What's your fucking problem, you prick?' \u2014 he was actually screaming at a road rage driver",
+      "characters": [
+        "Larry",
+        "Irving Schwimmer (voicemail)"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Larry calls Irving to apologize; Irving's machine picks up; a road rage incident erupts simultaneously",
+      "punchline": "The polite message opener \u2014 'Oh, hi, Mr. Schwimmer. Uh, this is Larry David. I just want to say...' \u2014 transitions without pause into 'you fucking asshole!' aimed at a different person",
+      "craft_total": 8.7,
+      "impact_score": 9.17,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the best jokes in the episode, possibly in the series. The structure is impeccable: elaborate setup (Larry genuinely trying to do the right thing by apologizing), perfect timing (machine picks up at exact wrong moment), and devastatingly inappropriate execution. 'Oh, hi, Mr. Schwimmer. Uh, this is Larry David. I just want to say... you fucking asshole!' is a perfect comic sentence \u2014 the politeness and the explosion are separated by nothing. The payoff at the end of the episode (Irving's revenge voicemail) makes this a callback. High quotability, extraordinary structure. Comparable to the 8.0 anchor and exceeds it."
+    },
+    {
+      "index": 48,
+      "text": "Larry, thinking the road-rage man is going to kill him, pulls off his heart monitor wires and fakes a heart attack: 'Oh, my heart!'",
+      "characters": [
+        "Larry"
       ],
       "joke_types": [
         "physical_slapstick",
-        "escalation"
-      ],
-      "setup": "Aggressive driver threatens Larry with tire iron",
-      "punchline": "Larry removes heart monitor wires to fake medical emergency",
-      "craft_total": 8.4,
-      "impact_score": 8.75,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Brilliant use of setup from earlier in episode, perfect Larry self-preservation"
-    },
-    {
-      "index": 38,
-      "text": "Seriously, the guy was... the guy was coming after me with a tire iron. I faked the whole thing.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
         "character_comedy"
       ],
-      "setup": "Larry in hospital bed",
-      "punchline": "Admitting he faked heart attack",
-      "craft_total": 6.98,
-      "impact_score": 6.25,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Larry's matter-of-fact confession to outrageous behavior"
+      "setup": "Man with tire iron approaches Larry in road-rage incident; Larry has the heart halter on",
+      "punchline": "Larry performs a theatrical heart attack using the medical equipment he's been wearing all episode as a prop to escape the confrontation",
+      "craft_total": 8.02,
+      "impact_score": 8.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect use of a planted prop \u2014 the heart halter was established purely to become this joke. Larry using legitimate medical equipment to perform a fake health emergency is an excellent physical comedy escalation. The fact that he then has to explain it to Cheryl adds another layer. Strong structural payoff for the episode's B-plot."
     },
     {
-      "index": 39,
-      "text": "I've dated both... black men, white men and there really isn't a difference. It's... it's really just kind of a myth. That's a myth? Boy, too bad for the black guys.",
+      "index": 49,
+      "text": "Larry, in the ambulance/hospital, explains he faked the heart attack: 'I faked the whole thing. Do you understand what I'm saying? This is ridiculous. There's nothing wrong with me. This is just so unnecessary. Seriously.'",
       "characters": [
-        "Masasa",
         "Larry"
       ],
       "joke_types": [
-        "callback",
-        "observational"
+        "deadpan_understatement",
+        "character_comedy"
       ],
-      "setup": "Nurse answering Larry's earlier question",
-      "punchline": "Larry's inappropriate response to answer",
-      "craft_total": 7.13,
+      "setup": "Larry has been taken to hospital after his fake heart attack",
+      "punchline": "His complete irritation at having successfully saved himself \u2014 'this is just so unnecessary' \u2014 as though the system is inconveniencing him by responding to what appeared to be a medical emergency",
+      "craft_total": 7.47,
       "impact_score": 7.17,
-      "quotability": 6.0,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good callback with typical Larry inappropriate response"
+      "is_callback": 0,
+      "explanation": "'This is just so unnecessary' about being in a hospital after faking a heart attack is very Larry \u2014 he is the architect of his own absurd situations and always slightly annoyed by the consequences. Character integration is very high."
     },
     {
-      "index": 40,
-      "text": "I bought a mulatto doll today. Okay, um, we don't really use mulatto anymore...",
+      "index": 50,
+      "text": "In the hospital, Masasa the nurse reveals she's biracial. 'I've dated both... black men, white men, and there really isn't a difference. It's... it's really just kind of a myth.' Larry: 'That's a myth? Boy, too bad for the black guys.'",
+      "characters": [
+        "Larry",
+        "Masasa (nurse)"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "setup_punchline"
+      ],
+      "setup": "Masasa has just revealed there's no discernible difference between black and white men (the question Larry has been obsessing about all episode)",
+      "punchline": "'That's a myth? Boy, too bad for the black guys.' \u2014 Larry's immediate sympathetic response on behalf of Black men who've lost their presumed advantage",
+      "craft_total": 7.71,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The payoff to the episode's running size-concern subplot. 'Too bad for the black guys' is a great line \u2014 Larry's sympathy is genuine and misplaced simultaneously. The callback structure (Jeff's concern resolved by this hospital encounter) is satisfying. High quotability."
+    },
+    {
+      "index": 51,
+      "text": "Masasa: 'I speak from both sides. I'm half-black and half-white.' Larry: 'Get out of town. I bought a mulatto doll today.'",
       "characters": [
         "Larry",
         "Masasa"
@@ -781,95 +1006,177 @@
         "callback",
         "cringe_discomfort"
       ],
-      "setup": "Larry mentioning doll purchase",
-      "punchline": "Another correction about racial terminology",
-      "craft_total": 6.56,
-      "impact_score": 6.25,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
+      "setup": "Masasa has revealed she's biracial",
+      "punchline": "Larry's response \u2014 'Get out of town. I bought a mulatto doll today' \u2014 is both a callback to the doll and a use of the word 'mulatto' that was established as outdated/offensive",
+      "craft_total": 8.01,
+      "impact_score": 8.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Callback to earlier racial terminology mistake"
+      "explanation": "Perfect multi-callback convergence. Larry uses 'mulatto' (established as offensive), connects to the doll storyline, and says it to the biracial person who is literally the subject of his entire day's obsession. 'Get out of town. I bought a mulatto doll today' is a spectacularly wrong-but-right Larry David sentence. The enthusiastic delivery ('Get out of town!') makes it funnier. High quotability \u2014 this is the kind of line that defines the episode."
     },
     {
-      "index": 41,
-      "text": "If we all keep fucking each other, then we're gonna be the same race sooner or later anyways. Let's pray for that.",
+      "index": 52,
+      "text": "Masasa: 'Okay, um, we don't really use mulatto anymore...' Larry: 'I was wondering about that, if that was a bad one.'",
+      "characters": [
+        "Larry",
+        "Masasa"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry has just said 'mulatto' to a biracial woman",
+      "punchline": "'I was wondering about that, if that was a bad one' \u2014 Larry knew the word might be problematic but gambled on it anyway",
+      "craft_total": 7.83,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'I was wondering about that, if that was a bad one' perfectly captures Larry's risk-assessment approach to offensive language \u2014 he suspected it was problematic, decided to try it anyway, and is treating the correction like market research. Character integration maximal."
+    },
+    {
+      "index": 53,
+      "text": "Masasa: 'Yeah, it's a bit outdated. But if we all keep fucking each other, then we're gonna be the same race sooner or later anyways.' Larry: 'Let's pray for that.' Masasa: 'I do.'",
       "characters": [
         "Masasa",
         "Larry"
       ],
       "joke_types": [
-        "observational",
+        "dark_subversive",
         "deadpan_understatement"
       ],
-      "setup": "Discussion about racial differences",
-      "punchline": "Larry's earnest agreement with crude solution",
-      "craft_total": 7.04,
-      "impact_score": 7.0,
+      "setup": "Larry has been corrected on 'mulatto'",
+      "punchline": "Masasa's cosmic solution to racial division \u2014 'if we all keep fucking each other' \u2014 delivered with clinical matter-of-factness, and Larry's sincere 'Let's pray for that'",
+      "craft_total": 7.81,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'If we all keep fucking each other, then we're gonna be the same race sooner or later anyways' is a brilliantly absurd but internally logical solution to racism delivered as casual wisdom. 'Let's pray for that' / 'I do' caps it perfectly. The deadpan sincerity of both characters elevates it. One of the best straight-faced exchanges in the episode."
+    },
+    {
+      "index": 54,
+      "text": "Larry: 'Let's pray for that.' / Masasa: 'I do.'",
+      "characters": [
+        "Larry",
+        "Masasa"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Masasa has proposed universal interracial sex as a racial harmony solution",
+      "punchline": "'Let's pray for that' / 'I do.' \u2014 both entirely sincere, delivered as if discussing a reasonable public policy goal",
+      "craft_total": 7.9,
+      "impact_score": 7.75,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect capper to Masasa's speech. The solemnity of 'Let's pray for that' and her earnest 'I do' is funny precisely because they mean it. Economy is near-perfect."
+    },
+    {
+      "index": 55,
+      "text": "Larry asks the biracial nurse: 'Do you think a biracial person would need sunblock? Would you think that?' \u2014 mid-conversation with Cheryl arriving",
+      "characters": [
+        "Larry",
+        "Masasa"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Larry is in a conversation about race with the biracial nurse",
+      "punchline": "The sunblock question is an absurd practical extension of biracial identity \u2014 Larry applying his methodical mind to an unprecedented dermatological question",
+      "craft_total": 7.52,
+      "impact_score": 7.17,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good dark humor about social issues, Larry's earnestness makes it funnier"
+      "explanation": "The sunblock question is a good absurdist extension \u2014 Larry genuinely wondering about a practical implication of biracial identity that nobody has thought about. It captures his literal-minded approach to social questions. 'I have not thought about it' is the perfect nurse response."
     },
     {
-      "index": 42,
-      "text": "So you're taking up a hospital bed because you're afraid of some weird guy in traffic?",
+      "index": 56,
+      "text": "Cheryl arrives at hospital after Larry called her in a 'health emergency' \u2014 to find him chatting merrily with the nurse. 'Then why am I here?'",
       "characters": [
+        "Cheryl",
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "reaction_beat"
+      ],
+      "setup": "Larry called Cheryl to rush to the hospital",
+      "punchline": "He's visibly fine and having a good time \u2014 'You're having a good time in the hospital!' \u2014 making her emergency trip absurd",
+      "craft_total": 6.89,
+      "impact_score": 6.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'You're having a good time in the hospital!' is a great Cheryl reaction line. The scene efficiently delivers Larry's obliviousness and Cheryl's reasonable exasperation. 'You wanted somebody to kill me? Is that what you wanted?' is classic Larry escalation."
+    },
+    {
+      "index": 57,
+      "text": "Larry: 'You'd rather come in here and see me with broken limbs?' Cheryl: 'Well, I'd rather not come in here and see you chatting with the nurse.' Larry: 'I'm not allowed to talk to a nurse?'",
+      "characters": [
+        "Larry",
         "Cheryl"
       ],
       "joke_types": [
         "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Larry explaining his hospital stay",
-      "punchline": "Cheryl pointing out absurdity of situation",
-      "craft_total": 7.09,
-      "impact_score": 6.75,
-      "quotability": 6.0,
+      "setup": "Cheryl has arrived to find Larry having a great time with the nurse",
+      "punchline": "Larry's innocent 'I'm not allowed to talk to a nurse?' \u2014 genuinely not registering why this looks bad \u2014 is perfect character comedy",
+      "craft_total": 7.18,
+      "impact_score": 7.0,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good straight-woman response highlighting Larry's selfishness"
+      "explanation": "'I'm not allowed to talk to a nurse?' is exactly the kind of technically true but socially obtuse question Larry specializes in. Character integration very high."
     },
     {
-      "index": 43,
-      "text": "She's gone into labor. She's here at the hospital, and she's not gonna give the baby up... She said she had a talk with you.",
+      "index": 58,
+      "text": "Cheryl delivers the news: 'The surrogate's gone into labor. She's here at the hospital, and she's not gonna give the baby up.' / 'What did you tell her?' / 'She said she had a talk with you.' / 'I didn't say anything.' / 'You must have said something because Bernie is looking for you because he wants to kick your ass.'",
       "characters": [
-        "Cheryl"
+        "Cheryl",
+        "Larry"
       ],
       "joke_types": [
-        "callback",
-        "escalation"
+        "escalation",
+        "callback"
       ],
-      "setup": "Cheryl delivering bad news about surrogate",
-      "punchline": "Larry's script metaphor convinced surrogate to keep baby",
-      "craft_total": 8.27,
-      "impact_score": 8.83,
-      "quotability": 7.0,
+      "setup": "Larry had a seemingly innocent conversation with the surrogate at the baby shower",
+      "punchline": "His script metaphor conversation has accidentally convinced the surrogate to keep the baby \u2014 the full consequences of the script-as-baby scene land here",
+      "craft_total": 7.68,
+      "impact_score": 7.83,
+      "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Perfect payoff to setup - Larry's oblivious metaphor has real consequences"
+      "explanation": "The major structural payoff of the episode. Larry's unknowing metaphorical conversation has had real-world consequences (surrogate keeping baby). 'Bernie is looking for you because he wants to kick your ass. That's a quote.' \u2014 the flat journalistic precision of 'That's a quote' is a great small joke within the big reveal. This is the culmination of the episode's best comic construction."
     },
     {
-      "index": 44,
-      "text": "Those bastards. The fourth time I've been here, and I still can't get this colostomy bag to fit.",
+      "index": 59,
+      "text": "Hospital patient in neighboring bed complains about his colostomy bag not fitting and insurance not covering it \u2014 interrupting the crisis conversation",
       "characters": [
-        "Charlie"
+        "Hospital patient"
       ],
       "joke_types": [
-        "callback",
+        "dark_subversive",
         "absurdist"
       ],
-      "setup": "Charlie in hospital bed",
-      "punchline": "More medical issues beyond dog bite",
-      "craft_total": 5.86,
-      "impact_score": 5.5,
-      "quotability": 4.0,
+      "setup": "Larry and Cheryl are in the middle of a crisis about the surrogate",
+      "punchline": "A completely unrelated patient intrudes with his own mundane medical complaint \u2014 'Those bastards. The fourth time I've been here, and I still can't get this colostomy bag to fit' \u2014 total tonal whiplash",
+      "craft_total": 6.87,
+      "impact_score": 7.0,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Weak callback, piling on medical issues without strong punchline"
+      "is_callback": 0,
+      "explanation": "Good absurdist interruption. The hospital patient's mundane-but-graphic complaint ('The fourth time I've been here and I still can't get this colostomy bag to fit. It's full all the time') creates maximum tonal contrast with the surrogate crisis. The randomness of the intrusion is very Curb."
     },
     {
-      "index": 45,
-      "text": "You can't keep that baby! I was talking about a script. I want that panda back!",
+      "index": 60,
+      "text": "Larry runs after the surrogate: 'You can't keep that baby! I was talking about a script. I want that panda back!'",
       "characters": [
         "Larry"
       ],
@@ -877,134 +1184,277 @@
         "escalation",
         "callback"
       ],
-      "setup": "Larry trying to fix surrogate situation",
-      "punchline": "Desperate attempt to clarify metaphor, plus random panda reference",
-      "craft_total": 7.38,
-      "impact_score": 7.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Larry learns the surrogate is keeping the baby because of his conversation with her",
+      "punchline": "'I was talking about a script. I want that panda back!' \u2014 the absurd clarification and the apparent mention of a panda gift make this a maximally chaotic exit",
+      "craft_total": 8.47,
+      "impact_score": 9.0,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good escalation showing Larry's panic, random panda adds absurdity"
+      "explanation": "'I was talking about a script. I want that panda back!' is among the most quotable lines in the episode. The pivot from an earnest clarification ('I was talking about a script') to a demand for a stuffed panda ('I want that panda back!') is a perfect Curb non sequitur. It captures both Larry's total obliviousness to the gravity of the situation and his petty material concerns. High quotability \u2014 this feels like a clip that gets shared."
     },
     {
-      "index": 46,
-      "text": "What the fuck?! Why are you looking at my dick?! You looking at me?",
+      "index": 61,
+      "text": "Larry and Jeff encounter Muggsy Bogues in a hospital bathroom. Larry excitedly greets him: 'Muggsy Bogues! ... One of the great guards of all time.' \u2014 and they have an extended etiquette discussion about not shaking hands in a bathroom",
       "characters": [
+        "Larry",
+        "Jeff",
         "Muggsy Bogues"
-      ],
-      "joke_types": [
-        "callback",
-        "escalation"
-      ],
-      "setup": "Larry looking at basketball player in bathroom",
-      "punchline": "Getting caught checking size",
-      "craft_total": 7.68,
-      "impact_score": 8.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good payoff to earlier setup about checking player sizes"
-    },
-    {
-      "index": 47,
-      "text": "Think I'm gonna steal your car? No no, it's just I forgot to... I forgot to just put the alarm on.",
-      "characters": [
-        "Man",
-        "Larry"
-      ],
-      "joke_types": [
-        "callback",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry setting car alarm near black man",
-      "punchline": "Another racial profiling incident",
-      "craft_total": 7.12,
-      "impact_score": 7.33,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Callback to racial profiling theme but less impactful than first instance"
-    },
-    {
-      "index": 48,
-      "text": "So what, the black man in a suit parks cars. Black man, no suit, he gonna steal your car.",
-      "characters": [
-        "Man"
-      ],
-      "joke_types": [
-        "observational",
-        "escalation"
-      ],
-      "setup": "Man explaining Larry's racist pattern",
-      "punchline": "Pointing out the no-win situation for black men",
-      "craft_total": 7.87,
-      "impact_score": 8.17,
-      "quotability": 8.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Brilliant escalation of racial profiling theme, shows damned-if-you-do logic"
-    },
-    {
-      "index": 49,
-      "text": "No black man don't want a toy car. Black man want a car with some get up and go.",
-      "characters": [
-        "Man"
-      ],
-      "joke_types": [
-        "observational",
-        "irony_sarcasm"
-      ],
-      "setup": "Discussing Larry's car",
-      "punchline": "Insulting Larry's car while making racial point",
-      "craft_total": 7.16,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good insult comedy, adding injury to Larry's embarrassment"
-    },
-    {
-      "index": 50,
-      "text": "Well, did you tell him I was black? No. Why didn't you tell him I was black? Larry, you don't know when to play the card.",
-      "characters": [
-        "Wanda",
-        "Larry"
       ],
       "joke_types": [
         "observational",
         "character_comedy"
       ],
-      "setup": "Script rejection news",
-      "punchline": "Wanda explaining strategic use of race card",
-      "craft_total": 7.1,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Smart commentary on liberal guilt and strategic racial awareness"
+      "setup": "Larry is in the hospital bathroom; Muggsy Bogues enters",
+      "punchline": "Larry greets him as a 'guard' \u2014 which is a callback to the 'you need to see a guard' joke about NBA body proportions \u2014 and the bathroom handshake etiquette discussion",
+      "craft_total": 8.09,
+      "impact_score": 8.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The appearance of Muggsy Bogues \u2014 the famously shortest NBA player \u2014 as the 'guard' to settle the penis-size-by-position debate is an excellent structural callback. The bathroom etiquette about not shaking hands ('I haven't touched anything yet') is a genuinely observational piece of Curb social-rules comedy. Good rewatch value."
     },
     {
-      "index": 51,
-      "text": "Tell him I'm like a brown-skinned black, not light skinned. Make sure he know I'm real black.",
+      "index": 62,
+      "text": "Larry, in a bathroom stall next to Muggsy Bogues, is accused: 'What the fuck?! Why are you looking at my dick?!' Larry: 'No, I wasn't looking.'",
+      "characters": [
+        "Larry",
+        "Muggsy Bogues"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "escalation"
+      ],
+      "setup": "Larry has just praised Muggsy Bogues in the bathroom and they've had a polite exchange",
+      "punchline": "The accusations of looking \u2014 the natural conclusion given the episode's obsession with NBA player anatomy \u2014 is a perfect payoff. Larry is immediately in trouble again.",
+      "craft_total": 7.52,
+      "impact_score": 7.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect structural payoff. The entire episode has been building toward Larry's preoccupation with NBA player anatomy \u2014 Jeff's story, Larry's guard-vs-forward analysis, Muggsy appearing. Now Larry is in a bathroom stall next to Muggsy Bogues and gets accused of looking. The callback is elegant: the guard he needed to see is Muggsy Bogues, the smallest guard ever, and yet Larry is still accused of looking. The irony is complete. This is what 8.5 looks like \u2014 exceptional structural comedy with perfect character integration."
+    },
+    {
+      "index": 63,
+      "text": "After Muggsy leaves the stall, another man shouts: 'What the fuck?! Why are you looking at my dick?!'",
+      "characters": [
+        "Larry",
+        "Jeff",
+        "Unknown Bathroom Man"
+      ],
+      "joke_types": [
+        "escalation",
+        "callback"
+      ],
+      "setup": "Larry had advised Jeff to look at a guard rather than a forward; they're now in a bathroom with NBA guards; Jeff apparently looks",
+      "punchline": "Jeff (or Larry) has been caught looking \u2014 the academic discussion about anatomical research has led to an actual accusation in an actual bathroom",
+      "craft_total": 8.81,
+      "impact_score": 9.25,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The perfect escalation of the guard/forward subplot. Larry's earnest methodological advice ('you need to see a guard') has led directly to someone being accused of looking at a penis in a hospital bathroom. The 'What the fuck?! Why are you looking at my dick?!' payoff is both shocking and completely logical given everything that came before. The structure traces a perfect comedic arc from Jeff's locker room anxiety to this bathroom confrontation. Exceptional escalation payoff."
+    },
+    {
+      "index": 64,
+      "text": "Larry activates his car alarm as a Black man walks by \u2014 the man immediately accuses him: 'Think I'm gonna steal your car?' Larry: 'No no, it's just I forgot to... I forgot to just put the alarm on. It's not you. It's no race thing.'",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "running_gag"
+      ],
+      "setup": "Larry approaches his car; a Black man (later identified as being near Wanda) walks by",
+      "punchline": "Larry triggers his car alarm at the exact moment a Black man passes, creating a third racial incident of the episode",
+      "craft_total": 7.81,
+      "impact_score": 7.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The running gag of Larry having racial incidents reaches its third peak. The car alarm is a perfect escalation because it's the most passive \u2014 he wasn't even trying to do anything, just locking his car \u2014 yet creates the most automatic-looking racism. 'It's no race thing' as an immediate defensive proclamation is very funny."
+    },
+    {
+      "index": 65,
+      "text": "Larry, overcompensating, says 'No, I turned the alarm off, look' \u2014 deactivating his own alarm to prove he's not racist, which makes no sense as a demonstration",
+      "characters": [
+        "Larry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "physical_slapstick"
+      ],
+      "setup": "Larry has been accused of locking his car alarm because a Black man walked by",
+      "punchline": "His overcorrection \u2014 turning the alarm OFF to prove he's not racist \u2014 accomplishes nothing and makes him look worse",
+      "craft_total": 7.67,
+      "impact_score": 7.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Larry disabling his own car alarm as a gesture of racial goodwill is perfectly absurd logic. His frantic 'look!' as though the disarmed alarm proves something is a good visual comedy beat."
+    },
+    {
+      "index": 66,
+      "text": "Wanda appears again: 'Did it again, huh? So what, the black man in a suit parks cars. Black man, no suit, he gonna steal your car.'",
       "characters": [
         "Wanda"
       ],
       "joke_types": [
-        "escalation",
-        "observational"
+        "running_gag",
+        "irony_sarcasm"
       ],
-      "setup": "Wanda explaining race card strategy",
-      "punchline": "Getting very specific about blackness for maximum effect",
-      "craft_total": 7.63,
+      "setup": "Wanda witnesses Larry's car alarm incident",
+      "punchline": "Wanda perfectly articulates Larry's apparent racial logic: suit = valet, no suit = car thief. She's constructed the full framework of his bias.",
+      "craft_total": 7.98,
+      "impact_score": 8.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Wanda's summary of Larry's behavioral pattern \u2014 'black man in a suit parks cars, black man no suit gonna steal your car' \u2014 is a razor-sharp articulation delivered as an equation. The parallel structure makes it quotable and punchy. This is Wanda's best line in the episode and an excellent callback payoff to both earlier racial incidents."
+    },
+    {
+      "index": 67,
+      "text": "Larry: 'I can't do anything in this city without you watching me, following me?' Wanda: 'I told you I'm shooting here all week.' \u2014 Wanda keeps accidentally witnessing Larry's racial incidents",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "running_gag",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry is exasperated that Wanda keeps seeing him at his worst",
+      "punchline": "Wanda isn't following him \u2014 she's shooting a film nearby. It's Larry's own behavior that keeps creating these scenes for her to witness.",
+      "craft_total": 7.93,
+      "impact_score": 8.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good running gag payoff \u2014 the coincidence of Wanda witnessing both incidents is the joke, and Larry blaming her for his own recurring behavior is very much in character."
+    },
+    {
+      "index": 68,
+      "text": "Larry: 'He just happened to be there when I turned to put the alarm on. That's not my fault.' Wanda: 'You saw the black man, you was like, Let me lock my car.'",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry is defending the car alarm incident",
+      "punchline": "Wanda's imitation of Larry's subconscious \u2014 'You saw the black man, you was like, Let me lock my car' \u2014 is devastatingly accurate as a behavioral diagnosis",
+      "craft_total": 7.67,
       "impact_score": 7.67,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Funny escalation showing calculating approach to racial identity"
+      "explanation": "Wanda's direct articulation of Larry's apparent subconscious racial calculus is funny precisely because it's probably accurate. 'You saw the black man, you was like, Let me lock my car' is a sharp impersonation of implicit bias."
     },
     {
-      "index": 52,
-      "text": "Can I say that this is fantastic, the magazines? What an improvement, unbelievable... It was the best waiting room experience I've ever had.",
+      "index": 69,
+      "text": "Larry: 'And do you think a black man would want that piece of shit?' about his car. Wanda: 'Piece of shit, how dare you?!' / 'No black man don't want a toy car. Black man want a car with some get up and go.'",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "escalation"
+      ],
+      "setup": "Larry argues that his car isn't desirable enough for anyone to steal",
+      "punchline": "Wanda's outrage pivots from the insult to his car \u2014 'how dare you?!' \u2014 before agreeing with his underlying point in a way that creates its own racial comedy",
+      "craft_total": 7.5,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Wanda's mock outrage at the car being called a 'piece of shit' \u2014 before pivoting to 'Black man want a car with some get up and go' \u2014 is a funny double-take. The 'how dare you?!' is for the car's honor, not for any racial offense, which is the joke."
+    },
+    {
+      "index": 70,
+      "text": "Larry asks Wanda about the script feedback from Martin Schaffer. Wanda: 'Sorry to say, didn't like it.' Larry: 'Well, did you tell him I was black?' / 'No.' / 'Why didn't you tell him I was black?'",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "misdirection"
+      ],
+      "setup": "Larry had asked Wanda to pass his script to a producer",
+      "punchline": "The producer rejected the script; Larry's first response is to ask if Wanda identified him as Black to the producer \u2014 suggesting he wanted to use his race as leverage",
+      "craft_total": 7.59,
+      "impact_score": 7.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the best jokes in the episode. After an entire episode of Larry being accused of racial bias, the reveal that he expected Wanda to weaponize his Blackness with the producer is a spectacular inversion. 'Why didn't you tell him I was black?' from a man who has been having racial incidents all day is brilliantly hypocritical. It recontextualizes Larry's race-consciousness as self-serving rather than merely oblivious. High quotability and originality."
+    },
+    {
+      "index": 71,
+      "text": "Wanda: 'Larry, you don't know when to play the card. I mean, you know, white guys, they love that shit. You know, Oh, look at me. I'm liberal. Helping the black person. You should know better. That's when you tell somebody they're black.'",
+      "characters": [
+        "Wanda"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "observational"
+      ],
+      "setup": "Larry asks why Wanda didn't tell the producer he was Black",
+      "punchline": "Wanda explains the strategic calculus of 'playing the race card' with Hollywood liberals \u2014 satirizing both liberal white guilt and the pragmatics of Black artists navigating it",
+      "craft_total": 8.3,
+      "impact_score": 8.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'You don't know when to play the card' is a sharp, satirical line. Wanda's explanation of white liberal performative diversity \u2014 'Oh, look at me. I'm liberal. Helping the black person' \u2014 is biting social commentary delivered as practical advice. This is excellent dark/subversive comedy that also functions as genuine cultural observation. Among the best crafted moments in the episode."
+    },
+    {
+      "index": 72,
+      "text": "Larry: 'All right, I'll tell him you're black, okay? Fine.' Wanda: 'Tell him I'm like a brown-skinned black, not light skinned. Make sure he know I'm real black.'",
+      "characters": [
+        "Larry",
+        "Wanda"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry agrees to tell the producer Wanda is Black",
+      "punchline": "Wanda's specific instructions \u2014 'brown-skinned black, not light skinned. Make sure he know I'm real black' \u2014 escalates the race-card strategy to absurd specificity",
+      "craft_total": 8.65,
+      "impact_score": 9.0,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'Make sure he know I'm real black' is an extraordinary line. Wanda's calibration of her Blackness for maximum liberal-guilt leverage \u2014 specifying 'brown-skinned, not light skinned' \u2014 is both a sharp satire and an absurdist escalation. It acknowledges colorism within the broader 'playing the card' strategy. Very high quotability."
+    },
+    {
+      "index": 73,
+      "text": "Larry revisits the doctor's office waiting room \u2014 the nurse is delighted: 'Can I say that this is fantastic, the magazines? What an improvement, unbelievable. One of the few times in my life anyone's taken my advice.'",
+      "characters": [
+        "Larry",
+        "Waiting room nurse"
+      ],
+      "joke_types": [
+        "callback",
+        "character_comedy"
+      ],
+      "setup": "Larry complained about the magazines in his first visit; apparently the office has replaced them",
+      "punchline": "The nurse is overjoyed that someone actually listened \u2014 'one of the few times in my life anyone's taken my advice' \u2014 a sweet payoff to Larry's earlier petty complaint",
+      "craft_total": 7.58,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Good payoff to the magazine bit. Larry's petty complaint \u2014 which he presented as doing a service \u2014 actually worked, and the nurse's disproportionate gratitude ('one of the few times in my life anyone's taken my advice') makes the resolution touching and funny. Curb's occasional pattern of Larry accidentally doing something good."
+    },
+    {
+      "index": 74,
+      "text": "Larry: 'You know what I say to you now?' Nurse: 'What do you say to me?' Larry: 'Keep me waiting.' \u2014 Larry is now happy to wait because the magazines are good",
       "characters": [
         "Larry"
       ],
@@ -1012,33 +1462,150 @@
         "callback",
         "irony_sarcasm"
       ],
-      "setup": "Larry returning to doctor's office",
-      "punchline": "Praising magazine improvement he complained about",
-      "craft_total": 7.02,
+      "setup": "The waiting room now has good magazines",
+      "punchline": "'Keep me waiting' \u2014 the inversion of a complaint into an invitation; Larry's petty nature transformed by good magazine selection",
+      "craft_total": 6.9,
       "impact_score": 6.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'Keep me waiting' is an excellent callback closer. The complete reversal \u2014 from griping about the wait to inviting more of it \u2014 perfectly captures Larry's shallowness and consistency. 'Can I tell you something? It was the best waiting room experience I've ever had' escalates it to the right pitch of absurdity. High economy and structure."
+    },
+    {
+      "index": 75,
+      "text": "Larry: 'Nice job, and did you notice I got Golf?' Nurse: 'I saw the Golf. I picked up a nice tip.'",
+      "characters": [
+        "Larry",
+        "Nurse"
+      ],
+      "joke_types": [
+        "callback",
+        "deadpan_understatement"
+      ],
+      "setup": "Larry had specifically requested Golf magazine",
+      "punchline": "The nurse has actually read the Golf magazine and found it useful \u2014 the most benign possible resolution of Larry's demand, delivered as a small mutual victory",
+      "craft_total": 6.92,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Small satisfying callback \u2014 Larry's specific magazine demand was fulfilled, and the nurse even got something from it. 'I picked up a nice tip' as the small happy detail is good economy."
+    },
+    {
+      "index": 76,
+      "text": "Larry learns Bernie Dusenberry (the big guy who wants to kick his ass) has an appointment at the same doctor's office in 10 minutes",
+      "characters": [
+        "Larry",
+        "Doctor's office nurse"
+      ],
+      "joke_types": [
+        "escalation",
+        "setup_punchline"
+      ],
+      "setup": "Larry has just had a pleasant waiting room experience and is about to take his stress test",
+      "punchline": "The impending arrival of the man who wants to kick his ass at exactly this location creates a new stress for his stress test",
+      "craft_total": 7.7,
+      "impact_score": 7.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Elegant structural comedy \u2014 the man who threatens Larry arrives at the doctor's office while Larry is there to take a stress test. The situational irony (Larry may actually fail his stress test due to the anxiety of his pursuer's arrival) is well-constructed. Good escalation setup."
+    },
+    {
+      "index": 77,
+      "text": "Episode subplot resolves: 'Oh, did I tell you that the surrogate changed her mind? She's gonna give the baby to the Dusenberrys after all.'",
+      "characters": [
+        "Doctor's friend"
+      ],
+      "joke_types": [
+        "callback",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry accidentally convinced the surrogate to keep the baby",
+      "punchline": "The surrogate has un-convinced herself \u2014 the problem Larry caused resolved without his involvement",
+      "craft_total": 8.06,
+      "impact_score": 8.17,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 1,
-      "explanation": "Nice callback showing his complaints were actually heard"
+      "explanation": "The resolution of the surrogate subplot \u2014 she changed her mind back \u2014 is satisfying and efficient. The casualness of the delivery ('Oh, did I tell you?') against the gravity of the crisis earlier is good tonal contrast. Classic Curb: massive damage, neat off-screen resolution."
     },
     {
-      "index": 53,
-      "text": "This is Irv Schwimmer. You motherfucking, cocksucking, son-of-a-bitch bastard! Who the fuck do you think you are?!",
+      "index": 78,
+      "text": "Charlie update: 'Oh, I got some good news, too. Penis is healed.' \u2014 delivered with the relief of a business problem resolved",
       "characters": [
-        "Irving"
+        "Charlie"
+      ],
+      "joke_types": [
+        "callback",
+        "deadpan_understatement"
+      ],
+      "setup": "Charlie's dog-bitten penis was introduced as a subplot at the top of the episode",
+      "punchline": "'Penis is healed' \u2014 the casual clinical announcement closes the subplot with maximum economy",
+      "craft_total": 8.14,
+      "impact_score": 8.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'Penis is healed.' Three syllables, full stop. The economy is perfect \u2014 the news is delivered with the same matter-of-fact tone as the problem was introduced. It's a callback that lands as a small explosion. High quotability \u2014 'penis is healed' has the right absurd confidence to be memorable."
+    },
+    {
+      "index": 79,
+      "text": "Charlie: 'As soon as I get rid of this heart halter, I'm back in business, baby.' \u2014 Charlie also wears a heart halter",
+      "characters": [
+        "Charlie"
+      ],
+      "joke_types": [
+        "callback",
+        "irony_sarcasm"
+      ],
+      "setup": "'Penis is healed' resolution; now there's a heart issue too",
+      "punchline": "Charlie ALSO has a heart halter \u2014 a perfect echo of Larry's plot device, suggesting this is a recurring element in their social circle",
+      "craft_total": 7.52,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Charlie wearing the same heart halter as Larry is a good visual callback that both closes Charlie's subplot and pays off the episode's heart halter motif with a funny echo. 'I'm back in business, baby' as Charlie's celebration of his sexual readiness \u2014 once the halter is off \u2014 is perfect."
+    },
+    {
+      "index": 80,
+      "text": "Larry at home tries to watch Seinfeld again; phone rings: 'It's Marilyn.' 'Don't pick it up. I'm not talking to her tonight.'",
+      "characters": [
+        "Larry",
+        "Jeff"
+      ],
+      "joke_types": [
+        "callback",
+        "running_gag"
+      ],
+      "setup": "Episode began with Larry/Jeff watching Seinfeld and dreading Marilyn's post-episode call",
+      "punchline": "Exact same scene: Seinfeld on TV, phone rings, same refusal \u2014 the episode ends where it began",
+      "craft_total": 7.73,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect circular structure. The episode ends exactly as it began \u2014 Seinfeld, Marilyn's call, refusal to pick up. This is a classic sitcom bookend executed well. The structure alone earns points \u2014 after everything that happened in this episode, Larry's most pressing concern is still Marilyn's post-Seinfeld call."
+    },
+    {
+      "index": 81,
+      "text": "Irving Schwimmer's revenge voicemail: 'This is Irv Schwimmer. You motherfucking, cocksucking, son-of-a-bitch bastard! Who the fuck do you think you are?! You bald son of a\u2014'",
+      "characters": [
+        "Irving Schwimmer"
       ],
       "joke_types": [
         "callback",
         "escalation"
       ],
-      "setup": "Irving leaving message for Larry",
-      "punchline": "Furious response to Larry's accidental angry message",
-      "craft_total": 7.67,
-      "impact_score": 8.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Larry accidentally left a road-rage voicemail on Irving Schwimmer's machine",
+      "punchline": "Irving has listened to the accidental voicemail and is calling back in kind \u2014 the sweetly named Irving Schwimmer unleashing 'motherfucking cocksucking son-of-a-bitch bastard' as a response",
+      "craft_total": 8.95,
+      "impact_score": 9.67,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good payoff showing escalation of misunderstanding, elderly man swearing is funny"
+      "explanation": "Perfect episode-closing callback. Irving Schwimmer \u2014 whose name alone is funny, who seemed like a sweet old man at the party \u2014 has listened to Larry's accidental obscenity-laced voicemail and responded in kind. The contrast between 'This is Irv Schwimmer' (polite name identification) and the explosion of profanity that follows mirrors the structure of Larry's own accidental voicemail. 'You bald son of a\u2014' cutting off is the perfect button. The payoff is fully earned, structurally sound, and extremely funny. This rivals the accidental voicemail itself in impact."
     }
   ],
   "imdb_rating": 8.6,

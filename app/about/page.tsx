@@ -157,7 +157,7 @@ export default async function AboutPage() {
           <div className="space-y-4 text-sm text-brand-text-secondary leading-relaxed">
             <p>
               {analyzedShows.length} shows and the first comedy movies are scored, with more films being
-              scored now. Five shows from the earlier model are being rescored so they can rejoin the
+              scored now. Four shows from the earlier model are being rescored so they can rejoin the
               ranking. The <Link href="/changelog" className="text-brand-gold hover:underline">changelog</Link> lists
               every score that moved and why. Long term, the goal is every show, ever.
             </p>

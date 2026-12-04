@@ -5,12 +5,28 @@ export type Line = { speaker?: string; line: string; note?: boolean };
 const QUOTED = /^['"‘“](.+?)['"’”][.!?]?$/;
 
 /**
+ * Racial slurs that appear in film dialogue (Blazing Saddles). The joke stays in
+ * the data and keeps its score, but the word is masked wherever it is shown, and
+ * such a joke is never picked as a film's headline, meta description or a
+ * character's best line.
+ */
+const SLUR = /\bnigg(?:er|a)s?\b/gi;
+export function maskSlurs(s: string): string {
+  return s.replace(SLUR, (w) => w[0] + '-'.repeat(w.length - 1));
+}
+export function featurable(j: { text: string }): boolean {
+  SLUR.lastIndex = 0;
+  return !SLUR.test(j.text);
+}
+
+/**
  * The scorer logs a joke as free text: sometimes one bare line, sometimes
  * "Ron: 'x' / Brick: 'y'", sometimes a description with the quote inside.
  * Turn that into speaker-attributed lines for display. Anything that does not
  * parse cleanly is shown as written rather than guessed at.
  */
-export function jokeLines(text: string, characters: string[]): Line[] {
+export function jokeLines(rawText: string, characters: string[]): Line[] {
+  const text = maskSlurs(rawText);
   const full = (raw: string) => {
     const name = raw.replace(/['’]s$/, '');
     const n = name.trim().toLowerCase();
@@ -69,8 +85,9 @@ export function bestLine(j: MovieJoke): string {
   const pick = lines.sort((a, b) => b.line.length - a.line.length)[0];
   if (pick) return pick.line.replace(/\s*\[[^\]]+\]\s*/g, ' ').replace(/\s+/g, ' ').trim();
   // Only a stage note: quote the line it describes.
-  const inner = j.text.match(/(?:^|[\s:(])['\u2018\u201C](.{6,}?)['\u2019\u201D](?=[\s.,!?;)]|$)/);
-  return (inner ? inner[1] : j.text).replace(/\s+/g, ' ').trim();
+  const masked = maskSlurs(j.text);
+  const inner = masked.match(/(?:^|[\s:(])['\u2018\u201C](.{6,}?)['\u2019\u201D](?=[\s.,!?;)]|$)/);
+  return (inner ? inner[1] : masked).replace(/\s+/g, ' ').trim();
 }
 
 

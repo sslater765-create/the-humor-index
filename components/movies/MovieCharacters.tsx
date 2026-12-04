@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { getMovies, getMovie, shortTitle, bestLine, TMDB_IMG } from '@/lib/movies';
+import { getMovies, getMovie, shortTitle, bestLine, featurable, TMDB_IMG } from '@/lib/movies';
 
 /**
  * Funniest movie characters across every scored film: total joke score, at
@@ -14,7 +14,7 @@ export default async function MovieCharacters({ limit = 12 }: { limit?: number }
   for (const s of movies) {
     const d = await getMovie(s.slug);
     if (!d) continue;
-    const top = [...d.jokes].sort((a, b) => b.score - a.score);
+    const top = [...d.jokes].filter(featurable).sort((a, b) => b.score - a.score);
     for (const c of d.characters.filter(c => c.jokes >= 10)) {
       const own = top.find(j => j.characters[0] === c.name);
       rows.push({ ...c, slug: s.slug, movie: shortTitle(s.title), year: s.year, line: own ? bestLine(own) : '' });

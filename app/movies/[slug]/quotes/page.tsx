@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getMovies, getMovie, jokeLines, bestLine, filmTime, shortTitle } from '@/lib/movies';
+import { getMovies, getMovie, jokeLines, bestLine, featurable, filmTime, shortTitle } from '@/lib/movies';
 import AdSlot from '@/components/ads/AdSlot';
 import CopyQuote from '@/components/movies/CopyQuote';
 import { SITE_URL } from '@/lib/site';
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const m = await getMovie(params.slug);
   if (!m) return {};
   const name = shortTitle(m.title);
-  const best = [...m.jokes].sort((a, b) => b.score - a.score)[0];
+  const best = [...m.jokes].filter(featurable).sort((a, b) => b.score - a.score)[0];
   const n = Math.min(m.total_jokes, 50);
   return {
     title: `${name} Quotes: The ${n} Funniest Lines, Ranked`,

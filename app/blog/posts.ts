@@ -5,6 +5,106 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'mel-brooks-five-films-blazing-saddles': {
+    title: "Five Mel Brooks Movies, Scored: Blazing Saddles Goes No. 2, Men in Tights Lands 37th",
+    description: "We scored every joke in Blazing Saddles, The Producers, History of the World, Part I, Spaceballs and Robin Hood: Men in Tights. With Young Frankenstein, Mel Brooks now has six films on the board, from 2nd to 37th.",
+    date: '2026-12-04',
+    category: 'Analysis',
+    content: `
+The movie board is now 40 films and 9,893 scored jokes. This batch is all Mel Brooks. With [Young Frankenstein](/movies/young-frankenstein/), already on the board, he has six films, and they cover almost the whole range: second place to 37th, 95.6 down to 80.9.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 2 | [Blazing Saddles](/movies/blazing-saddles/) (1974) | 95.6 | 217 | 2.37 | The Second Floor |
+| 7 | [The Producers](/movies/the-producers/) (1967) | 93.8 | 249 | 2.80 | The Second Floor |
+| 11 | [Young Frankenstein](/movies/young-frankenstein/) (1974) | 92.2 | 166 | 1.57 | The Second Floor |
+| 20 | [History of the World, Part I](/movies/history-of-the-world-part-i/) (1981) | 87.4 | 225 | 2.54 | The Bench |
+| 26 | [Spaceballs](/movies/spaceballs/) (1987) | 85.9 | 219 | 2.38 | The Bench |
+| 37 | [Robin Hood: Men in Tights](/movies/robin-hood-men-in-tights/) (1993) | 80.9 | 246 | 2.46 | The Waiver Wire |
+
+Three Mel Brooks films are now in the second tier, one more than any other director on the board.
+
+## Blazing Saddles: No. 2
+
+Blazing Saddles scores 95.6, the closest any film has come to [Monty Python and the Holy Grail](/movies/monty-python-and-the-holy-grail/). Holy Grail's lead was 5.3 points; it is now 3.7. Blazing Saddles is second of 40 for craft (7.68) and second for impact (7.69), behind Holy Grail on both.
+
+It does this at an ordinary pace. At 2.37 jokes a minute it is 29th of 40 for density, so the score comes from how hard the jokes land, not how many there are. It also never sags: no reel drops below 93.8, and the third is the best at 97.1.
+
+Hedley Lamarr's recruiting speech ("rustlers, cutthroats, murderers, bounty hunters...") is one of its top jokes, along with Jim's "the common clay of the new West. You know. Morons!" and Mongo's "only pawn in game of life."
+
+A note on what we show: a few of the film's highest-scoring jokes are built on a racial slur, which is the point of the satire. They keep their scores. On the site the word is masked, and none of them is used as the film's headline line.
+
+## The Producers: tied at 93.8
+
+The Producers scores 93.8, level with [Anchorman](/movies/anchorman/), [Talladega Nights](/movies/talladega-nights/) and [The Big Lebowski](/movies/the-big-lebowski/). It is the fastest of the six Mel Brooks films, 2.80 jokes a minute, and its last reel, from the opening-night intermission through the trial and prison, scores 98.1, the best reel of the five new films. Minutes 75 to 80 hold 23 jokes, the busiest stretch in the batch.
+
+Zero Mostel's Max Bialystock carries it with 135 jokes, more than any other character in these five films. His best: "I was so careful. I picked the wrong play... the wrong director, the wrong cast. Where did I go right?"
+
+## Young Frankenstein moves to 11th
+
+Young Frankenstein was 8th of 30 when we added it. Blazing Saddles and The Producers both land above it, and The Princess Bride (now 10th) stays ahead, so it is 11th of 40. Its numbers have not changed: still the second-slowest film we've scored at 1.57 jokes a minute, and still third for impact.
+
+## History of the World, Part I: 20th
+
+History of the World scores 87.4, the top of the Bench. It improves as it goes: the first two reels, the Stone Age into Rome, score 85.1 and 84.2, and the last two score 93.2 and 90.9. The top joke is in the French Revolution: Louis XVI, asked for a last request, says "Novocain," is told it doesn't exist, and answers "I'll wait." "It's good to be the King" is scored four times; the best of the four is 8.55, ninth in the film.
+
+## Spaceballs: 26th
+
+Spaceballs scores 85.9, level with [Caddyshack](/movies/caddyshack/). Rick Moranis's Dark Helmet has the most jokes (61) and the best one ("I am your father's brother's nephew's cousin's former roommate"). The film fades: its last reel, 81.4, is its weakest, and craft is 28th of 40.
+
+## Robin Hood: Men in Tights: 37th
+
+Men in Tights scores 80.9. Only [Dumb and Dumber](/movies/dumb-and-dumber/), [Elf](/movies/elf/) and [Happy Gilmore](/movies/happy-gilmore/) are lower. It is 39th of 40 for craft and 37th for impact. The first reel is its best (85.4) and it slides from there to 78.6. The top joke is Prince John asking Latrine how her family came by the name ("We changed it in the ninth century").
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking, every joke and each film's Laugh Map.
+`,
+  },
+  'curb-rescored-fewest-jokes-tenth': {
+    title: "Curb Your Enthusiasm Tells Fewer Jokes Per Minute Than Any Show We Rank. It Just Moved Up to 10th.",
+    description: "Rescored on our current model, Curb Your Enthusiasm goes from 81.5 to 88.9, 10th of 17 and ahead of The Office. It has the lowest joke rate on the board, and the revival seasons outscore the original run.",
+    date: '2026-12-04',
+    category: 'Analysis',
+    content: `
+Curb Your Enthusiasm is the latest show through our rescore. On the earlier model it scored 81.5 and sat unranked. On the current model it scores **88.9**, 10th of the 17 ranked shows: ahead of [The Office](/shows/the-office/) (88.0), and three points behind [Community](/shows/community/) and [Parks and Recreation](/shows/parks-and-recreation/) (91.9).
+
+All 120 episodes went through three-run consensus scoring. The new model found 9,110 jokes where the old one found 6,538, an increase of 39%. The show's score rose 7.4 points, the smallest jump of the four shows rescored so far (Community gained 14.0, Friends 13.9, Sunny 8.3); the average episode gained 7.8. Four episodes went down; the largest drop is "Ben's Birthday Party", 90.1 to 81.5. The largest gain is "Chet's Shirt", 68.5 to 88.6.
+
+## The slowest show on the board
+
+| Show | Jokes per minute | Avg craft | Avg impact | Humor Index |
+|---|---:|---:|---:|---:|
+| Community | 3.76 | 7.39 | 7.23 | 91.9 |
+| Curb Your Enthusiasm | 2.02 | 7.35 | 7.32 | 88.9 |
+| The Office | 3.24 | 7.23 | 7.11 | 88.0 |
+| Friends | 4.01 | 7.06 | 7.08 | 87.1 |
+
+At 2.02 jokes a minute, Curb is last of the 17 ranked shows for density, and last of all 21 shows we have scored. [Friends](/shows/friends/) tells almost exactly twice as many jokes in the same running time and ranks four places lower. Curb makes up the difference on quality: its average impact, 7.32, is level with Parks and Recreation for eighth, and its craft is tenth.
+
+That fits how the show is made. Curb is improvised around an outline, and a scene often spends a couple of minutes building one misunderstanding toward a single payoff. A scene like that gives the scorer fewer separate jokes to count, and a bigger one at the end.
+
+## The revival is better
+
+Curb went off the air after Season 8 in 2011 and came back in 2017. The four revival seasons average 90.2 an episode; the original eight average 87.7. Season 9 is the best season at 91.5, followed by Season 12 (90.8) and Season 7 (90.1). Season 1 is the lowest at 86.2.
+
+The top two episodes are a tie at 95.2: "A Disturbance in the Kitchen" from Season 9 and the series finale, "No Lessons Learned." "The Survivor" (94.8) is third. The lowest is "The Bracelet" from Season 1, at 77.0.
+
+The top joke is from "The Ugly Section": a bystander shouts "Is anyone here a doctor?" and Sam answers, "No. But my father is." On TV, only Seinfeld's and Fleabag's best jokes score higher.
+
+## Against IMDb
+
+Our scores and IMDb's agree on Curb about as often as for most shows: a correlation of 0.20 across 120 episodes, between Friends (0.08) and Sunny (0.27). The biggest disagreement is "Palestinian Chicken", the highest-rated episode on IMDb at 9.3, which ranks 24th here.
+
+## What changed elsewhere
+
+Our TikTok said on November 29 that Curb ranked below Friends at 1.43 jokes a minute. That was the earlier model. Both numbers are now out of date: Curb ranks four places above Friends, at 2.02.
+
+The four shows still on the earlier model (The Simpsons, Futurama, Taxi and The Fresh Prince of Bel-Air) are listed unranked, with an estimated range. Curb's rescore is now part of that estimate, which lowers the average gain from 12.1 points to 10.9.
+
+*Covers the 17 shows scored on our current model.*
+`,
+  },
   'five-more-movies-princess-bride-christmas-vacation': {
     title: "Five More Movies: Christmas Vacation Beats Elf by Seven Points, The Princess Bride Goes Top Ten",
     description: "We scored every joke in The Princess Bride, Christmas Vacation, Clueless, Game Night and Wayne's World. One goes top ten, one settles the Christmas argument, and one of the fastest films we've scored lands near the bottom.",

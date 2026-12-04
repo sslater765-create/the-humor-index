@@ -4,1058 +4,1437 @@
   "season": 9,
   "episode_number": 4,
   "title": "Running With The Bulls",
-  "humor_index": 85.8,
-  "jpm": 1.34,
-  "avg_craft": 7.22,
-  "avg_impact": 7.29,
-  "total_jokes": 53,
-  "war": 66.5,
-  "dominant_joke_types": "[\"character_comedy\", \"cringe_discomfort\", \"escalation\"]",
-  "standout_joke_ids": "[50, 35, 42]",
+  "humor_index": 89.4,
+  "jpm": 1.77,
+  "avg_craft": 7.48,
+  "avg_impact": 7.37,
+  "total_jokes": 72,
+  "war": 102.6,
+  "dominant_joke_types": "[\"character_comedy\", \"escalation\", \"irony_sarcasm\"]",
+  "standout_joke_ids": "[64, 1, 69]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "Larry's virgin counting obsession in his dream - concerned about missing the 72nd virgin while 71 beautiful ones want him",
+      "text": "Larry describes a recurring dream about 72 virgins but can only count 71, and is too distracted by the missing one to have sex with any of them",
       "characters": [
-        "Larry",
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Larry is in therapy and describes a dream with beautiful virgins all wanting to have sex with him \u2014 clearly a riff on the Islamic martyr paradise concept",
+      "punchline": "He's so obsessed with counting and finding the missing 72nd virgin that he doesn't have sex with any of the 71 available ones",
+      "craft_total": 8.42,
+      "impact_score": 8.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Brilliant opening joke that works on multiple levels: it's a clever satirical jab at the fatwa storyline (Larry's obsession with the 72-virgin Islamic paradise), and it's deeply Larry David \u2014 only he would be in a room full of beautiful virgins and be paralyzed by an accounting discrepancy rather than enjoying himself. The joke earns its score because it's both culturally pointed and perfectly character-integrated. The extended counting pantomime adds physical comedy."
+    },
+    {
+      "index": 2,
+      "text": "'What if you just miscounted?' / 'That's a possibility.'",
+      "characters": [
+        "Dr. Templeton",
+        "Larry David"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Larry is anguished over the missing 72nd virgin",
+      "punchline": "The therapist suggests the mundane, practical solution \u2014 maybe he just miscounted \u2014 and Larry genuinely considers it as a valid concern",
+      "craft_total": 7.31,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect economy \u2014 four words land a solid laugh by grounding the absurdist dream premise with the most practical possible response. The therapist plays it completely straight, which is exactly right."
+    },
+    {
+      "index": 3,
+      "text": "Larry, mid-analysis of his virgin dream, suddenly interrupts to complain about the disparity between his chair and the therapist's chair",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Dr. Templeton is making a presumably insightful observation about Larry's psychology based on the virgin dream",
+      "punchline": "Larry completely ignores the therapeutic moment to laser-focus on the fact that the therapist has a nicer chair, turning a session about existential dread into a furniture audit",
+      "craft_total": 8.24,
+      "impact_score": 8.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "This is elite Curb writing. The setup is perfect: a therapist is about to deliver meaningful insight and Larry hijacks it for the pettiest possible grievance. It's deeply character-specific \u2014 only Larry David would notice this, only Larry David would say it mid-session, and only Larry David would pursue it with the conviction of someone filing a lawsuit. The joke also seeds the chair running gag that pays dividends throughout the episode."
+    },
+    {
+      "index": 4,
+      "text": "'You have taken the good chair.'",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry has been complaining about the chair disparity",
+      "punchline": "Larry's complaint escalates to a formal accusation \u2014 'You have TAKEN the good chair' \u2014 delivered with prosecutorial gravity about office furniture",
+      "craft_total": 7.0,
+      "impact_score": 6.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The formal, almost legal phrasing 'You have TAKEN the good chair' is funny because of its gravity. Larry has escalated a minor grievance into an indictment. Highly quotable line that distills Larry's character into five words."
+    },
+    {
+      "index": 5,
+      "text": "'You are the first and only patient who has ever said anything negative about that chair.' / 'I don't find that interesting at all.'",
+      "characters": [
+        "Dr. Templeton",
+        "Larry David"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Dr. Templeton tries to use Larry's chair complaint as therapeutic material",
+      "punchline": "Larry flatly refuses to let the therapist find meaning in his grievance \u2014 'I don't find that interesting at all. Well, I do, and that's my job'",
+      "craft_total": 7.14,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good back-and-forth that captures the fundamental comedy of Larry in therapy: he's there, but he refuses to engage with any therapeutic framing of his behavior. The 'that's my job' line from the therapist is a solid straight-man retort."
+    },
+    {
+      "index": 6,
+      "text": "Larry suspects the therapist isn't writing anything meaningful, just 'Chair issues'",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The therapist is writing notes, implying deep psychological analysis",
+      "punchline": "Larry guesses the therapist is writing nothing, the therapist reveals he's writing 'Chair issues,' confirming Larry's suspicion while also validating that it IS the actual issue",
+      "craft_total": 7.06,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The reveal of 'Chair issues' works because it simultaneously mocks Larry's pettiness and validates it \u2014 the therapist IS taking it seriously enough to document. Layers of irony in two words."
+    },
+    {
+      "index": 7,
+      "text": "Larry asks if the therapist actually helps him, and when asked if he can be honest, says 'I'm often never honest with you'",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Dr. Templeton invites honesty, as therapists do",
+      "punchline": "'Well, I'm often never honest with you, but here's what I'm proposing...' \u2014 Larry casually admits he has been lying to his therapist before pivoting to chair shopping",
+      "craft_total": 7.59,
+      "impact_score": 7.17,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'I'm often never honest with you' is a genuinely funny line \u2014 the grammatically weird 'often never' captures the offhand casualness with which Larry admits to years of therapeutic dishonesty. Pure Larry David economy of language."
+    },
+    {
+      "index": 8,
+      "text": "Larry proposes that the solution to his therapy issues is for the therapist to go chair shopping, and offers to accompany him",
+      "characters": [
+        "Larry David",
         "Dr. Templeton"
       ],
       "joke_types": [
         "absurdist",
         "character_comedy"
       ],
-      "setup": "Larry describes having a dream with 71 virgins who want to have sex with him",
-      "punchline": "He's too preoccupied with finding the missing 72nd virgin to enjoy any of them",
-      "craft_total": 7.64,
-      "impact_score": 7.75,
-      "quotability": 7.0,
+      "setup": "Larry has been complaining about the chair all session",
+      "punchline": "He formally proposes 'I think you should go chair shopping' as the therapeutic prescription, and even offers to come along \u2014 reframing the therapist as the patient",
+      "craft_total": 7.52,
+      "impact_score": 7.0,
+      "quotability": 6.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Larry David character moment - taking a fantasy scenario and making it neurotic. The absurd priorities reveal his obsessive personality beautifully."
+      "explanation": "The inversion is satisfying: Larry has fully reversed the therapist/patient dynamic. He's now diagnosing the therapist and prescribing chair shopping as the cure. The offer to come along is a perfect escalating beat. This seeds the payoff chair shopping scene at the end."
     },
     {
-      "index": 2,
-      "text": "Dr. Templeton: 'You are the first and only patient who has ever said anything negative about that chair'",
+      "index": 9,
+      "text": "Larry catches Dr. Templeton doing a 'sneaky watch peek' to end the session",
       "characters": [
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "deadpan_understatement",
-        "irony_sarcasm"
-      ],
-      "setup": "Larry complains extensively about the uncomfortable chair",
-      "punchline": "Therapist deadpans that Larry is literally the only patient to ever complain",
-      "craft_total": 6.76,
-      "impact_score": 6.67,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good straight-man response that highlights Larry's unique neurosis. Simple but effective."
-    },
-    {
-      "index": 3,
-      "text": "Larry offers to go chair shopping with his therapist",
-      "characters": [
-        "Larry",
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "absurdist",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry has been complaining about the chair situation",
-      "punchline": "Suggests he'll personally help his therapist shop for better chairs",
-      "craft_total": 7.35,
-      "impact_score": 7.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Escalates the chair complaint into an absurd offer. Sets up the callback that pays off later."
-    },
-    {
-      "index": 4,
-      "text": "Sneaky watch peek conversation - Larry calls out the therapist's time-checking",
-      "characters": [
-        "Larry",
+        "Larry David",
         "Dr. Templeton"
       ],
       "joke_types": [
         "observational",
-        "cringe_discomfort"
-      ],
-      "setup": "Therapist checks his watch to end the session",
-      "punchline": "Larry confronts him about the 'sneaky watch peek' and suggests putting a clock behind the patient",
-      "craft_total": 6.97,
-      "impact_score": 6.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Another Larry observation about social awkwardness. 'Sneaky watch peek' is a memorable phrase."
-    },
-    {
-      "index": 5,
-      "text": "Larry: 'No, I loathe them. They're disgusting.' about truffles after Dr. Templeton gushes about truffle season",
-      "characters": [
-        "Larry",
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Therapist enthusiastically describes truffle season",
-      "punchline": "Larry's blunt, unfiltered disgust",
-      "craft_total": 6.67,
-      "impact_score": 6.5,
-      "quotability": 6.0,
+      "setup": "The therapist checks his watch to signal the session is over",
+      "punchline": "Larry calls him out for the 'sneaky watch peek' and suggests putting a clock behind him \u2014 a perfectly observed social transgression that Larry weaponizes",
+      "craft_total": 7.65,
+      "impact_score": 7.33,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Larry's inability to politely agree or deflect - just pure honest disgust delivered matter-of-factly."
+      "explanation": "'Sneaky watch peek' is a great coinage for a universally recognized but rarely named behavior. Larry's suggestion about the clock is practical and thoughtful, which makes it funnier \u2014 he's genuinely trying to improve the therapist's practice while also criticizing him."
     },
     {
-      "index": 6,
-      "text": "Larry tells therapist 'any time you wanna get rid of me as a patient, just say I've had enough'",
+      "index": 10,
+      "text": "Larry reveals he loathes truffles ('They're disgusting') while Dr. Templeton glows about truffle season",
       "characters": [
-        "Larry",
+        "Larry David",
         "Dr. Templeton"
       ],
       "joke_types": [
         "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "End of therapy session",
-      "punchline": "Larry gives his therapist permission to fire him as a patient",
-      "craft_total": 7.18,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Larry self-awareness about being difficult. Subverts normal patient-therapist dynamic."
-    },
-    {
-      "index": 7,
-      "text": "Doesn't cost you a nickel... She's excited to be with me. She wants to please me.",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Continuing explanation of the dating scheme",
-      "punchline": "Larry's gleeful description of the power dynamic advantages",
-      "craft_total": 7.05,
-      "impact_score": 6.75,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Larry's delight in exploiting the professional relationship dynamic is character-specific cringe comedy."
-    },
-    {
-      "index": 8,
-      "text": "Richard Lewis's outfit looks like 'the Little Drummer Boy's funeral - this is what he's wearing in the casket'",
-      "characters": [
-        "Larry",
-        "Richard Lewis"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "wordplay_pun"
-      ],
-      "setup": "Richard Lewis is dressed pretentiously at his art show",
-      "punchline": "Larry's specific visual comparison to funeral attire for a Christmas character",
-      "craft_total": 7.86,
-      "impact_score": 8.17,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliantly specific and visual insult. The Christmas/funeral juxtaposition is unexpectedly perfect."
-    },
-    {
-      "index": 9,
-      "text": "Richard Lewis's delusional self-portrait - paints himself as he looked 50 years ago but insists it's current",
-      "characters": [
-        "Larry",
-        "Richard Lewis"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
-      ],
-      "setup": "Lewis shows Larry a painting he claims is a current self-portrait",
-      "punchline": "Larry points out it looks like him from 50 years ago, Lewis insists it's accurate",
-      "craft_total": 7.45,
-      "impact_score": 7.5,
+      "setup": "Dr. Templeton enthusiastically describes going to a different restaurant every night for truffle season and asks if Larry likes truffles",
+      "punchline": "'No, I loathe them. They're disgusting.' \u2014 delivered flatly while the therapist beams",
+      "craft_total": 6.57,
+      "impact_score": 6.0,
       "quotability": 6.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect character delusion moment. Lewis's vanity creates the comedy through self-deception."
-    },
-    {
-      "index": 10,
-      "text": "That's you? What do you think a self portrait means?... That's like you from 50 years ago!",
-      "characters": [
-        "Larry",
-        "Richard Lewis"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
-      ],
-      "setup": "Richard shows Larry his self-portrait painting",
-      "punchline": "Larry's brutal honesty about how unrealistic the self-portrait is",
-      "craft_total": 6.93,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Classic Larry-Richard dynamic - Larry's inability to lie about Richard's delusions."
+      "explanation": "Seeds the truffle running gag beautifully. The deadpan delivery of 'I loathe them' against the therapist's genuine joy is funny, and it sets up multiple payoffs. Gets a rewatch bonus because viewers know what's coming."
     },
     {
       "index": 11,
-      "text": "Cheryl questions Larry's 'two and two' logic - 'I don't see the two and two'",
+      "text": "Larry offers to leave as a patient if the therapist has 'had enough' \u2014 framing quitting therapy as doing the therapist a favor",
       "characters": [
-        "Cheryl",
-        "Larry"
+        "Larry David",
+        "Dr. Templeton"
       ],
       "joke_types": [
-        "setup_punchline",
-        "wordplay_pun"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Larry claims he's putting 'two and two together' about Kenny's death",
-      "punchline": "Cheryl literally doesn't see what the 'two and two' are in his speculation",
-      "craft_total": 7.39,
-      "impact_score": 7.25,
-      "quotability": 7.0,
+      "setup": "Session is wrapping up",
+      "punchline": "Larry magnanimously offers the therapist an easy out: 'Any time you wanna get rid of me as a patient, just say I've had enough' \u2014 positioning himself as a burden being gracious rather than acknowledging he's the difficult one",
+      "craft_total": 7.15,
+      "impact_score": 6.75,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good straight-man response that highlights the absurdity of Larry's reasoning through literal interpretation of the idiom."
+      "explanation": "Solid character comedy \u2014 Larry has zero self-awareness that he is an exhausting patient and frames his offer as an act of generosity. The therapist's 'Oh, dear God' reaction is the punctuation."
     },
     {
       "index": 12,
-      "text": "Larry: 'You're running with the bulls. It'd be shocking if he didn't die.'",
+      "text": "Dr. Templeton's visible reaction to Larry's offer \u2014 'Oh, dear God. Oh, dear.'",
       "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "observational"
-      ],
-      "setup": "Everyone is shocked that Kenny died running with bulls",
-      "punchline": "Larry points out that death is the expected outcome of bull running",
-      "craft_total": 7.52,
-      "impact_score": 7.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark but logical observation delivered with Larry's characteristic inappropriate timing and bluntness."
-    },
-    {
-      "index": 13,
-      "text": "Larry: 'Yeah, but she's not a prostitute' / 'But you weren't paying her for it' explaining the difference between Cheryl and a prostitute",
-      "characters": [
-        "Larry",
-        "Cheryl"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Cheryl compares herself to the prostitute Kenny was trying to impress",
-      "punchline": "Larry clinically explains the transactional difference",
-      "craft_total": 7.2,
-      "impact_score": 7.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Larry's matter-of-fact clarification about payment in front of his wife creates perfect awkwardness."
-    },
-    {
-      "index": 14,
-      "text": "Usually you don't have to impress a prostitute",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "dark_subversive"
-      ],
-      "setup": "Discussion about men doing crazy things to impress women",
-      "punchline": "Larry notes that prostitutes are transactional, not impressed by stunts",
-      "craft_total": 7.28,
-      "impact_score": 7.17,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfectly logical but inappropriate observation. The matter-of-fact delivery makes it funnier."
-    },
-    {
-      "index": 15,
-      "text": "Larry asks 'do they throw in the balls?' about gender reassignment surgery",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "observational"
-      ],
-      "setup": "Discussion of transition surgery timing",
-      "punchline": "Larry's crudely practical question about surgical package deals",
-      "craft_total": 6.91,
-      "impact_score": 7.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Inappropriate but characteristically blunt Larry question. The casual vulgarity in sensitive context creates cringe."
-    },
-    {
-      "index": 16,
-      "text": "Dinner? It's 3:30... Hey, you better be at the memorial.",
-      "characters": [
-        "Marty",
-        "Larry"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Larry and Cheryl claim they have an early dinner",
-      "punchline": "Marty's incredulity at calling 3:30 'dinner' followed by mild threat",
-      "craft_total": 6.7,
-      "impact_score": 6.75,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good observational comedy about the absurdity of having 'dinner' at 3:30 PM."
-    },
-    {
-      "index": 17,
-      "text": "Larry brings up the chair disparity with Cheryl, she's never noticed chairs during therapy",
-      "characters": [
-        "Larry",
-        "Cheryl"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Larry asks Cheryl about the therapist's chair situation",
-      "punchline": "Cheryl has never even thought about chairs during therapy",
-      "craft_total": 6.79,
-      "impact_score": 6.75,
-      "quotability": 5.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Good callback that shows Larry's obsession vs normal person's priorities. Highlights his unique fixations."
-    },
-    {
-      "index": 18,
-      "text": "Dr. Templeton connection to truffle season - Larry realizes the coincidence",
-      "characters": [
-        "Larry",
-        "Cheryl"
-      ],
-      "joke_types": [
-        "callback",
-        "setup_punchline"
-      ],
-      "setup": "Cheryl mentions going to restaurant, Larry mentions truffle season",
-      "punchline": "Larry realizes Dr. Templeton told him about truffle season",
-      "craft_total": 6.72,
-      "impact_score": 6.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Connects earlier truffle mention, building the running theme. Sets up later confidentiality breach."
-    },
-    {
-      "index": 19,
-      "text": "Short fly penis problem - can't get penis out of pants with small fly",
-      "characters": [
-        "Larry",
-        "Leon"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry struggling with pants",
-      "punchline": "Fly is too small to extract penis for bathroom use",
-      "craft_total": 6.19,
-      "impact_score": 6.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Physical comedy setup. Slightly crude but establishes the pants issue that becomes plot point."
-    },
-    {
-      "index": 20,
-      "text": "Leon's tiddlywinks penis technique - 'press down on the shaft, allows your head to pop up'",
-      "characters": [
-        "Leon"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "setup_punchline"
-      ],
-      "setup": "Larry's penis extraction problem",
-      "punchline": "Leon demonstrates specific technique using tiddlywinks analogy",
-      "craft_total": 7.22,
-      "impact_score": 7.33,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Creative analogy and Leon's helpful but crude advice. 'Tiddlywinks' comparison is unexpectedly perfect."
-    },
-    {
-      "index": 21,
-      "text": "Leon's pants theory - manufactured in country with small penises vs big penises",
-      "characters": [
-        "Leon"
-      ],
-      "joke_types": [
-        "absurdist",
-        "observational"
-      ],
-      "setup": "Discussion of why some pants have small flies",
-      "punchline": "Geographic penis size determines pants manufacturing specifications",
-      "craft_total": 7.7,
-      "impact_score": 7.83,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Leon's unique worldview creates absurd but internally logical theory. Character-specific humor."
-    },
-    {
-      "index": 22,
-      "text": "Leon's toilet water penis story - 'my johnson hangs in the water'",
-      "characters": [
-        "Leon"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "escalation"
-      ],
-      "setup": "Leon explaining his big penis advantages",
-      "punchline": "Claims it hangs in toilet water when sitting",
-      "craft_total": 6.16,
-      "impact_score": 6.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Leon's characteristic bragging escalated to absurd level. Gets laugh but relies on crude shock value."
-    },
-    {
-      "index": 23,
-      "text": "Richard Lewis always takes the good seat at restaurants - Larry strategizes arriving early",
-      "characters": [
-        "Larry",
-        "Jeff"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Larry complains Lewis always gets the better seat",
-      "punchline": "Plans to arrive increasingly early to beat him to good seat",
-      "craft_total": 7.23,
-      "impact_score": 7.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Sets up the restaurant confrontation. Shows Larry's competitive nature over trivial matters."
-    },
-    {
-      "index": 24,
-      "text": "Jeff's open house sex revelation - had sex in every house for sale in Brentwood",
-      "characters": [
-        "Jeff",
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Jeff's fake house hunting dates",
-      "punchline": "Reveals he's had sex in every available house including one in escrow",
-      "craft_total": 7.49,
-      "impact_score": 8.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Escalates the dating scheme to absurd levels. Jeff's shamelessness creates comedy through excess."
-    },
-    {
-      "index": 25,
-      "text": "Jeff: 'And let's say I'm driving around a different neighborhood and I see a house that's for sale, gets me kind of horny.'",
-      "characters": [
-        "Jeff"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Jeff explaining his real estate sexual strategy",
-      "punchline": "For Sale signs as aphrodisiac",
-      "craft_total": 7.29,
-      "impact_score": 7.25,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfectly absurd sexual conditioning - real estate signs as turn-on is both unexpected and perfectly in character."
-    },
-    {
-      "index": 26,
-      "text": "Leon eavesdropping and wanting house location - 'Tell me where that fucking house is at'",
-      "characters": [
-        "Leon"
+        "Dr. Templeton"
       ],
       "joke_types": [
         "reaction_beat",
         "character_comedy"
       ],
-      "setup": "Leon was supposed to leave but stayed to listen",
-      "punchline": "Demands to know where the sex house is located",
-      "craft_total": 7.15,
-      "impact_score": 7.5,
+      "setup": "Larry has just offered to quit therapy as a favor",
+      "punchline": "The therapist's existential 'Oh, dear God. Oh, dear.' \u2014 the most un-therapeutic response possible, confirming everything we suspected about how he really feels about Larry",
+      "craft_total": 7.34,
+      "impact_score": 7.0,
       "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect reaction beat. The therapist's professional veneer completely collapses. 'Oh, dear God. Oh, dear.' is a therapist having a moment of genuine despair about their patient \u2014 the second 'Oh, dear' suggesting he needed a moment to process before the full weight of his situation hit him again."
+    },
+    {
+      "index": 13,
+      "text": "Larry's 'fake date as a house viewing' scheme \u2014 using real estate showings as free dates where the realtor is motivated to please him",
+      "characters": [
+        "Larry David",
+        "Jeff Greene"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Larry spots an attractive real estate agent at an art gallery",
+      "punchline": "He explains his plan: go house hunting as a date without it being a date \u2014 she's excited, motivated to please, and he doesn't have to spend a nickel on dinner",
+      "craft_total": 7.76,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Curb premise-comedy: Larry has found an absurd but internally logical loophole in social convention. The scheme is perfectly explained and sets up the escalating open-house sex gag later. 'Doesn't cost you a nickel' and 'She wants to please me' are great character-specific beats."
+    },
+    {
+      "index": 14,
+      "text": "Richard Lewis's art show outfit described as 'the Little Drummer Boy's funeral \u2014 this is what he's wearing in the casket'",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Larry arrives at Richard Lewis's art opening and sees his elaborate, pretentious outfit",
+      "punchline": "'It looks like the Little Drummer Boy's funeral. This is what he's wearing in the casket.'",
+      "craft_total": 7.91,
+      "impact_score": 8.0,
+      "quotability": 9.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the best lines in the episode. 'The Little Drummer Boy's funeral' is an inspired, specific, deeply weird image that perfectly captures the kind of ornate, theatrical mourning-costume energy of a pretentious artist's opening-night outfit. The addition of 'this is what he's wearing in the casket' layers on a second beat that makes it even funnier. Highly quotable, original, economical. Earns its score."
+    },
+    {
+      "index": 15,
+      "text": "Lewis reveals he never showed Larry his paintings because he knew Larry would 'mock and destroy' him",
+      "characters": [
+        "Richard Lewis",
+        "Larry David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "It's a big night for Lewis \u2014 his art opening",
+      "punchline": "He casually admits he withheld his art from his best friend of decades specifically because Larry would destroy him \u2014 said with complete resignation, not anger",
+      "craft_total": 6.51,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character beat that reveals the Larry/Lewis dynamic \u2014 their friendship is built on mutual tolerance of Larry's brutal honesty. Lewis has learned to protect himself. The resigned delivery makes it funnier than outrage would."
+    },
+    {
+      "index": 16,
+      "text": "Lewis's self-portrait looks nothing like him \u2014 'That's like you from 50 years ago!' / 'No, this is me now.' / 'You honestly feel you look like that? 100%.'",
+      "characters": [
+        "Larry David",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Lewis proudly shows Larry a self-portrait he just sold",
+      "punchline": "The portrait apparently depicts a much younger, better-looking man, and Lewis insists with complete conviction it is an accurate current likeness",
+      "craft_total": 6.91,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Lewis's absolute certainty that the flattering portrait is an accurate likeness \u2014 '100%' \u2014 is a perfect character beat. It plays on Lewis's real-life vanity and neurosis."
+    },
+    {
+      "index": 17,
+      "text": "'Maybe you could paint me with hair.'",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Larry is considering commissioning a portrait from Lewis",
+      "punchline": "His only request: paint him with hair \u2014 delivered as a perfectly reasonable, low-key ask",
+      "craft_total": 7.38,
+      "impact_score": 7.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect economy \u2014 five words, big laugh. The specificity of 'with hair' as the singular aspiration is funny, and it's delivered as such a casual, obvious request. Highly quotable."
+    },
+    {
+      "index": 18,
+      "text": "Larry's detailed speculative narrative about how Kenny got involved with a prostitute \u2014 'I'm just putting two and two together'",
+      "characters": [
+        "Larry David",
+        "Susie Greene"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Susie mentions that Marty Funkhouser's nephew died after getting involved with a prostitute in Spain",
+      "punchline": "Larry constructs an elaborate, oddly specific narrative (high school senior, falls in love with prostitute, follows her to Spain) and insists he's 'just putting two and two together' despite the total absence of any supporting facts",
+      "craft_total": 7.36,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Larry pattern: constructing confident narratives from zero evidence and refusing to back down. The repeated 'two and two' insistence while Susie points out there's really just 'one and one' is a good escalating argument beat."
+    },
+    {
+      "index": 19,
+      "text": "'Well, that's not so shocking. You're running with the bulls. It'd be shocking if he didn't die.'",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "dark_subversive"
+      ],
+      "setup": "Everyone is reacting with shock and grief to Kenny's death from being trampled by bulls",
+      "punchline": "Larry matter-of-factly points out that death is the expected outcome when you run with bulls \u2014 the REAL shock would be surviving",
+      "craft_total": 7.83,
+      "impact_score": 7.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Genuinely excellent joke. The logic is airtight \u2014 you ARE courting death when running with bulls, so shock at death is irrational. Larry's deadpan application of pure logic to a moment of grief is both funny and uncomfortable. The inversion ('it'd be shocking if he didn't die') is structurally crisp. Highly quotable. Earns 8+."
+    },
+    {
+      "index": 20,
+      "text": "Jeff's horseback riding digression \u2014 tried to impress Susie by galloping and almost fell off \u2014 'Yeah, but she's not a prostitute' / 'But I was having sex with her'",
+      "characters": [
+        "Jeff Greene",
+        "Susie Greene",
+        "Larry David"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Conversation about why a man would try to impress a prostitute; Larry says men do stupid things to impress women",
+      "punchline": "Jeff's story about almost falling off a horse to impress Susie is a sweet moment until the punchline exchange: 'She's not a prostitute' / 'But I was having sex with her' \u2014 implying the 'impress to have sex' dynamic is the same regardless",
+      "craft_total": 7.4,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good multi-beat joke. Jeff's romantic story is undercut by the clinical 'but I was having sex with her' equivalence \u2014 the logic being that all male performance is transactional. Susie's flat 'but you weren't paying her for it' and Jeff's immediate 'okay' is a great micro-beat."
+    },
+    {
+      "index": 21,
+      "text": "Marty Funkhouser mentions his daughter is transitioning mid-condolence conversation, as a parenthetical",
+      "characters": [
+        "Marty Funkhouser"
+      ],
+      "joke_types": [
+        "misdirection",
+        "character_comedy"
+      ],
+      "setup": "Marty is describing his grief over Kenny's death: 'He's like a son I never had'",
+      "punchline": "He immediately pivots: 'Although, my daughter is transitioning.' \u2014 presented as a mild aside, a 'now that I think about it' correction to his 'son I never had' statement",
+      "craft_total": 8.08,
+      "impact_score": 8.0,
+      "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Leon's opportunism and directness. His immediate interest in the practical application is perfectly in character."
+      "explanation": "Structurally elegant. 'He's like a son I never had' sets up a sentimental beat, and then 'although, my daughter is transitioning' \u2014 delivered completely casually \u2014 corrects the premise in the most unexpected direction. The logic (he actually is getting a son, sort of) is what makes it work rather than shock value alone. Gets a rewatch bonus for the layered structure."
+    },
+    {
+      "index": 22,
+      "text": "'When does she get the penis?' / 'He's talking about it.' / 'Well, if he gets the penis, do they throw in the balls?'",
+      "characters": [
+        "Larry David",
+        "Marty Funkhouser"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Marty mentions his daughter is transitioning; Larry asks about the process",
+      "punchline": "'If he gets the penis, do they throw in the balls?' \u2014 Larry applying his consumer/negotiation mindset to gender reassignment surgery, as if it were a package deal at a furniture store",
+      "craft_total": 7.81,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The 'throw in the balls' line is perfectly Larry \u2014 it's not malicious, it's genuinely the question Larry would ask, treating a profound personal decision as a retail transaction. The character integration is what saves it from being merely provocative."
+    },
+    {
+      "index": 23,
+      "text": "Larry calls Cheryl to complain about the therapist's chair \u2014 'I've never thought about the chair when I was in therapy'",
+      "characters": [
+        "Larry David",
+        "Cheryl David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "reaction_beat"
+      ],
+      "setup": "Larry immediately calls Cheryl after leaving the session to validate his chair grievance",
+      "punchline": "Cheryl's response \u2014 'I've never thought about the chair when I was in therapy' \u2014 delivered with the mild, baffled exasperation of someone who has known Larry for decades",
+      "craft_total": 6.97,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Functional callback that reinforces the chair gag and characterizes Cheryl's reasonable normalcy against Larry's obsession. Not exceptional, but does its job."
+    },
+    {
+      "index": 24,
+      "text": "'I'm only seeing him because of the whole fatwa business, that's all. Believe me.'",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Cheryl says she's glad Larry is seeing a therapist",
+      "punchline": "Larry insists he's only in therapy due to the fatwa \u2014 not for any psychological reasons \u2014 the implication being that all his behavior in the session was entirely normal and warranted",
+      "craft_total": 6.77,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The 'believe me' sells it \u2014 Larry is defensive about not needing therapy, unaware of how insane his session was. Good character work."
+    },
+    {
+      "index": 25,
+      "text": "Larry reveals Dr. Templeton told him it's truffle season \u2014 'What do you talk about in your sessions?'",
+      "characters": [
+        "Cheryl David",
+        "Larry David"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Larry casually mentions truffle season, which Cheryl knows is Dr. Templeton's obsession",
+      "punchline": "'Dr. Templeton told me.' / 'What do you talk about in your sessions?' \u2014 the implication being Larry spends therapy discussing the therapist's food preferences rather than his own issues",
+      "craft_total": 7.32,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good callback payoff. The truffle detail planted in the therapy scene pays off here as evidence that Larry's sessions are spent interrogating the therapist rather than doing therapy."
+    },
+    {
+      "index": 26,
+      "text": "Larry's pants have a short fly \u2014 he can't get his penis out",
+      "characters": [
+        "Larry David",
+        "Leon Black"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "character_comedy"
+      ],
+      "setup": "Larry is at the bathroom/urinal with Leon, struggling with his pants",
+      "punchline": "'There's not enough room to get my hand in there to get the penis out. Can't get my penis out of my pants?' \u2014 delivered with genuine frustration as if this is a serious design flaw",
+      "craft_total": 7.03,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Seeds the short fly running gag that pays off repeatedly. The setup is relatable \u2014 anyone who has worn poorly made pants \u2014 but escalated to absurdity. Gets rewatch bonus as the setup for the tiddlywink payoff."
     },
     {
       "index": 27,
-      "text": "Patient-doctor vs doctor-patient confidentiality distinction",
+      "text": "Leon demonstrates the 'index finger press down on the shaft, allows the head to pop up' technique \u2014 'Like tiddlywinks'",
       "characters": [
-        "Larry",
+        "Leon Black",
+        "Larry David"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "absurdist"
+      ],
+      "setup": "Larry can't get his penis out through the short fly",
+      "punchline": "Leon has an elaborate, practiced technique: press down on the shaft, pop the head up \u2014 'Like tiddlywinks' \u2014 a surprisingly precise and expert solution to a niche problem",
+      "craft_total": 7.71,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The tiddlywinks analogy is inspired \u2014 it's specific, unexpected, and oddly accurate as a mechanical description. That Leon has an expert, field-tested technique for this niche problem is characteristically perfect for his character. 'Like tiddlywinks' is an all-time Curb line. Earns its 8."
+    },
+    {
+      "index": 28,
+      "text": "Leon's theory that the pants were 'manufactured in a country that has small penises' \u2014 'So these pants fit the penis from whence they came'",
+      "characters": [
+        "Leon Black"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Larry's pants have an inexplicably small fly",
+      "punchline": "Leon's confident anthropological/commercial theory: they were made in a country with small penises, hence the small fly \u2014 'So these pants fit the penis from whence they came'",
+      "craft_total": 7.47,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'From whence they came' in Leon's voice is a great comedy incongruity \u2014 the formal/archaic phrasing from someone who moments ago said 'big-ass dicks.' Leon's confident delivery of pseudo-anthropological consumer theory is peak Leon character work."
+    },
+    {
+      "index": 29,
+      "text": "Leon claims he buys pants from Jamaica for men with 'big-ass fucking johnsons' \u2014 his johnson hangs in the toilet water when he sits down",
+      "characters": [
+        "Leon Black"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Leon explains his philosophy of penis-accommodating trouser shopping",
+      "punchline": "The escalation: not just big, but so large it hangs in the water when sitting on the toilet, with a mime of it going in",
+      "craft_total": 6.93,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Leon escalation \u2014 he takes the premise to its logical extreme with total conviction. The physical demonstration ('it goes in like this') pushes it into visual comedy territory. Pure character work."
+    },
+    {
+      "index": 30,
+      "text": "Larry has never had lunch with Richard Lewis in 20 years without looking at a wall \u2014 'I've never had lunch with him in 20 years where I haven't been looking at a wall'",
+      "characters": [
+        "Jeff Greene",
+        "Larry David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Jeff warns Larry to get to the restaurant early",
+      "punchline": "Jeff reveals the reason: Lewis always takes the good seat, leaving whoever he's with staring at a wall for 20 years \u2014 a specific, long-suffering complaint",
+      "craft_total": 6.97,
+      "impact_score": 6.75,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character-specific detail that also sets up the restaurant scene payoff. '20 years of looking at a wall' is a funny specific grievance. The idea that this has been a known, unaddressed problem for two decades is very Curb."
+    },
+    {
+      "index": 31,
+      "text": "Larry and Richard Lewis's escalating seat-time war \u2014 both arrived absurdly early, Lewis was there 10 minutes before Larry who was 20 minutes early",
+      "characters": [
+        "Larry David",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry arrives 20 minutes early to beat Lewis to the good seat",
+      "punchline": "Lewis was already there \u2014 10 minutes before Larry, meaning he arrived 30 minutes before the reservation",
+      "craft_total": 7.75,
+      "impact_score": 7.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Perfect comedic escalation of the setup \u2014 the arms race logic is satisfying. The math is laid out explicitly ('20 minutes early, he was here 10 minutes before me, that puts you here a half hour before the reservation') which makes it funnier."
+    },
+    {
+      "index": 32,
+      "text": "Larry had sex in the open house, then ate cookies, then took a nap on the staging furniture",
+      "characters": [
+        "Larry David",
+        "Jeff Greene"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry used the fake-date house viewing scheme and reveals it worked",
+      "punchline": "The escalation: had sex \u2192 had cookies he brought (pre-planned) \u2192 took a nap on the staging furniture \u2014 each beat more audacious than the last",
+      "craft_total": 7.78,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The cookies are the key detail \u2014 he brought them, suggesting premeditation and comfort. 'Took a nap on the staging furniture' is the third escalating beat that makes this great. The nap suggests such complete comfort and ownership that it's perfect character comedy."
+    },
+    {
+      "index": 33,
+      "text": "Leon was listening to the whole open-house sex conversation from outside \u2014 'You said leave, you didn't say I couldn't come back' \u2014 now demands the address",
+      "characters": [
+        "Leon Black",
+        "Larry David",
+        "Jeff Greene"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "misdirection"
+      ],
+      "setup": "Larry asked Leon to leave so he could talk privately with Jeff about the open house affair",
+      "punchline": "Leon has been listening from outside using a technicality: 'You said leave, you didn't say I couldn't come back' \u2014 now demands the address of the house",
+      "craft_total": 7.78,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Leon's technicality defense is a perfect character beat \u2014 it's exactly what Leon would do, and 'Now tell me where that fucking house is at' is a great punchline that reveals his entire motivation for coming back. The escalating demand from information to action is very Leon."
+    },
+    {
+      "index": 34,
+      "text": "Larry interrupts his own fatwa nightmare mid-telling to let Dr. Templeton discuss the truffle oil gift from Cheryl",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry is in therapy describing a nightmare about the fatwa \u2014 a genuinely pressing concern given the Rushdie connection",
+      "punchline": "The therapist stops him to pivot to the truffle oil gift from Cheryl \u2014 prioritizing his own feelings about a gift over his patient's existential security threat",
+      "craft_total": 7.97,
+      "impact_score": 8.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The inversion of priorities is exactly right \u2014 the therapist hijacks the session about Larry's terror to discuss his own feelings about a gift, which is exactly what Larry has been doing all along. The truffle callback is satisfying."
+    },
+    {
+      "index": 35,
+      "text": "Larry insists 'patient-doctor confidentiality' is a thing; Dr. Templeton corrects him \u2014 it's 'doctor-patient confidentiality' \u2014 'and that's a whole different ball game'",
+      "characters": [
+        "Larry David",
         "Dr. Templeton"
       ],
       "joke_types": [
         "wordplay_pun",
-        "setup_punchline"
+        "character_comedy"
       ],
-      "setup": "Larry mentions breach of patient-doctor confidentiality",
-      "punchline": "Dr. Templeton corrects that only doctor-patient confidentiality exists, not the reverse",
-      "craft_total": 7.69,
-      "impact_score": 7.25,
-      "quotability": 7.5,
+      "setup": "Larry accuses Dr. Templeton of a 'breach of patient-doctor confidentiality'",
+      "punchline": "The therapist corrects the word order \u2014 'doctor-patient confidentiality' \u2014 and declares it 'a whole different ball game,' implying the reversed phrase has an entirely different meaning (which it doesn't)",
+      "craft_total": 8.21,
+      "impact_score": 8.33,
+      "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Clever wordplay that makes a real distinction. The technical correction undermines Larry's complaint perfectly."
+      "explanation": "One of the best jokes in the episode. The therapist's pedantic correction \u2014 'that's doctor-patient confidentiality, and that's a whole different ball game' \u2014 is a masterclass in deflection through semantic nonsense. It's not a different thing at all, and both characters know it, but the therapist says it with such authority that it almost works. The absurdist confidence in a distinction that doesn't exist is very Curb. Highly quotable, structurally crisp. Earns 8+."
     },
     {
-      "index": 28,
-      "text": "Circle of trust demonstration with therapist's arms",
+      "index": 36,
+      "text": "Dr. Templeton's 'circle of trust' arm demonstration \u2014 Larry refuses to contribute his arms",
       "characters": [
         "Dr. Templeton",
-        "Larry"
+        "Larry David"
       ],
       "joke_types": [
         "physical_slapstick",
-        "cringe_discomfort"
+        "character_comedy"
       ],
-      "setup": "Dr. Templeton wants to demonstrate circle of trust concept",
-      "punchline": "Larry refuses to participate, therapist does it alone with his own arms",
-      "craft_total": 6.75,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
+      "setup": "Therapist tries to explain the therapeutic concept of a 'circle of trust' using arm gestures",
+      "punchline": "Larry refuses to participate physically \u2014 'I'd rather not' \u2014 so the therapist has to do it alone with his own arms, creating a pathetic one-person circle of trust",
+      "craft_total": 6.94,
+      "impact_score": 6.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Physical awkwardness as therapist tries new-age demonstration. Larry's refusal makes it more awkward."
+      "explanation": "Good physical beat. Larry's refusal to participate in therapy exercises is on-brand, and the therapist doing the circle alone with his own arms is a quietly pathetic image that works perfectly in the Curb visual register."
     },
     {
-      "index": 29,
-      "text": "Breakthrough argument - Larry insists it's not a breakthrough while therapist writes it down",
+      "index": 37,
+      "text": "Larry brings up the short fly pants in therapy \u2014 'You ever had a pair of pants like that where you can't get your penis out?' \u2014 and the therapist has had the SAME problem and knows the tiddlywink technique",
       "characters": [
-        "Larry",
+        "Larry David",
         "Dr. Templeton"
-      ],
-      "joke_types": [
-        "escalation",
-        "cringe_discomfort"
-      ],
-      "setup": "Therapist declares Larry's apology is a breakthrough",
-      "punchline": "Larry repeatedly denies it's a breakthrough while therapist writes 'breakthrough' anyway",
-      "craft_total": 7.2,
-      "impact_score": 7.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Escalating argument over therapeutic interpretation. Larry's resistance to being analyzed creates comedy."
-    },
-    {
-      "index": 30,
-      "text": "Tiddlywinks callback in therapy - therapist knows the same penis technique",
-      "characters": [
-        "Dr. Templeton",
-        "Larry"
       ],
       "joke_types": [
         "callback",
-        "setup_punchline"
+        "character_comedy"
       ],
-      "setup": "Larry describes short fly problem to therapist",
-      "punchline": "Therapist knows exact same tiddlywinks technique Leon taught",
-      "craft_total": 7.04,
-      "impact_score": 7.5,
-      "quotability": 8.0,
+      "setup": "Larry pivots from breakthrough discussion to describing his short fly pants problem in a therapy session",
+      "punchline": "The therapist has had the same problem and independently confirms the identical tiddlywink technique \u2014 the two completely different worlds (Larry/Leon bathroom, therapy office) have the same solution",
+      "craft_total": 8.01,
+      "impact_score": 8.33,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Excellent callback that connects scenes. The universal knowledge of this technique is absurdly perfect."
+      "explanation": "This is the best structural joke in the episode. The callback is completely earned: the same obscure, oddly specific technique (tiddlywinks) is independently confirmed by the patrician therapist and street-smart Leon. The convergence of these two completely different worlds on the identical solution is delightfully absurd. The shared 'Tiddlywinks!' recognition is a moment of genuine connection that also happens to be about penis management. Near-perfect Curb construction. Earns its score."
     },
     {
-      "index": 31,
-      "text": "The tiddlywink! Yeah! That might work. My friend told me the same thing.",
+      "index": 38,
+      "text": "Dr. Templeton recommends Barneys Warehouse sale for long-fly slacks \u2014 plants the information that becomes a running joke",
       "characters": [
         "Dr. Templeton",
-        "Larry"
+        "Larry David"
       ],
       "joke_types": [
-        "callback"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Therapist suggests same penis extraction technique as Leon",
-      "punchline": "Larry's excitement at getting same advice from therapist as from Leon",
-      "craft_total": 7.34,
-      "impact_score": 7.25,
-      "quotability": 6.0,
+      "setup": "Therapist recommends Barneys Warehouse for long-fly pants",
+      "punchline": "This mundane therapeutic recommendation becomes the seed of an escalating confidentiality crisis \u2014 information passed from therapist to Larry to Jeff to Susie, with each transmission treated as a state secret",
+      "craft_total": 7.28,
+      "impact_score": 6.67,
+      "quotability": 5.5,
       "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Nice callback connecting Leon's street wisdom with professional therapy advice."
+      "is_callback": 0,
+      "explanation": "In isolation, a mild joke. As a seed for the Barneys running gag, essential. Gets rewatch bonus because the payoff is excellent."
     },
     {
-      "index": 32,
-      "text": "Barneys Warehouse sale mention - therapist casually recommends it to Larry",
+      "index": 39,
+      "text": "Dr. Templeton reveals the clock behind Larry by gesturing \u2014 'Do you know how I know that?' \u2014 the chair shopping paid off",
       "characters": [
-        "Dr. Templeton"
+        "Dr. Templeton",
+        "Larry David"
+      ],
+      "joke_types": [
+        "callback",
+        "reaction_beat"
+      ],
+      "setup": "Larry complained about the sneaky watch peek in a previous session",
+      "punchline": "The therapist has installed a clock \u2014 his gesturing to it confirms he acted on Larry's complaint \u2014 Larry's triumphant 'Ho, ho! Look at that!' reaction",
+      "craft_total": 8.09,
+      "impact_score": 8.25,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Satisfying callback payoff \u2014 the therapist actually listened and installed the clock, validating Larry's complaint. 'I cannot tell you how happy I am about that' is a perfect Larry reaction to a tiny victory. 'All we gotta do is fix these chairs' is the ideal button."
+    },
+    {
+      "index": 40,
+      "text": "'All we gotta do is fix these chairs' \u2014 Larry's immediate pivot from gratitude to the next demand",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Larry has just celebrated the clock victory",
+      "punchline": "Without pause, he pivots to the unresolved chair issue \u2014 'All we gotta do is fix these chairs' \u2014 suggesting the clock was merely step one in his ongoing office renovation agenda",
+      "craft_total": 7.83,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Perfect button on the clock scene. Larry's inability to fully enjoy a victory before moving to the next grievance is quintessential character comedy. The delivery of 'all we gotta do' \u2014 as if this is the logical next step in an agreed-upon plan \u2014 is excellent."
+    },
+    {
+      "index": 41,
+      "text": "Larry arrives 20 minutes early to the restaurant \u2014 host says 'The rest of your party has already arrived'",
+      "characters": [
+        "Larry David",
+        "Host"
       ],
       "joke_types": [
         "setup_punchline",
         "callback"
       ],
-      "setup": "Discussion of Larry's pants problems",
-      "punchline": "Therapist suggests Barneys Warehouse sale for better pants",
-      "craft_total": 6.33,
-      "impact_score": 6.25,
-      "quotability": 5.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Plants the seed for later revelation about confidentiality breach. Seems innocent now but becomes important."
-    },
-    {
-      "index": 33,
-      "text": "Clock behind patient revelation - Larry sees therapist installed the suggested clock",
-      "characters": [
-        "Larry",
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "callback",
-        "setup_punchline"
-      ],
-      "setup": "Larry had suggested putting clock behind patient",
-      "punchline": "Therapist actually implemented Larry's suggestion",
-      "craft_total": 6.95,
-      "impact_score": 6.75,
-      "quotability": 5.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Good payoff to earlier suggestion. Shows therapist actually listened to Larry's advice."
-    },
-    {
-      "index": 34,
-      "text": "Restaurant early arrival backfire - Lewis still beats Larry despite being 20 minutes early",
-      "characters": [
-        "Larry",
-        "Richard Lewis"
-      ],
-      "joke_types": [
-        "escalation",
-        "irony_sarcasm"
-      ],
-      "setup": "Larry arrives 20 minutes early to beat Lewis to good seat",
-      "punchline": "Lewis was already there 10 minutes before Larry, making Larry 30 minutes early for nothing",
-      "craft_total": 7.78,
-      "impact_score": 8.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect escalation and subversion. Larry's plan backfires because Lewis is equally petty and competitive."
-    },
-    {
-      "index": 35,
-      "text": "Escalating early arrival threats - ending with Lewis sleeping in kitchen because restaurant bought his painting",
-      "characters": [
-        "Larry",
-        "Richard Lewis"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Both threaten increasingly early arrival times",
-      "punchline": "Lewis claims he'll sleep in kitchen due to restaurant connection from art purchase",
-      "craft_total": 8.13,
-      "impact_score": 8.75,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Brilliant escalation that callbacks the art sale. The absurdity of sleeping in restaurant kitchen to get good seat is perfect."
-    },
-    {
-      "index": 36,
-      "text": "Sex in every house in Brentwood expansion - even houses in escrow",
-      "characters": [
-        "Jeff",
-        "Larry"
-      ],
-      "joke_types": [
-        "escalation",
-        "callback"
-      ],
-      "setup": "Jeff's open house sex adventures",
-      "punchline": "Claims to have had sex in every house for sale, even ones in escrow",
-      "craft_total": 7.13,
-      "impact_score": 7.17,
+      "setup": "Larry arrives 20 minutes early to beat Lewis to the good seat, confident in his strategy",
+      "punchline": "'The rest of your party has already arrived.' \u2014 the host delivers the death blow before Larry even sees it coming",
+      "craft_total": 7.75,
+      "impact_score": 8.0,
       "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "rewatch_bonus": 0,
       "is_callback": 1,
-      "explanation": "Escalates the earlier revelation. Jeff's shameless bragging about sexual exploits in real estate."
+      "explanation": "Perfect structural beat \u2014 the information is delivered by a third party (the host), which keeps Lewis off-screen for the maximum time. Larry's 'It's unbelievable' reaction and the casual 'About 10 minutes' response makes it land hard."
     },
     {
-      "index": 37,
-      "text": "Gets me kind of horny... She is not only a good-looking woman, but she's so stylish.",
+      "index": 42,
+      "text": "Lewis threatens: 'The next time we have lunch you better set your alarm for 7:00' / 'I'm setting mine for 6:30' / 'I'll be staying up all night waiting outside the door'",
       "characters": [
-        "Jeff"
+        "Larry David",
+        "Richard Lewis"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry has lost the seat battle today",
+      "punchline": "The escalation spiral: 7am alarm \u2192 6:30am \u2192 staying up all night \u2192 sleeping in the kitchen (Lewis's trump card: they own his painting)",
+      "craft_total": 7.97,
+      "impact_score": 8.25,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The escalation is beautifully structured \u2014 each beat tops the previous in absurdity, and Lewis's 'I'll sleep in the kitchen' trump card (because they bought his painting) is a perfect Curb callback that ties the art show subplot into the seat war. Great comedic construction."
+    },
+    {
+      "index": 43,
+      "text": "Larry has been having sex in every house for sale in Brentwood, including one in escrow",
+      "characters": [
+        "Larry David",
+        "Jeff Greene"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Larry describes the ongoing fake-date house viewing scheme",
+      "punchline": "'We even had sex in a house that was in escrow' \u2014 the escalation to escrow (not even for sale, in a legal limbo) is the perfect absurdist push",
+      "craft_total": 7.5,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'In escrow' is the right escalation \u2014 it shows the scheme has expanded beyond its original logic. The matter-of-fact 'we even' construction suggests this was a natural extension of the scheme."
+    },
+    {
+      "index": 44,
+      "text": "'I need to up my game. It's a nice suit, but it's four years old.'",
+      "characters": [
+        "Jeff Greene"
       ],
       "joke_types": [
         "character_comedy",
-        "cringe_discomfort"
+        "observational"
       ],
-      "setup": "Jeff describing seeing houses for sale",
-      "punchline": "Real estate signs as sexual stimulus and shallow attraction reasoning",
-      "craft_total": 6.59,
-      "impact_score": 6.5,
+      "setup": "Jeff is describing how stylish and sharp the realtor is",
+      "punchline": "Jeff's self-assessment: his suit is 'nice' but four years old \u2014 a very Jeff insight into his own inadequacy",
+      "craft_total": 6.52,
+      "impact_score": 6.0,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Mild but functional character beat that sets up the Barneys reveal."
+    },
+    {
+      "index": 45,
+      "text": "Larry knows about Barneys Warehouse sale \u2014 'The fuck do you know from Barneys having a warehouse sale?'",
+      "characters": [
+        "Jeff Greene",
+        "Larry David"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Larry casually mentions Barneys Warehouse sale",
+      "punchline": "Jeff and Susie are shocked \u2014 this is so out of character for Larry that it must mean something, triggering a full interrogation",
+      "craft_total": 7.36,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The joke works because we know the source (the therapist) while the characters don't. Their suspicion is funny because it's misplaced \u2014 there IS a secret, but it's completely innocent. Good dramatic irony."
+    },
+    {
+      "index": 46,
+      "text": "Larry invents a cover story \u2014 he was 'surprising Susie by buying a house' \u2014 and Jeff immediately backs it up",
+      "characters": [
+        "Larry David",
+        "Jeff Greene",
+        "Susie Greene"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Susie confronts Larry about being seen with another woman in a car",
+      "punchline": "Larry claims he was secretly looking for a house as a surprise for Susie \u2014 Jeff immediately corroborates \u2014 Susie is touched, allowing the deception to work perfectly",
+      "craft_total": 7.17,
+      "impact_score": 7.17,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Character-appropriate horniness but not particularly clever or original."
+      "explanation": "Classic Curb pattern \u2014 Larry's deception accidentally lands perfectly, with the cuckolded friend providing unexpected backup. 'He's a beautiful man' from Susie is a great button."
     },
     {
-      "index": 38,
-      "text": "House surprise for Susie cover story - Larry claims he was surprising her with house purchase",
+      "index": 47,
+      "text": "Larry tries to bribe the usher at the memorial with $5 to reserve a seat near the exit",
       "characters": [
-        "Larry",
-        "Jeff",
-        "Susie"
-      ],
-      "joke_types": [
-        "misdirection",
-        "setup_punchline"
-      ],
-      "setup": "Susie catches Larry with another woman in car",
-      "punchline": "Larry claims it was house hunting to surprise Susie with purchase",
-      "craft_total": 7.06,
-      "impact_score": 7.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Quick thinking cover story that actually works. Larry's ability to improvise believable lies under pressure."
-    },
-    {
-      "index": 39,
-      "text": "Memorial seat bribery - Larry pays usher $20 to reserve seat near exit",
-      "characters": [
-        "Larry",
+        "Larry David",
         "Usher"
       ],
       "joke_types": [
         "character_comedy",
         "cringe_discomfort"
       ],
-      "setup": "Larry wants specific seat at memorial service",
-      "punchline": "Bribes usher with increasing amounts to reserve exit seat due to fatwa fears",
-      "craft_total": 7.22,
-      "impact_score": 7.25,
+      "setup": "Larry has a fatwa to worry about, so he wants the seat nearest the exit at a memorial service",
+      "punchline": "He attempts to bribe the usher with $5 \u2014 a comically insufficient amount for a bribe, at a memorial, to reserve a seat",
+      "craft_total": 7.33,
+      "impact_score": 7.17,
       "quotability": 6.5,
-      "rewatch_bonus": 1,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Larry's paranoia leads to inappropriate behavior at memorial. The bribery shows his priority of safety over respect."
+      "explanation": "$5 is the perfect amount \u2014 not an insult, not a real bribe, just exactly the amount that makes the whole transaction pathetic and funny. The usher accepts, which is its own comment on memorial service ushers."
     },
     {
-      "index": 40,
-      "text": "Dr. Templeton funeral nod explanation - 'downward nod indicating solemn hello vs upward nod for joyous occasion'",
+      "index": 48,
+      "text": "Larry's anxious reaction to seeing Dr. Templeton at the memorial \u2014 trying to interpret his nod as friendship vs. anger about the chair",
+      "characters": [
+        "Larry David",
+        "Cheryl David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "callback"
+      ],
+      "setup": "Dr. Templeton is at the memorial; Larry gave him a 'hearty hello' and got a grim nod back",
+      "punchline": "Larry can't tell if it was a standard funeral nod or a chair-grievance nod \u2014 his inability to separate the social ritual from his petty dispute is characteristically Larry",
+      "craft_total": 7.48,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good character beat \u2014 Larry genuinely cannot read a normal social signal without filtering it through his own grievances. Cheryl's 'maybe you should make it less about you' is a perfect straight-line."
+    },
+    {
+      "index": 49,
+      "text": "Larry protecting Dr. Templeton's secret at the memorial \u2014 refusing to reveal the Barneys source even though 'it's a fucking sale'",
+      "characters": [
+        "Larry David",
+        "Jeff Greene",
+        "Susie Greene"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "escalation"
+      ],
+      "setup": "Susie demands to know who told Larry about Barneys Warehouse sale",
+      "punchline": "Larry treats the trivial shopping tip as classified intelligence, refusing to reveal it under any circumstances \u2014 'Not today, not tomorrow, not ever!' \u2014 invoking doctor-patient confidentiality over a sale",
+      "craft_total": 8.13,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Larry applying the full weight of medical ethics confidentiality to protect the source of a retail sale tip is a great escalation. 'Not today, not tomorrow, not ever!' at a funeral is perfectly pitched. The joke earns its score because it converges the confidentiality subplot and Barneys gag perfectly."
+    },
+    {
+      "index": 50,
+      "text": "Dr. Templeton overhears Larry protecting his confidentiality at the memorial and praises him \u2014 immediately Larry presses him about the nod",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Dr. Templeton has just praised Larry for respecting patient confidentiality",
+      "punchline": "Larry immediately cashes in the goodwill to press the therapist about the memorial nod \u2014 'I noticed when I said hello to you earlier...' \u2014 turning a moment of genuine connection into a grievance audit",
+      "craft_total": 7.65,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Larry's inability to bank goodwill is a core character trait \u2014 he immediately deploys it to investigate the nod. The scene transition from praise to interrogation is very fast and very Larry."
+    },
+    {
+      "index": 51,
+      "text": "Larry invites the therapist to bring Mrs. Templeton to meet him \u2014 'Mrs. Templeton has already indicated that she would rather not meet you'",
+      "characters": [
+        "Dr. Templeton",
+        "Larry David"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Larry learns Cheryl has met Mrs. Templeton and wants to meet her too",
+      "punchline": "The therapist reveals Mrs. Templeton has already pre-emptively declined \u2014 she doesn't want to meet Larry \u2014 delivered with barely concealed discomfort",
+      "craft_total": 7.8,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The pre-emptive rejection by someone who has never met Larry \u2014 based purely on what the therapist has told her \u2014 is a great joke about Larry's reputation. 'I probably won't' in response to 'give her my regards' is a perfect cold button."
+    },
+    {
+      "index": 52,
+      "text": "'I probably won't.' \u2014 Dr. Templeton declines to pass along Larry's regards to Mrs. Templeton",
       "characters": [
         "Dr. Templeton"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "reaction_beat"
+      ],
+      "setup": "Larry politely asks the therapist to give his regards to Mrs. Templeton",
+      "punchline": "'I probably won't.' \u2014 the therapist's flat, undisguised refusal to perform even this minimal social nicety for Larry",
+      "craft_total": 8.23,
+      "impact_score": 8.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Three words, enormous laugh. The therapist has completely dropped his professional pretense to deliver a flat, honest 'I probably won't.' The economy is perfect \u2014 it couldn't be shorter or funnier. It encapsulates the entire therapist/Larry dynamic in one line. Highly quotable. Earns its score."
+    },
+    {
+      "index": 53,
+      "text": "Larry keeps calling Dr. Templeton 'Lionel' at the memorial \u2014 the therapist formally requests he use 'Dr. Templeton'",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Larry has started calling the therapist 'Lionel' \u2014 a presumption of intimacy the therapist clearly dislikes",
+      "punchline": "At the memorial \u2014 mid-chaos \u2014 the therapist formally requests the use of 'Dr. Templeton,' maintaining professional distance even in a social setting during a funeral",
+      "craft_total": 7.16,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character beat. Larry's presumption of first-name intimacy with his therapist, and the therapist's formal pushback at a funeral, is funny in its mismatched social registers."
+    },
+    {
+      "index": 54,
+      "text": "Larry's $5 reserved seat is taken by Marty Funkhouser \u2014 'Fuck the reserved sign' \u2014 argument at the start of a memorial",
+      "characters": [
+        "Larry David",
+        "Marty Funkhouser"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "escalation"
+      ],
+      "setup": "Larry paid $5 to reserve the exit-row seat; it's been taken",
+      "punchline": "Marty, the grieving uncle of the deceased, has taken the seat \u2014 'This is a memorial service, not a Knick game' \u2014 and a full argument erupts during the opening prayer",
+      "craft_total": 7.58,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'This is a memorial service, not a Knick game' is a great line. The double irony that Larry reserved it for fatwa-safety reasons and Marty took it for urinary tract reasons \u2014 both purely selfish \u2014 is perfect. The argument happening during Kel Maleh Rachamim (the memorial prayer) is peak cringe. 'It should say asshole, not reserved' is a great Marty line."
+    },
+    {
+      "index": 55,
+      "text": "Marty's urinary tract problem is his excuse for taking the seat \u2014 competing with Larry's fatwa for 'most legitimate excuse'",
+      "characters": [
+        "Marty Funkhouser",
+        "Larry David"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Larry says he needs the seat because of his fatwa",
+      "punchline": "Marty counters with urinary tract problems \u2014 a completely different but similarly legitimate (or illegitimate) medical claim \u2014 'I'm sorry about your fatwa, but I got a problem with my urinary tract'",
+      "craft_total": 7.79,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'I'm sorry about your fatwa, but I got a problem with my urinary tract' is a great line \u2014 the juxtaposition of existential threat with prostate issue is perfect. The casual 'I'm sorry about your fatwa' as a throwaway acknowledgment is funny."
+    },
+    {
+      "index": 56,
+      "text": "'You always have to have the good seat! You took it again!' \u2014 the seat war continues at the memorial",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "Larry has lost the seat to Marty",
+      "punchline": "Larry's outrage merges the Marty seat conflict with the Lewis seat war \u2014 'You took it again!' \u2014 as if Marty is part of the same conspiracy",
+      "craft_total": 6.71,
+      "impact_score": 6.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good running gag continuation \u2014 Larry's 'you took it again' extends the seat war theme to this new context, suggesting he sees all seat theft as part of the same universal conspiracy."
+    },
+    {
+      "index": 57,
+      "text": "'Get him outta there!' / 'He's a mourner' / 'He's not mourning! If he's mourning, it's 'cause he's losing his hair on the top. That's what he's mourning.'",
+      "characters": [
+        "Larry David",
+        "Usher"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Larry demands the usher remove Marty, who is the grieving uncle of the deceased",
+      "punchline": "'He's not mourning! If he's mourning, it's 'cause he's losing his hair on the top' \u2014 Larry pivots from grief to male pattern baldness as the real source of Marty's distress",
+      "craft_total": 7.46,
+      "impact_score": 7.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Excellent dark joke. At a nephew's memorial, Larry reframes Marty's grief as being about hair loss. It's specifically cruel in the most petty way \u2014 not attacking his character, just his hairline. The delivery at a memorial makes it maximally inappropriate."
+    },
+    {
+      "index": 58,
+      "text": "'You're the last usher I ever bribe.' \u2014 Larry after the $5 bribe fails to hold his seat",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Larry's $5 bribe produced a 'Reserved' sign that Marty ignored",
+      "punchline": "'You're the last usher I ever bribe.' \u2014 delivered as a formal declaration, implying this is a lesson learned about the institution of memorial ushers",
+      "craft_total": 7.19,
+      "impact_score": 7.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Perfect economy \u2014 the line implies a history of bribing ushers while also being clearly a one-time incident. The formal 'you're the last' construction suggests Larry has a personal code being violated. Very quotable."
+    },
+    {
+      "index": 59,
+      "text": "Larry interrupts the Hebrew memorial prayer to try to take his seat from someone and argue with the usher",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "escalation"
+      ],
+      "setup": "The rabbi is leading the Kel Maleh Rachamim prayer at a young man's memorial.",
+      "punchline": "Larry is audibly arguing about the reserved seat \u2014 'I reserved it!', 'Fuck the reserved sign' \u2014 while the rabbi continues the prayer around him.",
+      "craft_total": 7.48,
+      "impact_score": 7.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic CYE sustained cringe \u2014 Larry disrupting a solemn religious ceremony for a seating dispute. The prayer continuing underneath makes it funnier. The seat-taker's 'this is a memorial service, not a Knick game' is a good line."
+    },
+    {
+      "index": 60,
+      "text": "Larry interrupts the memorial to address Mrs. Templeton about truffle season \u2014 Dr. Templeton orders him away",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton",
+        "Mrs. Templeton"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "callback"
+      ],
+      "setup": "Larry has found a seat near Mrs. Templeton during the memorial prayer",
+      "punchline": "'I hope you're enjoying truffle season.' \u2014 Larry deploying the truffle information as a social opener at a memorial, mid-prayer, while the therapist hisses at him",
+      "craft_total": 7.22,
+      "impact_score": 7.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Multiple running gags converge perfectly: the truffle information loop, Larry's obsession with meeting Mrs. Templeton, and the memorial cringe setting. 'I hope you're enjoying truffle season' at a funeral during a prayer is an all-time Curb moment. The payoff is maximally earned."
+    },
+    {
+      "index": 61,
+      "text": "Larry greets Mrs. Templeton warmly mid-eulogy: \"I hope you're enjoying truffle season.\"",
+      "characters": [
+        "Larry David",
+        "Mrs. Templeton"
+      ],
+      "joke_types": [
+        "callback",
+        "cringe_discomfort"
+      ],
+      "setup": "Larry has been told he may not address Mrs. Templeton. He spots her at the memorial during the service.",
+      "punchline": "He immediately addresses her with the most tonally inappropriate possible greeting: truffle season pleasantries during a young man's eulogy.",
+      "craft_total": 7.51,
+      "impact_score": 7.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Multiple threads converge perfectly: (1) Larry was told not to address Mrs. Templeton, (2) Larry knows about truffle season from the session, (3) it's happening mid-eulogy at a memorial. The specific choice of 'truffle season' as his greeting \u2014 the most socially irrelevant possible topic in this context \u2014 is perfect. This is what CYE does best: threads colliding in maximum cringe moments. The structure is excellent."
+    },
+    {
+      "index": 62,
+      "text": "Marty acknowledges his transitioning daughter Joey at Kenny's memorial \u2014 'Keep up the good work'",
+      "characters": [
+        "Marty Funkhouser"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Marty is at the podium giving a eulogy for his dead nephew",
+      "punchline": "He pauses to publicly acknowledge his transitioning son Joey \u2014 'I love you, Joey. Keep up the good work.' \u2014 the incongruous 'keep up the good work' applies a performance-review register to a deeply personal transition announcement at a funeral",
+      "craft_total": 7.95,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'Keep up the good work' is perfect \u2014 it's not insensitive, it's oddly warm, but the managerial phrasing applied to gender transition is an inspired word choice. The callback to the earlier setup (penis/balls question) makes it land harder. Earns 8+ for originality and economy."
+    },
+    {
+      "index": 63,
+      "text": "Larry hushes a crying mourner during Marty's eulogy \u2014 'Go cry outside, for God's sake'",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "cringe_discomfort"
+      ],
+      "setup": "Someone is crying audibly during Marty's eulogy for his dead nephew",
+      "punchline": "Larry shushes the mourner, telling them to 'go cry outside' \u2014 treating grief as a noise violation",
+      "craft_total": 7.63,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Go cry outside, for God's sake' is a classic Larry collision of his legitimate frustration (he can't hear) with his complete inability to read a room. The logic is internally consistent; the context makes it monstrous."
+    },
+    {
+      "index": 64,
+      "text": "Larry yells 'Fatwa! He's got a gun!' during the eulogy, causing a full memorial stampede",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "escalation",
+        "physical_slapstick"
+      ],
+      "setup": "Marty is delivering a touching eulogy",
+      "punchline": "Larry spots something (or imagines something) and yells 'Fatwa! He's got a gun!' causing the entire memorial to erupt in a stampede \u2014 the fatwa paranoia finally manifesting as a real event",
+      "craft_total": 8.19,
+      "impact_score": 8.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The set piece payoff of the episode. All the fatwa anxiety crystallizes into a moment of maximum social disruption \u2014 Larry causes a panic at a memorial for someone whose death he contributed to by being present. The escalating chaos (people fleeing, Larry directing traffic, then the reveal it was a false alarm) is excellent. The timing during Marty's tribute to his dead nephew is perfectly cruel."
+    },
+    {
+      "index": 65,
+      "text": "'That's my friend, you idiot!' \u2014 the 'threat' was Larry's friend, not an assassin",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "misdirection",
+        "reaction_beat"
+      ],
+      "setup": "Larry has caused a full stampede believing he spotted a fatwa assassin",
+      "punchline": "The person is just his friend \u2014 Larry's fatwa paranoia has completely overridden his ability to recognize familiar faces, causing maximum unnecessary chaos",
+      "craft_total": 6.55,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good misdirection payoff \u2014 the deflation after the high-energy stampede. 'That's my friend, you idiot!' is the right button: Larry is simultaneously embarrassed and defensively righteous."
+    },
+    {
+      "index": 66,
+      "text": "'It's out of our price range.' / 'We'll take it.' \u2014 Susie overruling the price objection",
+      "characters": [
+        "Jeff Greene",
+        "Susie Greene"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Jeff notes the house is out of their price range",
+      "punchline": "Susie immediately overrules him: 'We'll take it.' \u2014 Jeff's financial concerns dismissed in two words, 'Sold. Congratulations.'",
+      "craft_total": 7.32,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Susie/Jeff dynamic in two words. It's a standard 'wife controls the finances' joke but it's executed with perfect economy and character specificity."
+    },
+    {
+      "index": 67,
+      "text": "Larry and Dr. Templeton chair shopping \u2014 Larry tests chairs while the therapist watches awkwardly",
+      "characters": [
+        "Larry David",
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "The chair complaint running gag has finally materialized into an actual shopping trip",
+      "punchline": "The therapist has actually come chair shopping with Larry \u2014 vindicating Larry's entire campaign \u2014 and they test chairs together with professional seriousness",
+      "craft_total": 7.55,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The payoff of the episode's main running gag. Larry proposed chair shopping in session one; it has actually happened. The two men testing chairs with the same seriousness they'd bring to any other topic is a perfect visual. The payoff is structurally satisfying."
+    },
+    {
+      "index": 68,
+      "text": "Larry finds the perfect chair, then discovers it's expensive \u2014 'Ooh, it's kind of pricey.' The therapist thanks Larry as if Larry is buying it",
+      "characters": [
+        "Dr. Templeton",
+        "Larry David"
+      ],
+      "joke_types": [
+        "misdirection",
+        "character_comedy"
+      ],
+      "setup": "Larry has found the ideal chair for the therapist's office",
+      "punchline": "'Well, let me... Ooh, it's kind of pricey.' / 'Well, thank you. Thank you very much.' \u2014 the therapist thanks Larry as if he's already committed to paying, Larry has to clarify he wasn't offering to buy it",
+      "craft_total": 7.92,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good misdirection \u2014 the therapist's preemptive gratitude implies he expected Larry to buy the chair as the natural conclusion of the chair-shopping adventure. 'Are you expecting me to pay for this chair?' is a great shocked reaction."
+    },
+    {
+      "index": 69,
+      "text": "'That is all the time we have. And, well, I'll see you next week.' \u2014 The therapist ends the chair shopping session exactly like a therapy session",
+      "characters": [
+        "Dr. Templeton"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "character_comedy"
+      ],
+      "setup": "Larry has refused to pay for the chair",
+      "punchline": "The therapist ends the interaction using his exact therapy session sign-off \u2014 'That is all the time we have. I'll see you next week.' \u2014 in the middle of a furniture store, treating chair shopping as if it were a session",
+      "craft_total": 8.5,
+      "impact_score": 8.25,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the best jokes in the episode. The therapist has fully broken character from his professional role, dragged himself to a furniture store, been refused reimbursement, and responds by deploying his therapy session closing ritual in a retail context. The callback is perfectly earned \u2014 we've now heard this phrase multiple times in therapy \u2014 and hearing it in a furniture store is a brilliantly absurd button on the entire chair storyline. Near-perfect structure and character integration. Earns its score."
+    },
+    {
+      "index": 70,
+      "text": "Post-credits bit: 'Soon is not soon!' argument about what 'soon' means",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "observational",
+        "escalation"
+      ],
+      "setup": "Someone says they'll receive a letter 'soon.' Larry challenges the imprecision of 'soon.'",
+      "punchline": "'Soon is not soon! Soon is soon! Soon is not soon!' \u2014 the circular argument about the vagueness of 'soon' as a time reference.",
+      "craft_total": 6.65,
+      "impact_score": 6.25,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A coda bit that riffs on Larry's obsession with verbal imprecision. It's a minor observational gag \u2014 'soon' is genuinely vague \u2014 but it doesn't build to anything particularly surprising. Functions as a tag scene more than a crafted joke."
+    },
+    {
+      "index": 71,
+      "text": "\"Do you think that's a good quality, stickling? Don't stickle.\"",
+      "characters": [
+        "Larry David"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "character_comedy"
+      ],
+      "setup": "Someone implies Larry is being too precise/pedantic about the mail issue.",
+      "punchline": "Larry defends himself with 'stickling' \u2014 a real but archaic/obscure word used as a noun and verb \u2014 delivered as if it's a commonly known character flaw.",
+      "craft_total": 7.28,
+      "impact_score": 6.75,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Don't stickle' as a command is an unexpected and funny word choice that characterizes Larry precisely. Using an obscure word confidently as if everyone knows it is very on-brand."
+    },
+    {
+      "index": 72,
+      "text": "\"I would date a garbage woman. I've never seen a garbage woman.\"",
+      "characters": [
+        "Larry David"
       ],
       "joke_types": [
         "observational",
         "deadpan_understatement"
       ],
-      "setup": "Larry questions therapist's greeting at funeral",
-      "punchline": "Detailed technical explanation of funeral vs regular greeting protocols",
-      "craft_total": 7.75,
-      "impact_score": 7.67,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Brilliant over-analysis of simple social interaction. The technical precision applied to basic greeting is perfectly absurd."
-    },
-    {
-      "index": 41,
-      "text": "Barneys Warehouse confidentiality standoff - Larry refuses to reveal source despite mounting pressure",
-      "characters": [
-        "Larry",
-        "Susie",
-        "Jeff"
-      ],
-      "joke_types": [
-        "escalation",
-        "callback"
-      ],
-      "setup": "Everyone suspicious about how Larry knew about Barneys sale",
-      "punchline": "Larry dramatically refuses to reveal confidential source under any circumstances",
-      "craft_total": 7.67,
-      "impact_score": 8.0,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Brilliant escalation of trivial information into dramatic standoff. Larry's commitment to confidentiality over clothing sale is absurdly principled."
-    },
-    {
-      "index": 42,
-      "text": "Larry's dramatic protection of doctor-patient confidentiality: 'Not today, not tomorrow, not ever!'",
-      "characters": [
-        "Larry",
-        "Jeff",
-        "Susie"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Pressure to reveal who told him about Barneys sale",
-      "punchline": "Treating shopping tip like state secrets with theatrical defiance",
-      "craft_total": 7.88,
-      "impact_score": 8.25,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect escalation with theatrical delivery. Larry applying serious principles to trivial information with complete conviction."
-    },
-    {
-      "index": 43,
-      "text": "I happened to overhear that conversation, and I'm very appreciative that you respected the patient-doctor confidentiality.",
-      "characters": [
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "callback",
-        "irony_sarcasm"
-      ],
-      "setup": "Larry's dramatic secrecy declaration",
-      "punchline": "Therapist's gratitude revealing he was the Barneys source",
-      "craft_total": 7.53,
-      "impact_score": 7.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect payoff revealing the therapist as the source, validating Larry's confidentiality stance."
-    },
-    {
-      "index": 44,
-      "text": "Mrs. Templeton doesn't want to meet Larry - therapist reveals wife's preference",
-      "characters": [
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Larry asks why he can't meet Mrs. Templeton when Cheryl did",
-      "punchline": "Therapist reveals his wife specifically doesn't want to meet Larry",
-      "craft_total": 7.59,
-      "impact_score": 7.83,
+      "setup": "Larry is making a point that men don't care what women do professionally, only what they look like.",
+      "punchline": "He offers 'garbage woman' as the extreme example \u2014 then immediately undercuts his own claim by noting he has never actually seen one, implying his open-mindedness has never been tested.",
+      "craft_total": 7.47,
+      "impact_score": 7.25,
       "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect rejection that confirms Larry's effect on people. The specificity of the wife's avoidance is brutally funny."
-    },
-    {
-      "index": 45,
-      "text": "Please give my regards to Mrs. Templeton... I probably won't.",
-      "characters": [
-        "Larry",
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "deadpan_understatement"
-      ],
-      "setup": "Larry politely asking therapist to give regards to his wife",
-      "punchline": "Therapist's honest refusal to pass along the message",
-      "craft_total": 7.22,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect economy and timing. The blunt refusal after polite request is beautifully awkward."
-    },
-    {
-      "index": 46,
-      "text": "Larry asking to be called Dr. Templeton instead of Lionel after being corrected",
-      "characters": [
-        "Larry",
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "reaction_beat"
-      ],
-      "setup": "Casual conversation using first name",
-      "punchline": "Professional boundary reassertion after Larry pushed too far",
-      "craft_total": 7.52,
-      "impact_score": 7.5,
-      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect button on Larry's complete destruction of the professional relationship - boundaries being rebuilt."
-    },
-    {
-      "index": 47,
-      "text": "Urinary tract vs fatwa seat dispute",
-      "characters": [
-        "Larry",
-        "Unknown attendee"
-      ],
-      "joke_types": [
-        "escalation",
-        "cringe_discomfort"
-      ],
-      "setup": "Both men claim medical need for aisle seat",
-      "punchline": "Larry's fatwa fears vs other man's urinary tract problems become competing medical claims",
-      "craft_total": 7.4,
-      "impact_score": 7.75,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Competing medical needs at inappropriate time. Both claims are legitimate but the priority dispute is absurd."
-    },
-    {
-      "index": 48,
-      "text": "Marty acknowledges transitioning child at memorial - 'my handsome son Joey'",
-      "characters": [
-        "Marty"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "observational"
-      ],
-      "setup": "Marty speaking at nephew's memorial",
-      "punchline": "Takes moment to acknowledge and correct pronouns for transitioning child in middle of eulogy",
-      "craft_total": 6.79,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Callback to earlier transition discussion. Shows character growth and acceptance in inappropriate timing."
-    },
-    {
-      "index": 49,
-      "text": "Larry shushing crying woman at memorial - tells her to cry outside",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
-      ],
-      "setup": "Woman crying loudly during eulogy",
-      "punchline": "Larry tells her to go cry outside because he can't hear",
-      "craft_total": 7.49,
-      "impact_score": 8.25,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Peak Larry inappropriateness. Telling someone to stop crying at a memorial shows complete social tone-deafness."
-    },
-    {
-      "index": 50,
-      "text": "Fatwa panic at memorial - Larry screams 'Fatwa! He's got a gun!' causing chaos",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "escalation"
-      ],
-      "setup": "Larry's fatwa paranoia throughout episode",
-      "punchline": "Sees someone in coat and causes panic by screaming about assassination",
-      "craft_total": 8.02,
-      "impact_score": 9.0,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Climactic payoff to fatwa paranoia. Disrupting memorial with false alarm is peak cringe and perfectly in character."
-    },
-    {
-      "index": 51,
-      "text": "Ted revelation - 'That's my friend, you idiot!' after panic",
-      "characters": [
-        "Larry"
-      ],
-      "joke_types": [
-        "misdirection",
-        "setup_punchline"
-      ],
-      "setup": "Larry causes panic over perceived assassin",
-      "punchline": "Person in coat turns out to be Larry's friend Ted",
-      "craft_total": 7.12,
-      "impact_score": 7.25,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect deflation of the panic. Larry's paranoia causes chaos over innocent friend. Simple but effective resolution."
-    },
-    {
-      "index": 52,
-      "text": "Jeff buying the house on the spot with realtor",
-      "characters": [
-        "Jeff",
-        "Realtor"
-      ],
-      "joke_types": [
-        "escalation",
-        "callback"
-      ],
-      "setup": "Jeff's fake house hunting has gone on extensively",
-      "punchline": "Suddenly decides to actually buy a house to continue the relationship",
-      "craft_total": 7.46,
-      "impact_score": 7.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Escalates the dating scheme to ultimate commitment. Jeff's impulsiveness driven by sexual attraction."
-    },
-    {
-      "index": 53,
-      "text": "Chair shopping scene - Larry expects therapist to pay for chair he recommended",
-      "characters": [
-        "Larry",
-        "Dr. Templeton"
-      ],
-      "joke_types": [
-        "callback",
-        "cringe_discomfort"
-      ],
-      "setup": "Larry finally takes therapist chair shopping as promised",
-      "punchline": "Reveals he expects therapist to pay for the chair Larry picked out",
-      "craft_total": 7.3,
-      "impact_score": 7.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect callback and escalation. Larry's expectation that therapist pay for his own chair improvement is peak entitlement."
+      "explanation": "The self-undermining addendum \u2014 'I've never seen a garbage woman' \u2014 is what makes this joke work. Larry's inclusive claim ('I would date a garbage woman') immediately collapses under empirical scrutiny he provides himself. This is sharp observational writing with good economy. The two-beat structure is clean."
     }
   ],
   "imdb_rating": 8.3,

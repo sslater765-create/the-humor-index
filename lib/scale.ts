@@ -12,7 +12,6 @@
  * Until then each one shows an estimated current-model range (estimateCurrent).
  */
 export const AWAITING_RESCORE: ReadonlySet<string> = new Set([
-  'curb-your-enthusiasm',
   'the-simpsons',
   'futurama',
   'taxi',
@@ -35,14 +34,15 @@ export function awaitingRescore<T extends { slug: string; humor_index: number }>
 
 /**
  * Where an earlier-model show would probably land on the current model, without
- * re-scoring it. Three shows have been rescored under the same display formula
- * the five earlier-model shows still use; their gains set the range. Wide on
- * purpose: three data points, and the gain clearly depends on the show.
+ * re-scoring it. Four shows have been rescored under the same display formula
+ * the four earlier-model shows still use; their gains set the range. Wide on
+ * purpose: four data points, and the gain clearly depends on the show.
  */
 export const RESCORE_GAINS: ReadonlyArray<{ slug: string; name: string; from: number; to: number }> = [
   { slug: 'friends', name: 'Friends', from: 73.2, to: 87.1 },
   { slug: 'its-always-sunny', name: "It's Always Sunny", from: 79.2, to: 87.5 },
   { slug: 'community', name: 'Community', from: 77.9, to: 91.9 },
+  { slug: 'curb-your-enthusiasm', name: 'Curb Your Enthusiasm', from: 81.5, to: 88.9 },
 ];
 
 export function estimateCurrent(legacyScore: number): { low: number; mid: number; high: number } {
@@ -60,8 +60,8 @@ export function estimateText(legacyScore: number): string {
 
 /**
  * Earlier-model shows as adjusted estimates for the leaderboard: the published
- * score plus the mean gain of the three rescored shows (a model "house
- * effect"), with the range of those gains. Not ranked and not tiered: three
+ * score plus the mean gain of the four rescored shows (a model "house
+ * effect"), with the range of those gains. Not ranked and not tiered: four
  * rescores can't pin a show's gain down well enough to rank it.
  */
 export function adjustedEstimates<T extends { slug: string; humor_index: number }>(shows: T[]): Array<T & { adjusted: { from: number; low: number; high: number } }> {

@@ -61,7 +61,7 @@ function GagRow({ g, i }: { g: Row; i: number }) {
 
 export default async function RunningGagsPage() {
   const ranked = new Set(rankable(await getAllShows()).map((s) => s.slug));
-  // Every show's gags, including the five on the earlier model: LAR compares a
+  // Every show's gags, including the ones on the earlier model: LAR compares a
   // gag with its own show's median joke, so it doesn't depend on the scale.
   const gags: Row[] = allRunningGags().map((g) => ({ ...g, legacy: !ranked.has(g.slug) }));
   const byLar = [...gags].sort((a, b) => b.lar - a.lar).slice(0, 40);

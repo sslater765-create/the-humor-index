@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { getMovies, getMovie, jokeLines, bestLine, lineParts, lineSpeaker, filmTime, shortTitle, laughMapNotes, TMDB_IMG, type MovieJoke } from '@/lib/movies';
+import { getMovies, getMovie, jokeLines, bestLine, lineParts, lineSpeaker, featurable, filmTime, shortTitle, laughMapNotes, TMDB_IMG, type MovieJoke } from '@/lib/movies';
 import LogButton from '@/components/log/LogButton';
 import { formatIndex, JOKE_TYPE_LABELS } from '@/lib/scoring';
 import ScoreGauge from '@/components/ui/ScoreGauge';
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const m = await getMovie(params.slug);
   if (!m) return {};
   const name = shortTitle(m.title);
-  const top = [...m.jokes].sort((a, b) => b.score - a.score)[0];
+  const top = [...m.jokes].filter(featurable).sort((a, b) => b.score - a.score)[0];
   const title = `Is ${name} Funny? Humor Index ${formatIndex(m.humor_index)}/100, Every Joke Scored`;
   const description = `We scored all ${m.total_jokes} jokes in ${m.title} (${m.year}) and mapped where it's funniest. Best line: "${top ? bestLine(top).slice(0, 90) : ''}"`;
   const og = `/api/og?title=${encodeURIComponent(name)}&score=${formatIndex(m.humor_index)}&subtitle=${encodeURIComponent(`${m.total_jokes} jokes scored`)}`;

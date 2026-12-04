@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: 'Which AI model scores the jokes?',
-    a: `Anthropic's Claude Sonnet 4.6. Each episode (or 22-minute movie reel) is scored three times and the results are averaged. Shows scored on an earlier model are kept off the ranking, because scores from different models aren't comparable; we aren't rescoring older shows for now.`,
+    a: `Anthropic's Claude Sonnet 4.6. Each episode (or 22-minute movie reel) is scored three times and the results are averaged. Shows scored on an earlier model are kept off the ranking until they are rescored, because scores from different models aren't comparable.`,
   },
   {
     q: 'Can AI actually understand comedy?',
