@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getAllShows } from '@/lib/data';
 import { coverFor } from '@/lib/blogCover';
+import { getMovies } from '@/lib/movies';
 import { SITE_URL } from '@/lib/site';
 import { POSTS as POST_DATA } from './posts';
 
@@ -79,7 +80,8 @@ const POSTS = Object.entries(POST_DATA)
 
 export default async function BlogPage() {
   const shows = await getAllShows();
-  const [hero, ...rest] = POSTS.map(p => ({ ...p, cover: coverFor(p.slug, p.title, shows) }));
+  const films = await getMovies();
+  const [hero, ...rest] = POSTS.map(p => ({ ...p, cover: coverFor(p.slug, p.title, shows, films) }));
   return (
     <div>
       {/* Editorial hero */}

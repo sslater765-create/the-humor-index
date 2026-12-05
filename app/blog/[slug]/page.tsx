@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
 import { coverFor } from '@/lib/blogCover';
+import { getMovies } from '@/lib/movies';
 import AdSlot from '@/components/ads/AdSlot';
 import RankedRail from '@/components/ads/RankedRail';
 import SocialShare from '@/components/ui/SocialShare';
@@ -69,7 +70,7 @@ export default async function BlogPost({ params }: { params: { slug: string } })
 
   // Simple markdown-like rendering
   const paragraphs = post.content.trim().split('\n\n');
-  const cover = coverFor(params.slug, post.title, allShows);
+  const cover = coverFor(params.slug, post.title, allShows, await getMovies());
   // In-article ad goes after the third body paragraph (not a heading, table, list or note).
   let proseCount = 0;
   let adAfter = -1;

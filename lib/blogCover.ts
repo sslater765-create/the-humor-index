@@ -1,8 +1,11 @@
 import type { ShowScore } from './types';
 
-// Which show a blog post is about, for its cover image. Most posts name the show
-// in the title; the rest are listed by hand. Methodology posts have no show and
-// keep the plain gradient.
+type FilmLike = { slug: string; title: string; backdrop_path?: string | null };
+
+// Which show or film a blog post is about, for its cover image. Most posts name
+// the show or film in the title; the rest are listed by hand. "movie:<slug>"
+// points at a film. Methodology posts borrow a show that fits the topic, so no
+// card on the blog index is left blank.
 const BY_SLUG: Record<string, string> = {
   'friends-most-jokes-ranked-eleventh': 'friends',
   'chappelles-show-sketch-advantage': 'chappelles-show',
@@ -23,15 +26,35 @@ const BY_SLUG: Record<string, string> = {
   'index-is-wrong-about-the-banana-stand': 'arrested-development',
   'index-is-wrong-about-festivus': 'seinfeld',
   'does-the-index-reward-famous-lines': 'seinfeld',
+  // Films
+  'mel-brooks-five-films-blazing-saddles': 'movie:blazing-saddles',
+  'five-more-movies-princess-bride-christmas-vacation': 'movie:the-princess-bride',
+  'five-more-movies-naked-gun-shaun-young-frankenstein': 'movie:the-naked-gun',
+  'monty-python-check': 'movie:monty-python-and-the-holy-grail',
+  // Methodology
+  'how-we-score-comedy': '30-rock',
+  'how-much-do-the-weights-matter': 'veep',
+  'scorer-noise-floor': 'community',
+  'bayesian-credible-intervals': 'the-simpsons',
+  'imdb-vs-humor-index': 'the-office',
+  'laugh-track-penalty': 'friends',
 };
 
-export function coverFor(slug: string, title: string, shows: ShowScore[]): { slug: string; name: string; backdrop: string } | null {
-  let showSlug = BY_SLUG[slug];
-  if (!showSlug) {
+export function coverFor(slug: string, title: string, shows: ShowScore[], films: FilmLike[] = []): { slug: string; name: string; backdrop: string } | null {
+  let key = BY_SLUG[slug];
+  if (!key) {
     const t = title.toLowerCase();
     const hit = [...shows].sort((a, b) => b.name.length - a.name.length).find(s => t.includes(s.name.toLowerCase()));
-    showSlug = hit?.slug ?? '';
+    if (hit) key = hit.slug;
+    else {
+      const film = [...films].sort((a, b) => b.title.length - a.title.length).find(f => t.includes(f.title.toLowerCase()));
+      key = film ? `movie:${film.slug}` : '';
+    }
   }
-  const s = shows.find(x => x.slug === showSlug);
+  if (key.startsWith('movie:')) {
+    const f = films.find(x => x.slug === key.slice(6));
+    return f?.backdrop_path ? { slug: f.slug, name: f.title, backdrop: f.backdrop_path } : null;
+  }
+  const s = shows.find(x => x.slug === key);
   return s?.backdrop_path ? { slug: s.slug, name: s.name, backdrop: s.backdrop_path } : null;
 }
