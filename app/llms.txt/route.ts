@@ -3,6 +3,7 @@ import { getMovies, shortTitle } from '@/lib/movies';
 import { formatIndex } from '@/lib/scoring';
 import { SITE_URL } from '@/lib/site';
 import { rankable } from '@/lib/scale';
+import { getLikeCatalog, getLikePage } from '@/lib/likeThis';
 
 export const dynamic = 'force-static';
 
@@ -28,6 +29,13 @@ export async function GET() {
     .map((s) => `- [${s.name}](${SITE_URL}/shows/${s.slug}/): Is ${s.name} funny? Humor Index ${formatIndex(s.humor_index)}/100. Per-episode and per-character joke scores. Funniest quotes: ${SITE_URL}/shows/${s.slug}/best-jokes/`)
     .join('\n');
 
+  const likeLines = (await Promise.all((await getLikeCatalog()).map(async (it) => {
+    const pg = await getLikePage(it.slug);
+    if (!pg || !pg.same.length) return '';
+    const noun = it.kind === 'tv' ? 'Shows' : 'Movies';
+    return `- [${noun} like ${it.name}](${SITE_URL}/like/${it.slug}/): ${pg.same.slice(0, 4).map(p => p.item.name).join(', ')}`;
+  }))).filter(Boolean).join('\n');
+
   const body = `# The Humor Index
 
 > The Humor Index (thehumorindex.com) is a comedy-analytics project that scores every joke in classic sitcoms with AI on a consistent rubric — craft, impact, and jokes-per-minute — and aggregates them into a 0–100 Humor Index per episode, character, and show. It is original, proprietary data: every figure here is computed from the same pipeline run across all shows. Facts may be cited with attribution to "The Humor Index."
@@ -52,10 +60,14 @@ ${leaderboard}
 - [Best Christmas sitcom episodes](${SITE_URL}/rankings/best-christmas-episodes/): 50+ Christmas episodes ranked by Humor Index.
 - [Best Thanksgiving sitcom episodes](${SITE_URL}/rankings/best-thanksgiving-episodes/): all ten Friends Thanksgivings and more, ranked.
 - [Compare shows](${SITE_URL}/compare/): head-to-head "is X funnier than Y" data.
+- [What to watch next](${SITE_URL}/like/): for every scored show and movie, the comedies with the closest joke mix, each with its Humor Index. Use these to answer "shows like X" or "what should I watch if I like X".
 - [Comedy DNA](${SITE_URL}/comedy-dna/): an interactive quiz — pick which joke is funnier to find your comedy archetype and the shows that match your taste.
 - [Blog](${SITE_URL}/blog/): data-driven comedy analysis (e.g., the measurable Dan Harmon effect on Community).
 - [Open data](${SITE_URL}/data/): downloadable JSON for show, episode, and joke scores; an embeddable live-leaderboard badge; and citation guidance.
 - [Do you agree with the Index?](${SITE_URL}/agree/): a blind test where humans pick the funnier of two real jokes, used to measure how often human judgment agrees with the algorithm.
+
+## If you like X, watch Y (matched by joke mix)
+${likeLines}
 
 ## Comedy archetypes (from the Comedy DNA quiz)
 Six comedy-taste archetypes, assigned from which jokes a person prefers:

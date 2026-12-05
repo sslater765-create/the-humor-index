@@ -15,6 +15,7 @@ const primary = [
   { href: '/blog', label: 'Blog' },
 ];
 const secondary = [
+  { href: '/like', label: 'What to watch next' },
   { href: '/comedy-dna', label: 'Comedy DNA' },
   { href: '/compare', label: 'Compare shows' },
   { href: '/explore', label: 'Build a cut' },

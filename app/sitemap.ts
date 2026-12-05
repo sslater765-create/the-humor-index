@@ -5,6 +5,7 @@ import { POSTS } from '@/app/blog/posts';
 import { SITE_URL } from '@/lib/site';
 import { isAwaitingRescore } from '@/lib/scale';
 import { getMovies } from '@/lib/movies';
+import { getLikeCatalog } from '@/lib/likeThis';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = `${SITE_URL}`;
@@ -47,6 +48,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       { url: url(`/movies/${m.slug}`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.8 },
       { url: url(`/movies/${m.slug}/quotes`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.8 },
     ]),
+    { url: url('/like'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
+    ...(await getLikeCatalog()).map(i => ({ url: url(`/like/${i.slug}`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.8 })),
     { url: url('/compare'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
     { url: url('/comedy-dna'), lastModified: SITE_REFRESHED, changeFrequency: 'monthly', priority: 0.8 },
     { url: url('/agree'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.7 },

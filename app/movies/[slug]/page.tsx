@@ -302,6 +302,9 @@ export default async function MoviePage({ params }: { params: { slug: string } }
             Movies are ranked against movies only. A film spends time on plot that a sitcom doesn&rsquo;t, so a movie&rsquo;s score and a TV show&rsquo;s score aren&rsquo;t directly comparable. <Link href="/methodology#movies" className="text-brand-gold hover:underline">How scoring works</Link>
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
+            <Link href={`/like/${m.slug}/`} className="text-xs px-3.5 py-2 rounded-full border border-brand-gold/50 text-brand-gold hover:bg-brand-gold/10">
+              Movies like {name} →
+            </Link>
             <Link href={`/compare?show=${m.slug}`} className="text-xs px-3.5 py-2 rounded-full border border-brand-border text-brand-text-secondary hover:text-brand-gold hover:border-brand-gold/50">
               Compare {name} with any show or movie →
             </Link>

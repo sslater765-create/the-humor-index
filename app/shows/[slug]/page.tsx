@@ -8,7 +8,8 @@ import { crossoversForShow } from '@/lib/crossover';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
-import { getShow, getSeasons, getEpisodes, getCharacters, getRecommendations, getAllShows, getComedyDna, getShowDnaJokes, getJokeRoulette } from '@/lib/data';
+import { getLikePage } from '@/lib/likeThis';
+import { getShow, getSeasons, getEpisodes, getCharacters, getAllShows, getComedyDna, getShowDnaJokes, getJokeRoulette } from '@/lib/data';
 import JokeRoulette from '@/components/home/JokeRoulette';
 import ShowDnaPanel from '@/components/comedy-dna/ShowDnaPanel';
 import AdSlot from '@/components/ads/AdSlot';
@@ -128,7 +129,7 @@ export default async function ShowPage({ params }: { params: { slug: string } })
     getSeasons(params.slug),
     getEpisodes(params.slug),
     getCharacters(params.slug),
-    getRecommendations(params.slug),
+    getLikePage(params.slug).then(p => (p?.same ?? []).slice(0, 3).map(x => ({ slug: x.item.slug, name: x.item.name, score: x.match }))),
     getAllShows(),
     getComedyDna(params.slug),
     getShowDnaJokes(params.slug),
@@ -580,7 +581,7 @@ export default async function ShowPage({ params }: { params: { slug: string } })
       {recommendations.length > 0 && (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 border-t border-brand-border">
           <p className="text-xs uppercase tracking-widest text-brand-gold mb-2">If You Liked {show.name}</p>
-          <p className="text-lg font-medium text-brand-text-primary mb-6">You might also enjoy</p>
+          <p className="text-lg font-medium text-brand-text-primary mb-6">The closest joke mix to {show.name}</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {recommendations.map(rec => {
               const recShow = allShows.find(s => s.slug === rec.slug);
@@ -629,6 +630,12 @@ export default async function ShowPage({ params }: { params: { slug: string } })
               );
             })}
           </div>
+          <Link
+            href={`/like/${show.slug}/`}
+            className="inline-block mt-4 text-sm text-brand-gold hover:underline"
+          >
+            More shows like {show.name}, plus movies for its fans →
+          </Link>
         </section>
       )}
     </div>

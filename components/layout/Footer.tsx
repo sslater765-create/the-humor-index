@@ -122,6 +122,9 @@ export default function Footer() {
           <Link href="/movies" className="text-xs text-brand-text-muted hover:text-brand-text-secondary transition-colors">
             Movies
           </Link>
+          <Link href="/like" className="text-xs text-brand-text-muted hover:text-brand-text-secondary transition-colors">
+            Watch next
+          </Link>
           <Link href="/agree" className="text-xs text-brand-text-muted hover:text-brand-text-secondary transition-colors">
             Test your taste
           </Link>
