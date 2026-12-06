@@ -5,6 +5,63 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'five-more-movies-team-america-fish-called-wanda': {
+    title: "Five More Movies, Scored: Team America Lands 14th, Clue 41st",
+    description: "We scored every joke in Team America: World Police, A Fish Called Wanda, Ghostbusters, Walk Hard and Clue. Team America and Wanda join the Rotation; Clue is 41st of 45.",
+    date: '2026-12-06',
+    category: 'Analysis',
+    content: `
+The movie board is now 45 films and 11,059 scored jokes.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 14 | [Team America: World Police](/movies/team-america-world-police/) (2004) | 90.9 | 192 | 1.97 | The Rotation |
+| 20 | [A Fish Called Wanda](/movies/a-fish-called-wanda/) (1988) | 89.5 | 211 | 2.10 | The Rotation |
+| 22 | [Ghostbusters](/movies/ghostbusters/) (1984) | 87.8 | 256 | 2.58 | The Rotation |
+| 26 | [Walk Hard: The Dewey Cox Story](/movies/walk-hard/) (2007) | 87.0 | 308 | 2.54 | The Bench |
+| 41 | [Clue](/movies/clue/) (1985) | 81.6 | 199 | 2.19 | The Waiver Wire |
+
+None of the five reaches the Second Floor, but three land in the Rotation, and every film from History of the World, Part I down moves at least three places.
+
+## Team America: 14th
+
+Team America scores 90.9, level with [Shaun of the Dead](/movies/shaun-of-the-dead/). It is slow, 41st of 45 for density at 1.97 jokes a minute, and still fourth for impact (7.54), behind only Holy Grail, Blazing Saddles and Young Frankenstein. It tells fewer jokes than almost anything on the board, and they land. It gets better as it goes: the first reel scores 88.6 and the last two 93.8 each.
+
+The top joke is Kim Jong Il's "I'm So Ronery." Also near the top: the intelligence briefing ("9/11 times 100"), Lisa's "Gary, you can't blame yourself for what gorillas did," and a news anchor saying "Matt Damon." Trey Parker voices Gary, Joe and Kim Jong Il, who between them are in 105 of the film's 192 jokes.
+
+## A Fish Called Wanda: 20th
+
+Wanda scores 89.5, level with [Step Brothers](/movies/step-brothers/). It climbs more than any film in the batch: the first reel, the heist setup, scores 81.2, and the last three score 95.2, 95.4 and 96.4. That last reel is the best of the five films. Craft is 11th of 45 (7.52), just behind Shaun of the Dead.
+
+Kevin Kline's Otto has the most jokes, 105 of 211. The top joke is his: Archie starts to ask how Wanda can have a brother who is so, and Otto, hanging outside the window, cuts him off with "Don't call me stupid." Wanda's "I've known sheep that could outwit you. I've worn dresses with higher IQs" is in the top five.
+
+## Ghostbusters: 22nd
+
+Ghostbusters scores 87.8, the bottom of the Rotation. It is the most balanced film in the batch, middle of the board on all three measures: 19th for density, tied 21st for craft, 27th for impact. Bill Murray's Venkman carries it: he is in 156 of its 256 jokes.
+
+Its weak spot is the second reel (83.8), which has the most jokes (73) and the lowest average. The third reel, with the Twinkie, is its best at 92.4. The top joke is Ray's "It's the Stay Puft Marshmallow Man," followed by the wrath-of-God exchange in the mayor's office ("dogs and cats living together") and Winston's "That's a big Twinkie."
+
+## Walk Hard: 26th
+
+Walk Hard scores 87.0, the top of the Bench, and has the most jokes of the five (308). John C. Reilly's Dewey Cox has 172 of them. The fourth reel, about an hour in, scores 96.1. The last reel scores 80.0, the weakest reel in the batch.
+
+Its best jokes are Pa's. "The wrong kid died" is scored six times, and his deathbed line ("I guess I never realized until this moment just how easy it is to accidentally cut someone in half") is second in the film. Dewey's answer to "Do you have time to stop and smell the roses?" is first.
+
+## Clue: 41st
+
+Clue scores 81.6, level with [Wedding Crashers](/movies/wedding-crashers/). It is 36th for craft and 40th for impact. The third reel drops to 77.9; the ending, with all three solutions, recovers to 85.6.
+
+Tim Curry's Wadsworth has 99 of its 199 jokes. The best one is Mrs. White's: her first husband was an illusionist who disappeared and never came back, so "He wasn't a very good illusionist." Next are "Communism is just a red herring" and her "flames on the side of my face" speech.
+
+## Next
+
+South Park: Bigger, Longer & Uncut was meant to be in this batch. Its subtitles didn't download cleanly, so it moves to the next one, with Tommy Boy, Old School, Stripes, Trading Places and Fletch.
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking, every joke and each film's Laugh Map.
+`,
+  },
   'mel-brooks-five-films-blazing-saddles': {
     title: "Five Mel Brooks Movies, Scored: Blazing Saddles Goes No. 2, Men in Tights Lands 37th",
     description: "We scored every joke in Blazing Saddles, The Producers, History of the World, Part I, Spaceballs and Robin Hood: Men in Tights. With Young Frankenstein, Mel Brooks now has six films on the board, from 2nd to 37th.",

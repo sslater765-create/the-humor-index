@@ -27,6 +27,7 @@ const BY_SLUG: Record<string, string> = {
   'index-is-wrong-about-festivus': 'seinfeld',
   'does-the-index-reward-famous-lines': 'seinfeld',
   // Films
+  'five-more-movies-team-america-fish-called-wanda': 'movie:team-america-world-police',
   'mel-brooks-five-films-blazing-saddles': 'movie:blazing-saddles',
   'five-more-movies-princess-bride-christmas-vacation': 'movie:the-princess-bride',
   'five-more-movies-naked-gun-shaun-young-frankenstein': 'movie:the-naked-gun',
