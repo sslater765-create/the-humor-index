@@ -12,6 +12,7 @@ export const metadata = {
 
 // Newest first. Add a line whenever a published score moves.
 const LOG: Array<{ date: string; what: string; detail: string; link?: string }> = [
+  { date: '2026-12-06', what: 'Six more movies', detail: 'South Park: Bigger, Longer & Uncut, Tommy Boy, Fletch, Trading Places, Old School and Stripes are scored, 51 films in all. South Park enters at No. 3; Stripes is last, below Happy Gilmore, and starts a new tier, the Minors.', link: '/blog/six-more-movies-south-park-stripes/' },
   { date: '2026-12-06', what: 'Five more movies', detail: 'Team America: World Police, A Fish Called Wanda, Ghostbusters, Walk Hard and Clue are scored, 45 films in all. Team America enters at No. 14 and Wanda at No. 20; Clue is 41st.', link: '/blog/five-more-movies-team-america-fish-called-wanda/' },
   { date: '2026-12-04', what: 'Five Mel Brooks movies', detail: 'Blazing Saddles, The Producers, History of the World, Part I, Spaceballs and Robin Hood: Men in Tights are scored, 40 films in all. Blazing Saddles enters at No. 2; Young Frankenstein moves from 9th to 11th.', link: '/blog/mel-brooks-five-films-blazing-saddles/' },
   { date: '2026-12-04', what: 'Curb Your Enthusiasm rescored', detail: 'All 120 episodes rescored on the current model. Curb enters the ranking at 88.9 (it was 81.5, unranked), 10th of 17, ahead of The Office. Jokes found: 6,538 to 9,110. The earlier-model estimate now uses four rescores, so the average gain falls from 12.1 to 10.9.', link: '/blog/curb-rescored-fewest-jokes-tenth/' },

@@ -5,6 +5,58 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'six-more-movies-south-park-stripes': {
+    title: "Six More Movies, Scored: South Park Goes No. 3, Stripes Lands Last",
+    description: "We scored every joke in South Park: Bigger, Longer & Uncut, Tommy Boy, Fletch, Trading Places, Old School and Stripes. South Park debuts third; Stripes replaces Happy Gilmore at the bottom.",
+    date: '2026-12-06',
+    category: 'Analysis',
+    content: `
+The movie board is now 51 films and 12,531 scored jokes. This batch is one musical from 1999 and five comedies that have all had an episode of The Rewatchables.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 3 | [South Park: Bigger, Longer & Uncut](/movies/south-park-bigger-longer-uncut/) (1999) | 94.6 | 244 | 3.01 | The Second Floor |
+| 36 | [Tommy Boy](/movies/tommy-boy/) (1995) | 84.4 | 256 | 2.76 | The Bench |
+| 38 | [Fletch](/movies/fletch/) (1985) | 84.1 | 242 | 2.58 | The Bench |
+| 41 | [Trading Places](/movies/trading-places/) (1983) | 82.4 | 256 | 2.20 | The Waiver Wire |
+| 43 | [Old School](/movies/old-school/) (2003) | 82.2 | 211 | 2.34 | The Waiver Wire |
+| 51 | [Stripes](/movies/stripes/) (1981) | 79.8 | 263 | 2.19 | The Minors |
+
+South Park enters above everything except Holy Grail and Blazing Saddles. The other five land in the bottom third, and Stripes sits far enough below the rest that it starts a tier of its own.
+
+## South Park: Bigger, Longer & Uncut: No. 3
+
+South Park scores 94.6, behind only [Monty Python and the Holy Grail](/movies/monty-python-and-the-holy-grail/) (99.3) and [Blazing Saddles](/movies/blazing-saddles/) (95.6). It is third for impact (7.60, level with [Young Frankenstein](/movies/young-frankenstein/)) and fast, 3.01 jokes a minute, tied with Mean Girls for sixth of 51. It is a musical, and songs are scored joke by joke, the same way we score Flight of the Conchords.
+
+It starts slower than it finishes. The first reel scores 91.0; the last three score 96.6, 96.9 and 97.1. Its top lines include Big Gay Al's "I'm Super" ("Bombs are flying, people are dying... I'm super, thanks for asking!") and Saddam Hussein's "I Can Change." Cartman's escalating list of swear words is the single highest-scoring joke in the film; it stays on the board, but we don't use it as the headline.
+
+Trey Parker now has two films in the top 15: South Park third and [Team America](/movies/team-america-world-police/) 15th.
+
+## Tommy Boy: 36th
+
+Tommy Boy scores 84.4, level with [The Hangover](/movies/the-hangover/). Chris Farley's Tommy has 159 of its 256 jokes. It is 15th for pace but 39th for craft. Its third reel is its best at 89.5. "A lot of people go to college for seven years." "I know, they're called doctors." is third in the film, behind two of Tommy's own lines.
+
+## Fletch: 38th
+
+Fletch scores 84.1, level with [Groundhog Day](/movies/groundhog-day/). Chevy Chase is in 210 of its 242 jokes. Its first reel is the best of this batch's five Rewatchables films at 89.9, and the second drops to 80.8. The top joke is "It's all ball bearings nowadays," ahead of the mattress police and Dr. Rosenpenis. It is tied 41st for impact.
+
+## Trading Places: 41st
+
+Trading Places scores 82.4. It is slow (40th for pace) and 45th for impact. The fourth reel scores 76.6, the lowest reel in the batch. The best joke comes in the final minutes: "Looking good, Billy Ray." "Feeling good, Louis." Eddie Murphy's Billy Ray has 96 jokes, the most in the film.
+
+## Old School: 43rd
+
+Old School scores 82.2, level with [21 Jump Street](/movies/21-jump-street/). It is 45th of 51 for craft. Will Ferrell's Frank has the most jokes (78) and the top two: the debate ("What happened? I blacked out.") and "You're my boy, Blue!"
+
+## Stripes: 51st
+
+Stripes scores 79.8, last of 51, just below [Happy Gilmore](/movies/happy-gilmore/) (80.1). It is last for impact (6.89) and tied 47th for craft. It peaks early: the first reel scores 86.2 and the third drops to 75.9. The best joke on its own is Sgt. Hulka's "Lighten up, Francis," at 9.25, the only joke in the film above 8.7.
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking, every joke and each film's Laugh Map.
+`,
+  },
   'five-more-movies-team-america-fish-called-wanda': {
     title: "Five More Movies, Scored: Team America Lands 14th, Clue 41st",
     description: "We scored every joke in Team America: World Police, A Fish Called Wanda, Ghostbusters, Walk Hard and Clue. Team America and Wanda join the Rotation; Clue is 41st of 45.",

@@ -1,5 +1,5 @@
 /** Tier names, top down. Tiers past the list fall back to a number. */
-export const TIER_NAMES = ['The Pantheon', 'The Second Floor', 'The Rotation', 'The Bench', 'The Waiver Wire'];
+export const TIER_NAMES = ['The Pantheon', 'The Second Floor', 'The Rotation', 'The Bench', 'The Waiver Wire', 'The Minors'];
 
 export const tierName = (t: number) => TIER_NAMES[t - 1] ?? `Tier ${t}`;
 

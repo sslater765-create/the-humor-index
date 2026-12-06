@@ -90,7 +90,7 @@ export default async function MethodologyPage() {
               has and is marked as a short run.
             </p>
             <p>
-              On the Index view, shows are grouped into tiers (the Pantheon, the Second Floor, the Rotation, the Bench, the Waiver Wire). A show joins
+              On the Index view, shows are grouped into tiers (the Pantheon, the Second Floor, the Rotation, the Bench, the Waiver Wire, the Minors). A show joins
               the current tier while its 95% interval reaches the tier leader’s. Inside a tier the order is a statistical tie.
             </p>
             <p>
