@@ -16,7 +16,9 @@ import { getComedyDnaFingerprints, getDnaBaseline } from '@/lib/data';
 // NewsletterPopup removed 2026-04-19 — audit found 4 CTAs/page was oppressive.
 // Remaining surfaces: footer form, HeroNewsletterCTA, StickyNewsletterBar, EndOfArticleCTA, InlineNewsletterCTA.
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
+// 'optional': if Inter isn't there in the first ~100ms the page keeps the size-matched
+// fallback instead of swapping late and re-wrapping text (a 0.10 layout shift on phones).
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'optional' });
 const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' });
 
 export const viewport = {

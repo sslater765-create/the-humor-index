@@ -12,9 +12,11 @@ interface Props {
   show: ShowScore;
   /** Scored on the earlier model: no rank, no headline number, no tier. */
   pending?: boolean;
+  /** Board tier ("Pantheon"), so cards use the same words as the leaderboard. */
+  tierLabel?: string;
 }
 
-function ScoreBlock({ show, pending, shadow }: { show: ShowScore; pending: boolean; shadow: boolean }) {
+function ScoreBlock({ show, pending, shadow, tierLabel }: { show: ShowScore; pending: boolean; shadow: boolean; tierLabel?: string }) {
   if (pending) {
     return (
       <>
@@ -29,14 +31,14 @@ function ScoreBlock({ show, pending, shadow }: { show: ShowScore; pending: boole
         {formatIndex(show.humor_index)}
       </p>
       <p className="text-[11px] uppercase tracking-widest text-brand-text-muted mt-1">
-        Humor Index · {getTier(show.humor_index).label}
+        Humor Index · {tierLabel ?? getTier(show.humor_index).label}
       </p>
       <MatchPill slug={show.slug} variant={shadow ? 'overlay' : 'pill'} className="mt-1.5" />
     </>
   );
 }
 
-export default function ShowCard({ show, pending = false }: Props) {
+export default function ShowCard({ show, pending = false, tierLabel }: Props) {
   const onAir = !!show.aired && parseInt(show.aired.split('\u2013')[1] || '9999') >= 2025;
   return (
     <div className="relative bg-brand-card border border-brand-border rounded-2xl overflow-hidden hover:border-brand-gold/40 transition-colors group">
@@ -54,7 +56,7 @@ export default function ShowCard({ show, pending = false }: Props) {
               {!pending && show.rank && <RankBadge rank={show.rank} />}
             </div>
             <div className="absolute bottom-3 right-4 text-right">
-              <ScoreBlock show={show} pending={pending} shadow />
+              <ScoreBlock show={show} pending={pending} shadow tierLabel={tierLabel} />
             </div>
           </div>
         )}
@@ -63,7 +65,7 @@ export default function ShowCard({ show, pending = false }: Props) {
             <div className="flex items-start justify-between mb-4">
               {!pending && show.rank && <RankBadge rank={show.rank} />}
               <div className="text-right">
-                <ScoreBlock show={show} pending={pending} shadow={false} />
+                <ScoreBlock show={show} pending={pending} shadow={false} tierLabel={tierLabel} />
               </div>
             </div>
           )}

@@ -15,7 +15,7 @@ const FORMAT_LABELS: Record<'all' | ShowFormat, string> = {
   sketch: 'Sketch',
 };
 
-export default function ShowsGrid({ shows }: { shows: ShowScore[] }) {
+export default function ShowsGrid({ shows, tiers = {} }: { shows: ShowScore[]; tiers?: Record<string, string> }) {
   const [format, setFormat] = useState<'all' | ShowFormat>('all');
   const [sort, setSort] = useState<'hi' | 'war' | 'warep' | 'jokes'>('hi');
 
@@ -104,6 +104,7 @@ export default function ShowsGrid({ shows }: { shows: ShowScore[] }) {
               <ShowCard
                 // Every show passed in is on the current scale, so position is rank.
                 show={{ ...show, rank: i + 1 }}
+                tierLabel={tiers[show.slug]}
               />
             </motion.div>
           ))}

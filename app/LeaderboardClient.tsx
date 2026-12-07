@@ -74,7 +74,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
       </div>
       <div className="min-w-0 flex items-center gap-3 sm:gap-5">
         <div className="min-w-0 flex-1 sm:flex-none sm:w-64 sm:shrink-0">
-          <p className={`font-medium transition-colors group-hover:text-brand-gold ${show.kind === 'movie' ? 'line-clamp-2 leading-snug' : 'leading-snug sm:truncate'} ${pending ? 'text-brand-text-secondary' : 'text-brand-text-primary'}`}>
+          <p className={`font-medium transition-colors group-hover:text-brand-gold ${show.kind === 'movie' ? 'line-clamp-2 leading-snug' : 'line-clamp-2 leading-snug sm:line-clamp-none sm:truncate'} ${pending ? 'text-brand-text-secondary' : 'text-brand-text-primary'}`}>
             {show.name}
           </p>
           <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
@@ -206,13 +206,14 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
         </div>
       )}
 
-      <div className="flex gap-1 p-1 bg-brand-surface border border-brand-border rounded-xl w-fit mb-5">
+      {/* Six tabs don't fit a phone: scroll sideways instead of clipping "For you". */}
+      <div className="flex gap-1 p-1 bg-brand-surface border border-brand-border rounded-xl w-fit max-w-full overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden mb-5">
         {sortOptions.map(opt => (
           <button
             key={opt.key}
             onClick={() => { setSortKey(opt.key); if (opt.key === 'match') trackEvent('cdna_leaderboard_for_you', { has_profile: !!dna?.hasProfile }); }}
             aria-pressed={sortKey === opt.key}
-            className={`text-xs px-3 py-1.5 rounded-lg transition-all ${
+            className={`shrink-0 whitespace-nowrap text-xs px-3 py-1.5 rounded-lg transition-all ${
               sortKey === opt.key
                 ? 'bg-brand-gold text-black font-medium'
                 : 'text-brand-text-secondary hover:text-brand-text-primary'

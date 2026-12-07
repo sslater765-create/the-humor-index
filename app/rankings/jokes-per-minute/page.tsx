@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { getAllShows } from '@/lib/data';
+import { getAllShows, getEpisodes } from '@/lib/data';
 import { getMovies, shortTitle } from '@/lib/movies';
 import PageHeader from '@/components/layout/PageHeader';
 import SocialShare from '@/components/ui/SocialShare';
@@ -29,10 +29,10 @@ export async function generateMetadata() {
   const last = shows[shows.length - 1];
   const description = `Which sitcom has the most jokes per minute? We counted and scored every joke across ${shows.length} shows. ${first ? `${first.name} leads at ${(first.avg_jpm || 0).toFixed(2)} a minute` : ''}${last && last !== first ? `; ${last.name} is last at ${(last.avg_jpm || 0).toFixed(2)}` : ''}. See the full ranking.`;
   return {
-    title: 'Jokes Per Minute: Every Sitcom Ranked by Joke Density',
+    title: 'Jokes Per Minute: Sitcoms Ranked by Joke Density',
     description,
     openGraph: {
-      title: 'Jokes Per Minute: Every Sitcom Ranked by Joke Density',
+      title: 'Jokes Per Minute: Sitcoms Ranked by Joke Density',
       description: `We counted every joke in ${shows.length} sitcoms. Here is the jokes-per-minute ranking.`,
       images: ['/og-image.png'],
     },
@@ -45,6 +45,13 @@ export async function generateMetadata() {
 export default async function JokesPerMinutePage() {
   const movies = await getMovies();
   const shows = await rankedByJpm();
+
+  // Episodes actually scored, not the network's episode count: clip shows and
+  // duplicated hour-longs are left out of the data.
+  const scoredEps = new Map<string, number>();
+  for (const s of shows) {
+    try { scoredEps.set(s.slug, (await getEpisodes(s.slug)).length); } catch { /* fall back below */ }
+  }
 
   const leader = shows[0];
   const rock30Jpm = (shows.find(s => s.slug === '30-rock')?.avg_jpm ?? 0).toFixed(2);
@@ -79,7 +86,7 @@ export default async function JokesPerMinutePage() {
           name: 'Which sitcom has the most jokes per minute?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: `Of the shows we've fully scored, ${leader?.name} has the highest joke density at ${(leader?.avg_jpm || 0).toFixed(2)} jokes per minute — counting distinct, identifiable jokes rather than every laugh-track beat.`,
+            text: `Of the shows we've fully scored, ${leader?.name} has the highest joke density at ${(leader?.avg_jpm || 0).toFixed(2)} jokes per minute, counting distinct, identifiable jokes rather than every laugh-track beat.`,
           },
         },
         {
@@ -115,6 +122,7 @@ export default async function JokesPerMinutePage() {
         ]}
       />
       <PageHeader
+        width="max-w-4xl"
         label="Rankings"
         title="Jokes Per Minute, Ranked"
         subtitle={`Which sitcom packs the most jokes into every minute? We scored every joke across ${shows.length} shows and measured the density. Here's the ranking.`}
@@ -133,7 +141,7 @@ export default async function JokesPerMinutePage() {
         <p className="text-sm text-brand-text-secondary mb-8 leading-relaxed max-w-2xl">
           Jokes per minute (JPM) is the simplest measure of comedy density: how many distinct jokes a
           show lands in each minute of runtime. We detected and scored every joke across{' '}
-          {shows.length} fully-analyzed sitcoms — {leader?.name} comes out on top at{' '}
+          {shows.length} fully scored sitcoms, and {leader?.name} comes out on top at{' '}
           <strong className="text-brand-text-primary">{(leader?.avg_jpm || 0).toFixed(2)} jokes per minute</strong>.
           Density isn&rsquo;t the same as quality (our <Link href="/rankings" className="text-brand-gold hover:underline">Humor Index</Link>{' '}
           weighs craft and impact too), but it&rsquo;s the stat people argue about most.
@@ -153,7 +161,7 @@ export default async function JokesPerMinutePage() {
                   {s.name}
                 </Link>
                 <div className="text-xs text-brand-text-muted mt-0.5">
-                  {s.total_jokes_analyzed.toLocaleString()} jokes across {s.total_episodes} episodes
+                  {s.total_jokes_analyzed.toLocaleString()} jokes across {scoredEps.get(s.slug) ?? s.total_episodes} episodes
                   {' · '}
                   <Link href={`/shows/${s.slug}/best-jokes`} className="text-brand-text-secondary hover:text-brand-gold transition-colors">
                     funniest quotes
@@ -182,7 +190,7 @@ export default async function JokesPerMinutePage() {
               You may have seen the figure that 30 Rock runs at 7.44 jokes per minute. That count
               (popularized by a 2014 Atlantic piece) tallies every comedic line, reaction, and
               background gag. We count something stricter: distinct, separable jokes a viewer could
-              point to and grade. Our 30 Rock number is <strong className="text-brand-text-primary">{rock30Jpm}</strong> — lower, but
+              point to and grade. Our 30 Rock number is <strong className="text-brand-text-primary">{rock30Jpm}</strong>: lower, but
               applied identically to every show, which is what makes the ranking a fair comparison
               rather than a pile of incompatible counts. Read more on{' '}
               <Link href="/methodology" className="text-brand-gold hover:underline">our methodology</Link>.
@@ -194,7 +202,7 @@ export default async function JokesPerMinutePage() {
               The densest show isn&rsquo;t automatically the funniest. {sparse.name} is{' '}
               {ordinal(sparse.jpmRank)} of {shows.length} for jokes per minute ({(sparse.avg_jpm || 0).toFixed(2)}) yet{' '}
               {ordinal(sparse.hiRank)} on the overall{' '}
-              <Link href="/rankings" className="text-brand-gold hover:underline">Humor Index</Link> — it
+              <Link href="/rankings" className="text-brand-gold hover:underline">Humor Index</Link>. It
               tells fewer jokes, but each one is doing more work. {leader?.name} tells the most and ranks{' '}
               {ordinal(leaderHiRank)}. Joke density is one axis; craft and impact are the others.
             </p>
@@ -212,7 +220,7 @@ export default async function JokesPerMinutePage() {
               {[...movies].sort((a, b) => b.avg_jpm - a.avg_jpm).map((m, i) => (
                 <Link key={m.slug} href={`/movies/${m.slug}`} className="flex items-center gap-4 px-4 py-3 border-b border-brand-border last:border-0 bg-brand-card hover:bg-brand-surface transition-colors">
                   <span className="font-mono text-sm text-brand-text-muted w-6">{i + 1}</span>
-                  <span className="flex-1 text-brand-text-primary truncate">{shortTitle(m.title)} <span className="text-brand-text-muted">({m.year})</span></span>
+                  <span className="flex-1 min-w-0 text-brand-text-primary truncate">{shortTitle(m.title)} <span className="text-brand-text-muted">({m.year})</span></span>
                   <span className="text-xs text-brand-text-muted hidden sm:block">{m.total_jokes} jokes in {m.runtime_minutes} min</span>
                   <span className="font-mono text-lg text-brand-gold w-14 text-right">{m.avg_jpm.toFixed(2)}</span>
                 </Link>

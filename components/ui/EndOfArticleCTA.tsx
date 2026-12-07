@@ -52,7 +52,7 @@ export default function EndOfArticleCTA() {
           placeholder="you@email.com"
           required
           aria-label="Email address for newsletter"
-          className="flex-1 bg-brand-card border border-brand-border rounded-lg px-3 py-2.5 text-sm text-brand-text-primary placeholder:text-brand-text-secondary focus:outline-none focus:border-brand-gold transition-colors"
+          className="min-w-0 flex-1 bg-brand-card border border-brand-border rounded-lg px-3 py-2.5 text-sm text-brand-text-primary placeholder:text-brand-text-secondary focus:outline-none focus:border-brand-gold transition-colors"
         />
         <button
           type="submit"

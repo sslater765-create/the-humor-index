@@ -3,12 +3,14 @@ interface Props {
   title: string;
   subtitle?: string;
   children?: React.ReactNode;
+  /** Match the content column below so the header and body share a left edge. */
+  width?: 'max-w-4xl' | 'max-w-6xl' | 'max-w-7xl';
 }
 
-export default function PageHeader({ label, title, subtitle, children }: Props) {
+export default function PageHeader({ label, title, subtitle, children, width = 'max-w-7xl' }: Props) {
   return (
     <div className="border-b border-brand-border bg-brand-surface">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+      <div className={`${width} mx-auto px-4 sm:px-6 py-10`}>
         {label && (
           <p className="text-xs uppercase tracking-widest text-brand-text-muted mb-2">{label}</p>
         )}

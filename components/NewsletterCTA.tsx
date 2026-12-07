@@ -13,7 +13,7 @@ import { trackNewsletterSignup } from '@/lib/analytics';
 export default function NewsletterCTA({
   source = 'inline',
   variant = 'card',
-  headline = 'Get the 50 funniest episodes of all time — ranked.',
+  headline = 'Get the 50 funniest episodes of all time, ranked.',
   sub = 'Plus a new show breakdown and ranking every Friday. Free, no spam.',
 }: {
   source?: string;
@@ -64,7 +64,7 @@ export default function NewsletterCTA({
 
       {done ? (
         <p className="font-medium text-brand-gold">
-          You&apos;re in — check your inbox for the 50 funniest episodes. 🎬
+          You&apos;re in. Check your inbox for the 50 funniest episodes.
         </p>
       ) : (
         <form onSubmit={submit} className="flex max-w-md flex-col gap-2 sm:flex-row">
@@ -75,7 +75,7 @@ export default function NewsletterCTA({
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@email.com"
             aria-label="Email address"
-            className="flex-1 rounded-lg border border-brand-border bg-brand-card px-3 py-2.5 text-sm text-brand-text-primary placeholder:text-brand-text-secondary focus:border-brand-gold focus:outline-none"
+            className="min-w-0 flex-1 rounded-lg border border-brand-border bg-brand-card px-3 py-2.5 text-sm text-brand-text-primary placeholder:text-brand-text-secondary focus:border-brand-gold focus:outline-none"
           />
           <button
             type="submit"

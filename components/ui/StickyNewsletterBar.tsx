@@ -1,10 +1,13 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import { usePathname } from 'next/navigation';
 import { trackNewsletterSignup } from '@/lib/analytics';
 
 const DISMISS_KEY = 'humor_index_sticky_dismissed';
 
 export default function StickyNewsletterBar() {
+  const pathname = usePathname();
+  const barRef = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [dismissed, setDismissed] = useState(false);
   const [email, setEmail] = useState('');
@@ -28,6 +31,17 @@ export default function StickyNewsletterBar() {
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  // The homepage has its own signup under the board; a second ask there is noise.
+  const hidden = pathname === '/' || dismissed || !visible;
+
+  // Reserve room at the bottom so the bar never covers the last thing on the page.
+  useEffect(() => {
+    if (hidden) { document.body.style.paddingBottom = ''; return; }
+    const h = barRef.current?.offsetHeight ?? 0;
+    document.body.style.paddingBottom = `${h}px`;
+    return () => { document.body.style.paddingBottom = ''; };
+  }, [hidden, subscribed]);
 
   const handleDismiss = () => {
     setDismissed(true);
@@ -54,19 +68,19 @@ export default function StickyNewsletterBar() {
     setLoading(false);
   };
 
-  if (dismissed || !visible) return null;
+  if (hidden) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-50 bg-brand-card/95 backdrop-blur-md border-t border-brand-border shadow-lg">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+    <div ref={barRef} className="fixed bottom-0 left-0 right-0 z-50 bg-brand-card/95 backdrop-blur-md border-t border-brand-border shadow-lg">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-3 gap-y-2">
         {subscribed ? (
           <p className="text-sm text-brand-gold flex-1">Subscribed! Next issue drops Friday.</p>
         ) : (
           <>
-            <p className="text-sm text-brand-text-secondary hidden sm:block whitespace-nowrap">
-              <span className="text-brand-gold font-medium">Weekly comedy rankings</span> — free, no spam
+            <p className="text-xs sm:text-sm text-brand-text-secondary sm:whitespace-nowrap flex-1 sm:flex-none">
+              <span className="text-brand-gold font-medium">Weekly comedy rankings.</span> Free, no spam.
             </p>
-            <form onSubmit={handleSubscribe} className="flex gap-2 flex-1 sm:flex-none sm:min-w-[320px]">
+            <form onSubmit={handleSubscribe} className="order-last sm:order-none basis-full sm:basis-auto flex gap-2 sm:min-w-[320px]">
               <input
                 type="email"
                 value={email}
@@ -74,7 +88,7 @@ export default function StickyNewsletterBar() {
                 placeholder="you@email.com"
                 required
                 aria-label="Email for newsletter"
-                className="flex-1 bg-brand-surface border border-brand-border rounded-lg px-3 py-1.5 text-sm text-brand-text-primary placeholder:text-brand-text-secondary focus:outline-none focus:border-brand-gold transition-colors"
+                className="min-w-0 flex-1 bg-brand-surface border border-brand-border rounded-lg px-3 py-1.5 text-sm text-brand-text-primary placeholder:text-brand-text-secondary focus:outline-none focus:border-brand-gold transition-colors"
               />
               <button
                 type="submit"

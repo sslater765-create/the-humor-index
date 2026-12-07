@@ -29,6 +29,8 @@ export interface QuoteEntry {
   season: number;
   episode: number;
   episodeTitle: string;
+  /** Scene note that came with the line ("Phoebe sees Ross and Rachel kiss"), shown apart from the quote. */
+  context?: string;
 }
 
 export interface QuotePage {
@@ -74,7 +76,73 @@ export function isStageDirection(text: string): boolean {
   return ACTION_VERB.test(t) && !/\b(I|I'm|I've|I'll|my|me|you|your|we|our|us)\b/.test(t);
 }
 
+/**
+ * A logged "joke" that is the scorer's description of a moment rather than a
+ * line someone says: "Episode closing: Dwight confidently navigating, Jim
+ * tells him 'It's a fake wheel, dummy.'", "Michael's comeback roast, 'Boom.
+ * Roasted.' delivered after each insult", "Ross says 'Rachel' instead of
+ * 'Emily' during his wedding vows". Kept as data, left off quote lists.
+ */
+const NARRATION_LABEL = /^(?:episode (?:closing|opening|ends|ending)|cold open|running gag|final (?:scene|beat|line|tag)|tag(?: scene)?|montage|closing (?:scene|beat|tag)|opening (?:scene|beat)|end tag)\b/i;
+const NARRATION_AFTER_DASH = /\s\u2014\s*(?:[a-z]|(?:[A-Z][a-z]+(?:'s)?\s)+(?:reveals|reacts|says|explains|delivers)\b)/;
+const NARRATION_LEAD = /^[A-Z][a-z]+(?: [A-Z][a-z]+)? (?:says|tells|answers|explains|reveals|responds|replies|asks|escalates|describes|delivers)\b/;
+const BARE_SPEAKER = /^[A-Z][\w.'-]*(?: [A-Z][\w.'-]*)?$/;
+export function isNarration(text: string, characters: string[] = []): boolean {
+  const t = (text ?? '').trim();
+  if (NARRATION_LABEL.test(t)) return true;
+  if (/\bdelivered (?:after|with|as)\b/.test(t)) return true;
+  if (NARRATION_AFTER_DASH.test(t)) return true;
+  const split = splitContext(t);
+  // "Jim tells Dwight: 'line'" is a line with a stage note; split it, don't drop it.
+  if (NARRATION_LEAD.test(t) && !split.context) return true;
+  // One of the joke's own characters described in the third person:
+  // "Dwight dramatically knocks the coffee...", "Phoebe sings '...'".
+  for (const name of characters) {
+    if (!name || name.length < 2) continue;
+    const esc = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (new RegExp(`^${esc}(?:'s)? (?:[a-z]+ly )?(?:[a-z-]+(?:s|ing)|is|was)\\b`).test(t) && !split.context) return true;
+  }
+  // "In a tender moment, Michael quietly says 'That's what she said'",
+  // "After Jill saves Chandler, he says '...' and she finishes '...'".
+  const sayer = [...characters.filter(n => n && n.length > 1).map(n => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), 'he', 'she', 'they'].join('|');
+  if (new RegExp(`\\b(?:${sayer}) (?:[a-z]+ly )?(?:says|tells \\w+|asks|answers|replies|adds|whispers|shouts|finishes)\\b[^'"\\u201C]{0,40}['"\\u201C]`).test(t) && !t.includes(' / ')) return true;
+  // "The Prius scene: ...", "Michael's bedtime bacon ritual: he lays..." with
+  // no single clean line to pull out of it.
+  const pre = t.match(/^([^:"\u2018\u201C]{2,110}?):\s/);
+  if (pre && !split.context && !/(^|\s)'/.test(pre[1])) {
+    const p = pre[1].replace(/\([^)]*\)/g, '').trim();
+    const spoken = /^(?:so |and |but )?(?:i|we|you|he|she|they|it|oh|well|okay|look)\b/i.test(p);
+    if (p && !BARE_SPEAKER.test(p) && !spoken) return true;
+  }
+  return false;
+}
+
+/**
+ * "Phoebe sees Ross and Rachel kiss: 'See? He's her lobster!'" becomes
+ * context "Phoebe sees Ross and Rachel kiss" and line "See? He's her lobster!".
+ * A bare speaker label ("Michael: '...'") is dropped instead, since the
+ * speaker is already shown under the quote.
+ */
+export function splitContext(text: string): { context?: string; line: string } {
+  const boundaryQuote = /(^|\s)['"\u2018\u201C]|['"\u2019\u201D](\s|$)/;
+  const m = text.match(/^([A-Z][^:"\u2018\u201C/]{2,110}?)\s*:\s*['"\u2018\u201C](.+)['"\u2019\u201D]\.?$/);
+  if (m && /(^|\s)'/.test(m[1])) return { line: cleanJokeText(text) };
+  if (!m || m[2].includes(' / ') || boundaryQuote.test(m[2])) return { line: cleanJokeText(text) };
+  const prefix = m[1].trim();
+  const bareSpeaker = BARE_SPEAKER.test(prefix);
+  return bareSpeaker ? { line: m[2].trim() } : { context: prefix, line: m[2].trim() };
+}
+
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+/** House style: no em dashes in reader-facing copy. */
+export function noEmDash(s: string): string {
+  return s.replace(/\s*\u2014\s*/g, (_m, off: number, str: string) => (off === 0 || off + _m.length >= str.length ? ' ' : ', ')).replace(/\s{2,}/g, ' ').trim();
+}
+
+// Stock praise that reads as boilerplate ("a masterclass in misdirection",
+// "the internal logic is impeccable"). Sentences built on it are skipped.
+const STOCK = /masterclass|impeccable|textbook|perfectly (?:constructed|executed|calibrated)|the kind of line|for decades|cultural touchstone|entered the (?:cultural )?lexicon|works on (?:every|multiple) levels/i;
 
 // Openers like "This is the standout joke of the episode." say nothing about
 // why; scoring jargon ("9 craft and 10 impact because...") means nothing to a
@@ -97,7 +165,7 @@ export function shortWhy(explanation: string | undefined): string {
   // A fragment split out of a quoted line ("Get out of the way!') is perfect.")
   // has a closing parenthesis with no opening one.
   const broken = (x: string) => x.includes(')') && !x.includes('(');
-  const pool = sentences.filter(x => !JARGON.test(x) && !GENERIC.test(x) && !broken(x));
+  const pool = sentences.filter(x => !JARGON.test(x) && !GENERIC.test(x) && !STOCK.test(x) && !broken(x)).map(noEmDash);
   if (pool.length === 0) return '';
   let out = pool[0];
   if (out.length < 120 && pool[1] && out.length + pool[1].length < 260) out += ' ' + pool[1];
@@ -125,6 +193,8 @@ export async function getShowQuotes(slug: string, limit = 50, perEpisode = 3): P
     totalJokes += detail.jokes.length;
     for (const joke of detail.jokes) {
       if (!joke.text) continue;
+      // Quote lists are for lines people say, not the scorer's scene notes.
+      if (isNarration(joke.text, joke.characters ?? []) || isStageDirection(joke.text)) continue;
       all.push({ joke, season: ep.season, episode: ep.episode_number, title: ep.title });
     }
   }
@@ -210,9 +280,12 @@ export async function getShowQuotes(slug: string, limit = 50, perEpisode = 3): P
   }
 
   return {
-    quotes: picked.map((c, i) => ({
+    quotes: picked.map((c, i) => {
+      const { context, line } = splitContext(c.joke.text);
+      return {
       rank: i + 1,
-      text: cleanJokeText(c.joke.text),
+      text: line,
+      ...(context ? { context } : {}),
       characters: knownSpeakers(c.joke.characters),
       jokeTypes: (c.joke.joke_types ?? []) as string[],
       craft: c.joke.craft_total,
@@ -223,7 +296,8 @@ export async function getShowQuotes(slug: string, limit = 50, perEpisode = 3): P
       season: c.season,
       episode: c.episode,
       episodeTitle: c.title,
-    })),
+      };
+    }),
     totalJokes,
     totalEpisodes: episodes.length,
     topSpeakers,

@@ -220,6 +220,22 @@ export default function SearchClient() {
             {results.length === 50 ? '50+ results' : `${results.length} results`}
             {results.length === 50 && ' (showing first 50)'}
           </p>
+          {!loading && results.length === 0 && (
+            <div className="bg-brand-card border border-brand-border rounded-xl p-5 sm:p-6">
+              <p className="text-brand-text-primary font-medium">
+                No jokes match {activeQuery ? <>&ldquo;{activeQuery}&rdquo;</> : 'that filter'}.
+              </p>
+              <p className="text-sm text-brand-text-secondary mt-2 leading-relaxed">
+                Search looks inside the jokes themselves. Try a word from the line or a character&rsquo;s name.
+                Looking for a show? It may not be scored yet.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-2">
+                <Link href="/shows" className="text-sm rounded-full border border-brand-border px-4 py-2 text-brand-text-primary hover:border-brand-gold hover:text-brand-gold transition-colors">Browse scored shows</Link>
+                <Link href="/movies" className="text-sm rounded-full border border-brand-border px-4 py-2 text-brand-text-primary hover:border-brand-gold hover:text-brand-gold transition-colors">Browse movies</Link>
+                <Link href="/request" className="text-sm rounded-full bg-brand-gold px-4 py-2 font-semibold text-black hover:brightness-110 transition">Vote for a show to score next</Link>
+              </div>
+            </div>
+          )}
           <div className="space-y-3">
             {results.map((joke) => (
               <Link

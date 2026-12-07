@@ -10,7 +10,7 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   /* Prevent horizontal overflow on mobile */
@@ -53,8 +53,10 @@ a, button {
   .text-balance {
     text-wrap: balance;
   }
+  /* next/font registers JetBrains Mono under a generated family name, so the
+     literal 'JetBrains Mono' never matched and scores fell back to system mono. */
   .font-mono {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--font-mono), 'JetBrains Mono', monospace;
   }
 }
 

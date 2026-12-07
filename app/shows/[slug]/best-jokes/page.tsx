@@ -13,6 +13,7 @@ import { Fragment } from 'react';
 import AdSlot from '@/components/ads/AdSlot';
 import RankedRail from '@/components/ads/RankedRail';
 import type { JokeType } from '@/lib/types';
+import QuoteShare from '@/components/shows/QuoteShare';
 
 export const dynamic = 'force-static';
 
@@ -63,6 +64,20 @@ function Turns({ text }: { text: string }) {
   );
 }
 
+/** "The 50 Funniest Quotes From The Office" rather than "The 50 Funniest The Office Quotes". */
+function listTitle(n: number, name: string) {
+  return name.startsWith('The ') ? `The ${n} Funniest Quotes From ${name}, Ranked` : `The ${n} Funniest ${name} Quotes, Ranked`;
+}
+
+/** "Dwight has the most lines here (20)" or "Dwight and Michael tie for the most lines here (17 each)". */
+function leaderLine(speakers: { name: string; count: number }[]) {
+  if (!speakers.length) return '';
+  const tied = speakers.filter(sp => sp.count === speakers[0].count).map(sp => sp.name);
+  if (tied.length === 1) return `${tied[0]} has the most lines here (${speakers[0].count}).`;
+  const names = tied.length === 2 ? tied.join(' and ') : `${tied.slice(0, -1).join(', ')} and ${tied[tied.length - 1]}`;
+  return `${names} tie for the most lines here (${speakers[0].count} each).`;
+}
+
 function typeLabel(t: string) {
   return JOKE_TYPE_LABELS[t as JokeType] ?? t.replace(/_/g, ' ');
 }
@@ -84,7 +99,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
   const itemListLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: `The Funniest ${show.name} Quotes, Ranked`,
+    name: listTitle(quotes.length, show.name),
     numberOfItems: quotes.length,
     itemListElement: quotes.map(q => ({
       '@type': 'ListItem',
@@ -123,7 +138,9 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
             name: `Who has the funniest lines on ${show.name}?`,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: `${leader.name} has the most lines in the top ${quotes.length}, with ${leader.count}.${topSpeakers[1] ? ` ${topSpeakers[1].name} is next with ${topSpeakers[1].count}.` : ''}`,
+              text: topSpeakers[1] && topSpeakers[1].count === leader.count
+                ? leaderLine(topSpeakers).replace(' here', ` in the top ${quotes.length}`)
+                : `${leader.name} has the most lines in the top ${quotes.length}, with ${leader.count}.${topSpeakers[1] ? ` ${topSpeakers[1].name} is next with ${topSpeakers[1].count}.` : ''}`,
             },
           }]
         : []),
@@ -153,50 +170,40 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
         ]}
       />
       <PageHeader
+        width="max-w-6xl"
         label="Funniest Quotes"
-        title={`The ${quotes.length} Funniest ${show.name} Quotes, Ranked`}
+        title={listTitle(quotes.length, show.name)}
         subtitle={`Picked from ${totalJokes.toLocaleString()} jokes across ${totalEpisodes} episodes, each one scored for craft and impact.`}
       />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-14">
       <div className="min-w-0">
-        <div className="flex items-center gap-2 text-xs text-brand-text-muted mb-6">
-          <Link href="/shows" className="hover:text-brand-text-secondary transition-colors">TV</Link>
-          <span>/</span>
-          <Link href={`/shows/${params.slug}`} className="hover:text-brand-text-secondary transition-colors">{show.name}</Link>
-          <span>/</span>
-          <span className="text-brand-text-secondary">Funniest Quotes</span>
-        </div>
+        {/* Each crumb carries its own separator so a wrap never strands a slash. */}
+        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-brand-text-muted mb-6">
+          <Link href="/shows" className="inline-flex items-center hover:text-brand-text-secondary transition-colors">TV</Link>
+          <span className="inline-flex items-center whitespace-nowrap">
+            <span aria-hidden="true" className="mr-2">/</span>
+            <Link href={`/shows/${params.slug}`} className="inline-flex items-center hover:text-brand-text-secondary transition-colors">{show.name}</Link>
+          </span>
+          <span className="inline-flex items-center whitespace-nowrap">
+            <span aria-hidden="true" className="mr-2">/</span>
+            <span className="text-brand-text-secondary">Funniest Quotes</span>
+          </span>
+        </nav>
 
         <div className="mb-6">
           <SocialShare
-            title={`The ${quotes.length} Funniest ${show.name} Quotes, Ranked`}
-            text={`We scored all ${totalJokes.toLocaleString()} jokes in ${show.name}. The #1 is from "${top.episodeTitle}".`}
+            title={listTitle(quotes.length, show.name)}
+            text={`We scored ${totalJokes.toLocaleString()} jokes in ${show.name}. The #1 is from "${top.episodeTitle}".`}
             url={`/shows/${params.slug}/best-jokes`}
           />
         </div>
 
-        {/* Answer first: the one line a searcher came for. */}
-        <section className="mb-8 p-5 sm:p-6 bg-brand-card border border-brand-gold/30 rounded-xl">
-          <p className="text-[11px] uppercase tracking-widest text-brand-gold mb-3">The funniest {show.name} joke</p>
-          <blockquote className="text-lg sm:text-xl text-brand-text-primary leading-snug">
-            <Turns text={top.text} />
-          </blockquote>
-          <p className="mt-3 text-sm text-brand-text-secondary">
-            {top.characters.length > 0 && <>{top.characters.join(', ')} · </>}
-            <Link href={epHref(top.season, top.episode)} className="text-brand-gold hover:underline">
-              {top.episodeTitle}
-            </Link>{' '}
-            ({epCode(top.season, top.episode)}) · craft {top.craft.toFixed(1)}, impact {top.impact.toFixed(1)}
-          </p>
-        </section>
-
         <p className="text-sm text-brand-text-secondary leading-relaxed mb-6 max-w-2xl">
-          We ran every episode of {show.name} through the Humor Index and scored each of its{' '}
-          {totalJokes.toLocaleString()} jokes on craft (how well it is built) and impact (how hard it lands).
-          This list keeps the {quotes.length} highest, with no more than three from any one episode so a single
-          classic cannot crowd out the rest.
-          {leader && <> {leader.name} has the most lines here ({leader.count}).</>}
+          We scored {totalEpisodes} episodes of {show.name}, {totalJokes.toLocaleString()} jokes in all, on craft
+          (how well each is built) and impact (how hard it lands). This list keeps the {quotes.length} highest, with
+          no more than three from any one episode so a single classic cannot crowd out the rest.
+          {leader && <> {leaderLine(topSpeakers)}</>}
           {topEpisode && topEpisode.count > 1 && (
             <> No episode is richer than{' '}
               <Link href={epHref(topEpisode.season, topEpisode.episode)} className="text-brand-gold hover:underline">
@@ -224,7 +231,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                   <Link
                     key={sp.name}
                     href={charHref(sp.name)}
-                    className="text-xs px-3 py-1.5 rounded-full bg-brand-surface border border-brand-border text-brand-text-secondary hover:border-brand-gold/50 hover:text-brand-gold transition-colors"
+                    className="inline-flex items-center gap-1 text-xs px-3 py-1.5 rounded-full bg-brand-surface border border-brand-border text-brand-text-secondary hover:border-brand-gold/50 hover:text-brand-gold transition-colors"
                   >
                     {sp.name} <span className="font-mono text-brand-text-muted">{sp.count}</span>
                   </Link>
@@ -249,8 +256,11 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
             <li
               key={`${q.season}-${q.episode}-${q.rank}`}
               id={`quote-${q.rank}`}
-              className="p-4 sm:p-5 bg-brand-card border border-brand-border rounded-xl"
+              className={`p-4 sm:p-5 bg-brand-card border rounded-xl scroll-mt-24 ${q.rank === 1 ? 'border-brand-gold/40' : 'border-brand-border'}`}
             >
+              {q.rank === 1 && (
+                <p className="text-[11px] uppercase tracking-widest text-brand-gold mb-3 sm:pl-11">The funniest joke in {show.name}</p>
+              )}
               <div className="flex gap-4">
                 <span
                   className={`font-mono text-sm w-7 shrink-0 text-right pt-0.5 ${q.rank <= 3 ? 'text-brand-gold font-medium' : 'text-brand-text-muted'}`}
@@ -258,14 +268,15 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                   {q.rank}
                 </span>
                 <div className="flex-1 min-w-0">
-                  <blockquote className="text-[15px] text-brand-text-primary leading-relaxed">
+                  {q.context && <p className="text-xs text-brand-text-muted italic mb-1">{q.context}</p>}
+                  <blockquote className={`${q.rank === 1 ? 'text-lg sm:text-xl leading-snug' : 'text-[15px] leading-relaxed'} text-brand-text-primary`}>
                     <Turns text={q.text} />
                   </blockquote>
                   <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-brand-text-muted">
                     {q.characters.slice(0, 3).map((name, i) => (
                       <span key={name}>
                         {pageSet.has(name) ? (
-                          <Link href={charHref(name)} className="text-brand-text-secondary hover:text-brand-gold transition-colors">
+                          <Link href={charHref(name)} className="inline-flex items-center text-brand-text-secondary hover:text-brand-gold transition-colors">
                             {name}
                           </Link>
                         ) : (
@@ -275,7 +286,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                       </span>
                     ))}
                     {q.characters.length > 0 && <span>·</span>}
-                    <Link href={epHref(q.season, q.episode)} className="hover:text-brand-gold transition-colors">
+                    <Link href={epHref(q.season, q.episode)} className="inline-flex items-center gap-1 hover:text-brand-gold transition-colors">
                       {q.episodeTitle} <span className="font-mono">{epCode(q.season, q.episode)}</span>
                     </Link>
                   </div>
@@ -284,15 +295,16 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                       <span className="text-brand-text-secondary">Why it lands:</span> {q.why}
                     </p>
                   )}
-                  {q.jokeTypes.length > 0 && (
-                    <div className="mt-2 flex flex-wrap gap-1.5">
-                      {q.jokeTypes.slice(0, 3).map(t => (
-                        <span key={t} className="text-[11px] uppercase tracking-wider px-2 py-0.5 rounded bg-brand-surface text-brand-text-muted">
-                          {typeLabel(t)}
-                        </span>
-                      ))}
-                    </div>
-                  )}
+                  <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                    {q.jokeTypes.slice(0, 3).map(t => (
+                      <span key={t} className="text-[11px] uppercase tracking-wider px-2 py-0.5 rounded bg-brand-surface text-brand-text-muted">
+                        {typeLabel(t)}
+                      </span>
+                    ))}
+                    <span className="ml-auto">
+                      <QuoteShare path={`/shows/${params.slug}/best-jokes/`} anchor={`quote-${q.rank}`} text={q.text.replace(/\s+\/\s+/g, ' ')} show={show.name} />
+                    </span>
+                  </div>
                 </div>
                 <div className="text-right shrink-0">
                   <span className="font-mono text-lg text-brand-gold font-medium">{q.score.toFixed(1)}</span>

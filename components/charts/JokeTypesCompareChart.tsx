@@ -84,7 +84,7 @@ export default function JokeTypesCompareChart({ showAName, showBName, distA, dis
   const { canvasRef, inViewRef } = useInViewChart(config);
 
   return (
-    <div ref={inViewRef} className="bg-brand-card border border-brand-border rounded-xl p-5">
+    <div ref={inViewRef} className="min-w-0 overflow-hidden bg-brand-card border border-brand-border rounded-xl p-5">
       <div className="flex items-start justify-between mb-4">
         <div>
           <p className="text-xs uppercase tracking-widest text-brand-text-muted mb-1">Comparison</p>
@@ -93,8 +93,10 @@ export default function JokeTypesCompareChart({ showAName, showBName, distA, dis
         <ShareButton targetId="joke-types-wrap" filename="joke-types-comparison" />
       </div>
       <div id="joke-types-wrap" className="relative w-full h-72">
+        {/* Until the chart scrolls into view the canvas keeps its default 300px width; cap it to the card. */}
         <canvas
           ref={canvasRef}
+          className="block max-w-full"
           role="img"
           aria-label={`Grouped bar chart comparing joke types for ${showAName} and ${showBName}`}
         />

@@ -56,7 +56,7 @@ export default function InlineNewsletterCTA({ heading = 'Get weekly comedy ranki
             placeholder="you@email.com"
             required
             aria-label="Email address for newsletter"
-            className="flex-1 bg-brand-card border border-brand-border rounded-lg px-3 py-2 text-sm text-brand-text-primary placeholder:text-brand-text-muted focus:outline-none focus:border-brand-gold transition-colors"
+            className="min-w-0 flex-1 bg-brand-card border border-brand-border rounded-lg px-3 py-2 text-sm text-brand-text-primary placeholder:text-brand-text-muted focus:outline-none focus:border-brand-gold transition-colors"
           />
           <button
             type="submit"
