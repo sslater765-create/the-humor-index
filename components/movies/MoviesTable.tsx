@@ -11,7 +11,8 @@ type SortKey = 'humor_index' | 'avg_jpm' | 'avg_craft' | 'year';
 export interface MovieRowExtra { line: string; who?: string; bins: LaughBin[] }
 export interface MovieTier { tier: number; size: number; half: number }
 
-const short = (t: string) => { const s = t.split(':')[0].trim(); return s.length >= 4 ? s : t; };
+// "South Park" alone would read as the series, so that one keeps its subtitle.
+const short = (t: string) => { const s = t.split(':')[0].trim(); if (s === 'South Park') return t; return s.length >= 4 ? s : t; };
 
 export default function MoviesTable({ movies, extras, tiers = {} }: { movies: MovieSummary[]; extras: Record<string, MovieRowExtra>; tiers?: Record<string, MovieTier> }) {
   const [sort, setSort] = useState<SortKey>('humor_index');

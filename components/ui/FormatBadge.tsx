@@ -16,7 +16,7 @@ const FORMAT_COLORS: Record<ShowFormat, string> = {
 
 export default function FormatBadge({ format }: Props) {
   return (
-    <span className={`inline-block text-xs border rounded-full px-2.5 py-0.5 ${FORMAT_COLORS[format]}`}>
+    <span className={`inline-block whitespace-nowrap text-xs border rounded-full px-2.5 py-0.5 ${FORMAT_COLORS[format]}`}>
       {FORMAT_LABELS[format]}
     </span>
   );

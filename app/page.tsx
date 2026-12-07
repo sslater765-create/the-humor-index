@@ -5,13 +5,15 @@ import JokeRoulette from '@/components/home/JokeRoulette';
 import Image from 'next/image';
 import { isAwaitingRescore } from '@/lib/scale';
 import QuickPick from '@/components/comedy-dna/QuickPick';
+import ShowFinder from '@/components/home/ShowFinder';
+import InlineNewsletterCTA from '@/components/ui/InlineNewsletterCTA';
 import LeaderboardClient from './LeaderboardClient';
 import ThisWeek from '@/components/home/ThisWeek';
 import HeroLoop from '@/components/HeroLoop';
 import MovieSpotlight from '@/components/movies/MovieSpotlight';
 import { getMovies, getMovieBoard } from '@/lib/movies';
 import { SITE_URL } from '@/lib/site';
-import { rankable, awaitingRescore, adjustedEstimates } from '@/lib/scale';
+import { rankable, awaitingRescore } from '@/lib/scale';
 
 export const dynamic = 'force-static';
 
@@ -63,22 +65,36 @@ export default async function HomePage() {
                 Comedy, Quantified
               </p>
               <h1 className="font-serif italic text-4xl sm:text-7xl text-brand-text-primary leading-[1.02] mb-5">
-                Every joke in {analyzedShows.length} sitcoms<br className="hidden sm:block" />{' '}
-                <span className="text-brand-text-secondary">and {movies.length} comedy films, scored and ranked.</span>
+                The funniest sitcoms,<br className="hidden sm:block" />{' '}
+                <span className="text-brand-text-secondary">ranked by every joke.</span>
               </h1>
               <p className="text-base sm:text-xl text-brand-text-secondary max-w-2xl leading-relaxed">
-                Comedy arguments run on nostalgia and fan votes. This is the box score: every joke in
-                every script, graded by one AI model on the same five-part rubric, receipts published.{' '}
+                Fan polls reward the shows people grew up with. This scores the jokes: how many, how well
+                built, how hard they land, with the same rubric on every episode and every line&rsquo;s score published.
+              </p>
+              {/* The hero's one job: get a visitor onto the board or onto their show. */}
+              <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-3">
+                <a href="#leaderboard" className="inline-flex items-center justify-center rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-dark hover:brightness-110 transition">
+                  See the full rankings
+                </a>
+                <ShowFinder titles={[
+                  ...analyzedShows.map(s => ({ name: s.name, href: `/shows/${s.slug}/` })),
+                  ...movies.map(m => ({ name: m.title, href: `/movies/${m.slug}/` })),
+                ]} />
+              </div>
+              <p className="mt-3 text-sm text-brand-text-muted">
+                Plus {movies.length} comedy films on their own board.{' '}
                 <Link href="/why/" className="text-brand-gold hover:underline whitespace-nowrap">Why it works →</Link>
               </p>
               {/* Phones: show the board right away, before the counters */}
-              <div className="sm:hidden mt-6 grid grid-cols-4 gap-2">
+              <p className="sm:hidden mt-6 mb-2 text-[11px] uppercase tracking-[0.2em] text-brand-text-muted">Top 4 TV shows</p>
+              <div className="sm:hidden grid grid-cols-4 gap-2">
                 {[...shows].filter(s => s.humor_index > 0 && !isAwaitingRescore(s.slug)).sort((a, b) => b.humor_index - a.humor_index).slice(0, 4).map((s, i) => (
                   <Link key={s.slug} href={`/shows/${s.slug}/`} className="block">
                     <span className="relative block aspect-[2/3] rounded-lg overflow-hidden border border-brand-border bg-brand-card">
                       {s.poster_path && <Image src={`https://image.tmdb.org/t/p/w185${s.poster_path}`} alt={`${s.name} poster`} fill sizes="25vw" className="object-cover" />}
+                      <span className="absolute left-1 top-1 rounded bg-black/75 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-brand-gold">#{i + 1}</span>
                       <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent px-1.5 pb-1 pt-4">
-                        <span className="block text-[11px] text-brand-text-muted font-mono">#{i + 1}</span>
                         <span className="block font-mono text-sm text-brand-gold leading-none">{s.humor_index.toFixed(1)}</span>
                       </span>
                     </span>
@@ -114,7 +130,8 @@ export default async function HomePage() {
                 </div>
               </div>
             </div>
-            <HeroLoop className="w-full max-w-[380px] mx-auto lg:mx-0" />
+            {/* Phones get this after the board, so the rankings come first. */}
+            <HeroLoop className="hidden sm:block w-full max-w-[380px] mx-auto lg:mx-0" />
           </div>
 
           <p className="text-[11px] sm:text-xs uppercase tracking-widest text-brand-text-muted mb-6">
@@ -137,7 +154,7 @@ export default async function HomePage() {
                 Full rankings →
               </Link>
             </div>
-            <LeaderboardClient shows={await withIntervals(rankable(shows))} movies={await getMovieBoard()} pending={awaitingRescore(shows)} adjusted={adjustedEstimates(shows)} quickPool={quickPool} />
+            <LeaderboardClient shows={await withIntervals(rankable(shows))} movies={await getMovieBoard()} pending={awaitingRescore(shows)} adjusted={[]} quickPool={quickPool} />
             <div className="mt-6 pt-5 border-t border-brand-border flex flex-wrap items-center gap-x-6 gap-y-2">
               <Link href="/shows" className="text-xs uppercase tracking-widest text-brand-gold hover:underline">
                 Browse all {analyzedShows.length} shows →
@@ -164,6 +181,33 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* Comedy DNA, one tap: right under the board, the lowest-effort next action.
+          A few picks give a personal match % on the leaderboard and show pages. */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-12">
+        <QuickPick
+          jokes={quickPool}
+          source="home"
+          title="Which joke is funnier?"
+          subtitle={`Real lines from the ${rankedCount} shows we rank. Pick the one that lands harder for you. Five picks give you a match % for every show on the leaderboard above.`}
+        />
+        <p className="text-xs text-brand-text-muted mt-3 px-1">
+          Want the whole read in two minutes?{' '}
+          <Link href="/comedy-dna" className="text-brand-gold hover:underline">Take the full Comedy DNA quiz →</Link>
+        </p>
+      </section>
+
+      <section className="sm:hidden px-4 pt-12">
+        <HeroLoop priority={false} className="w-full max-w-[380px] mx-auto" />
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <InlineNewsletterCTA
+          source="home"
+          heading="One email a week: the newest show we scored and the line that topped it."
+          sub="Free. Unsubscribe any time."
+        />
+      </div>
+
       {/* The week: bracket round, newest column, fan favorites. */}
       <ThisWeek />
 
@@ -173,21 +217,6 @@ export default async function HomePage() {
       </section>
 
       <MovieSpotlight />
-
-      {/* Comedy DNA, one tap: a pick right here is the quickest way into a personal
-          match % on the leaderboard and show pages. */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-12">
-        <QuickPick
-          jokes={quickPool}
-          source="home"
-          title="Which joke is funnier?"
-          subtitle={`Real lines from the ${rankedCount} shows we rank. Pick the one that lands harder for you. A few picks give you a match % for every show on the leaderboard above.`}
-        />
-        <p className="text-xs text-brand-text-muted mt-3 px-1">
-          Want the whole read in two minutes?{' '}
-          <Link href="/comedy-dna" className="text-brand-gold hover:underline">Take the full Comedy DNA quiz →</Link>
-        </p>
-      </section>
 
       <p className="max-w-7xl mx-auto px-4 sm:px-6 py-14 text-sm text-brand-text-muted">
         How a joke becomes a number: density, craft and impact, weighted 25, 40 and 35.{' '}

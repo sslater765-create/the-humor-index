@@ -128,8 +128,13 @@ export function filmTime(t: number | null | undefined): string {
 }
 
 /** Short title for headings: "Anchorman" rather than the full subtitle. */
+// Prefixes that are also the name of a TV show: cutting the subtitle would
+// read as the series, so these keep their full title.
+const KEEP_FULL_PREFIX = new Set(['South Park']);
+
 export function shortTitle(title: string): string {
   const t = title.split(':')[0].trim();
+  if (KEEP_FULL_PREFIX.has(t)) return title;
   return t.length >= 4 ? t : title;
 }
 

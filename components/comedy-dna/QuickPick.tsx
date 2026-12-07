@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { trackEvent } from '@/lib/analytics';
 import { nextPair, readLevel, showStyle, tileText, isEdgy, titleHref, type QuizJoke } from '@/lib/comedyDna';
-import { useDna } from './DnaProvider';
+import { useDna, MIN_PICKS } from './DnaProvider';
 
 interface Props {
   jokes: QuizJoke[];
@@ -108,6 +108,11 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
             <span className="text-brand-text-primary font-medium tabular-nums">{picks} {picks === 1 ? 'pick' : 'picks'}</span>
             {' · '}{level.label}{' · '}Top match so far:{' '}
             <Link href={titleHref(top)} className="text-brand-teal font-semibold hover:underline">{top.name} {top.pct}%</Link>
+          </p>
+        ) : picks > 0 ? (
+          <p className="text-brand-text-secondary">
+            <span className="text-brand-text-primary font-medium tabular-nums">{picks} {picks === 1 ? 'pick' : 'picks'}</span>
+            {' · '}{MIN_PICKS - picks} more and you get a match % on every show.
           </p>
         ) : (
           <p className="text-brand-text-muted">No sign-up. Your picks stay on this device{' '}

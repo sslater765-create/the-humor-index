@@ -73,11 +73,11 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
         )}
       </div>
       <div className="min-w-0 flex items-center gap-3 sm:gap-5">
-        <div className="min-w-0 w-36 sm:w-64 shrink-0">
-          <p className={`font-medium transition-colors group-hover:text-brand-gold ${show.kind === 'movie' ? 'line-clamp-2 leading-snug' : 'truncate'} ${pending ? 'text-brand-text-secondary' : 'text-brand-text-primary'}`}>
+        <div className="min-w-0 flex-1 sm:flex-none sm:w-64 sm:shrink-0">
+          <p className={`font-medium transition-colors group-hover:text-brand-gold ${show.kind === 'movie' ? 'line-clamp-2 leading-snug' : 'leading-snug sm:truncate'} ${pending ? 'text-brand-text-secondary' : 'text-brand-text-primary'}`}>
             {show.name}
           </p>
-          <div className="mt-1 flex items-center gap-2">
+          <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
             {show.kind !== 'movie' && <FormatBadge format={show.format} />}
             {show.kind !== 'movie' && <MatchPill slug={show.slug} />}
             {/* Phones have no room for the metric columns, so the active sort rides here. */}
@@ -87,7 +87,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
               </span>
             )}
             {show.kind !== 'movie' && show.scored_episodes !== undefined && show.scored_episodes < SHORT_RUN && (
-              <span className="font-mono text-[11px] text-brand-text-muted" title={`Only ${show.scored_episodes} episodes: a short run, so its average carries less proof than a long one.`}>
+              <span className="basis-full sm:basis-auto font-mono text-[11px] text-brand-text-muted" title={`Only ${show.scored_episodes} episodes: a short run, so its average carries less proof than a long one.`}>
                 short run · {show.scored_episodes} eps
               </span>
             )}
@@ -96,7 +96,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
         {/* Wide backdrop strip, faded at both ends so it melts into the row. */}
         <div
           aria-hidden="true"
-          className="relative flex-1 min-w-0 h-11 sm:h-14 overflow-hidden rounded-md"
+          className="hidden sm:block relative flex-1 min-w-0 h-14 overflow-hidden rounded-md"
           style={{
             maskImage: 'linear-gradient(to right, transparent 0%, black 18%, black 70%, transparent 100%)',
             WebkitMaskImage: 'linear-gradient(to right, transparent 0%, black 18%, black 70%, transparent 100%)',
@@ -333,7 +333,7 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
         <details className="group mt-8 border-t border-brand-border pt-4">
           <summary className="list-none cursor-pointer select-none flex flex-wrap items-baseline justify-between gap-2">
             <span className="text-[11px] uppercase tracking-[0.25em] text-brand-text-muted">
-              Not ranked: {sortedPending.length} shows scored on our earlier model
+              Rescore in progress: {sortedPending.length} shows not yet ranked
             </span>
             <span className="text-xs text-brand-text-muted">
               {sortedPending.map(s => s.name.replace(/^The /, '')).join(', ')}

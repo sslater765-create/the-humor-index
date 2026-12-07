@@ -14,7 +14,7 @@ import Link from 'next/link';
 // should link. Change this one value to repoint it.
 const BREAKDOWN_HREF = '/methodology';
 
-export default function HeroLoop({ className = '' }: { className?: string }) {
+export default function HeroLoop({ className = '', priority = true }: { className?: string; priority?: boolean }) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
 
@@ -33,7 +33,7 @@ export default function HeroLoop({ className = '' }: { className?: string }) {
         src="/hero/hero-explainer-poster.webp"
         alt="How the Humor Index scores a joke: five-axis craft rubric"
         fill
-        priority
+        priority={priority}
         sizes="(max-width: 1024px) 90vw, 380px"
         className="object-cover"
       />

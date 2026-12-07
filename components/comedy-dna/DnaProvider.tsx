@@ -9,6 +9,9 @@ import {
 } from '@/lib/comedyDna';
 import { loadLocal, pushToAccount, saveLocal, syncFromAccount } from '@/lib/dnaStore';
 
+/** Below this many picks a match % is noise, so no percentages are shown. */
+export const MIN_PICKS = 5;
+
 interface DnaCtx {
   /** False until the saved profile has been read (avoids a flash of "take the quiz"). */
   ready: boolean;
@@ -70,7 +73,7 @@ export function DnaProvider({ fingerprints, baseline, children }: { fingerprints
   const matchFor = useCallback((slug: string) => bySlug[slug], [bySlug]);
 
   const value = useMemo<DnaCtx>(() => ({
-    ready, profile, hasProfile: profile.picks > 0, matches, matchFor, record, undo, reset, fps, meanFp, weights, baseline,
+    ready, profile, hasProfile: profile.picks >= MIN_PICKS, matches, matchFor, record, undo, reset, fps, meanFp, weights, baseline,
   }), [ready, profile, matches, matchFor, record, undo, reset, fps, meanFp, weights, baseline]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
