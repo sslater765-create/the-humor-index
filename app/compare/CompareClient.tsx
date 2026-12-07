@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { useSearchParams } from 'next/navigation';
 import { motion } from 'framer-motion';
+import { useEnterAnimation } from '@/hooks/useEnterAnimation';
 import { ShowScore } from '@/lib/types';
 import { formatIndex } from '@/lib/scoring';
 import SocialShare from '@/components/ui/SocialShare';
@@ -71,6 +72,7 @@ export default function CompareClient({ shows: tvShows, movies = [], dnaBySlug }
 
   // The page is static, so the first render must match the server's: start on
   // the default pair and apply ?show= after hydration.
+  const enter = useEnterAnimation({ opacity: 0, y: 12 });
   const [slugA, setSlugA] = useState(tvShows[0]?.slug ?? '');
   const [slugB, setSlugB] = useState(tvShows[1]?.slug ?? '');
   useEffect(() => {
@@ -137,7 +139,7 @@ export default function CompareClient({ shows: tvShows, movies = [], dnaBySlug }
 
       {ready && (
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
+          initial={enter}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
           className="space-y-10"

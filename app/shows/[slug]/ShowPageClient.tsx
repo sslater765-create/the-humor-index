@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { characterHref } from '@/lib/characterPages';
 import { motion } from 'framer-motion';
+import { useEnterAnimation } from '@/hooks/useEnterAnimation';
 import Image from 'next/image';
 import { ShowScore, SeasonScore, EpisodeScore, CharacterStats, CharacterProfile, JokeType } from '@/lib/types';
 import { JOKE_TYPE_LABELS, byHumorIndexDesc } from '@/lib/scoring';
@@ -40,6 +41,8 @@ const EXCLUDED_EPISODES = new Set([
 export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, characters, characterProfiles = [], comedyDna = {} }: Props) {
   const episodes = rawEpisodes.filter(e => !EXCLUDED_EPISODES.has(e.title.toLowerCase()));
   const [activeTab, setActiveTab] = useState('overview');
+  // The tab showing on load is in the server HTML at full opacity; switching tabs fades the new one in.
+  const enter = useEnterAnimation({ opacity: 0, y: 12 });
   const [selectedSeason, setSelectedSeason] = useState<number | 'all'>(1);
   const [episodeSort, setEpisodeSort] = useState<'score' | 'war' | 'jpm' | 'craft' | 'imdb' | 'airdate'>('score');
 
@@ -100,7 +103,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
 
         return (
           <motion.div
-            initial={{ opacity: 0, y: 12 }}
+            initial={enter}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35 }}
             className="space-y-6"
@@ -268,7 +271,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
       {/* Episodes Tab */}
       {activeTab === 'episodes' && (
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
+          initial={enter}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35 }}
         >
@@ -334,7 +337,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
       {/* Characters Tab */}
       {activeTab === 'characters' && (
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
+          initial={enter}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35 }}
           className="space-y-6"
@@ -388,7 +391,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
       {/* Comedy DNA Tab */}
       {activeTab === 'dna' && (
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
+          initial={enter}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35 }}
           className="space-y-6"

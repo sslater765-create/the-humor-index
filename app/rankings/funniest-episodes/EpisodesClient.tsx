@@ -91,7 +91,8 @@ export default function EpisodesClient({ episodes, ascending = false }: { episod
       </div>
 
       <div className="space-y-2">
-        <AnimatePresence mode="popLayout">
+        {/* initial={false}: rows are visible in the server HTML; only filter and sort changes animate. */}
+        <AnimatePresence mode="popLayout" initial={false}>
           {filtered.map((ep, i) => (
             <motion.div
               key={`${ep.showSlug}-${ep.season}-${ep.episode_number}`}

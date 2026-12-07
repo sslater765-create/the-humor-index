@@ -91,7 +91,8 @@ export default function ShowsGrid({ shows, tiers = {} }: { shows: ShowScore[]; t
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        <AnimatePresence mode="popLayout">
+        {/* initial={false}: rows are visible in the server HTML; only filter and sort changes animate. */}
+        <AnimatePresence mode="popLayout" initial={false}>
           {filtered.map((show, i) => (
             <motion.div
               key={show.slug}

@@ -7,6 +7,7 @@ import { Inter, JetBrains_Mono } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import ScrollToTop from '@/components/ui/ScrollToTop';
+import MotionProvider from '@/components/MotionProvider';
 import StickyNewsletterBar from '@/components/ui/StickyNewsletterBar';
 import RecentlyViewedTracker from '@/components/ui/RecentlyViewedTracker';
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
@@ -117,7 +118,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           }) }}
         />
         <DnaProvider fingerprints={dnaFingerprints} baseline={dnaBaseline}>
-          <main className="flex-1">{children}</main>
+          <MotionProvider>
+            <main className="flex-1">{children}</main>
+          </MotionProvider>
         </DnaProvider>
         <Footer />
         <ScrollToTop />

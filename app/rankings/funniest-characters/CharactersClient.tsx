@@ -205,7 +205,8 @@ export default function CharactersClient({ characters, ascending = false }: { ch
 
       {/* Main ranked leaderboard with horizontal bars */}
       <div className="space-y-2 mb-12">
-        <AnimatePresence mode="popLayout">
+        {/* initial={false}: rows are visible in the server HTML; only filter and sort changes animate. */}
+        <AnimatePresence mode="popLayout" initial={false}>
           {filtered.map((c, i) => {
             const value = sortMode === 'total_war' ? c.war
               : sortMode === 'war_per_ep' ? c.warPerEpisode

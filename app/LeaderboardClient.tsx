@@ -12,6 +12,7 @@ import MatchPill from '@/components/comedy-dna/MatchPill';
 import QuickPick from '@/components/comedy-dna/QuickPick';
 import { useDna } from '@/components/comedy-dna/DnaProvider';
 import { trackEvent } from '@/lib/analytics';
+import { motion } from 'framer-motion';
 import type { QuizJoke } from '@/lib/comedyDna';
 
 type MetricKey = 'humor_index' | 'avg_jpm' | 'avg_craft' | 'avg_impact';
@@ -55,6 +56,9 @@ function Whisker({ show, lo, hi }: { show: ShowScore; lo: number; hi: number }) 
     </span>
   );
 }
+
+/** Row slide on re-sort: quick start, soft landing. */
+const SLIDE = { duration: 0.4, ease: [0.2, 0, 0, 1] as [number, number, number, number] };
 
 function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: number | null; sortKey: SortKey; lo?: number; hi?: number }) {
   const pending = rank === null;
@@ -259,7 +263,11 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
             ? [...sorted, ...adjusted].sort((a, b) => b.humor_index - a.humor_index)
             : sorted;
           return display.map((show, i) => {
-          if (show.adjusted) return <Row key={show.slug} show={show} rank={null} sortKey={sortKey} lo={scaleLo} hi={scaleHi} />;
+          if (show.adjusted) return (
+            <motion.div key={show.slug} layout="position" transition={SLIDE}>
+              <Row show={show} rank={null} sortKey={sortKey} lo={scaleLo} hi={scaleHi} />
+            </motion.div>
+          );
           // Shared rank for equal displayed values: Parks and Community at
           // 91.9 are both 8th, not 8th and 9th by accident of sort order.
           const key: MetricKey = sortKey === 'match' || sortKey === 'peak_22' ? 'humor_index' : sortKey;
@@ -272,14 +280,18 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
           return (
             <Fragment key={show.slug}>
               {header && (
-                <div className={`flex items-baseline gap-2 pb-1 ${display.indexOf(show) > 0 ? 'pt-5' : 'pt-1'}`}>
+                <motion.div layout="position" transition={SLIDE} className={`flex items-baseline gap-2 pb-1 ${display.indexOf(show) > 0 ? 'pt-5' : 'pt-1'}`}>
                   <span className="font-mono text-[11px] uppercase tracking-widest text-brand-gold">{tierName(t)}</span>
                   <span className="text-[11px] text-brand-text-muted">
                     {tierSize[t - 1] > 1 ? `${tierSize[t - 1]} ${isMovies ? 'films' : 'shows'}, statistically tied` : 'alone'}
                   </span>
-                </div>
+                </motion.div>
               )}
-              <Row show={show} rank={rank} sortKey={sortKey} lo={scaleLo} hi={scaleHi} />
+              {/* Re-sorting slides each row to its new place instead of jumping, so a
+                  switch from Index to Jokes/min shows who climbs and who drops. */}
+              <motion.div layout="position" transition={SLIDE}>
+                <Row show={show} rank={rank} sortKey={sortKey} lo={scaleLo} hi={scaleHi} />
+              </motion.div>
             </Fragment>
           );
           });

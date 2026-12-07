@@ -10,7 +10,11 @@ export function useInViewChart(config: ChartConfiguration | null) {
   useEffect(() => {
     if (!inView || !canvasRef.current || !config) return;
     if (chartRef.current) chartRef.current.destroy();
-    chartRef.current = new Chart(canvasRef.current, config);
+    // Charts draw in over about a second by default; skip that for people
+    // who have asked their system to reduce motion.
+    const reduce = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    const cfg = reduce ? { ...config, options: { ...(config.options ?? {}), animation: false as const } } : config;
+    chartRef.current = new Chart(canvasRef.current, cfg as ChartConfiguration);
     return () => {
       chartRef.current?.destroy();
       chartRef.current = null;
