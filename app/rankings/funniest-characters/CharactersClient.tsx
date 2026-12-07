@@ -140,7 +140,7 @@ export default function CharactersClient({ characters, ascending = false }: { ch
             <button
               key={opt.key}
               onClick={() => setSortMode(opt.key)}
-              className={`text-xs px-3 py-1.5 rounded-md transition-all ${
+              className={`text-xs px-3 py-1.5 rounded-md transition-ui ${
                 sortMode === opt.key
                   ? 'bg-brand-gold text-black font-medium'
                   : 'text-brand-text-secondary hover:text-brand-text-primary'
@@ -189,7 +189,7 @@ export default function CharactersClient({ characters, ascending = false }: { ch
             <button
               key={t}
               onClick={() => setTier(t)}
-              className={`text-xs px-3 py-1.5 rounded-md transition-all ${
+              className={`text-xs px-3 py-1.5 rounded-md transition-ui ${
                 tier === t
                   ? 'bg-brand-gold text-black font-medium'
                   : 'text-brand-text-secondary hover:text-brand-text-primary'
@@ -229,8 +229,8 @@ export default function CharactersClient({ characters, ascending = false }: { ch
                 >
                   {/* Background bar */}
                   <div
-                    className="absolute inset-y-0 left-0 bg-brand-gold/5 border-r border-brand-gold/20 transition-all"
-                    style={{ width: `${pct}%` }}
+                    className="absolute inset-y-0 left-0 w-full origin-left bg-brand-gold/5 border-r border-brand-gold/20 transition-transform duration-300 ease-out"
+                    style={{ transform: `scaleX(${pct / 100})` }}
                     aria-hidden="true"
                   />
                   <div className="relative flex items-center justify-between">

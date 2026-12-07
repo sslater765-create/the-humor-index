@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import CopiedCheck from './CopiedCheck';
 
 export default function CopyBlock({ code, label = 'Copy' }: { code: string; label?: string }) {
   const [copied, setCopied] = useState(false);
@@ -14,9 +15,9 @@ export default function CopyBlock({ code, label = 'Copy' }: { code: string; labe
           setCopied(true);
           setTimeout(() => setCopied(false), 2000);
         }}
-        className={`absolute top-2.5 right-2.5 text-xs px-3 py-1.5 rounded-lg border transition-all ${copied ? 'text-brand-gold border-brand-gold' : 'text-brand-text-muted border-brand-border hover:text-brand-gold hover:border-brand-gold'}`}
+        className={`absolute top-2.5 right-2.5 text-xs px-3 py-1.5 rounded-lg border transition-ui ${copied ? 'text-brand-gold border-brand-gold' : 'text-brand-text-muted border-brand-border hover:text-brand-gold hover:border-brand-gold'}`}
       >
-        {copied ? 'Copied!' : label}
+        {copied ? <CopiedCheck /> : label}
       </button>
     </div>
   );

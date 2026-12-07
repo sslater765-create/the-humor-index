@@ -280,7 +280,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
             <div className="flex flex-wrap gap-1.5">
               <button
                 onClick={() => setSelectedSeason('all')}
-                className={`font-mono text-xs px-3 py-1.5 rounded-full border transition-all ${
+                className={`font-mono text-xs px-3 py-1.5 rounded-full border transition-ui ${
                   selectedSeason === 'all'
                     ? 'border-brand-gold text-brand-gold'
                     : 'border-brand-border text-brand-text-muted hover:border-brand-text-muted'
@@ -292,7 +292,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
                 <button
                   key={s.season}
                   onClick={() => setSelectedSeason(s.season)}
-                  className={`font-mono text-xs px-3 py-1.5 rounded-full border transition-all ${
+                  className={`font-mono text-xs px-3 py-1.5 rounded-full border transition-ui ${
                     selectedSeason === s.season
                       ? 'border-brand-gold text-brand-gold'
                       : 'border-brand-border text-brand-text-muted hover:border-brand-text-muted'
@@ -307,7 +307,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
                 <button
                   key={opt.key}
                   onClick={() => setEpisodeSort(opt.key)}
-                  className={`text-xs px-2.5 py-1 rounded-md transition-all ${
+                  className={`text-xs px-2.5 py-1 rounded-md transition-ui ${
                     episodeSort === opt.key
                       ? 'bg-brand-gold text-black font-medium'
                       : 'text-brand-text-secondary hover:text-brand-text-primary'

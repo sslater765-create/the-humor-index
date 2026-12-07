@@ -112,7 +112,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
               alt=""
               fill
               sizes="(min-width: 640px) 420px, 40vw"
-              className={`object-cover object-[center_30%] transition-all duration-300 group-hover:scale-105 ${
+              className={`object-cover object-[center_30%] transition-ui duration-300 group-hover:scale-105 ${
                 pending ? 'opacity-25 grayscale' : 'opacity-45 group-hover:opacity-70'
               }`}
             />
@@ -200,7 +200,7 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
                 role="tab"
                 aria-selected={kind === k}
                 onClick={() => switchKind(k)}
-                className={`text-sm px-4 py-1.5 rounded-lg transition-all ${kind === k ? 'bg-brand-text-primary text-black font-medium' : 'text-brand-text-secondary hover:text-brand-text-primary'}`}
+                className={`text-sm px-4 py-1.5 rounded-lg transition-ui ${kind === k ? 'bg-brand-text-primary text-black font-medium' : 'text-brand-text-secondary hover:text-brand-text-primary'}`}
               >
                 {k === 'tv' ? `TV · ${tvShows.length}` : `Movies · ${movies.length}`}
               </button>
@@ -217,13 +217,17 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
             key={opt.key}
             onClick={() => { setSortKey(opt.key); if (opt.key === 'match') trackEvent('cdna_leaderboard_for_you', { has_profile: !!dna?.hasProfile }); }}
             aria-pressed={sortKey === opt.key}
-            className={`shrink-0 whitespace-nowrap text-xs px-3 py-1.5 rounded-lg transition-all ${
+            className={`relative shrink-0 whitespace-nowrap text-xs px-3 py-1.5 rounded-lg transition-colors ${
               sortKey === opt.key
-                ? 'bg-brand-gold text-black font-medium'
+                ? 'text-black font-medium'
                 : 'text-brand-text-secondary hover:text-brand-text-primary'
             }`}
           >
-            {opt.label}
+            {/* The gold pill slides to the new sort while the rows re-order below it. */}
+            {sortKey === opt.key && (
+              <motion.span layoutId="board-sort-pill" className="absolute inset-0 rounded-lg bg-brand-gold" transition={SLIDE} aria-hidden="true" />
+            )}
+            <span className="relative">{opt.label}</span>
           </button>
         ))}
       </div>

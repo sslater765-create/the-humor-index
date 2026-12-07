@@ -51,10 +51,12 @@ export default function JokeRoulette({ pool, firstLabel = 'Today’s funniest li
             scored <span className="text-brand-gold">{j.score.toFixed(1)}</span>/10
           </p>
         </div>
-        <blockquote key={`${j.slug}-${j.s}-${j.e}`} className="animate-[fadeUp_.35s_ease-out] font-serif italic text-2xl sm:text-4xl leading-snug text-brand-text-primary min-h-[4.5rem] sm:min-h-[6rem]">
+        {/* The first line is in the page as-is; each "one more" crossfades the new
+            line in with a 2px blur so the swap reads as a change, not a flash. */}
+        <blockquote key={`${j.slug}-${j.s}-${j.e}`} className={`${spun > 0 ? 'animate-blur-in' : ''} font-serif italic text-2xl sm:text-4xl leading-snug text-brand-text-primary min-h-[4.5rem] sm:min-h-[6rem]`}>
           &ldquo;{j.text}&rdquo;
         </blockquote>
-        <p className="mt-3 text-xs sm:text-sm text-brand-text-secondary">
+        <p key={`who-${j.slug}-${j.s}-${j.e}`} className={`${spun > 0 ? 'animate-blur-in' : ''} mt-3 text-xs sm:text-sm text-brand-text-secondary`}>
           <span className="text-brand-text-primary">{j.who}</span>
           {' · '}
           {j.movie ? (

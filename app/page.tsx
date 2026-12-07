@@ -74,7 +74,7 @@ export default async function HomePage() {
               </p>
               {/* The hero's one job: get a visitor onto the board or onto their show. */}
               <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-3">
-                <a href="#leaderboard" className="inline-flex items-center justify-center rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-dark hover:brightness-110 transition">
+                <a href="#leaderboard" className="press inline-flex items-center justify-center rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-dark hover:brightness-110 transition">
                   See the full rankings
                 </a>
                 <ShowFinder titles={[

@@ -77,7 +77,7 @@ export default function ShowsGrid({ shows, tiers = {} }: { shows: ShowScore[]; t
               <button
                 key={opt.key}
                 onClick={() => setSort(opt.key)}
-                className={`text-[11px] uppercase tracking-widest px-3 py-1 rounded-full transition-all ${
+                className={`text-[11px] uppercase tracking-widest px-3 py-1 rounded-full transition-ui ${
                   sort === opt.key
                     ? 'bg-brand-gold text-black font-medium'
                     : 'text-brand-text-secondary hover:text-brand-text-primary'

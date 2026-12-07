@@ -448,7 +448,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, comingSoon = [], jok
         <section className="mt-2">
           <div className="flex items-center justify-between gap-3 mb-4">
             <button className="text-sm font-bold text-brand-text-secondary disabled:opacity-30 px-2 py-1.5" onClick={back} disabled={cur === 0}>&larr; Back</button>
-            <div className="flex-1 h-1.5 rounded-full bg-brand-border overflow-hidden"><div className="h-full bg-brand-gold transition-all duration-300" style={{ width: `${(cur / totalRounds) * 100}%` }} /></div>
+            <div className="flex-1 h-1.5 rounded-full bg-brand-border overflow-hidden"><div className="h-full w-full origin-left bg-brand-gold transition-transform duration-300 ease-out" style={{ transform: `scaleX(${cur / totalRounds})` }} /></div>
             <span className="text-sm font-extrabold tabular-nums whitespace-nowrap">{cur + 1} / {totalRounds}</span>
           </div>
 
@@ -494,9 +494,9 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, comingSoon = [], jok
                     ? `${chosen ? 'Your pick' : 'Other option'}: ${j.text}${j.show ? ` — ${j.show}` : ''}${j.ep ? `, ${j.ep}` : ''}`
                     : `Option ${idx + 1}: "${j.text}"${j.speaker ? `, said by ${j.speaker}` : ''}`}
                   className={`group relative text-left rounded-2xl overflow-hidden flex flex-col bg-brand-surface border-[1.5px] shadow-lg
-                    transition-all duration-300 ease-out motion-reduce:transition-none
+                    transition-ui duration-300 ease-out motion-reduce:transition-none
                     focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold
-                    ${chosen ? 'border-brand-teal shadow-[0_0_0_2px_rgba(29,158,117,.25)]' : isLoser ? 'border-brand-border opacity-55' : 'border-brand-border hover:border-brand-gold motion-safe:hover:-translate-y-0.5'}`}>
+                    ${chosen ? 'border-brand-teal shadow-[0_0_0_2px_rgba(29,158,117,.25)]' : isLoser ? 'border-brand-border opacity-55' : 'border-brand-border hover:border-brand-gold hover:shadow-[0_8px_24px_-12px_rgba(232,185,49,0.45)]'}`}>
 
                   {/* Scene art: smaller + muted during the vote (joke wins the eye); larger + full-color on reveal. */}
                   <div className="relative">
@@ -509,7 +509,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, comingSoon = [], jok
                       art={j.art}
                       muted={!revealing}
                       ariaLabel={sceneLabel}
-                      className={`block w-full transition-all duration-300 motion-reduce:transition-none ${revealing ? 'h-[340px]' : 'h-[320px]'}`} />
+                      className={`block w-full transition-[height] duration-300 ease-out motion-reduce:transition-none ${revealing ? 'h-[340px]' : 'h-[320px]'}`} />
 
                     {/* Show chip (top-left) — full-card context during the vote */}
                     {!revealing && j.show && (
@@ -677,7 +677,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, comingSoon = [], jok
                   <div className="flex justify-between text-[13px] font-bold text-brand-text-secondary mb-1.5"><span className={leftOn ? 'text-brand-text-primary' : ''}>{ax.left}</span><span className={!leftOn ? 'text-brand-text-primary' : ''}>{ax.right}</span></div>
                   <div className="relative h-2.5 bg-brand-border rounded-full">
                     <span className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-px h-3.5 bg-brand-text-muted" style={{ left: `${ax.avg * 100}%` }} title="Average scored show" />
-                    <div className="absolute top-1/2 w-[18px] h-[18px] rounded-full bg-brand-gold -translate-x-1/2 -translate-y-1/2 transition-all duration-700" style={{ left: `${(revealed ? ax.pr : 0.5) * 100}%` }} />
+                    <div className="absolute top-1/2 w-[18px] h-[18px] rounded-full bg-brand-gold -translate-x-1/2 -translate-y-1/2 transition-[left] duration-500 ease-out" style={{ left: `${(revealed ? ax.pr : 0.5) * 100}%` }} />
                   </div>
                 </div>
               );
@@ -694,7 +694,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, comingSoon = [], jok
                   <span className="tabular-nums font-black text-brand-text-muted w-6 text-[15px]">{i + 1}</span>
                   <Tile slug={s.slug} />
                   <a href={`${SITE_URL}${titleHref(s)}`} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('cdna_show_click', { slug: s.slug, from: 'ranking' })} className={`font-bold w-32 sm:w-48 shrink-0 truncate hover:underline ${i === 0 ? 'text-brand-teal' : 'text-brand-text-primary'}`}>{s.name}</a>
-                  <span className="flex-1 h-[22px] bg-brand-border rounded-md overflow-hidden"><span className="block h-full bg-brand-teal rounded-md transition-all duration-700" style={{ width: `${revealed ? s.pct : 0}%` }} /></span>
+                  <span className="flex-1 h-[22px] bg-brand-border rounded-md overflow-hidden"><span className="block h-full w-full origin-left bg-brand-teal rounded-md transition-transform duration-500 ease-out" style={{ transform: `scaleX(${revealed ? s.pct / 100 : 0})`, transitionDelay: `${i * 50}ms` }} /></span>
                   <span className="tabular-nums font-black w-12 text-right text-[15px]">{s.pct}%</span>
                 </div>
               ))}

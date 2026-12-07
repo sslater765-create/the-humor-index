@@ -149,7 +149,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
       {/* Agreement bar */}
       <div className="max-w-lg mx-auto mt-3">
         <div className="h-1.5 rounded-full bg-brand-gold/10 overflow-hidden">
-          <div className="h-full bg-brand-gold transition-all duration-500" style={{ width: `${myPct ?? 0}%` }} />
+          <div className="h-full w-full origin-left bg-brand-gold transition-transform duration-500 ease-out" style={{ transform: `scaleX(${(myPct ?? 0) / 100})` }} />
         </div>
         <div className="flex justify-between text-[11px] tracking-wider text-brand-text-muted mt-1.5">
           <span>YOUR AGREEMENT RATE</span>
@@ -167,7 +167,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
           const isPick = picked === j.id;
           const isWinner = winnerId === j.id;
           const stateClass = !revealed
-            ? 'border-brand-border hover:border-brand-gold hover:-translate-y-0.5 cursor-pointer'
+            ? 'border-brand-border hover:border-brand-gold hover:shadow-[0_8px_24px_-12px_rgba(232,185,49,0.45)] cursor-pointer'
             : isWinner
               ? 'border-brand-gold shadow-[0_0_0_1px_#E8B931,0_18px_50px_-20px_rgba(232,185,49,0.55)]'
               : 'border-brand-border opacity-60';
@@ -176,7 +176,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
               key={j.id}
               onClick={() => choose(j)}
               disabled={revealed}
-              className={`relative text-left bg-brand-card border rounded-2xl transition-all flex flex-col min-h-[210px] overflow-hidden ${stateClass}`}
+              className={`relative text-left bg-brand-card border rounded-2xl transition-ui flex flex-col min-h-[210px] overflow-hidden ${stateClass}`}
             >
               {revealed && isPick && (
                 <span className="absolute top-3 right-3 text-[9px] font-bold tracking-[0.15em] text-black bg-brand-gold px-2 py-1 rounded-md z-10">

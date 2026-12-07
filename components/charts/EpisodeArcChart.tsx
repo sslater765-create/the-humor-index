@@ -34,7 +34,8 @@ export default function EpisodeArcChart({ episodes, showName }: Props) {
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      animation: { duration: 1200, easing: 'easeInOutQuart' as const },
+      // Charts are passed on the way down the page: quick, decelerating draw-in.
+      animation: { duration: 600, easing: 'easeOutQuart' as const },
       plugins: {
         legend: { display: false },
         tooltip: {

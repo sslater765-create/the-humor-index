@@ -5,6 +5,7 @@ import { useInViewChart } from '@/hooks/useInViewChart';
 import { SeasonScore } from '@/lib/types';
 import { relativeColorFn } from '@/lib/scoring';
 import ShareButton from '../ui/ShareButton';
+import type { ScriptableContext, ChartTypeRegistry } from 'chart.js';
 
 Chart.register(...registerables);
 
@@ -61,7 +62,8 @@ export default function SeasonBarChart({ seasons, showName }: Props) {
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      animation: { duration: 900, easing: 'easeInOutQuart' as const },
+      // Charts are passed on the way down the page: quick, decelerating draw-in.
+      animation: { duration: 500, easing: 'easeOutQuart' as const, delay: (ctx: ScriptableContext<keyof ChartTypeRegistry>) => (ctx.type === 'data' && ctx.mode === 'default' ? ctx.dataIndex * 30 : 0) },
       plugins: {
         legend: { display: false },
         tooltip: {

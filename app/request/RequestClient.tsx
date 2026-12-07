@@ -155,7 +155,7 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
             return (
               <div
                 key={show.slug}
-                className={`flex items-center justify-between p-4 bg-brand-card border rounded-xl transition-all duration-300 ${
+                className={`flex items-center justify-between p-4 bg-brand-card border rounded-xl transition-ui duration-300 ${
                   isJustVoted
                     ? 'border-brand-gold bg-brand-gold/5'
                     : isTop
@@ -169,7 +169,7 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
                     {show.name}
                   </span>
                   {count > 0 && (
-                    <span className={`font-mono text-xs px-2 py-0.5 rounded-full transition-all shrink-0 ${
+                    <span className={`font-mono text-xs px-2 py-0.5 rounded-full transition-ui shrink-0 ${
                       isJustVoted
                         ? 'text-black bg-brand-gold scale-110'
                         : 'text-brand-gold bg-brand-gold/10'
@@ -181,7 +181,7 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
                 <button
                   onClick={() => handleVote(show.slug)}
                   disabled={loading}
-                  className={`text-xs px-4 py-2 rounded-lg transition-all shrink-0 ${
+                  className={`text-xs px-4 py-2 rounded-lg transition-ui shrink-0 ${
                     isJustVoted
                       ? 'bg-brand-gold text-black font-medium border border-brand-gold'
                       : hasVoted

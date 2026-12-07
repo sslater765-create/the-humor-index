@@ -44,7 +44,10 @@ export default function ScoreGauge({ score, size = 120, label }: Props) {
             strokeLinecap="round"
             strokeDasharray={circumference}
             strokeDashoffset={strokeDashoffset}
-            className="transition-all duration-700 ease-out"
+            // The page's one focal moment: the arc sweeps to the score once on
+            // load. Pure CSS, so the final arc is in the HTML and shows without JS.
+            className="gauge-sweep"
+            style={{ ['--gauge-from' as string]: circumference, ['--gauge-to' as string]: strokeDashoffset } as React.CSSProperties}
           />
         </svg>
         {/* Score text */}

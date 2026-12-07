@@ -51,7 +51,7 @@ export default function ArcClient({ show, seasons, episodes }: Props) {
                   {formatIndex(s.humor_index)}
                 </span>
                 <div
-                  className="w-full rounded-t-md transition-all"
+                  className="w-full rounded-t-md transition-[height] duration-300 ease-out"
                   style={{
                     height: `${Math.max(height, 5)}%`,
                     backgroundColor: isPeak ? '#E8B931' : scoreToColor(s.humor_index),

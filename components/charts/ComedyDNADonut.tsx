@@ -46,7 +46,8 @@ export default function ComedyDNADonut({ distribution, showName }: Props) {
       responsive: true,
       maintainAspectRatio: false,
       cutout: '64%',
-      animation: { duration: 1000, easing: 'easeInOutQuart' as const },
+      // Charts are passed on the way down the page: quick, decelerating draw-in.
+      animation: { duration: 600, easing: 'easeOutQuart' as const },
       plugins: {
         legend: { display: false },
         tooltip: {

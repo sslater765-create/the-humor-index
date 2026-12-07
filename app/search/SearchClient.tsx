@@ -187,7 +187,7 @@ export default function SearchClient() {
               <button
                 key={s}
                 onClick={() => setSortBy(s)}
-                className={`text-xs px-2.5 py-1 rounded-md transition-all ${
+                className={`text-xs px-2.5 py-1 rounded-md transition-ui ${
                   sortBy === s
                     ? 'bg-brand-gold text-black font-medium'
                     : 'text-brand-text-secondary hover:text-brand-text-primary'

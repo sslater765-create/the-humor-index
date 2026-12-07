@@ -293,7 +293,7 @@ export default function HumorIndexExplorer({ slug, showName, episodes, seriesInd
                       onKeyDown={e => onKey(e, i)}
                       onMouseEnter={e => { const rc = (e.currentTarget as HTMLElement).getBoundingClientRect(); setTip({ ep, x: rc.left, y: rc.top }); }}
                       onMouseLeave={() => setTip(null)}
-                      className="w-[26px] h-[26px] rounded-md transition-all hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold"
+                      className="w-[26px] h-[26px] rounded-md transition-ui hover:shadow-[0_8px_24px_-12px_rgba(232,185,49,0.45)] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold"
                       style={{
                         backgroundColor: scoreToColor(ep.humor_index),
                         opacity: sel ? 1 : 0.25,

@@ -40,7 +40,8 @@ export default function CharacterBubbleChart({ characters, showName }: Props) {
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      animation: { duration: 900 },
+      // Charts are passed on the way down the page: quick, decelerating draw-in.
+      animation: { duration: 500, easing: 'easeOutQuart' as const },
       plugins: {
         legend: {
           display: true,

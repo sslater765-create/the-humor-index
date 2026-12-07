@@ -26,22 +26,22 @@ export interface Archetype {
 
 export const ARCHES: Archetype[] = [
   { name: 'The Wordsmith', tag: 'Language doing backflips.', slug: 'wordsmith',
-    blurb: 'You live for the perfectly engineered line — wordplay, irony, a setup that snaps shut like a trap. The funniest thing in the room is usually a sentence.',
+    blurb: 'You live for the perfectly engineered line: wordplay, irony, a setup that snaps shut like a trap. The funniest thing in the room is usually a sentence.',
     weights: { wordplay_pun: 3, irony_sarcasm: 2, observational: 2, misdirection: 2, setup_punchline: 1.5, deadpan_understatement: 1 }, tags: ['wordplay', 'irony', 'tight writing'], emblem: 0 },
   { name: 'The Absurdist', tag: 'The weirder, the better.', slug: 'absurdist',
     blurb: "Logic is optional. You're drawn to comedy that escalates into the surreal, breaks its own reality, and commits fully to the bit no matter how strange it gets.",
     weights: { absurdist: 3, escalation: 2, meta_self_referential: 2, visual_gag: 1.5, physical_slapstick: 1 }, tags: ['absurd', 'escalation', 'meta'], emblem: 1 },
   { name: 'The Cringe Connoisseur', tag: 'Comedy from behind a pillow.', slug: 'cringe-connoisseur',
-    blurb: "You savor the squirm. The longer the silence, the more painful the misstep, the better — discomfort is the whole point and you wouldn't look away for anything.",
+    blurb: "You savor the squirm. The longer the silence, the more painful the misstep, the better. Discomfort is the whole point and you wouldn't look away for anything.",
     weights: { cringe_discomfort: 3, awkward_silence: 2.5, dark_subversive: 1.5, character_comedy: 1 }, tags: ['cringe', 'awkward', 'second-hand embarrassment'], emblem: 2 },
   { name: 'The Character Devotee', tag: "It's about who's saying it.", slug: 'character-devotee',
-    blurb: "The line only kills because of who delivers it. You're loyal to comedy that grows out of character — callbacks, running gags, people being exactly themselves.",
+    blurb: "The line only kills because of who delivers it. You're loyal to comedy that grows out of character: callbacks, running gags, people being exactly themselves.",
     weights: { character_comedy: 3, callback: 2, running_gag: 2, reaction_beat: 1 }, tags: ['character', 'callbacks', 'running gags'], emblem: 3 },
   { name: 'The Deadpan Purist', tag: 'Dry as the Sahara.', slug: 'deadpan-purist',
-    blurb: 'No mugging, no winking. You like it underplayed — the throwaway delivery, the observation so dry it takes a beat to land. Understatement is the highest form.',
+    blurb: 'No mugging, no winking. You like it underplayed: the throwaway delivery, the observation so dry it takes a beat to land. Understatement is the highest form.',
     weights: { deadpan_understatement: 3, observational: 2.2, irony_sarcasm: 2, misdirection: 1 }, tags: ['deadpan', 'dry wit', 'understated'], emblem: 4 },
   { name: 'The Anarchist', tag: 'No line uncrossed.', slug: 'anarchist',
-    blurb: "You want it loud, dark, and a little dangerous — comedy that escalates into chaos and isn't afraid to go to the bad place. Polite is boring.",
+    blurb: "You want it loud, dark, and a little dangerous, comedy that escalates into chaos and isn't afraid to go to the bad place. Polite is boring.",
     weights: { dark_subversive: 3, escalation: 2, physical_slapstick: 2, absurdist: 1.5 }, tags: ['dark', 'subversive', 'chaos'], emblem: 5 },
 ];
 export function archetypeBySlug(slug: string): Archetype | undefined { return ARCHES.find(a => a.slug === slug); }
@@ -160,7 +160,7 @@ export function whyText(show: { name: string; fp: number[] }, pref: number[], w:
   const overlap = mine.filter(t => show.fp[TI[t]] > meanFp[TI[t]]);
   const use = (overlap.length ? overlap : mine).slice(0, 2).map(t => TYPE_LABEL[t]);
   const phrase = use.length === 2 ? `${use[0]} and ${use[1]}` : (use[0] || 'this exact mix');
-  return `You leaned into ${phrase} — that's right in ${show.name}'s wheelhouse.`;
+  return `You leaned into ${phrase}. That's right in ${show.name}'s wheelhouse.`;
 }
 
 // For each archetype, the live show whose joke-type fingerprint matches it most

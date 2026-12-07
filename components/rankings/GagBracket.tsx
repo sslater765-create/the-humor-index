@@ -24,6 +24,8 @@ export default function GagBracket({ gags }: { gags: BracketGag[] }) {
   const [open, setOpen] = useState(() => openRound());
   const [mine, setMine] = useState<Record<string, string>>({});
   const [loaded, setLoaded] = useState(false);
+  // The matchup voted on this visit: its crowd bars fill in once.
+  const [justVoted, setJustVoted] = useState<string | null>(null);
 
   useEffect(() => {
     try { setMine(JSON.parse(localStorage.getItem(MY_KEY) || '{}')); } catch { /* none */ }
@@ -59,6 +61,7 @@ export default function GagBracket({ gags }: { gags: BracketGag[] }) {
     if (mine[key]) return;
     const next = { ...mine, [key]: pick.id };
     setMine(next);
+    setJustVoted(key);
     try { localStorage.setItem(MY_KEY, JSON.stringify(next)); } catch { /* ignore */ }
     const [x, y] = [a.id, b.id].sort();
     const k = `${r}|${x}|${y}|${pick.id}`;
@@ -141,7 +144,7 @@ export default function GagBracket({ gags }: { gags: BracketGag[] }) {
                           type="button"
                           disabled={closed || !!myPick || !loaded}
                           onClick={() => vote(r, a, b, g)}
-                          className={`block w-full text-left rounded-lg px-3 py-2.5 transition-colors ${hl ? 'bg-brand-gold/15 ring-1 ring-brand-gold/60' : dim ? 'opacity-50' : 'hover:bg-brand-surface'} disabled:cursor-default`}
+                          className={`block w-full text-left rounded-lg px-3 py-2.5 transition-colors ${hl ? `${justVoted === key && !closed ? 'animate-settle ' : ''}bg-brand-gold/15 ring-1 ring-brand-gold/60` : dim ? 'opacity-50' : 'hover:bg-brand-surface'} disabled:cursor-default`}
                           aria-label={`Vote for ${g.name}, ${g.show}`}
                         >
                           <span className="flex items-baseline justify-between gap-3">
@@ -156,6 +159,14 @@ export default function GagBracket({ gags }: { gags: BracketGag[] }) {
                             </span>
                           </span>
                           <span className="mt-1.5 block text-sm italic text-brand-text-secondary line-clamp-2">“{g.line}”</span>
+                          {showSplit && total > 0 && (
+                            <span className="mt-2 block h-1 rounded-full bg-brand-border overflow-hidden" aria-hidden="true">
+                              <span
+                                className={`${justVoted === key ? 'animate-bar-grow' : ''} block h-full w-full origin-left rounded-full ${hl ? 'bg-brand-gold' : 'bg-brand-text-muted/50'}`}
+                                style={{ ['--to' as string]: n / total, transform: `scaleX(${n / total})`, animationDelay: `${k * 60}ms` } as React.CSSProperties}
+                              />
+                            </span>
+                          )}
                         </button>
                       );
                     })}

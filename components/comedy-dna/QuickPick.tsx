@@ -31,6 +31,8 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
   const [pair, setPair] = useState<[QuizJoke, QuizJoke] | null>(null);
   const [chosen, setChosen] = useState<number | null>(null);
   const [sessionPicks, setSessionPicks] = useState(0);
+  // True once this session's picks cross the line where match % unlocks.
+  const [unlocked, setUnlocked] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const draw = useCallback(() => {
@@ -54,6 +56,7 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
     dna.record(w, l);
     setChosen(w.id);
     setSessionPicks(n => n + 1);
+    if (dna.profile.picks + 1 === MIN_PICKS) setUnlocked(true);
     trackEvent('cdna_quick_pick', { source, winner: w.slug, picks: dna.profile.picks + 1 });
     timer.current = setTimeout(draw, 900);
   };
@@ -86,9 +89,9 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
           return (
             <button key={j.id} onClick={() => choose(i as 0 | 1)} disabled={chosen !== null}
               aria-label={`Option ${i + 1}: "${j.text}"${j.speaker ? `, ${j.speaker}` : ''}, ${j.show ?? ''}`}
-              className={`text-left rounded-xl border-[1.5px] bg-brand-surface px-4 py-4 sm:px-5 sm:py-5 flex flex-col gap-3 min-h-[150px] transition-all duration-300
+              className={`text-left rounded-xl border-[1.5px] bg-brand-surface px-4 py-4 sm:px-5 sm:py-5 flex flex-col gap-3 min-h-[150px] transition-ui duration-300
                 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold
-                ${isPick ? 'border-brand-teal shadow-[0_0_0_2px_rgba(29,158,117,.25)]' : dim ? 'border-brand-border opacity-45' : 'border-brand-border hover:border-brand-gold motion-safe:hover:-translate-y-0.5'}`}>
+                ${isPick ? 'animate-settle border-brand-teal shadow-[0_0_0_2px_rgba(29,158,117,.25)]' : dim ? 'border-brand-border opacity-45' : 'border-brand-border hover:border-brand-gold hover:shadow-[0_8px_24px_-12px_rgba(232,185,49,0.45)]'}`}>
               <span className="flex items-center gap-2">
                 <span className="inline-flex items-center px-2 h-[20px] rounded-md text-[11px] font-extrabold tracking-wide uppercase" style={{ background: st.c, color: tileText(st.c) }}>{j.show}</span>
                 {isPick && <span className="text-[11px] font-extrabold uppercase tracking-wide text-brand-teal">Your pick</span>}
@@ -101,6 +104,29 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
           );
         })}
       </div>
+
+      {/* The fifth pick unlocks match %: a one-time reveal of the top three, each
+          row arriving 50ms after the last with its bar filling to the match. */}
+      {unlocked && dna.hasProfile && dna.matches.length > 0 && (
+        <div className="mt-5 rounded-xl border border-brand-teal/40 bg-brand-teal/[0.06] p-4 sm:p-5" aria-live="polite">
+          <p className="animate-rise-in text-[11px] uppercase tracking-[0.25em] text-brand-teal mb-3">Your read is in: top matches</p>
+          <ol className="space-y-2.5">
+            {dna.matches.slice(0, 3).map((m, i) => (
+              <li key={m.slug} className="animate-rise-in flex items-center gap-3" style={{ animationDelay: `${80 + i * 50}ms` }}>
+                <span className="font-mono text-xs text-brand-text-muted w-4">{i + 1}</span>
+                <Link href={titleHref(m)} className="w-36 sm:w-64 shrink-0 truncate font-semibold text-brand-text-primary hover:text-brand-teal">{m.name}</Link>
+                <span className="flex-1 h-2 rounded-full bg-brand-border overflow-hidden">
+                  <span
+                    className="animate-bar-grow block h-full w-full origin-left rounded-full bg-brand-teal"
+                    style={{ ['--to' as string]: m.pct / 100, animationDelay: `${160 + i * 50}ms`, transform: `scaleX(${m.pct / 100})` } as React.CSSProperties}
+                  />
+                </span>
+                <span className="font-mono text-sm tabular-nums text-brand-text-primary w-10 text-right">{m.pct}%</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
 
       <div className="mt-5 pt-4 border-t border-brand-border flex flex-wrap items-center justify-between gap-3 text-sm" aria-live="polite">
         {top ? (

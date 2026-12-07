@@ -5,6 +5,8 @@
 :root {
   --background: #0F0F0F;
   --foreground: #F5F5F5;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 body {
@@ -70,3 +72,24 @@ a, button {
 
 /* An ad slot Google leaves empty collapses instead of leaving a blank box. */
 aside:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
+
+/* Press feedback: every enabled button gives a little when pressed. Instant
+   on press, eased on release. Links styled as buttons opt in with .press. */
+button:not(:disabled):active,
+.press:active {
+  transform: scale(0.97);
+  transition: transform 100ms var(--ease-out);
+}
+
+/* ScoreGauge: arc sweeps from empty to the score on first paint. */
+.gauge-sweep { animation: gauge-sweep 650ms var(--ease-out) 120ms both; }
+@keyframes gauge-sweep { from { stroke-dashoffset: var(--gauge-from); } to { stroke-dashoffset: var(--gauge-to); } }
+
+/* Reduced motion: keep fades and colour, drop movement. */
+@media (prefers-reduced-motion: reduce) {
+  button:not(:disabled):active, .press:active { transform: none; }
+  .animate-pop-in, .animate-rise-in { animation-name: fade-only !important; }
+  .animate-bar-grow, .animate-settle { animation: none !important; }
+  .gauge-sweep { animation: none !important; }
+}
+@keyframes fade-only { from { opacity: 0; } to { opacity: 1; } }

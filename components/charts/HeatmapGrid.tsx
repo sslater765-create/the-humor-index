@@ -56,7 +56,7 @@ export default function HeatmapGrid({ episodes, seasons, showName }: Props) {
                     type="button"
                     key={ep.episode_id}
                     aria-label={`S${ep.season}E${ep.episode_number} ${ep.title}, Humor Index ${formatIndex(ep.humor_index)}`}
-                    className="aspect-square w-full rounded-sm cursor-pointer transition-transform hover:scale-125 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold"
+                    className="aspect-square w-full rounded-sm cursor-pointer transition-shadow hover:ring-2 hover:ring-brand-gold/80 hover:ring-offset-1 hover:ring-offset-brand-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold"
                     style={{ backgroundColor: colorOf(ep.humor_index) + 'CC' }}
                     onMouseEnter={e => {
                       const rect = (e.currentTarget as HTMLElement).getBoundingClientRect();

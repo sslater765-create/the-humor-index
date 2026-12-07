@@ -32,7 +32,7 @@ export default function ShareButton({ targetId, filename }: Props) {
   return (
     <button
       onClick={handleShare}
-      className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-all"
+      className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-ui"
     >
       Share ↗
     </button>

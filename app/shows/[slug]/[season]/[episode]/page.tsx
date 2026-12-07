@@ -552,7 +552,7 @@ export default async function EpisodePage({
               <Link key={`${ep.slug}-${ep.season}-${ep.episode}`} href={`/shows/${ep.slug}/${ep.season}/${ep.episode}`}
                 className="group relative flex items-end h-28 rounded-xl overflow-hidden border border-brand-border hover:border-brand-gold/50 transition-colors">
                 {ep.backdrop_path && (
-                  <Image src={`https://image.tmdb.org/t/p/w780${ep.backdrop_path}`} alt="" fill sizes="(min-width: 640px) 380px, 100vw" className="object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-300" />
+                  <Image src={`https://image.tmdb.org/t/p/w780${ep.backdrop_path}`} alt="" fill sizes="(min-width: 640px) 380px, 100vw" className="object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-ui duration-300" />
                 )}
                 <div className="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/60 to-transparent" />
                 <div className="relative p-3 w-full flex items-end justify-between gap-3">

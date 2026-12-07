@@ -75,7 +75,7 @@ export default async function CardsPage() {
                     <span className="italic">{e.show}</span> · “{e.title}”
                   </Link>
                   <div className="flex items-center gap-2 shrink-0">
-                    <a href={url} download={fname} className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-all">Download</a>
+                    <a href={url} download={fname} className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-ui">Download</a>
                     <SocialShare title={`${e.show}: "${e.title}" scored ${formatIndex(e.hi)} on the Humor Index`} text={`"${e.title}" (${e.show}) scored ${formatIndex(e.hi)}/100 on the Humor Index`} url={pagePath} />
                   </div>
                 </figcaption>
@@ -103,7 +103,7 @@ export default async function CardsPage() {
                       {j.characters?.[0]} · <span className="italic">{j.show}</span>
                     </Link>
                     <div className="flex items-center gap-2 shrink-0">
-                      <a href={url} download={fname} className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-all">Download</a>
+                      <a href={url} download={fname} className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-ui">Download</a>
                       <SocialShare title={`A top-scoring ${j.show} line`} text={`"${j.text}" — ${j.show}, scored on the Humor Index`} url={pagePath} />
                     </div>
                   </figcaption>
@@ -131,7 +131,7 @@ export default async function CardsPage() {
                       {j.who} · <span className="italic">{j.movie}</span>
                     </Link>
                     <div className="flex items-center gap-2 shrink-0">
-                      <a href={url} download={`humor-index-line-${j.slug}-${i + 1}.png`} className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-all">Download</a>
+                      <a href={url} download={`humor-index-line-${j.slug}-${i + 1}.png`} className="text-xs text-brand-text-muted hover:text-brand-gold border border-brand-border hover:border-brand-gold rounded-lg px-3 py-1.5 transition-ui">Download</a>
                       <SocialShare title={`A top-scoring ${j.movie} line`} text={`"${j.text}" (${j.movie}), scored on the Humor Index`} url={pagePath} />
                     </div>
                   </figcaption>

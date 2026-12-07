@@ -20,7 +20,7 @@ export default function StickyEpisodeBar({ title, season, episode, humorIndex }:
 
   return (
     <div
-      className={`sm:hidden fixed top-14 left-0 right-0 z-30 bg-brand-dark/95 backdrop-blur-md border-b border-brand-border transition-all duration-200 ${
+      className={`sm:hidden fixed top-14 left-0 right-0 z-30 bg-brand-dark/95 backdrop-blur-md border-b border-brand-border transition-ui duration-200 ${
         visible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'
       }`}
     >

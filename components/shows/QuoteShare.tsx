@@ -4,6 +4,7 @@
 import { useState } from 'react';
 import { trackShareClick } from '@/lib/analytics';
 import { SITE_URL } from '@/lib/site';
+import CopiedCheck from '@/components/ui/CopiedCheck';
 
 export default function QuoteShare({ path, anchor, text, show }: { path: string; anchor: string; text: string; show: string }) {
   const [copied, setCopied] = useState(false);
@@ -31,7 +32,7 @@ export default function QuoteShare({ path, anchor, text, show }: { path: string;
       className="inline-flex items-center gap-1 rounded-md border border-brand-border px-2 py-1 text-[11px] text-brand-text-muted hover:border-brand-gold hover:text-brand-gold transition-colors"
       aria-label={`Share quote ${anchor.replace('quote-', '#')}`}
     >
-      {copied ? 'Link copied' : 'Share'}
+      {copied ? <CopiedCheck label="Link copied" /> : 'Share'}
     </button>
   );
 }
