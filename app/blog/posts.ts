@@ -5,6 +5,51 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'five-more-movies-animal-house-major-league': {
+    title: "Five More Movies, Scored: Animal House Leads the Rewatchables' Second Batch",
+    description: "We scored every joke in Animal House, National Lampoon's Vacation, Planes, Trains and Automobiles, Coming to America and Major League. None of them reaches the top 35.",
+    date: '2026-12-11',
+    category: 'Analysis',
+    content: `
+The movie board is now 56 films and 13,652 scored jokes. All five films in this batch have had an episode of The Rewatchables, and like the five before them, none reaches the top 35.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 37 | [Animal House](/movies/animal-house/) (1978) | 84.2 | 224 | 2.15 | The Bench |
+| 38 | [National Lampoon's Vacation](/movies/national-lampoons-vacation/) (1983) | 84.2 | 237 | 2.49 | The Bench |
+| 41 | [Planes, Trains and Automobiles](/movies/planes-trains-and-automobiles/) (1987) | 83.8 | 172 | 1.86 | The Bench |
+| 42 | [Coming to America](/movies/coming-to-america/) (1988) | 83.4 | 249 | 2.13 | The Waiver Wire |
+| 49 | [Major League](/movies/major-league/) (1989) | 81.9 | 239 | 2.39 | The Waiver Wire |
+
+The last ten Rewatchables films we scored all landed between 36th and 56th. Their highest-ranked picks on our board are still the ones we had before: [The Big Lebowski](/movies/the-big-lebowski/), [Talladega Nights](/movies/talladega-nights/) and [The Princess Bride](/movies/the-princess-bride/).
+
+One change to the tiers: with five more films in the bottom half, [Stripes](/movies/stripes/) is still last, but its interval now overlaps the Waiver Wire, so the Minors is empty again.
+
+## Animal House: 37th
+
+Animal House scores 84.2, level with Vacation and just behind [Tommy Boy](/movies/tommy-boy/). Otter has the most jokes (76), but Dean Wormer owns the top of the list: three of the film's four best lines are his, led by "Double secret probation" and "Fat, drunk and stupid is no way to go through life." The single best joke is Bluto's: "Was it over when the Germans bombed Pearl Harbor? Hell, no!" The film is slow (46th for pace) and builds to its last reel, the parade, which scores 89.0.
+
+## National Lampoon's Vacation: 38th
+
+Vacation also scores 84.2, 2.9 points behind its own sequel: [Christmas Vacation](/movies/christmas-vacation/) is 26th. Clark Griswold is in 180 of its 237 jokes. It starts flat (the first reel scores 78.9) and gets better the closer the family gets to Walley World: the last two reels score 92.1 and 90.0. Its top joke is Clark's speech about having so much fun they'll need plastic surgery to remove their smiles. John Candy's security guard, Lasky, has 11 jokes.
+
+## Planes, Trains and Automobiles: 41st
+
+Planes, Trains and Automobiles scores 83.8. It has the fewest jokes in the batch, 1.86 a minute, 54th of 56 for pace, but its craft (7.28) is the best of the five and tied 26th overall. Del is in 121 of its 172 jokes. The highest-scoring moment is Del's admission at the end ("Marie's been dead for eight years"), which is a reveal rather than a punchline, so we don't use it as the headline. The top joke after it is Neal at the rental counter: "May I see your rental agreement?" "I threw it away."
+
+## Coming to America: 42nd
+
+Coming to America scores 83.4. Its second reel is the best reel in the batch at 92.8, then the film fades to 80.5 by the end. Semmi's "Freeze, you diseased rhinoceros' pizzle" is the top joke, ahead of Akeem's "When you think of garbage, think of Akeem." Eddie Murphy now has two films on the board, and they sit three places apart: this one 42nd and [Trading Places](/movies/trading-places/) 45th.
+
+## Major League: 49th
+
+Major League scores 81.9. It is tied 52nd for impact, and its fourth reel scores 75.6, the lowest reel in the batch. Bob Uecker's Harry Doyle has 54 jokes, second only to Jake Taylor, and "Just a bit outside" is among them. The top joke is Pedro Cerrano's speech to Jobu.
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking, every joke and each film's Laugh Map.
+`,
+  },
   'six-more-movies-south-park-stripes': {
     title: "Six More Movies, Scored: South Park Goes No. 3, Stripes Lands Last",
     description: "We scored every joke in South Park: Bigger, Longer & Uncut, Tommy Boy, Fletch, Trading Places, Old School and Stripes. South Park debuts third; Stripes replaces Happy Gilmore at the bottom.",
