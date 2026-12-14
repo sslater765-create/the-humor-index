@@ -28,7 +28,7 @@ DodgeBall scores 85.8, a tenth behind [Spaceballs](/movies/spaceballs/) and [Cad
 
 ## Best in Show: 36th
 
-Best in Show scores 84.5. Like DodgeBall, its leading joke-teller is the man in the broadcast booth: Fred Willard's Buck Laughlin has 46 jokes, more than any dog owner. The headline is Buck noticing something is wrong with a dog's feet. The single highest-scoring line is a handler's deadpan aside about her mother's suicide, which we keep off the headline. Catherine O'Hara is in this film and Home Alone, and she has more jokes in Best in Show (32 as Cookie Fleck) than in Home Alone (28).
+Best in Show scores 84.5. Like DodgeBall, its leading joke-teller is the man in the broadcast booth: Fred Willard's Buck Laughlin has 46 jokes, more than any dog owner. Buck noticing something is wrong with a dog's feet is its best-scoring joke that we feature. The single highest-scoring line is a handler's deadpan aside about her mother's suicide, which we keep off the board. Catherine O'Hara is in this film and Home Alone, and she has more jokes in Best in Show (32 as Cookie Fleck) than in Home Alone (28).
 
 ## The 40-Year-Old Virgin: 45th
 
