@@ -5,6 +5,44 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'four-more-movies-dodgeball-home-alone': {
+    title: "Four More Movies, Scored: DodgeBall Leads, Home Alone Lands 58th of 60",
+    description: "We scored every joke in DodgeBall, Best in Show, The 40-Year-Old Virgin and Home Alone. The board is now 60 films, and DodgeBall is the best Rewatchables pick we've added in three batches.",
+    date: '2026-12-14',
+    category: 'Analysis',
+    content: `
+The movie board is now 60 films and 14,721 scored jokes. All four films in this batch have had an episode of The Rewatchables, which brings our coverage of their comedies to about half.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 32 | [DodgeBall: A True Underdog Story](/movies/dodgeball/) (2004) | 85.8 | 275 | 3.10 | The Bench |
+| 36 | [Best in Show](/movies/best-in-show/) (2000) | 84.5 | 224 | 2.64 | The Bench |
+| 45 | [The 40-Year-Old Virgin](/movies/the-40-year-old-virgin/) (2005) | 83.4 | 392 | 3.02 | The Waiver Wire |
+| 58 | [Home Alone](/movies/home-alone/) (1990) | 80.2 | 178 | 1.80 | The Waiver Wire |
+
+DodgeBall is the first film from our last three Rewatchables batches to make the top 35. The other thirteen sit between 36th and 60th. No film already on the board changed its score or its tier. [Stripes](/movies/stripes/) is still last.
+
+## DodgeBall: 32nd
+
+DodgeBall scores 85.8, a tenth behind [Spaceballs](/movies/spaceballs/) and [Caddyshack](/movies/caddyshack/). It is fast, 3.10 jokes a minute and fifth on the board for pace, and its second reel, Patches O'Houlihan's training montage, scores 92.8. Peter La Fleur and White Goodman split the jokes almost evenly (75 and 74), but the film's third-best joke machine is Gary Cole's announcer, Cotton McKnight, with 43. The top joke is White's "You don't get to touch me, ever," just ahead of Patches' "If you can dodge traffic, you can dodge a ball" and Kate's "Sexual harassment, mostly."
+
+## Best in Show: 36th
+
+Best in Show scores 84.5. Like DodgeBall, its leading joke-teller is the man in the broadcast booth: Fred Willard's Buck Laughlin has 46 jokes, more than any dog owner. The headline is Buck noticing something is wrong with a dog's feet. The single highest-scoring line is a handler's deadpan aside about her mother's suicide, which we keep off the headline. Catherine O'Hara is in this film and Home Alone, and she has more jokes in Best in Show (32 as Cookie Fleck) than in Home Alone (28).
+
+## The 40-Year-Old Virgin: 45th
+
+The 40-Year-Old Virgin has 392 jokes, the most of any film on the board, and at 130 minutes it is also the longest. Volume is not the problem; quality is. Its craft score is 55th of 60, so it ties [Coming to America](/movies/coming-to-america/) at 83.4. Andy is in 206 of the jokes. The top two are his: the bag-of-sand description and the chest-waxing scene. Its best reel is the third (86.6) and its weakest the second (80.8).
+
+## Home Alone: 58th
+
+Home Alone scores 80.2, level with [Elf](/movies/elf/), so the two Christmas favorites sit next to each other near the bottom. [Christmas Vacation](/movies/christmas-vacation/) at 26th is still the funniest Christmas movie we've scored. "Keep the change, you filthy animal" scores three times, once for each time the gangster tape plays, and the last of those is the film's top joke. The film is 58th for pace, and its last reel, the traps, scores 78.6. That reel has the fewest words of any in the batch. We score what's said, so a run of paint cans and blowtorches with almost no dialogue scores low.
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking, every joke and each film's Laugh Map.
+`,
+  },
   'five-more-movies-animal-house-major-league': {
     title: "Five More Movies, Scored: Animal House Leads the Rewatchables' Second Batch",
     description: "We scored every joke in Animal House, National Lampoon's Vacation, Planes, Trains and Automobiles, Coming to America and Major League. None of them reaches the top 35.",

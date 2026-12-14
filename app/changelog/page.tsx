@@ -12,6 +12,7 @@ export const metadata = {
 
 // Newest first. Add a line whenever a published score moves.
 const LOG: Array<{ date: string; what: string; detail: string; link?: string }> = [
+  { date: '2026-12-14', what: 'Four more movies', detail: "DodgeBall, Best in Show, The 40-Year-Old Virgin and Home Alone are scored, 60 films in all. DodgeBall leads them at No. 32; Home Alone is 58th.", link: '/blog/four-more-movies-dodgeball-home-alone/' },
   { date: '2026-12-11', what: 'Five more movies', detail: "Animal House, National Lampoon's Vacation, Planes, Trains and Automobiles, Coming to America and Major League are scored, 56 films in all. None reaches the top 35; Animal House leads them at No. 37.", link: '/blog/five-more-movies-animal-house-major-league/' },
   { date: '2026-12-06', what: 'Six more movies', detail: 'South Park: Bigger, Longer & Uncut, Tommy Boy, Fletch, Trading Places, Old School and Stripes are scored, 51 films in all. South Park enters at No. 3; Stripes is last, below Happy Gilmore, and starts a new tier, the Minors.', link: '/blog/six-more-movies-south-park-stripes/' },
   { date: '2026-12-06', what: 'Five more movies', detail: 'Team America: World Police, A Fish Called Wanda, Ghostbusters, Walk Hard and Clue are scored, 45 films in all. Team America enters at No. 14 and Wanda at No. 20; Clue is 41st.', link: '/blog/five-more-movies-team-america-fish-called-wanda/' },
