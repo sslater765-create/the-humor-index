@@ -64,7 +64,7 @@ export default async function HomePage() {
       <section className="border-b border-brand-border bg-brand-surface">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-12 sm:pt-20 pb-10">
           {/* Two-column hero: copy left, "how it works" loop right */}
-          <div className="grid lg:grid-cols-[1fr_380px] gap-8 lg:gap-14 mb-12">
+          <div className="grid lg:grid-cols-[1fr_420px] gap-8 lg:gap-14 mb-12">
             <div className="flex flex-col">
               <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-brand-gold mb-5">
                 Comedy, Quantified
@@ -136,7 +136,7 @@ export default async function HomePage() {
               </div>
             </div>
             {/* Phones get this after the board, so the rankings come first. */}
-            <HeroLoop className="hidden sm:block w-full max-w-[380px] mx-auto lg:mx-0" />
+            <HeroLoop className="hidden sm:block w-full max-w-[420px] mx-auto lg:mx-0" />
           </div>
 
           <p className="text-[11px] sm:text-xs uppercase tracking-widest text-brand-text-muted mb-6">
@@ -202,7 +202,7 @@ export default async function HomePage() {
       </section>
 
       <section className="sm:hidden px-4 pt-12">
-        <HeroLoop priority={false} className="w-full max-w-[380px] mx-auto" />
+        <HeroLoop priority={false} className="w-full max-w-[420px] mx-auto" />
       </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6">

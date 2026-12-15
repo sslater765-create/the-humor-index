@@ -6,10 +6,10 @@
 // video's src is only attached once the card is at least 35% on screen, it
 // plays while visible and pauses when scrolled away. With reduced motion it
 // never loads and the poster stays.
-// Assets live in /public/hero/ (explainer-v2.*, explainer-v2-poster.webp). Frame 0 is the
+// Assets live in /public/hero/ (explainer-v3.*, explainer-v3-poster.webp). Frame 0 is the
 // poster and the loop seam, so the poster-to-video swap is invisible. Never overwrite a
-// shipped file: bump the version (explainer-v3.*) instead.
-// Built by make-explainer-v2.py (Humor Index project folder).
+// shipped file: bump the version (explainer-v4.*) instead.
+// Built by make-explainer-v3.py (Humor Index project folder).
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
@@ -33,10 +33,10 @@ export default function HeroLoop({ className = '', priority = true }: { classNam
       if (v.dataset.loaded) return;
       v.dataset.loaded = '1';
       const webm = document.createElement('source');
-      webm.src = '/hero/explainer-v2.webm';
+      webm.src = '/hero/explainer-v3.webm';
       webm.type = 'video/webm';
       const mp4 = document.createElement('source');
-      mp4.src = '/hero/explainer-v2.mp4';
+      mp4.src = '/hero/explainer-v3.mp4';
       mp4.type = 'video/mp4';
       v.append(webm, mp4);
       v.load();
@@ -71,11 +71,11 @@ export default function HeroLoop({ className = '', priority = true }: { classNam
       className={`relative aspect-[4/5] overflow-hidden rounded-2xl border border-brand-border bg-brand-surface ${className}`}
     >
       <Image
-        src="/hero/explainer-v2-poster.webp"
+        src="/hero/explainer-v3-poster.webp"
         alt="How the Humor Index scores a joke, from the line itself to craft, impact and the show leaderboard"
         fill
         priority={priority}
-        sizes="(max-width: 1024px) 90vw, 380px"
+        sizes="(max-width: 1024px) 90vw, 420px"
         className="object-cover"
       />
 
