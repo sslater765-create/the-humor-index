@@ -6,14 +6,16 @@
 // video's src is only attached once the card is at least 35% on screen, it
 // plays while visible and pauses when scrolled away. With reduced motion it
 // never loads and the poster stays.
-// Assets live in /public/hero/ (hero-explainer.*, hero-explainer-poster.webp).
+// Assets live in /public/hero/ (explainer-v2.*, explainer-v2-poster.webp). Frame 0 is the
+// poster and the loop seam, so the poster-to-video swap is invisible. Never overwrite a
+// shipped file: bump the version (explainer-v3.*) instead.
+// Built by make-explainer-v2.py (Humor Index project folder).
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
-// Where the baked-in "See the breakdown" CTA (final frame of the explainer)
-// should link. Change this one value to repoint it.
+// Where a click on the explainer card goes.
 const BREAKDOWN_HREF = '/methodology';
 
 export default function HeroLoop({ className = '', priority = true }: { className?: string; priority?: boolean }) {
@@ -31,12 +33,12 @@ export default function HeroLoop({ className = '', priority = true }: { classNam
       if (v.dataset.loaded) return;
       v.dataset.loaded = '1';
       const webm = document.createElement('source');
-      webm.src = '/hero/hero-explainer.webm';
+      webm.src = '/hero/explainer-v2.webm';
       webm.type = 'video/webm';
       const mp4 = document.createElement('source');
-      mp4.src = '/hero/hero-explainer.mp4';
+      mp4.src = '/hero/explainer-v2.mp4';
       mp4.type = 'video/mp4';
-      v.append(mp4, webm);
+      v.append(webm, mp4);
       v.load();
     };
 
@@ -69,8 +71,8 @@ export default function HeroLoop({ className = '', priority = true }: { classNam
       className={`relative aspect-[4/5] overflow-hidden rounded-2xl border border-brand-border bg-brand-surface ${className}`}
     >
       <Image
-        src="/hero/hero-explainer-poster.webp"
-        alt="How the Humor Index scores a joke: five-axis craft rubric"
+        src="/hero/explainer-v2-poster.webp"
+        alt="How the Humor Index scores a joke, from the line itself to craft, impact and the show leaderboard"
         fill
         priority={priority}
         sizes="(max-width: 1024px) 90vw, 380px"
@@ -83,19 +85,18 @@ export default function HeroLoop({ className = '', priority = true }: { classNam
         loop
         playsInline
         preload="none"
-        aria-label="How the Humor Index scores a joke: originality, structure, character, economy and earned, combined into a craft score."
+        aria-label="Tracy's line from 30 Rock, Live every week like it's Shark Week, is scored: craft 9.4 across originality, structure, character, economy and earned; impact 9.5; quotability 10. Every joke rolls up to the show score, where 30 Rock leads at 97.5."
         onPlaying={() => setPlaying(true)}
         className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${
           playing ? 'opacity-100' : 'opacity-0'
         }`}
       />
 
-      {/* Real, transparent link over the baked-in "See the breakdown" pill in the
-          final frame, so that CTA is actually clickable. */}
+      {/* The whole card links to the methodology. */}
       <Link
         href={BREAKDOWN_HREF}
-        aria-label="See the breakdown: how the Humor Index is scored"
-        className="absolute inset-x-0 bottom-0 z-30 h-[18%]"
+        aria-label="How the Humor Index is scored"
+        className="absolute inset-0 z-30"
       />
     </div>
   );
