@@ -1,12 +1,14 @@
 'use client';
 
-// Homepage hero — portrait "how the Humor Index works" explainer.
-// Click-to-play (no autoplay): the poster (next/image, priority) is the LCP
-// element; the video is preload="none" and only loads when the user clicks
-// play. Loops once started.
+// Homepage hero: portrait "how the Humor Index works" explainer.
+// Same pattern as the verbena.health product loops: muted, looping, inline,
+// no play button. The poster (next/image, priority) is the LCP element; the
+// video's src is only attached once the card is at least 35% on screen, it
+// plays while visible and pauses when scrolled away. With reduced motion it
+// never loads and the poster stays.
 // Assets live in /public/hero/ (hero-explainer.*, hero-explainer-poster.webp).
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -15,19 +17,56 @@ import Link from 'next/link';
 const BREAKDOWN_HREF = '/methodology';
 
 export default function HeroLoop({ className = '', priority = true }: { className?: string; priority?: boolean }) {
+  const wrapRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [started, setStarted] = useState(false);
+  const [playing, setPlaying] = useState(false);
 
-  const play = () => {
+  useEffect(() => {
+    const wrap = wrapRef.current;
     const v = videoRef.current;
-    if (!v) return;
-    setStarted(true);
-    v.play().catch(() => {});
-  };
+    if (!wrap || !v) return;
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+
+    const load = () => {
+      if (v.dataset.loaded) return;
+      v.dataset.loaded = '1';
+      const webm = document.createElement('source');
+      webm.src = '/hero/hero-explainer.webm';
+      webm.type = 'video/webm';
+      const mp4 = document.createElement('source');
+      mp4.src = '/hero/hero-explainer.mp4';
+      mp4.type = 'video/mp4';
+      v.append(mp4, webm);
+      v.load();
+    };
+
+    if (!('IntersectionObserver' in window)) {
+      load();
+      v.play().catch(() => {});
+      return;
+    }
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            load();
+            v.play().catch(() => {});
+          } else {
+            v.pause();
+          }
+        });
+      },
+      { threshold: 0.35 },
+    );
+    io.observe(wrap);
+    return () => io.disconnect();
+  }, []);
 
   return (
     <div
-      className={`group relative aspect-[4/5] overflow-hidden rounded-2xl border border-brand-border bg-brand-surface ${className}`}
+      ref={wrapRef}
+      className={`relative aspect-[4/5] overflow-hidden rounded-2xl border border-brand-border bg-brand-surface ${className}`}
     >
       <Image
         src="/hero/hero-explainer-poster.webp"
@@ -40,39 +79,22 @@ export default function HeroLoop({ className = '', priority = true }: { classNam
 
       <video
         ref={videoRef}
+        muted
+        loop
         playsInline
         preload="none"
-        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
-          started ? 'opacity-100' : 'opacity-0'
+        aria-label="How the Humor Index scores a joke: originality, structure, character, economy and earned, combined into a craft score."
+        onPlaying={() => setPlaying(true)}
+        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${
+          playing ? 'opacity-100' : 'opacity-0'
         }`}
-      >
-        <source src="/hero/hero-explainer.mp4" type="video/mp4" />
-        <source src="/hero/hero-explainer.webm" type="video/webm" />
-      </video>
-
-      {!started && (
-        <button
-          type="button"
-          onClick={play}
-          aria-label="Play: how the Humor Index works"
-          className="absolute inset-0 flex items-center justify-center bg-black/35 transition-colors hover:bg-black/25"
-        >
-          <span className="flex h-16 w-16 items-center justify-center rounded-full bg-brand-gold shadow-lg transition-transform group-hover:scale-105">
-            <svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true">
-              <path d="M2 2 L20 12 L2 22 Z" fill="#0F0F0F" />
-            </svg>
-          </span>
-          <span className="absolute inset-x-0 bottom-4 text-center text-xs uppercase tracking-[0.2em] text-brand-text-primary/90">
-            Watch how it works
-          </span>
-        </button>
-      )}
+      />
 
       {/* Real, transparent link over the baked-in "See the breakdown" pill in the
-          final frame, so that CTA is actually clickable (sits above the play overlay). */}
+          final frame, so that CTA is actually clickable. */}
       <Link
         href={BREAKDOWN_HREF}
-        aria-label="See the breakdown — how the Humor Index is scored"
+        aria-label="See the breakdown: how the Humor Index is scored"
         className="absolute inset-x-0 bottom-0 z-30 h-[18%]"
       />
     </div>

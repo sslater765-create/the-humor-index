@@ -15,6 +15,11 @@ import { getMovies, getMovieBoard } from '@/lib/movies';
 import { SITE_URL } from '@/lib/site';
 import { rankable, awaitingRescore } from '@/lib/scale';
 
+// Hero stat: six-figure counts as "204K+" so the number fits its column on one line.
+function compactCount(n: number): string {
+  return n >= 100_000 ? `${Math.floor(n / 1000)}K+` : n.toLocaleString();
+}
+
 export const dynamic = 'force-static';
 
 export default async function HomePage() {
@@ -105,26 +110,26 @@ export default async function HomePage() {
               {/* Big numbers — magazine cover stats */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6 sm:gap-8 max-w-2xl mt-10 lg:mt-auto lg:pt-8">
                 <div>
-                  <p className="font-serif italic text-3xl sm:text-5xl [overflow-wrap:anywhere] text-brand-gold leading-none">
+                  <p className="font-serif italic text-3xl sm:text-5xl whitespace-nowrap tabular-nums text-brand-gold leading-none">
                     {analyzedShows.length}
                   </p>
                   <p className="text-[11px] sm:text-xs uppercase tracking-widest text-brand-text-muted mt-2">TV shows scored{analyzedShows.length > rankedCountHero ? ` · ${rankedCountHero} ranked` : ''}</p>
                 </div>
                 <Link href="/movies" className="group">
-                  <p className="font-serif italic text-3xl sm:text-5xl [overflow-wrap:anywhere] text-brand-gold leading-none group-hover:underline decoration-1 underline-offset-4">
+                  <p className="font-serif italic text-3xl sm:text-5xl whitespace-nowrap tabular-nums text-brand-gold leading-none group-hover:underline decoration-1 underline-offset-4">
                     {movies.length}
                   </p>
                   <p className="text-[11px] sm:text-xs uppercase tracking-widest text-brand-text-muted mt-2 group-hover:text-brand-gold">{movies.length === 1 ? 'Movie' : 'Movies'} scored</p>
                 </Link>
                 <div>
-                  <p className="font-serif italic text-3xl sm:text-5xl [overflow-wrap:anywhere] text-brand-gold leading-none">
+                  <p className="font-serif italic text-3xl sm:text-5xl whitespace-nowrap tabular-nums text-brand-gold leading-none">
                     {totalEpisodesAnalyzed.toLocaleString()}
                   </p>
                   <p className="text-[11px] sm:text-xs uppercase tracking-widest text-brand-text-muted mt-2">TV episodes scored</p>
                 </div>
                 <div>
-                  <p className="font-serif italic text-3xl sm:text-5xl [overflow-wrap:anywhere] text-brand-gold leading-none">
-                    {(totalJokes + movies.reduce((n, m) => n + m.total_jokes, 0)).toLocaleString()}
+                  <p className="font-serif italic text-3xl sm:text-5xl whitespace-nowrap tabular-nums text-brand-gold leading-none">
+                    {compactCount(totalJokes + movies.reduce((n, m) => n + m.total_jokes, 0))}
                   </p>
                   <p className="text-[11px] sm:text-xs uppercase tracking-widest text-brand-text-muted mt-2">Jokes scored, TV and film</p>
                 </div>
