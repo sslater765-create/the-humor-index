@@ -5,6 +5,49 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'five-more-movies-knocked-up-ace-ventura': {
+    title: "Five More Movies, Scored: Knocked Up Breaks the Joke Record, Ace Ventura Lands Last",
+    description: "We scored every joke in Knocked Up, There's Something About Mary, Meet the Parents, Forgetting Sarah Marshall and Ace Ventura. The board is now 65 films, and three of the five land in the bottom four.",
+    date: '2026-12-20',
+    category: 'Analysis',
+    content: `
+The movie board is now 65 films and 16,133 scored jokes. All five films in this batch have had an episode of The Rewatchables, which brings our coverage of their comedies to 42 of about 74.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 46 | [Knocked Up](/movies/knocked-up/) (2007) | 83.4 | 421 | 3.29 | The Waiver Wire |
+| 54 | [There's Something About Mary](/movies/theres-something-about-mary/) (1998) | 81.8 | 280 | 2.58 | The Waiver Wire |
+| 63 | [Meet the Parents](/movies/meet-the-parents/) (2000) | 79.8 | 234 | 2.20 | The Waiver Wire |
+| 64 | [Forgetting Sarah Marshall](/movies/forgetting-sarah-marshall/) (2008) | 79.5 | 287 | 2.54 | The Minors |
+| 65 | [Ace Ventura: Pet Detective](/movies/ace-ventura-pet-detective/) (1994) | 78.5 | 190 | 2.29 | The Minors |
+
+This is the weakest batch we've added. Three of the five land in the bottom four, and [Stripes](/movies/stripes/), last for the past three batches, moves up to 62nd. No film already on the board changed its score or its tier. The Minors has members again for the first time since Stripes left it: Forgetting Sarah Marshall and Ace Ventura sit far enough below the Waiver Wire's leader that their intervals don't reach it.
+
+## Knocked Up: 46th
+
+Knocked Up has 421 jokes, a new board record, and at 3.29 a minute it is also the fastest film we've scored. The previous record holder, [The 40-Year-Old Virgin](/movies/the-40-year-old-virgin/), had 392. Both are Judd Apatow films, and both have the same problem: volume without polish. Knocked Up is 60th of 65 for craft, which leaves it in a three-way tie at 83.4 with The 40-Year-Old Virgin and [Coming to America](/movies/coming-to-america/). Ben Stone is in 212 of the jokes, but the top one belongs to Paul Rudd's Pete: "But it doesn't last 22 minutes. It lasts forever." Its fourth reel scores 89.2, the best reel in the batch.
+
+## There's Something About Mary: 54th
+
+There's Something About Mary scores 81.8, a point ahead of the Farrelly brothers' other film on the board, [Dumb and Dumber](/movies/dumb-and-dumber/) (58th). Its top joke is the prom-night zipper scene, at 9.02. Second is the hair gel scene, at 9.00. Its best reel is the second (86.2), where Pat Healy goes to Miami to find Mary.
+
+## Meet the Parents: 63rd
+
+Meet the Parents has the highest-scoring single joke in the batch: Jack Byrnes asking "I have nipples, Greg. Could you milk me?" scores 9.48, and no other joke in the film tops 8.9. The rest of the film is thin: its impact score is 64th of 65. Ben Stiller now has five films on the board, and they cover almost the whole range: [Zoolander](/movies/zoolander/) 4th, [Tropic Thunder](/movies/tropic-thunder/) 16th, [DodgeBall](/movies/dodgeball/) 32nd, There's Something About Mary 54th and Meet the Parents 63rd.
+
+## Forgetting Sarah Marshall: 64th
+
+Forgetting Sarah Marshall saves its best for last. Its final reel, which builds to Peter's Dracula puppet musical, scores 86.9; its first four are all under 80. The top joke is Peter's piano ballad that swerves into vampire-slaying. Russell Brand's Aldous Snow has 65 jokes, and he owns two of the film's top three.
+
+## Ace Ventura: Pet Detective: 65th
+
+Ace Ventura is the new last-place film, at 78.5. It has 190 jokes, the seventh fewest on the board, and it is last for both craft and impact. Jim Carrey's comedy here is mostly physical: the talking butt, the walks, the faces. We score what's said, and the film runs at about 70 words a minute, less than half Knocked Up's pace. Carrey's other film on the board, Dumb and Dumber, beats it by 2.3. Its second reel scores 72.2, the lowest reel in the batch. The top joke is Ace solving the case: "He found Captain Winkie!"
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking with tiers, every joke and each film's Laugh Map.
+`,
+  },
   'four-more-movies-dodgeball-home-alone': {
     title: "Four More Movies, Scored: DodgeBall Leads, Home Alone Lands 58th of 60",
     description: "We scored every joke in DodgeBall, Best in Show, The 40-Year-Old Virgin and Home Alone. The board is now 60 films, and DodgeBall is the best Rewatchables pick we've added in three batches.",
