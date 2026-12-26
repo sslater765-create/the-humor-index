@@ -500,6 +500,14 @@ export default async function ShowPage({ params }: { params: { slug: string } })
               >
                 The 50 funniest {show.name} quotes →
               </Link>
+              {show.total_seasons > 1 && (
+                <Link
+                  href={`/shows/${params.slug}/arc`}
+                  className="text-sm text-brand-gold hover:underline"
+                >
+                  {show.name} seasons ranked, best to worst →
+                </Link>
+              )}
             </div>
 
             <Link

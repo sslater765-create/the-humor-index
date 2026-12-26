@@ -43,6 +43,28 @@ export const THANKSGIVING: Pick[] = [
   ['the-fresh-prince-of-bel-air', 1, 12], ['the-fresh-prince-of-bel-air', 6, 9], ['the-fresh-prince-of-bel-air', 6, 10],
 ];
 
+export const VALENTINES: Pick[] = [
+  ['30-rock', 1, 13], ['30-rock', 3, 11], ['30-rock', 4, 13], ['30-rock', 6, 6],
+  ['arrested-development', 1, 12],
+  ['community', 1, 16], ['community', 2, 15],
+  ['parks-and-recreation', 2, 16], ['parks-and-recreation', 4, 14],
+  ['the-office', 2, 16], ['the-office', 5, 16], ['the-office', 7, 15], ['the-office', 9, 15],
+  ['friends', 1, 14], ['friends', 8, 15],
+  ['its-always-sunny', 12, 8],
+  ['the-simpsons', 4, 15], ['the-simpsons', 10, 14], ['the-simpsons', 19, 12], ['the-simpsons', 23, 13], ['the-simpsons', 25, 11],
+  ['futurama', 2, 10], ['futurama', 4, 4],
+  ['the-fresh-prince-of-bel-air', 4, 18],
+];
+
+/** Titles the episode data stores without their punctuation or capitals. */
+const TITLE_FIX: Record<string, string> = {
+  '30-rock-3-11': 'St. Valentine\u2019s Day',
+  'parks-and-recreation-2-16': 'Galentine\u2019s Day',
+  'the-office-2-16': 'Valentine\u2019s Day',
+  'the-office-7-15': 'PDA',
+  'the-simpsons-10-14': 'I\u2019m with Cupid',
+};
+
 export interface HolidayEpisode {
   showSlug: string;
   showName: string;
@@ -88,7 +110,7 @@ export async function getHolidayEpisodes(picks: Pick[]): Promise<HolidayEpisode[
       showName: show.name,
       season,
       episode,
-      title: ep.title,
+      title: TITLE_FIX[`${slug}-${season}-${episode}`] ?? ep.title,
       humorIndex: ep.humor_index,
       jpm: ep.jpm,
       avgCraft: ep.avg_craft,

@@ -587,6 +587,10 @@ export default async function RankingsPage() {
                 <span className="font-serif italic text-xl text-brand-text-primary group-hover:text-brand-gold transition-colors">Thanksgiving</span>
                 <span className="text-xs text-brand-text-muted group-hover:text-brand-gold transition-colors">All ten Friends ones, and more →</span>
               </Link>
+              <Link href="/rankings/best-valentines-episodes" className="flex items-center justify-between gap-4 group">
+                <span className="font-serif italic text-xl text-brand-text-primary group-hover:text-brand-gold transition-colors">Valentine&rsquo;s Day</span>
+                <span className="text-xs text-brand-text-muted group-hover:text-brand-gold transition-colors">24 episodes, 10 shows →</span>
+              </Link>
             </div>
           </div>
 

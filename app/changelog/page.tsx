@@ -12,6 +12,7 @@ export const metadata = {
 
 // Newest first. Add a line whenever a published score moves.
 const LOG: Array<{ date: string; what: string; detail: string; link?: string }> = [
+  { date: '2026-12-26', what: 'Seasons in ranked order', detail: 'Every show\u2019s season page now lists its seasons best to worst and says which one wins. New lists: Valentine\u2019s Day episodes, and movies by jokes per minute. No score changed.', link: '/rankings/best-seasons/' },
   { date: '2026-12-20', what: 'Five more movies', detail: "Knocked Up, There's Something About Mary, Meet the Parents, Forgetting Sarah Marshall and Ace Ventura are scored, 65 films in all. Knocked Up sets the joke record (421) at No. 46; Ace Ventura is last.", link: '/blog/five-more-movies-knocked-up-ace-ventura/' },
   { date: '2026-12-14', what: 'Four more movies', detail: "DodgeBall, Best in Show, The 40-Year-Old Virgin and Home Alone are scored, 60 films in all. DodgeBall leads them at No. 32; Home Alone is 58th.", link: '/blog/four-more-movies-dodgeball-home-alone/' },
   { date: '2026-12-11', what: 'Five more movies', detail: "Animal House, National Lampoon's Vacation, Planes, Trains and Automobiles, Coming to America and Major League are scored, 56 films in all. None reaches the top 35; Animal House leads them at No. 37.", link: '/blog/five-more-movies-animal-house-major-league/' },

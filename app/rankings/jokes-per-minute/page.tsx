@@ -214,7 +214,8 @@ export default async function JokesPerMinutePage() {
             <p className="text-[11px] uppercase tracking-[0.25em] text-brand-gold mb-1">Movies</p>
             <h2 className="font-serif text-2xl sm:text-3xl text-brand-text-primary">Jokes per minute in comedy movies</h2>
             <p className="text-sm text-brand-text-secondary mt-1 mb-4 max-w-2xl">
-              Counted the same way, over each film&rsquo;s real running time. Movies spend minutes on plot, so they run sparser than sitcoms and are ranked on their own.
+              Counted the same way, over each film&rsquo;s real running time. Movies spend minutes on plot, so they run sparser than sitcoms and are ranked on their own.{' '}
+              <Link href="/movies/jokes-per-minute" className="text-brand-gold hover:underline">See the full movie ranking</Link>.
             </p>
             <div className="rounded-2xl border border-brand-border overflow-hidden">
               {[...movies].sort((a, b) => b.avg_jpm - a.avg_jpm).map((m, i) => (

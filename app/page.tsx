@@ -10,6 +10,7 @@ import InlineNewsletterCTA from '@/components/ui/InlineNewsletterCTA';
 import LeaderboardClient from './LeaderboardClient';
 import ThisWeek from '@/components/home/ThisWeek';
 import HeroLoop from '@/components/HeroLoop';
+import TikTokClaims from '@/components/home/TikTokClaims';
 import MovieSpotlight from '@/components/movies/MovieSpotlight';
 import { getMovies, getMovieBoard } from '@/lib/movies';
 import { SITE_URL } from '@/lib/site';
@@ -176,6 +177,9 @@ export default async function HomePage() {
               <Link href="/rankings/best-christmas-episodes" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
                 Best Christmas episodes
               </Link>
+              <Link href="/rankings/best-valentines-episodes" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
+                Best Valentine’s episodes
+              </Link>
               {movies.length > 0 && (
                 <Link href="/movies" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
                   Movie rankings
@@ -185,6 +189,9 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* TikTok viewers arrive here by searching the name, with no link to what they saw. */}
+      <TikTokClaims shows={shows} movies={movies} />
 
       {/* Comedy DNA, one tap: right under the board, the lowest-effort next action.
           A few picks give a personal match % on the leaderboard and show pages. */}

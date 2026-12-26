@@ -59,7 +59,8 @@ export interface LikePage {
   cross: LikePick[];
 }
 
-const SAME_N = 6;
+// 65 films leave room for ten close matches; 17 ranked shows do not.
+const SAME_N = { tv: 6, movie: 10 } as const;
 const CROSS_N = 3;
 const SHRINK_K = 4000;
 const FORMAT_WEIGHT = 0.25;
@@ -195,7 +196,7 @@ export const getLikePage = cache(async (slug: string): Promise<LikePage | null> 
   return {
     me,
     signature,
-    same: scored.filter(x => x.item.kind === me.kind).slice(0, SAME_N).map(pick),
+    same: scored.filter(x => x.item.kind === me.kind).slice(0, SAME_N[me.kind]).map(pick),
     cross: scored.filter(x => x.item.kind !== me.kind).slice(0, CROSS_N).map(pick),
   };
 });

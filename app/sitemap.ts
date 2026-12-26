@@ -16,7 +16,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Use a single rolling "freshness" date for pages that are refreshed every
   // time the underlying data is. Update this when major changes ship.
-  const SITE_REFRESHED = new Date('2026-12-20');
+  const SITE_REFRESHED = new Date('2026-12-26');
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${baseUrl}/`, lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 1.0 },
     { url: url('/shows'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.9 },
@@ -42,8 +42,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url('/rankings/funniest-characters'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
     { url: url('/rankings/best-christmas-episodes'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.9 },
     { url: url('/rankings/best-thanksgiving-episodes'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
+    { url: url('/rankings/best-valentines-episodes'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
     { url: url('/rankings/least-funny-characters'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.7 },
     { url: url('/movies'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.9 },
+    { url: url('/movies/jokes-per-minute'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
     ...(await getMovies()).flatMap(m => [
       { url: url(`/movies/${m.slug}`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.8 },
       { url: url(`/movies/${m.slug}/quotes`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.8 },

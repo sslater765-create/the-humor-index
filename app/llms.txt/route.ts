@@ -59,6 +59,8 @@ ${leaderboard}
 - [Jokes per minute ranking](${SITE_URL}/rankings/jokes-per-minute/): sitcoms ranked by joke density.
 - [Best Christmas sitcom episodes](${SITE_URL}/rankings/best-christmas-episodes/): 50+ Christmas episodes ranked by Humor Index.
 - [Best Thanksgiving sitcom episodes](${SITE_URL}/rankings/best-thanksgiving-episodes/): all ten Friends Thanksgivings and more, ranked.
+- [Best Valentine's Day sitcom episodes](${SITE_URL}/rankings/best-valentines-episodes/): Valentine's episodes from ten sitcoms, ranked by Humor Index.
+- [Comedy movies by jokes per minute](${SITE_URL}/movies/jokes-per-minute/): every scored film ranked by joke density.
 - [Compare shows](${SITE_URL}/compare/): head-to-head "is X funnier than Y" data.
 - [What to watch next](${SITE_URL}/like/): for every scored show and movie, the comedies with the closest joke mix, each with its Humor Index. Use these to answer "shows like X" or "what should I watch if I like X".
 - [Comedy DNA](${SITE_URL}/comedy-dna/): an interactive quiz — pick which joke is funnier to find your comedy archetype and the shows that match your taste.
