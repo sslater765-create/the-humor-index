@@ -59,7 +59,7 @@ export interface LikePage {
   cross: LikePick[];
 }
 
-// 65 films leave room for ten close matches; 17 ranked shows do not.
+// 65 films leave room for ten close matches; 18 ranked shows do not.
 const SAME_N = { tv: 6, movie: 10 } as const;
 const CROSS_N = 3;
 const SHRINK_K = 4000;

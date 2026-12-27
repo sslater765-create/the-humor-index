@@ -166,7 +166,7 @@ export default async function HomePage() {
                 Browse all {analyzedShows.length} shows →
               </Link>
               <Link href="/request" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
-                Not here yet: Brooklyn Nine-Nine, Modern Family, The Good Place. Vote on what’s next
+                Not here yet: Modern Family, The Good Place, New Girl. Vote on what’s next
               </Link>
               <Link href="/rankings/best-seasons" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
                 Best seasons

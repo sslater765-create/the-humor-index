@@ -37,6 +37,10 @@ export function awaitingRescore<T extends { slug: string; humor_index: number }>
  * re-scoring it. Four shows have been rescored under the same display formula
  * the four earlier-model shows still use; their gains set the range. Wide on
  * purpose: four data points, and the gain clearly depends on the show.
+ *
+ * Both ends of each pair were published before TV moved to real running time
+ * (December 2026), so each gain compares like with like. The gains are what gets
+ * applied; don't update one end alone.
  */
 export const RESCORE_GAINS: ReadonlyArray<{ slug: string; name: string; from: number; to: number }> = [
   { slug: 'friends', name: 'Friends', from: 73.2, to: 87.1 },

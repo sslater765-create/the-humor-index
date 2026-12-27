@@ -173,6 +173,22 @@ const nextConfig = {
       destination: '/blog/',
       permanent: true,
     },
+    // Retired December 2026: headlines built on running time estimated from word counts.
+    {
+      source: '/blog/friends-most-jokes-ranked-eleventh',
+      destination: '/rankings/jokes-per-minute/',
+      permanent: true,
+    },
+    {
+      source: '/blog/density-vs-craft',
+      destination: '/rankings/jokes-per-minute/',
+      permanent: true,
+    },
+    {
+      source: '/blog/always-sunny-fewer-jokes-better-with-age',
+      destination: '/rankings/jokes-per-minute/',
+      permanent: true,
+    },
   ],
   headers: async () => [
     {

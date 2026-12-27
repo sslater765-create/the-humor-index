@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: 'What does "JPM" mean?',
-    a: `Jokes Per Minute — the total number of detected jokes divided by the episode's runtime. It measures comedic density. A high JPM means the show is consistently firing; a low JPM might mean longer dramatic stretches between laughs. JPM alone doesn't determine quality — a show can have low JPM but extremely high Craft (prestige comedy).`,
+    a: `Jokes Per Minute — the total number of detected jokes divided by the episode's real running time. It measures comedic density. A high JPM means the show is consistently firing; a low JPM might mean longer dramatic stretches between laughs. JPM alone doesn't determine quality — a show can have low JPM but extremely high Craft (prestige comedy).`,
   },
   {
     q: 'What does "Impact" measure?',

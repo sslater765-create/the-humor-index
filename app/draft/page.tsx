@@ -42,7 +42,7 @@ export default async function DraftPage() {
         <p className="mt-10 text-sm text-brand-text-muted">
           Scouting report: <Link href="/rankings/funniest-characters/" className="text-brand-gold hover:underline">the funniest characters</Link> ·{' '}
           <Link href="/rankings/least-funny-characters/" className="text-brand-gold hover:underline">the least funny</Link> ·{' '}
-          <Link href="/rankings/running-gags/bracket/" className="text-brand-gold hover:underline">vote in the running gag bracket</Link>
+          <Link href="/rankings/running-gags/bracket/" className="text-brand-gold hover:underline">see the running gag bracket</Link>
         </p>
       </div>
     </div>

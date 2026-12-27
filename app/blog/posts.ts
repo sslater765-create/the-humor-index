@@ -5,6 +5,95 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'brooklyn-nine-nine-most-jokes-per-minute': {
+    title: "Brooklyn Nine-Nine Tells More Jokes Per Minute Than Any Show We've Scored. It Ranks 7th.",
+    description: "All 152 episodes of Brooklyn Nine-Nine, 13,212 jokes, scored. It leads the board at 3.96 jokes a minute, edges Parks and Recreation, and gets better after the move to NBC.",
+    date: '2026-12-27',
+    category: 'Analysis',
+    content: `
+[Brooklyn Nine-Nine](/shows/brooklyn-nine-nine/) scores **93.1**, 7th of the 18 shows we rank. We found 13,212 jokes in 152 episodes. That is 3.96 a minute, the fastest rate of any show we've scored, just ahead of [30 Rock](/shows/30-rock/) at 3.91.
+
+| Rank | Show | Index | Jokes per minute | Avg craft | Avg impact |
+|---|---|---:|---:|---:|---:|
+| 1 | 30 Rock | 98.2 | 3.91 | 7.68 | 7.57 |
+| 6 | Chappelle's Show | 93.6 | 2.70 | 7.42 | 7.70 |
+| **7** | **Brooklyn Nine-Nine** | **93.1** | **3.96** | **7.39** | **7.32** |
+| 8 | Parks and Recreation | 92.9 | 3.47 | 7.44 | 7.32 |
+| 10 | Community | 91.8 | 3.73 | 7.39 | 7.23 |
+| 14 | The Office | 87.4 | 3.02 | 7.23 | 7.11 |
+
+Michael Schur co-created both Nine-Nine and [Parks and Recreation](/shows/parks-and-recreation/), and the two are close to a tie. Parks writes the slightly better joke. Nine-Nine tells more of them. The 0.2 points between them is too small to settle an argument.
+
+## It got better at NBC
+
+Fox canceled the show in May 2018 and NBC picked it up the next day. The five Fox seasons average 92.6. The three NBC seasons average 94.1.
+
+| Season | Index | Jokes per minute | IMDb |
+|---|---:|---:|---:|
+| 1 | 90.0 | 3.89 | 7.92 |
+| 2 | 92.6 | 4.08 | 8.01 |
+| 3 | 93.4 | 4.00 | 7.99 |
+| 4 | 93.5 | 3.93 | 8.06 |
+| 5 | 93.4 | 3.90 | 8.19 |
+| 6 | 93.6 | 3.93 | 7.94 |
+| 7 | 94.6 | 4.21 | 8.15 |
+| 8 | 94.4 | 3.70 | 7.39 |
+
+Season 8 is the largest disagreement. IMDb voters rate it the worst of the eight. We have it second best. It has the fewest jokes per minute of any season and the highest grades per joke. We score the jokes, so a season people disliked for its plot or its tone can still do well here.
+
+## The Halloween heists score below average
+
+The seven heist episodes average 91.6, against 93.1 for the show. "Halloween II" is last of all 152 episodes, at 86.0, and IMDb voters give it 8.7. The first "Halloween" is 145th. The later ones recover: "Valloweaster" is 37th. A heist episode spends its time on plans and reversals, and the scorer only grades jokes.
+
+"HalloVeen," the proposal episode, is 88th. It also has the show's highest-scoring joke, at 9.53: Amy reads the inscription on the championship belt, "Amy Santiago, will you marry me?", and after a long pause Jake says, "Surprise."
+
+The best episode is "Ding Dong" from Season 7, at 99.0, followed by "Honeymoon" (98.4) and "The Last Ride" (98.2). "The Box," the IMDb favorite at 9.5, is 29th here with 95.8. The worst episode still scores 86.0. Only 30 Rock, Flight of the Conchords and Fleabag have a higher floor.
+
+## Holt has the best jokes, Jake has the most
+
+Jake is in 6,564 of the jokes, about half the show, and they grade slightly below his castmates' in the same episodes. Captain Holt is in 2,825, and his average is the best in the squad by a wide margin. Rosa and Gina are the only other leads who beat their castmates.
+
+## The catchphrases
+
+"Noice. Smort." is the 11th best joke of 13,212, because Holt is the one saying it. "Yippie kayak, other buckets!" is 7th. "Cool motive, still a murder" is 41st. The best "title of your sex tape" is 343rd, but the running gag as a whole does worse than the show's ordinary joke: 20 episodes and a [LAR](/rankings/running-gags/) of -3.6. Jake's Die Hard obsession is the best of the eight gags we tracked, at +8.4.
+
+*Covers the 18 shows scored on our current model. Running times are real episode lengths, not estimates.*
+`,
+  },
+  'friends-was-never-the-fastest-show': {
+    title: "We Were Wrong: Friends Doesn't Tell the Most Jokes Per Minute",
+    description: "We used to estimate episode length from the word count. With real running times, Friends drops from 1st to 11th in jokes per minute, Veep moves up to 2nd overall, and Fleabag falls to 4th.",
+    date: '2026-12-27',
+    category: 'Methodology',
+    content: `
+For most of this year we said [Friends](/shows/friends/) told more jokes per minute than any show we rank. It doesn't. It is 11th of 18.
+
+The jokes were counted correctly. The minutes were wrong. We didn't have a running time for each TV episode, so we estimated one: words in the transcript, divided by 140 words a minute. That works for a show where people talk at 140 words a minute. Friends leaves room for its audience to laugh, so it has fewer words in an episode, and our estimate made its episodes shorter than they are. [Veep](/shows/veep/) has the opposite problem. Everyone talks fast, so we thought its episodes were longer than they are.
+
+We now use the listed running time for all 2,798 TV episodes. The movie rankings always used real running times, so they don't change.
+
+## What moved
+
+| Show | Jokes per minute | Was | Index | Was | Rank | Was |
+|---|---:|---:|---:|---:|---:|---:|
+| Veep | 3.74 | 2.89 | 97.0 | 95.1 | 2 | 3 |
+| Arrested Development | 3.62 | 3.00 | 96.5 | 94.9 | 3 | 4 |
+| It's Always Sunny | 3.32 | 2.64 | 88.9 | 87.5 | 12 | 13 |
+| Fleabag | 2.63 | 3.46 | 94.0 | 95.6 | 4 | 2 |
+| The Office | 3.02 | 3.24 | 87.4 | 88.0 | 14 | 11 |
+| Friends | 3.25 | 4.01 | 85.4 | 87.1 | 17 | 14 |
+
+No show moved more than 1.9 points, because pace is a small part of the score. [30 Rock](/shows/30-rock/) is still first, now at 98.2. The [jokes per minute ranking](/rankings/jokes-per-minute/) changed far more. Its new leader is [Brooklyn Nine-Nine](/blog/brooklyn-nine-nine-most-jokes-per-minute/), which we've just added, at 3.96.
+
+## Wrong transcripts
+
+While checking the lengths we found episodes that had been scored from another episode's transcript, mostly in [Seinfeld](/shows/seinfeld/), where the numbering had slipped. We found the right transcripts and scored 29 episodes again, across eight shows. Another 11 had the right jokes under the wrong title and were moved. Seinfeld's overall score went from 94.4 to 93.9, which includes the running-time change, and it is now 5th.
+
+## What we took down
+
+Three posts had pace as their main point, including the one that said Friends tells more jokes than any other show. They now redirect to the current ranking. Older posts that quote jokes per minute carry a note. Every change is listed in the [changelog](/changelog/).
+`,
+  },
   'five-more-movies-knocked-up-ace-ventura': {
     title: "Five More Movies, Scored: Knocked Up Breaks the Joke Record, Ace Ventura Lands Last",
     description: "We scored every joke in Knocked Up, There's Something About Mary, Meet the Parents, Forgetting Sarah Marshall and Ace Ventura. The board is now 65 films, and three of the five land in the bottom four.",
@@ -297,11 +386,13 @@ Every film is split into reels of about 22 minutes, and each reel is scored like
 `,
   },
   'curb-rescored-fewest-jokes-tenth': {
-    title: "Curb Your Enthusiasm Tells Fewer Jokes Per Minute Than Any Show We Rank. It Just Moved Up to 10th.",
-    description: "Rescored on our current model, Curb Your Enthusiasm goes from 81.5 to 88.9, 10th of 17 and ahead of The Office. It has the lowest joke rate on the board, and the revival seasons outscore the original run.",
+    title: "Curb Your Enthusiasm Tells Fewer Jokes Per Minute Than Almost Any Show We Rank. It Just Moved Up to 10th.",
+    description: "Rescored on our current model, Curb Your Enthusiasm goes from 81.5 to 88.9, 10th of 17 and ahead of The Office. It has one of the lowest joke rates on the board, and the revival seasons outscore the original run.",
     date: '2026-12-04',
     category: 'Analysis',
     content: `
+> **Update, December 2026.** We now divide by each episode's real running time. When this ran, running time was estimated from the word count, so the jokes-per-minute figures and exact scores below are on the old basis. Curb is still one of the two sparsest shows we rank, but Freaks and Geeks is now below it. Current numbers are on the [jokes per minute ranking](/rankings/jokes-per-minute/).
+
 Curb Your Enthusiasm is the latest show through our rescore. On the earlier model it scored 81.5 and sat unranked. On the current model it scores **88.9**, 10th of the 17 ranked shows: ahead of [The Office](/shows/the-office/) (88.0), and three points behind [Community](/shows/community/) and [Parks and Recreation](/shows/parks-and-recreation/) (91.9).
 
 All 120 episodes went through three-run consensus scoring. The new model found 9,110 jokes where the old one found 6,538, an increase of 39%. The show's score rose 7.4 points, the smallest jump of the four shows rescored so far (Community gained 14.0, Friends 13.9, Sunny 8.3); the average episode gained 7.8. Four episodes went down; the largest drop is "Ben's Birthday Party", 90.1 to 81.5. The largest gain is "Chet's Shirt", 68.5 to 88.6.
@@ -450,6 +541,8 @@ Every film is split into reels of about 22 minutes, and each reel is scored like
     date: '2026-11-22',
     category: 'Analysis',
     content: `
+> **Update, December 2026.** We now divide by each episode's real running time. When this ran, running time was estimated from the word count, so the jokes-per-minute figures and exact scores below are on the old basis. The test has not been rerun on the new basis. Current numbers are on the [jokes per minute ranking](/rankings/jokes-per-minute/).
+
 Every ranking with a formula invites the same question: change the weights and does the answer change? Ours weights craft at 40%, impact at 35%, peak density at 15% and jokes per minute at 10%, and adds a bonus for memorable lines. Those numbers are a judgment call, so we tested how much the board depends on them.
 
 ## The test
@@ -638,160 +731,6 @@ Two fixes, in order:
 Until then, read LAR the way you'd read any one stat: it's right about what it counts. For the banana stand it's counting the wrong things.
 
 Disagree? Tell us which gag you think is underrated, and check it on [the running gags leaderboard](/rankings/running-gags).
-`,
-  },
-  'always-sunny-fewer-jokes-better-with-age': {
-    title: "It's Always Sunny Tells Fewer Jokes Than Almost Anyone. It Got Funnier With Age.",
-    description: "Rescored on our current model, It's Always Sunny in Philadelphia moves from 79.2 to 87.5, 11th of 15 when this ran. Its joke rate is third-lowest on the board, and its best season is Season 12.",
-    date: '2026-11-19',
-    category: 'Analysis',
-    content: `
-> **Update, November 21, 2026.** Community has since been rescored and entered the ranking at 91.9, so Sunny is now twelfth of 16.
-
-It's Always Sunny in Philadelphia is the latest show through our rescore. On the earlier model it scored 79.2. On the current model it scores **87.5**, eleventh of the 15 ranked shows, a tenth of a point behind Schitt's Creek (87.6) and four tenths ahead of Friends (87.1).
-
-All 177 episodes went through three-run consensus scoring. The average episode gained 8.9 points, which is a smaller jump than most rescores (Friends gained 14.1), and 10 episodes went down, the largest drop 8.4 points. The new model found 12,932 jokes where the old one found 8,786, an increase of 47%. The background on why rescored shows move at all is in [Why Some Scores Jumped Ten Points](/blog/what-the-rescore-changed).
-
-## Few jokes, landed hard
-
-Last week we wrote about Friends, which tells more jokes per minute than any show we rank and finishes in the bottom third. Sunny is the opposite case with nearly the same result.
-
-| Show | Jokes per minute | Avg craft | Avg impact | Humor Index |
-|---|---:|---:|---:|---:|
-| Schitt's Creek | 3.24 | 7.29 | 7.11 | 87.6 |
-| It's Always Sunny | 2.64 | 7.21 | 7.22 | 87.5 |
-| Friends | 4.01 | 7.06 | 7.08 | 87.1 |
-
-At 2.64 jokes per minute, Sunny is 13th of 15 on density. Only Flight of the Conchords (whose songs run long) and Freaks and Geeks are sparser. Friends tells half again as many jokes in the same running time. Sunny's jokes hit harder: its average impact of 7.22 is ninth on the board, ahead of Schitt's Creek, The Office and Friends.
-
-Inside the show, the joke rate barely matters. Across 177 episodes, an episode's score tracks its average craft (r = 0.94) and impact (r = 0.93) almost exactly, and its jokes per minute not at all (r = 0.09). A Sunny episode is good when the scheme is good, regardless of how many lines are jokes.
-
-## The seasons
-
-Most long-running shows we score peak early and drift. Sunny starts at its lowest point.
-
-| Season | Episodes | Jokes per minute | Avg craft | Humor Index |
-|---|---:|---:|---:|---:|
-| 1 | 7 | 2.91 | 7.01 | 83.7 |
-| 2 | 10 | 2.90 | 7.10 | 85.6 |
-| 3 | 15 | 2.78 | 7.19 | 87.3 |
-| 4 | 13 | 2.82 | 7.27 | 89.1 |
-| 5 | 12 | 2.76 | 7.20 | 87.6 |
-| 6 | 13 | 2.59 | 7.18 | 86.3 |
-| 7 | 13 | 2.75 | 7.26 | 88.5 |
-| 8 | 10 | 2.55 | 7.25 | 88.0 |
-| 9 | 10 | 2.59 | 7.29 | 88.6 |
-| 10 | 10 | 2.72 | 7.16 | 86.7 |
-| 11 | 10 | 2.68 | 7.18 | 87.0 |
-| 12 | 10 | 2.50 | 7.33 | 89.7 |
-| 13 | 10 | 2.66 | 7.21 | 86.6 |
-| 14 | 10 | 2.20 | 7.35 | 88.8 |
-| 15 | 8 | 2.46 | 7.24 | 87.6 |
-| 16 | 8 | 2.29 | 7.18 | 85.9 |
-| 17 | 8 | 2.67 | 7.24 | 88.1 |
-
-Season 1, before Danny DeVito joined, is the lowest-scoring season of the run. Season 12 is the highest, and Season 14 is third. The joke rate drifts down over the years while craft drifts up: Season 14 has the fewest jokes per minute of any season and the second-highest craft. The show traded volume for construction, and the index rewards that trade.
-
-## The best episodes
-
-| Episode | Humor Index | IMDb |
-|---|---:|---:|
-| S17E8 "The Golden Bachelor Live" | 95.8 | 8.5 |
-| S7E1 "Frank's Pretty Woman" | 95.6 | 8.6 |
-| S12E5 "Making Dennis Reynolds a Murderer" | 95.4 | 8.6 |
-| S5E10 "The D.E.N.N.I.S. System" | 95.1 | 9.3 |
-| S4E13 "The Nightman Cometh" | 94.9 | 9.7 |
-| S11E7 "McPoyle vs. Ponderosa: The Trial of the Century" | 94.9 | 8.7 |
-
-The top episode is from the most recent season. No Sunny episode reaches the 100 cap; the range runs from 74.6 to 95.8.
-
-Our scores agree with IMDb more for Sunny than for most shows (a correlation of 0.27, against 0.08 for Friends), and "The Nightman Cometh" is the clearest case: fifth here, 9.7 on IMDb. The biggest disagreement is "Charlie Work", the highest-rated episode on IMDb at 9.8, which ranks 79th of 177 here at 88.4. It is a celebrated single-take episode, and the craft of the camera work is not something a transcript can see.
-
-## One note on Season 5
-
-S5E1 "The Gang Exploits the Mortgage Crisis" was refused by the scorer five times on its raw transcript. Rather than drop it, we scored it from a copy in which two passages are summarized as stage notes; every other line is verbatim. It scores 92.2. If you see that episode quoted on the site, the quotes are from the unaltered transcript.
-
-## What to keep in mind
-
-Schitt's Creek, Sunny and Friends sit within half a point of each other, which is inside the noise of the scorer. Treat them as a tie, behind the top nine and ahead of Broad City, The Larry Sanders Show and Freaks and Geeks.
-
-Six shows are still on the earlier model and listed unranked: The Simpsons, The Fresh Prince of Bel-Air, Futurama, Curb Your Enthusiasm, Taxi and Community.
-
-*Covers the 15 shows scored on our current model.*
-`,
-  },
-  'friends-most-jokes-ranked-eleventh': {
-    title: "Friends Tells More Jokes Than Any Show We Rank. It Finishes 11th.",
-    description: "Rescored on our current model, Friends moves from 73.0 to 87.1. It leads the board at 4.01 jokes per minute and sits 13th of 14 on craft, which is the number that decides rankings.",
-    date: '2026-11-16',
-    category: 'Analysis',
-    content: `
-> **Update, November 21, 2026.** Since this ran, It's Always Sunny (87.5) and Community (91.9) have been rescored and moved ahead, so Friends is now thirteenth of 16. It still tells more jokes per minute than any show we rank.
-
-Friends is the latest show through our rescore, and it is off the bottom of the board. On the earlier model it scored 73.0, last of everything we had scored. On the current model it scores **87.1**, eleventh of the 14 ranked shows, between Schitt's Creek (87.6) and Broad City (86.9).
-
-The jump looks like every other rescore. All 231 scored episodes went through three-run consensus scoring, and the average episode gained 14.1 points. Only three episodes went down, none by more than 3.6. The new model also found 17,755 jokes on transcripts where the old one found 13,949, an increase of 27%. If you want the background on why rescored shows move this much, it is in [Why Some Scores Jumped Ten Points](/blog/what-the-rescore-changed).
-
-What makes Friends worth a post is where it lands, and why.
-
-## The most jokes on the board
-
-Friends averages **4.01 jokes per minute**. No other ranked show reaches 3.6. It also has the second-lowest craft score on the board, ahead of only Freaks and Geeks.
-
-| Show | Jokes per minute | Avg craft | Avg impact | Humor Index |
-|---|---:|---:|---:|---:|
-| 30 Rock | 3.53 | 7.68 | 7.57 | 97.5 |
-| Seinfeld | 3.57 | 7.47 | 7.39 | 94.4 |
-| Friends | 4.01 | 7.06 | 7.08 | 87.1 |
-| Broad City | 3.52 | 7.16 | 7.07 | 86.9 |
-
-Seinfeld is the cleanest comparison: a multi-camera NBC sitcom from the same decade, shot in front of the same kind of audience. Friends tells about 12% more jokes per minute. Seinfeld's jokes average 0.41 points higher on craft, and Seinfeld finishes 7.3 points ahead.
-
-This is the pattern from [our density-vs-craft post](/blog/density-vs-craft), now with a bigger example. Volume counts for something in the index, but craft carries most of the weight. Inside Friends itself, an episode's score tracks its average craft closely (r = 0.89) and its joke rate only loosely (r = 0.36).
-
-## Ten seasons at the same level
-
-Most long-running shows have a visible arc. Friends barely has one. Every season averages between 86.6 and 89.0.
-
-| Season | Episodes | Jokes per minute | Avg craft | Humor Index |
-|---|---:|---:|---:|---:|
-| 1 | 24 | 4.13 | 7.07 | 87.3 |
-| 2 | 23 | 4.01 | 7.14 | 89.0 |
-| 3 | 25 | 3.91 | 7.07 | 87.2 |
-| 4 | 24 | 4.45 | 6.99 | 86.8 |
-| 5 | 23 | 4.26 | 7.01 | 86.6 |
-| 6 | 25 | 4.16 | 7.05 | 87.0 |
-| 7 | 23 | 4.15 | 7.03 | 87.2 |
-| 8 | 24 | 3.92 | 7.05 | 86.8 |
-| 9 | 23 | 3.69 | 7.07 | 86.9 |
-| 10 | 17 | 3.45 | 7.12 | 87.4 |
-
-The joke rate does move. It peaks in Season 4 and falls steadily over the last five seasons, ending at 3.45 in Season 10, the lowest of the run. Craft holds steady the whole way, so the score does too. Season 10 has the fewest jokes per minute of any season and the second-highest Humor Index.
-
-The flat seasons hide plenty of variation between episodes. Friends ranges from 78.0 to 98.1, and its episode spread (a standard deviation of 4.0) is wider than every show in [our consistency table](/blog/most-consistent-show) except Broad City.
-
-## The best episodes
-
-| Episode | Humor Index | IMDb |
-|---|---:|---:|
-| S2E3 "The One Where Heckles Dies" | 98.1 | 8.2 |
-| S3E5 "The One with Frank Jr." | 97.0 | 8.0 |
-| S6E5 "The One with Joey's Porsche" | 96.9 | 8.0 |
-| S5E14 "The One Where Everybody Finds Out" | 96.8 | 9.7 |
-| S1E6 "The One with the Butt" | 95.5 | 7.9 |
-| S8E13 "The One Where Chandler Takes a Bath" | 95.5 | 8.4 |
-
-No Friends episode reaches the 100 cap, so unlike 30 Rock or Chappelle's Show, the order at the top is decided by the index itself, not a tie-break.
-
-"The One Where Everybody Finds Out" is the one episode both measures agree on: fourth here, and at 9.7 the highest-rated Friends episode on IMDb. That agreement is unusual. Across all 231 episodes, the correlation between our score and IMDb rating is 0.08, close to none. The lowest-scoring episodes include "The One Where Rachel Has a Baby" (78.9 here, 8.8 on IMDb), the first half of the Season 8 finale and an episode built around story more than jokes.
-
-## What to keep in mind
-
-Friends now sits 0.2 points above Broad City and 0.5 below Schitt's Creek. Gaps that small are inside the noise of the scorer, so treat those three as a tie, with Friends clearly behind the top eight and clearly ahead of Freaks and Geeks.
-
-Seven shows are still on the earlier model and listed unranked: The Simpsons, It's Always Sunny in Philadelphia, The Fresh Prince of Bel-Air, Futurama, Curb Your Enthusiasm, Taxi and Community. Each one will get the same treatment.
-
-*Covers the 14 shows scored on our current model.*
 `,
   },
   'chappelles-show-sketch-advantage': {
@@ -1046,6 +985,8 @@ We score from transcripts. Physical comedy, visual gags, silences and reaction s
     date: '2026-09-30',
     category: 'Analysis',
     content: `
+> **Update, December 2026.** We now divide by each episode's real running time. When this ran, running time was estimated from the word count, so the jokes-per-minute figures and exact scores below are on the old basis. The scores moved a little; the comparison of eras uses the same method on both sides. Current numbers are on the [jokes per minute ranking](/rankings/jokes-per-minute/).
+
 Two shows on our board changed hands partway through. Armando Iannucci left *Veep* after Season 4, and Larry David left *Seinfeld* after Season 7. The usual story is that a show declines when its creator goes. On joke scores, neither did.
 
 ## Veep
@@ -1081,6 +1022,8 @@ Whether the later seasons are *better television* is a different question, and i
     date: '2026-09-23',
     category: 'Deep Dive',
     content: `
+> **Update, December 2026.** We now divide by each episode's real running time. When this ran, running time was estimated from the word count, so the jokes-per-minute figures and exact scores below are on the old basis. The finding holds: the joke rate still goes up slightly after Michael leaves, and Season 8 is still weaker than the seasons around it. Current numbers are on the [jokes per minute ranking](/rankings/jokes-per-minute/).
+
 Steve Carell left The Office at the end of Season 7. The common view is that the show never recovered. The joke scores say something more specific: it had one weak season and then returned to its own average.
 
 ## The numbers
@@ -1230,6 +1173,8 @@ The later increases are small: 0.5 from Season 4 to 5, and 0.2 from 5 to 6. Gaps
     date: '2026-08-26',
     category: 'Analysis',
     content: `
+> **Update, December 2026.** We now divide by each episode's real running time. When this ran, running time was estimated from the word count, so the jokes-per-minute figures and exact scores below are on the old basis. The finding holds: jokes per minute still fall by about 21% on Netflix. Current numbers are on the [jokes per minute ranking](/rankings/jokes-per-minute/).
+
 Arrested Development ran three seasons on Fox, then came back on Netflix seven years later for two more. The revival seasons have a poor reputation. The joke scores agree that they are weaker, and they are specific about why.
 
 | Era | Episodes | Humor Index | Craft | Jokes/min |
@@ -1262,88 +1207,14 @@ The complaints about Season 4 were mostly about structure: one character per epi
 *Covers the 13 shows scored on our current model.*
 `,
   },
-  'density-vs-craft': {
-    title: "Two Shows Tell the Same Number of Jokes Per Minute. One Scores 10 Points Higher.",
-    description: "30 Rock and Broad City both average about 3.5 jokes per minute and sit 10.6 Humor Index points apart. Across the 13 shows scored on our current model, craft predicts 88% of the final score. Density predicts 25%, and nearly all of that comes from one show.",
-    date: '2026-08-19',
-    category: 'Data Science',
-    content: `
-Two shows on the Humor Index tell jokes at the same rate.
-
-*30 Rock* fires 3.53 jokes per minute. *Broad City* fires 3.52. If joke density were the thing that made a comedy funny, these two would be neighbours on the leaderboard.
-
-30 Rock scores **97.5**. Broad City scores **86.9**.
-
-That is a 10.6-point gap between two shows telling the same volume of jokes. **Joke density is a quarter of the Humor Index and it decides almost nothing.**
-
-## The setup
-
-Every show on this site gets a Humor Index built from four components: craft (40%), impact (35%), peak density (15%) and weighted jokes-per-minute (10%). Density is a quarter of the score by design. We built it in deliberately, because a comedy that makes you laugh twice an hour is not doing the same job as one that makes you laugh twice a minute.
-
-So the question is not whether density counts. It is whether, across real shows, it ever decides anything.
-
-## It mostly does not
-
-Take the 13 shows scored on our current model, so that every number comes from one scoring run on one scale:
-
-- **Craft vs Humor Index: r = 0.94.** Craft alone predicts 88% of the variance in the final score.
-- **Jokes-per-minute vs Humor Index: r = 0.50.** Density predicts 25%.
-- **Craft vs jokes-per-minute: r = 0.31.**
-
-A quarter of the variance sounds like something. It is one show. *Freaks and Geeks* is the sparsest show on the list (2.16 jokes per minute) and also the lowest-scoring (80.0), and it carries the whole relationship. Drop it and rerun the same three correlations on the other 12: craft still predicts the index (r = 0.91), density stops predicting it at all (**r = 0.10, about 1% of the variance**), and craft and density turn slightly negative with each other (r = −0.15).
-
-Among the twelve shows that are plainly joke-first comedies, how many jokes a show tells says nothing about how it scores.
-
-## Two natural experiments
-
-The clean way to see this is to find shows that hold density constant. There are two near-exact ties on the board:
-
-| Jokes/min | Show | Craft | Humor Index |
-|---:|---|---:|---:|
-| 3.53 | 30 Rock | 7.68 | **97.5** |
-| 3.52 | Broad City | 7.16 | **86.9** |
-| 3.24 | The Office | 7.23 | **88.0** |
-| 3.24 | Schitt's Creek | 7.29 | **87.6** |
-
-Same density with different craft: 10.6 points apart. Same density with nearly the same craft: 0.4 apart. The second pair is the control. When the joke rate and the craft both match, so does the score.
-
-Now run it the other way. *Flight of the Conchords* averages 2.47 jokes per minute. Broad City averages 3.52, which is **43% more jokes in every minute of television**. Conchords scores 92.0 and finishes #7. Broad City scores 86.9 and finishes #11. Conchords out-crafts Broad City by 0.42, and when density and craft pull in opposite directions, craft wins.
-
-## The exchange rate
-
-Fit a line through the 13 and you can price the two inputs:
-
-- **One tenth of a point of craft is worth about 2.2 Humor Index points.**
-- **Holding craft and impact fixed, one additional joke per minute, for the entire run of the show, is worth about 2.6.**
-
-So a tenth of a craft point costs most of an extra joke per minute to replace, in every episode, for the whole series.
-
-The ranges make it lopsided. Across the 13, craft runs from 7.00 to 7.68, a **0.68-point band** on a ten-point scale. Density runs from 2.16 to 3.57, a 1.65x spread. Priced at 22.4 points per craft point, that 0.68 is worth about **15 Humor Index points**. The entire density range, 1.41 jokes per minute at 2.6 points each, buys about 3.7.
-
-The variable with the wide range is the one that barely moves the score, and the variable that decides the score sits inside a band of about 10%. Television comedy writing is a narrow, competitive skill: the distance between the best room we have measured and a perfectly respectable one is two thirds of a point.
-
-## What this means if you make comedy
-
-The instinct in a room under pressure is to add jokes. More passes, more alts, more punch-ups. The data says that is a bad trade at the margin. Density does pay, at about 2.6 points per joke per minute, but there is little of it left to buy inside a single show's identity, and a small gain in craft is worth more than a large gain in volume.
-
-## What we still cannot see
-
-- **We read dialogue.** Density is measured on scripted, spoken jokes. Shows that work visually are undercounted on both axes.
-- **Craft and impact move together** (r = 0.87 across the 13), so "craft explains the index" is substantially "the two quality dimensions explain the index." They are 75% of the formula between them. We are not claiming craft beats impact; we are claiming both of them beat density.
-- **We correlated average density, not peak density.** The formula's density quarter is peak density (15%) plus weighted JPM (10%). What we publish per show, and what is used above, is plain average JPM. Peak density is not in our public data, so the component carrying the larger share of the density weight is untested here.
-- **This is a formula we built.** Craft is 40% of the Humor Index because we decided it should be, so "craft predicts the index" is partly true by construction. The part that is not baked in: density, which we gave a quarter of the score, ends up sorting almost nobody, because real shows vary 1.65x in density and about 10% in craft, and the 10% is where the separation is.
-- **Thirteen data points.** The exchange rate is a least-squares line through 13 shows, on an outcome that craft is an input to, and one show moves the density correlation from 0.10 to 0.50. Read it as a description of this board, not as a causal estimate.
-
-The jokes-per-minute number stays on every show page. It tells you what kind of comedy you are about to watch, rapid-fire or slow-burn. It will not tell you whether it is any good.
-
-*Scope: this post uses only the 13 shows scored on our current model: 30 Rock, Fleabag, Veep, Arrested Development, Chappelle's Show, Seinfeld, Flight of the Conchords, Parks and Recreation, The Office, Schitt's Creek, Broad City, The Larry Sanders Show and Freaks and Geeks. It was revised in November 2026. The first version led with Fleabag against The Simpsons, and The Simpsons has not been rescored, so that comparison mixed two scales and has been removed.*`,
-  },
   'is-the-office-actually-funny': {
     title: 'Is The Office Actually Funny? We Analyzed Every Joke to Find Out.',
     description: 'We ran all 183 episodes of The Office through our AI comedy analyst. The results may surprise you.',
     date: '2026-04-10',
     category: 'Deep Dive',
     content: `
+> **Update, December 2026.** We now divide by each episode's real running time. When this ran, running time was estimated from the word count, so the jokes-per-minute figures and exact scores below are on the old basis. The Office's jokes per minute and its score both come down slightly. Current numbers are on the [jokes per minute ranking](/rankings/jokes-per-minute/).
+
 We set out to answer a simple question: **is The Office actually funny, or do we just love the characters?**
 
 > **Update, September 2026.** The rescore is finished. All 183 episodes went through the current three-run consensus model, and every number below has been updated to match. The show moved from 79.4 to 88.0, and from #14 to #9 on the board. The shape of the original finding held. The one casualty is the headline: "Dinner Party" is no longer the top-scoring episode.

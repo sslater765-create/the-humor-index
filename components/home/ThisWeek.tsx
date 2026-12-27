@@ -2,7 +2,6 @@ import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
 import { POSTS } from '@/app/blog/posts';
-import { BRACKET_FIELD } from '@/lib/bracket';
 import BracketCallout from './BracketCallout';
 import HolidayCallout from './HolidayCallout';
 
@@ -14,13 +13,7 @@ import HolidayCallout from './HolidayCallout';
 export default function ThisWeek() {
   let top = "Dwight's beet farm", bottom = 'Pretty Pretty Pretty Good';
   try {
-    const file = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', 'data', 'running-gags.json'), 'utf-8')) as {
-      shows: Record<string, { gags: { name: string; lar: number }[] }>;
-    };
-    const seeded = Object.entries(BRACKET_FIELD)
-      .map(([slug, name]) => file.shows[slug]?.gags.find((g) => g.name === name))
-      .filter((g): g is { name: string; lar: number } => !!g)
-      .sort((a, b) => b.lar - a.lar);
+    const { field: seeded } = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', 'data', 'gag-bracket-2026.json'), 'utf-8')) as { field: { name: string }[] };
     if (seeded.length >= 16) { top = seeded[0].name; bottom = seeded[15].name; }
   } catch { /* fall back to the defaults */ }
 

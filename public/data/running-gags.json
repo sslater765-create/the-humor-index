@@ -1,10 +1,40 @@
 {
- "generated": "2026-11-21",
+ "generated": "2026-12-27",
  "model": "claude-sonnet-4-6",
  "shows": {
   "30-rock": {
    "name": "30 Rock",
    "gags": [
+    {
+     "name": "Mickey Rourke Non Sequiturs",
+     "summary": "Characters drop bizarrely specific and increasingly absurd references to Mickey Rourke in unrelated situations.",
+     "phrases": [
+      "mickey rourke"
+     ],
+     "gp": 9,
+     "j": 9,
+     "avg": 7.96,
+     "hit": 0.889,
+     "lar": 2.8,
+     "trend": 0.02,
+     "seasons": [
+      3,
+      7
+     ],
+     "n_seasons": 4,
+     "first": {
+      "season": 3,
+      "episode": 22,
+      "title": "Kidney Now!"
+     },
+     "best": {
+      "season": 6,
+      "episode": 15,
+      "title": "The Shower Principle",
+      "text": "'But you made the same mistake Mickey Rourke made on that catamaran. You didn't kill me when you had the chance.'",
+      "score": 8.44
+     }
+    },
     {
      "name": "Barack Obama Secret Vote Joke",
      "summary": "Characters make jokes about publicly supporting Barack Obama while privately undermining that support, satirising liberal hypocrisy.",
@@ -34,36 +64,6 @@
       "title": "Fireworks",
       "text": "There is an 80% chance in the next election that I will tell all my friends I am voting for Barack Obama, but I will secretly vote for John McCain.",
       "score": 8.86
-     }
-    },
-    {
-     "name": "Mickey Rourke Non Sequiturs",
-     "summary": "Characters drop bizarrely specific and increasingly absurd references to Mickey Rourke in unrelated situations.",
-     "phrases": [
-      "mickey rourke"
-     ],
-     "gp": 8,
-     "j": 8,
-     "avg": 7.98,
-     "hit": 0.875,
-     "lar": 2.6,
-     "trend": 0.05,
-     "seasons": [
-      3,
-      7
-     ],
-     "n_seasons": 4,
-     "first": {
-      "season": 3,
-      "episode": 22,
-      "title": "Kidney Now!"
-     },
-     "best": {
-      "season": 6,
-      "episode": 15,
-      "title": "The Shower Principle",
-      "text": "'But you made the same mistake Mickey Rourke made on that catamaran. You didn't kill me when you had the chance.'",
-      "score": 8.44
      }
     },
     {
@@ -125,37 +125,6 @@
       "title": "When It Rains, It Pours",
       "text": "Jack was voted 'most' at Harvard Business School.",
       "score": 8.4
-     }
-    },
-    {
-     "name": "The Rural Juror",
-     "summary": "The title of Jenna's film and later Broadway musical is so hard to pronounce that characters consistently stumble over or cannot complete it.",
-     "phrases": [
-      "rural juror",
-      "the rur--"
-     ],
-     "gp": 4,
-     "j": 9,
-     "avg": 7.74,
-     "hit": 0.667,
-     "lar": 0.8,
-     "trend": 1.05,
-     "seasons": [
-      1,
-      7
-     ],
-     "n_seasons": 2,
-     "first": {
-      "season": 1,
-      "episode": 7,
-      "title": "Tracy Does Conan"
-     },
-     "best": {
-      "season": 1,
-      "episode": 10,
-      "title": "The Rural Juror",
-      "text": "Your father Werner was a burger server in suburban Santa Barbara... When he spurned your mother Verna for a curly-haired server named Roberta, did that hurt her?",
-      "score": 9.07
      }
     },
     {
@@ -253,6 +222,68 @@
      }
     },
     {
+     "name": "The Rural Juror",
+     "summary": "The title of Jenna's film and later Broadway musical is so hard to pronounce that characters consistently stumble over or cannot complete it.",
+     "phrases": [
+      "rural juror",
+      "the rur--"
+     ],
+     "gp": 3,
+     "j": 11,
+     "avg": 7.64,
+     "hit": 0.545,
+     "lar": -0.1,
+     "trend": 0.63,
+     "seasons": [
+      1,
+      7
+     ],
+     "n_seasons": 2,
+     "first": {
+      "season": 1,
+      "episode": 7,
+      "title": "Tracy Does Conan"
+     },
+     "best": {
+      "season": 1,
+      "episode": 10,
+      "title": "The Rural Juror",
+      "text": "Your father Werner was a burger server in suburban Santa Barbara... When he spurned your mother Verna for a curly-haired server named Roberta, did that hurt her?",
+      "score": 9.07
+     }
+    },
+    {
+     "name": "Goodbye Forever",
+     "summary": "Characters dramatically declare 'goodbye forever' in departures that are never actually permanent.",
+     "phrases": [
+      "bye forever",
+      "good-bye forever"
+     ],
+     "gp": 4,
+     "j": 5,
+     "avg": 7.57,
+     "hit": 0.6,
+     "lar": -0.4,
+     "trend": 1.28,
+     "seasons": [
+      2,
+      7
+     ],
+     "n_seasons": 3,
+     "first": {
+      "season": 2,
+      "episode": 3,
+      "title": "The Collection"
+     },
+     "best": {
+      "season": 7,
+      "episode": 12,
+      "title": "Hogcock!",
+      "text": "'Good-bye forever, you factory-reject dildos.'",
+      "score": 8.34
+     }
+    },
+    {
      "name": "You'll Be Back",
      "summary": "Characters confidently tell someone who is leaving or threatening to leave forever that they will inevitably return.",
      "phrases": [
@@ -345,78 +376,17 @@
      }
     },
     {
-     "name": "Goodbye Forever",
-     "summary": "Characters dramatically declare 'goodbye forever' in departures that are never actually permanent.",
-     "phrases": [
-      "bye forever",
-      "good-bye forever"
-     ],
-     "gp": 4,
-     "j": 7,
-     "avg": 7.47,
-     "hit": 0.429,
-     "lar": -1.3,
-     "trend": 0.67,
-     "seasons": [
-      2,
-      7
-     ],
-     "n_seasons": 3,
-     "first": {
-      "season": 2,
-      "episode": 3,
-      "title": "The Collection"
-     },
-     "best": {
-      "season": 7,
-      "episode": 13,
-      "title": "Last Lunch",
-      "text": "Tracy's final goodbye to the cast: 'Guys, to be honest, you are nerds, and one of you is very funny. Good-bye forever.'",
-      "score": 8.0
-     }
-    },
-    {
-     "name": "Dr. Spaceman's Non Sequitur Responses",
-     "summary": "Dr. Spaceman responds to mundane statements with hilariously wrong or clueless corrections, revealing his incompetence.",
-     "phrases": [
-      "saying she's"
-     ],
-     "gp": 4,
-     "j": 4,
-     "avg": 7.17,
-     "hit": 0.25,
-     "lar": -1.9,
-     "trend": -0.57,
-     "seasons": [
-      1,
-      7
-     ],
-     "n_seasons": 3,
-     "first": {
-      "season": 1,
-      "episode": 4,
-      "title": "Jack the Writer"
-     },
-     "best": {
-      "season": 4,
-      "episode": 7,
-      "title": "Dealbreakers Talk Show #0001",
-      "text": "Dr. Spaceman: 'Really? I think you mean radio.' (responding to Liz saying she's going to be on TV)",
-      "score": 7.78
-     }
-    },
-    {
      "name": "Shut It Down",
      "summary": "Jack or others dramatically declare 'shut it down' to cancel something, often with absurd finality.",
      "phrases": [
       "shut it down"
      ],
-     "gp": 12,
-     "j": 15,
-     "avg": 7.49,
-     "hit": 0.467,
-     "lar": -2.4,
-     "trend": -0.37,
+     "gp": 11,
+     "j": 14,
+     "avg": 7.51,
+     "hit": 0.5,
+     "lar": -2.0,
+     "trend": -0.35,
      "seasons": [
       1,
       7
@@ -434,6 +404,36 @@
       "text": "I'm gonna shut it down, leave it vacant, open the windows, and let nature have at it.",
       "score": 8.09
      }
+    },
+    {
+     "name": "Dr. Spaceman's Non Sequitur Responses",
+     "summary": "Dr. Spaceman responds to mundane statements with hilariously wrong or clueless corrections, revealing his incompetence.",
+     "phrases": [
+      "saying she's"
+     ],
+     "gp": 4,
+     "j": 4,
+     "avg": 7.04,
+     "hit": 0.25,
+     "lar": -2.4,
+     "trend": -0.83,
+     "seasons": [
+      1,
+      7
+     ],
+     "n_seasons": 3,
+     "first": {
+      "season": 1,
+      "episode": 4,
+      "title": "Jack the Writer"
+     },
+     "best": {
+      "season": 4,
+      "episode": 7,
+      "title": "Dealbreakers Talk Show #0001",
+      "text": "Dr. Spaceman: 'Really? I think you mean radio.' (responding to Liz saying she's going to be on TV)",
+      "score": 7.78
+     }
     }
    ]
   },
@@ -447,12 +447,12 @@
       "i've made a huge mistake",
       "i've made a huge mistake"
      ],
-     "gp": 10,
-     "j": 12,
-     "avg": 8.25,
-     "hit": 0.833,
-     "lar": 8.3,
-     "trend": -0.47,
+     "gp": 9,
+     "j": 11,
+     "avg": 8.33,
+     "hit": 0.909,
+     "lar": 8.6,
+     "trend": -0.51,
      "seasons": [
       1,
       4
@@ -472,6 +472,37 @@
      }
     },
     {
+     "name": "\"On the next Arrested Development\"",
+     "summary": "Post-credits tags tease absurd, often non-canonical follow-up scenes that pay off earlier gags or introduce new ridiculous complications.",
+     "phrases": [
+      "on the next ad",
+      "on the next arrested development"
+     ],
+     "gp": 31,
+     "j": 37,
+     "avg": 7.74,
+     "hit": 0.622,
+     "lar": 7.2,
+     "trend": 0.3,
+     "seasons": [
+      1,
+      5
+     ],
+     "n_seasons": 4,
+     "first": {
+      "season": 1,
+      "episode": 6,
+      "title": "Visiting Ours"
+     },
+     "best": {
+      "season": 5,
+      "episode": 16,
+      "title": "The Fallout",
+      "text": "Post-credits 'On the next AD': The family discovers Gob's mannequin in the wall is actually a body. 'Hey, gang, does Buster's mannequin look like...' / 'Judy Garland.' / 'Is it Lucille 2?' / 'Why is she smiling?' / 'This isn't a mannequin.' / '...' / 'This is... the happiest corpse I've ever seen.'",
+      "score": 9.29
+     }
+    },
+    {
      "name": "Buster's hook hand",
      "summary": "After losing his hand to the seal, Buster gets a hook prosthetic that is repeatedly treated as both a disability and an inadvertent weapon or prop in physical comedy situations.",
      "phrases": [
@@ -483,7 +514,7 @@
      "j": 13,
      "avg": 8.07,
      "hit": 0.615,
-     "lar": 6.8,
+     "lar": 6.9,
      "trend": -0.41,
      "seasons": [
       1,
@@ -492,8 +523,8 @@
      "n_seasons": 5,
      "first": {
       "season": 1,
-      "episode": 17,
-      "title": "Justice Is Blind"
+      "episode": 16,
+      "title": "Altar Egos"
      },
      "best": {
       "season": 2,
@@ -501,37 +532,6 @@
       "title": "Out On A Limb",
       "text": "[On the Next] 'Loose seal! Watch out for loose seal!' / 'I don't care about Lucille! She lies!' / Narrator: 'And then a seal bites off his hand.'",
       "score": 9.88
-     }
-    },
-    {
-     "name": "\"On the next Arrested Development\"",
-     "summary": "Post-credits tags tease absurd, often non-canonical follow-up scenes that pay off earlier gags or introduce new ridiculous complications.",
-     "phrases": [
-      "on the next ad",
-      "on the next arrested development"
-     ],
-     "gp": 32,
-     "j": 39,
-     "avg": 7.71,
-     "hit": 0.615,
-     "lar": 6.2,
-     "trend": 0.24,
-     "seasons": [
-      1,
-      5
-     ],
-     "n_seasons": 4,
-     "first": {
-      "season": 1,
-      "episode": 5,
-      "title": "Charity Drive"
-     },
-     "best": {
-      "season": 5,
-      "episode": 16,
-      "title": "The Fallout",
-      "text": "Post-credits 'On the next AD': The family discovers Gob's mannequin in the wall is actually a body. 'Hey, gang, does Buster's mannequin look like...' / 'Judy Garland.' / 'Is it Lucille 2?' / 'Why is she smiling?' / 'This isn't a mannequin.' / '...' / 'This is... the happiest corpse I've ever seen.'",
-      "score": 9.29
      }
     },
     {
@@ -544,10 +544,10 @@
       "illusion"
      ],
      "gp": 20,
-     "j": 47,
+     "j": 48,
      "avg": 7.65,
-     "hit": 0.468,
-     "lar": 4.3,
+     "hit": 0.458,
+     "lar": 4.8,
      "trend": 0.14,
      "seasons": [
       1,
@@ -610,7 +610,7 @@
      "j": 5,
      "avg": 8.06,
      "hit": 0.8,
-     "lar": 2.5,
+     "lar": 2.6,
      "trend": 0.64,
      "seasons": [
       4,
@@ -641,8 +641,8 @@
      "gp": 9,
      "j": 10,
      "avg": 7.49,
-     "hit": 0.6,
-     "lar": -0.7,
+     "hit": 0.7,
+     "lar": -0.6,
      "trend": -0.61,
      "seasons": [
       4,
@@ -663,37 +663,6 @@
      }
     },
     {
-     "name": "No touching / Touching",
-     "summary": "Prison guards shout \"no touching\" whenever inmates and visitors make physical contact, and the rule is gleefully violated and enforced as a recurring bit throughout prison visit scenes.",
-     "phrases": [
-      "no touching",
-      "touching no touching"
-     ],
-     "gp": 7,
-     "j": 8,
-     "avg": 7.21,
-     "hit": 0.25,
-     "lar": -2.7,
-     "trend": 0.11,
-     "seasons": [
-      1,
-      5
-     ],
-     "n_seasons": 2,
-     "first": {
-      "season": 1,
-      "episode": 2,
-      "title": "Top Banana"
-     },
-     "best": {
-      "season": 5,
-      "episode": 6,
-      "title": "Emotional Baggage",
-      "text": "Prison guard: 'No touching.' — interrupting George Sr. and Buster's emotional moment",
-      "score": 7.84
-     }
-    },
-    {
      "name": "Fakeblock privacy software",
      "summary": "George Michael's supposed privacy software Fakeblock is entirely fake, yet everyone around him, investors, the press, Ron Howard, takes it completely seriously, escalating the deception across multiple episodes.",
      "phrases": [
@@ -706,7 +675,7 @@
      "j": 52,
      "avg": 7.48,
      "hit": 0.423,
-     "lar": -3.8,
+     "lar": -3.3,
      "trend": 0.04,
      "seasons": [
       4,
@@ -727,6 +696,37 @@
      }
     },
     {
+     "name": "No touching / Touching",
+     "summary": "Prison guards shout \"no touching\" whenever inmates and visitors make physical contact, and the rule is gleefully violated and enforced as a recurring bit throughout prison visit scenes.",
+     "phrases": [
+      "no touching",
+      "touching no touching"
+     ],
+     "gp": 7,
+     "j": 8,
+     "avg": 7.1,
+     "hit": 0.125,
+     "lar": -3.6,
+     "trend": -0.18,
+     "seasons": [
+      1,
+      5
+     ],
+     "n_seasons": 3,
+     "first": {
+      "season": 1,
+      "episode": 2,
+      "title": "Top Banana"
+     },
+     "best": {
+      "season": 5,
+      "episode": 6,
+      "title": "Emotional Baggage",
+      "text": "Prison guard: 'No touching.' — interrupting George Sr. and Buster's emotional moment",
+      "score": 7.84
+     }
+    },
+    {
      "name": "\"There's always money in the banana stand\"",
      "summary": "George Sr.'s cryptic catchphrase about the banana stand turns out to be literally true, money is hidden in the walls, and the gag recurs whenever someone burns, destroys, or dismisses the stand.",
      "phrases": [
@@ -735,12 +735,12 @@
       "frozen banana stand",
       "bluth's original frozen banana"
      ],
-     "gp": 13,
-     "j": 45,
+     "gp": 14,
+     "j": 49,
      "avg": 7.38,
-     "hit": 0.4,
+     "hit": 0.429,
      "lar": -8.0,
-     "trend": 0.08,
+     "trend": 0.17,
      "seasons": [
       1,
       5
@@ -776,7 +776,7 @@
      "j": 6,
      "avg": 7.72,
      "hit": 0.833,
-     "lar": 3.5,
+     "lar": 3.4,
      "trend": -0.56,
      "seasons": [
       2,
@@ -829,6 +829,38 @@
      }
     },
     {
+     "name": "white dudes commentary",
+     "summary": "Ilana repeatedly makes sweeping, exasperated pronouncements about white dudes as a monolithic force of mediocrity and fading power.",
+     "phrases": [
+      "white dudes",
+      "old white dudes",
+      "white man holding on"
+     ],
+     "gp": 3,
+     "j": 3,
+     "avg": 7.21,
+     "hit": 0.667,
+     "lar": 0.2,
+     "trend": null,
+     "seasons": [
+      1,
+      3
+     ],
+     "n_seasons": 3,
+     "first": {
+      "season": 1,
+      "episode": 6,
+      "title": "Stolen Phone"
+     },
+     "best": {
+      "season": 2,
+      "episode": 7,
+      "title": "Citizen Ship",
+      "text": "Ilana: 'Jaime, those old white dudes are impossible to tell apart.'",
+      "score": 7.56
+     }
+    },
+    {
      "name": "New York City love declarations",
      "summary": "Characters repeatedly burst into breathless, over-the-top declarations of love for New York City, often in absurd or inappropriate circumstances.",
      "phrases": [
@@ -840,7 +872,7 @@
      "j": 5,
      "avg": 7.09,
      "hit": 0.6,
-     "lar": -0.3,
+     "lar": -0.4,
      "trend": 0.14,
      "seasons": [
       1,
@@ -861,38 +893,6 @@
      }
     },
     {
-     "name": "white dudes commentary",
-     "summary": "Ilana repeatedly makes sweeping, exasperated pronouncements about white dudes as a monolithic force of mediocrity and fading power.",
-     "phrases": [
-      "white dudes",
-      "old white dudes",
-      "white man holding on"
-     ],
-     "gp": 4,
-     "j": 4,
-     "avg": 7.06,
-     "hit": 0.5,
-     "lar": -0.3,
-     "trend": 0.71,
-     "seasons": [
-      1,
-      3
-     ],
-     "n_seasons": 3,
-     "first": {
-      "season": 1,
-      "episode": 5,
-      "title": "Fattest Asses"
-     },
-     "best": {
-      "season": 2,
-      "episode": 7,
-      "title": "Citizen Ship",
-      "text": "Ilana: 'Jaime, those old white dudes are impossible to tell apart.'",
-      "score": 7.56
-     }
-    },
-    {
      "name": "Abbi has no upper body strength",
      "summary": "It is a running joke that Abbi, despite working at a gym, is completely useless physically and has no upper body strength whatsoever.",
      "phrases": [
@@ -900,12 +900,12 @@
       "zero upper body strength",
       "no upper body strength"
      ],
-     "gp": 4,
-     "j": 4,
-     "avg": 6.96,
-     "hit": 0.25,
-     "lar": -0.7,
-     "trend": 0.33,
+     "gp": 3,
+     "j": 3,
+     "avg": 7.0,
+     "hit": 0.333,
+     "lar": -0.5,
+     "trend": null,
      "seasons": [
       1,
       3
@@ -913,8 +913,8 @@
      "n_seasons": 3,
      "first": {
       "season": 1,
-      "episode": 5,
-      "title": "Fattest Asses"
+      "episode": 6,
+      "title": "Stolen Phone"
      },
      "best": {
       "season": 3,
@@ -936,7 +936,7 @@
      "j": 9,
      "avg": 6.79,
      "hit": 0.222,
-     "lar": -3.2,
+     "lar": -3.3,
      "trend": -0.35,
      "seasons": [
       2,
@@ -954,6 +954,261 @@
       "title": "Wisdom Teeth",
       "text": "Jeremy: 'And I loved your Drew Barrymore impersonation. Amazing.'",
       "score": 7.95
+     }
+    }
+   ]
+  },
+  "brooklyn-nine-nine": {
+   "name": "Brooklyn Nine-Nine",
+   "gags": [
+    {
+     "name": "Jake's Die Hard obsession",
+     "summary": "Jake became a cop because of Die Hard and measures every case against it.",
+     "phrases": [
+      "die hard"
+     ],
+     "gp": 27,
+     "j": 32,
+     "avg": 7.61,
+     "hit": 0.594,
+     "lar": 8.4,
+     "trend": -0.04,
+     "seasons": [
+      1,
+      7
+     ],
+     "n_seasons": 7,
+     "first": {
+      "season": 1,
+      "episode": 3,
+      "title": "The Slump"
+     },
+     "best": {
+      "season": 3,
+      "episode": 10,
+      "title": "Yippie Kayak",
+      "text": "It's real life Die Hard / I mean, Oh no! Crime.",
+      "score": 8.75
+     }
+    },
+    {
+     "name": "Amy's binders",
+     "summary": "Amy has a binder for it, whatever it is, and is more excited about the binder than the thing.",
+     "phrases": [
+      "binder",
+      "binders"
+     ],
+     "gp": 13,
+     "j": 26,
+     "avg": 7.65,
+     "hit": 0.692,
+     "lar": 7.8,
+     "trend": 0.12,
+     "seasons": [
+      2,
+      8
+     ],
+     "n_seasons": 6,
+     "first": {
+      "season": 2,
+      "episode": 14,
+      "title": "The Defense Rests"
+     },
+     "best": {
+      "season": 4,
+      "episode": 15,
+      "title": "The Last Ride",
+      "text": "Holt's secret 9-year mentorship binder — 'This is day 1,282 of a nine-year mentorship I had mapped out for you.'",
+      "score": 8.63
+     }
+    },
+    {
+     "name": "Terry loves yogurt",
+     "summary": "The precinct's strongest man is helpless around yogurt, and tells you so in the third person.",
+     "phrases": [
+      "yogurt"
+     ],
+     "gp": 20,
+     "j": 35,
+     "avg": 7.51,
+     "hit": 0.657,
+     "lar": 5.6,
+     "trend": -0.29,
+     "seasons": [
+      1,
+      7
+     ],
+     "n_seasons": 7,
+     "first": {
+      "season": 1,
+      "episode": 2,
+      "title": "The Tagger"
+     },
+     "best": {
+      "season": 4,
+      "episode": 2,
+      "title": "Coral Palms (2)",
+      "text": "He gave me the ability to continue to serve this community unencumbered by unnecessary oversight. / He gave me a yogurt fridge, all right? I asked for a yogurt fridge, and I got one, right next to my desk! I'm only a man.",
+      "score": 8.46
+     }
+    },
+    {
+     "name": "Cool, cool, cool, cool",
+     "summary": "Jake's stalling noise when he has just heard something terrible, usually followed by no doubt, no doubt.",
+     "phrases": [
+      "cool cool cool",
+      "cool, cool, cool",
+      "cool, cool"
+     ],
+     "gp": 15,
+     "j": 17,
+     "avg": 7.51,
+     "hit": 0.588,
+     "lar": 2.8,
+     "trend": 0.22,
+     "seasons": [
+      2,
+      8
+     ],
+     "n_seasons": 7,
+     "first": {
+      "season": 2,
+      "episode": 10,
+      "title": "The Pontiac Bandit Returns"
+     },
+     "best": {
+      "season": 3,
+      "episode": 12,
+      "title": "9 Days",
+      "text": "Also you may get painful goiter-like swelling in your neck and often extreme testicular discomfort. — Okay, okay. — Cool, cool, cool, cool, cool, cool. — No doubt.",
+      "score": 8.18
+     }
+    },
+    {
+     "name": "Bingpot!",
+     "summary": "Jake's bingo and jackpot in one word, for when a case breaks open.",
+     "phrases": [
+      "bingpot",
+      "bing-pot",
+      "bing pot"
+     ],
+     "gp": 5,
+     "j": 7,
+     "avg": 7.53,
+     "hit": 0.571,
+     "lar": 1.3,
+     "trend": -0.51,
+     "seasons": [
+      2,
+      8
+     ],
+     "n_seasons": 5,
+     "first": {
+      "season": 2,
+      "episode": 22,
+      "title": "The Chopper"
+     },
+     "best": {
+      "season": 4,
+      "episode": 5,
+      "title": "Halloween IV",
+      "text": "\"Bing-pot.\"",
+      "score": 8.12
+     }
+    },
+    {
+     "name": "Noice, smort, toit",
+     "summary": "Jake's mangled words of approval, which spread through the squad as far as Holt.",
+     "phrases": [
+      "noice",
+      "smort",
+      "toit"
+     ],
+     "gp": 11,
+     "j": 14,
+     "avg": 7.4,
+     "hit": 0.571,
+     "lar": 0.8,
+     "trend": -0.85,
+     "seasons": [
+      2,
+      8
+     ],
+     "n_seasons": 6,
+     "first": {
+      "season": 2,
+      "episode": 1,
+      "title": "Undercover"
+     },
+     "best": {
+      "season": 3,
+      "episode": 13,
+      "title": "The Cruise",
+      "text": "Noice. Smort.",
+      "score": 9.2
+     }
+    },
+    {
+     "name": "The Pontiac Bandit",
+     "summary": "Doug Judy, car thief, Jake's best friend and the one who always gets away.",
+     "phrases": [
+      "pontiac bandit"
+     ],
+     "gp": 6,
+     "j": 11,
+     "avg": 7.32,
+     "hit": 0.545,
+     "lar": -0.3,
+     "trend": 0.46,
+     "seasons": [
+      1,
+      8
+     ],
+     "n_seasons": 5,
+     "first": {
+      "season": 1,
+      "episode": 12,
+      "title": "Pontiac Bandit"
+     },
+     "best": {
+      "season": 4,
+      "episode": 11,
+      "title": "The Fugitive (1)",
+      "text": "Doug Judy. The Pontiac Bandit. / What's up, man?",
+      "score": 8.54
+     }
+    },
+    {
+     "name": "Title of your sex tape",
+     "summary": "Jake turns whatever someone just said into the name of their sex tape, until the rest of the squad starts beating him to it.",
+     "phrases": [
+      "title of your sex tape",
+      "name of your sex tape",
+      "title of your sex movie",
+      "title of my sex tape"
+     ],
+     "gp": 20,
+     "j": 23,
+     "avg": 7.19,
+     "hit": 0.435,
+     "lar": -3.6,
+     "trend": -0.28,
+     "seasons": [
+      1,
+      8
+     ],
+     "n_seasons": 8,
+     "first": {
+      "season": 1,
+      "episode": 22,
+      "title": "Charges and Specs"
+     },
+     "best": {
+      "season": 8,
+      "episode": 9,
+      "title": "The Last Day",
+      "text": "Jake: 'It's not bad for an old robot, huh? Beep-borp. Zeep.' Holt: 'Sir, did you just make a joke?' Holt: 'I believe I did.' 'Yes, I guess in the end, we've rubbed off on each other quite a bit.' Jake: 'Title of your sex movie.'",
+      "score": 9.04
      }
     }
    ]
@@ -1288,6 +1543,39 @@
    "name": "Curb Your Enthusiasm",
    "gags": [
     {
+     "name": "Bald Fuck / Old Bald Man",
+     "summary": "Larry is repeatedly insulted or self-deprecatingly described with variations of 'bald fuck' or 'old bald man,' often hurled at him mid-argument.",
+     "phrases": [
+      "bald fuck",
+      "old bald fuck",
+      "old bald man",
+      "old, bald nut"
+     ],
+     "gp": 4,
+     "j": 5,
+     "avg": 7.67,
+     "hit": 0.6,
+     "lar": 1.5,
+     "trend": -0.31,
+     "seasons": [
+      6,
+      10
+     ],
+     "n_seasons": 3,
+     "first": {
+      "season": 6,
+      "episode": 5,
+      "title": "The Freak Book"
+     },
+     "best": {
+      "season": 6,
+      "episode": 5,
+      "title": "The Freak Book",
+      "text": "Heather Mills: 'Who you calling a freak, you bald fuck?'",
+      "score": 9.07
+     }
+    },
+    {
      "name": "Pretty Pretty Pretty Good",
      "summary": "Larry's signature verbal tic where he stacks 'pretty' repeatedly to describe something as satisfactory, most famously used to describe his life.",
      "phrases": [
@@ -1298,10 +1586,10 @@
      ],
      "gp": 4,
      "j": 4,
-     "avg": 6.76,
-     "hit": 0.25,
-     "lar": -1.2,
-     "trend": -0.9,
+     "avg": 7.46,
+     "hit": 0.5,
+     "lar": 0.4,
+     "trend": -0.75,
      "seasons": [
       4,
       8
@@ -1316,8 +1604,8 @@
       "season": 4,
       "episode": 9,
       "title": "The Survivor",
-      "text": "Things have been good. It's a very good... relationship... 10 years. It's pretty good. It's pretty pretty... pretty pretty good",
-      "score": 8.21
+      "text": "Larry's improvised vows: 'Things have been good. It's a very good...relationship — 10 years. It's pretty good. It's pretty pretty...pretty pretty good.'",
+      "score": 8.62
      }
     },
     {
@@ -1328,12 +1616,12 @@
       "big bowl of wrong",
       "big bowl of out of your league"
      ],
-     "gp": 4,
-     "j": 4,
-     "avg": 6.43,
+     "gp": 5,
+     "j": 5,
+     "avg": 7.11,
      "hit": 0.0,
-     "lar": -2.6,
-     "trend": 0.31,
+     "lar": -1.3,
+     "trend": -0.39,
      "seasons": [
       1,
       11
@@ -1345,44 +1633,11 @@
       "title": "The Group"
      },
      "best": {
-      "season": 11,
-      "episode": 1,
-      "title": "The Five Foot Fence",
-      "text": "We're fucked. It's a big bowl of fucked.",
-      "score": 6.91
-     }
-    },
-    {
-     "name": "Bald Fuck / Old Bald Man",
-     "summary": "Larry is repeatedly insulted or self-deprecatingly described with variations of 'bald fuck' or 'old bald man,' often hurled at him mid-argument.",
-     "phrases": [
-      "bald fuck",
-      "old bald fuck",
-      "old bald man",
-      "old, bald nut"
-     ],
-     "gp": 7,
-     "j": 8,
-     "avg": 6.64,
-     "hit": 0.25,
-     "lar": -3.5,
-     "trend": 0.43,
-     "seasons": [
-      6,
-      10
-     ],
-     "n_seasons": 4,
-     "first": {
-      "season": 6,
-      "episode": 5,
-      "title": "The Freak Book"
-     },
-     "best": {
-      "season": 6,
-      "episode": 5,
-      "title": "The Freak Book",
-      "text": "Heather Mills confrontation: 'Who you calling a freak, you bald fuck?'",
-      "score": 8.1
+      "season": 1,
+      "episode": 10,
+      "title": "The Group",
+      "text": "\"You're just a big bowl of wrong.\"",
+      "score": 7.35
      }
     }
    ]
@@ -1437,7 +1692,7 @@
      "j": 4,
      "avg": 7.33,
      "hit": 0.25,
-     "lar": -0.7,
+     "lar": -0.6,
      "trend": -0.74,
      "seasons": [
       1,
@@ -1925,12 +2180,12 @@
       "fired off days of our lives",
       "days of our lives writers"
      ],
-     "gp": 18,
-     "j": 21,
-     "avg": 6.8,
-     "hit": 0.286,
-     "lar": -5.9,
-     "trend": 0.02,
+     "gp": 19,
+     "j": 22,
+     "avg": 6.77,
+     "hit": 0.273,
+     "lar": -6.8,
+     "trend": 0.07,
      "seasons": [
       2,
       9
@@ -2811,11 +3066,11 @@
       "body cast"
      ],
      "gp": 11,
-     "j": 16,
-     "avg": 7.49,
-     "hit": 0.688,
-     "lar": 4.7,
-     "trend": -0.93,
+     "j": 17,
+     "avg": 7.54,
+     "hit": 0.765,
+     "lar": 6.1,
+     "trend": -0.96,
      "seasons": [
       1,
       6
@@ -2832,6 +3087,38 @@
       "title": "Love Letters",
       "text": "It was that week on 'Sunrise Bay' when Vivian Blake had her accident, you were in a body cast, they wouldn't let you take it off. You were writing with your left hand! / The spelunking incident. / No. It was after she got thrown upwards through a skylight.",
       "score": 8.68
+     }
+    },
+    {
+     "name": "David's \"very dark\" inner life",
+     "summary": "Characters repeatedly react with alarmed laughter when David's offhand remarks or past behaviour reveal an unexpectedly bleak or disturbing inner world.",
+     "phrases": [
+      "very dark",
+      "it is very dark",
+      "that's very dark"
+     ],
+     "gp": 7,
+     "j": 7,
+     "avg": 7.58,
+     "hit": 0.857,
+     "lar": 2.8,
+     "trend": 0.07,
+     "seasons": [
+      2,
+      5
+     ],
+     "n_seasons": 4,
+     "first": {
+      "season": 2,
+      "episode": 1,
+      "title": "Finding David"
+     },
+     "best": {
+      "season": 5,
+      "episode": 2,
+      "title": "Love Letters",
+      "text": "You've never written in a journal, have you? / No, but um, one time I did do a book report on David's diary, and it was very dark. Okay.",
+      "score": 8.44
      }
     },
     {
@@ -2866,82 +3153,18 @@
      }
     },
     {
-     "name": "Crows movie saga",
-     "summary": "Moira's low-budget horror film The Crows Have Eyes keeps resurfacing as a running source of pride, embarrassment, and plot complications for the Rose family.",
-     "phrases": [
-      "crows movie",
-      "crowpocalypse",
-      "the crows have the numbers"
-     ],
-     "gp": 5,
-     "j": 6,
-     "avg": 7.59,
-     "hit": 0.833,
-     "lar": 2.4,
-     "trend": -0.59,
-     "seasons": [
-      5,
-      6
-     ],
-     "n_seasons": 2,
-     "first": {
-      "season": 5,
-      "episode": 8,
-      "title": "The Hospies"
-     },
-     "best": {
-      "season": 5,
-      "episode": 11,
-      "title": "Meet The Parents",
-      "text": "How did it end again? Like, a crowmageddon? / Crowpocalypse. But you didn't hear it from me.",
-      "score": 8.3
-     }
-    },
-    {
-     "name": "David's \"very dark\" inner life",
-     "summary": "Characters repeatedly react with alarmed laughter when David's offhand remarks or past behaviour reveal an unexpectedly bleak or disturbing inner world.",
-     "phrases": [
-      "very dark",
-      "it is very dark",
-      "that's very dark"
-     ],
-     "gp": 8,
-     "j": 8,
-     "avg": 7.44,
-     "hit": 0.75,
-     "lar": 2.0,
-     "trend": -0.07,
-     "seasons": [
-      2,
-      5
-     ],
-     "n_seasons": 4,
-     "first": {
-      "season": 2,
-      "episode": 1,
-      "title": "Finding David"
-     },
-     "best": {
-      "season": 5,
-      "episode": 2,
-      "title": "Love Letters",
-      "text": "You've never written in a journal, have you? / No, but um, one time I did do a book report on David's diary, and it was very dark. Okay.",
-      "score": 8.44
-     }
-    },
-    {
      "name": "Body milk",
      "summary": "David's Rose Apothecary product 'body milk' keeps coming up as a running joke about the pretentiousness of the store's branding and David's inability to explain it sensibly.",
      "phrases": [
       "body milk",
       "milk for your body"
      ],
-     "gp": 4,
-     "j": 5,
-     "avg": 7.54,
-     "hit": 0.8,
+     "gp": 3,
+     "j": 4,
+     "avg": 7.65,
+     "hit": 1.0,
      "lar": 1.8,
-     "trend": -0.58,
+     "trend": -0.49,
      "seasons": [
       3,
       6
@@ -2990,6 +3213,38 @@
       "title": "Merry Christmas, Johnny Rose",
       "text": "W... I, for one, find it charming, in sort of a... a war-torn sort of way.",
       "score": 8.14
+     }
+    },
+    {
+     "name": "Crows movie saga",
+     "summary": "Moira's low-budget horror film The Crows Have Eyes keeps resurfacing as a running source of pride, embarrassment, and plot complications for the Rose family.",
+     "phrases": [
+      "crows movie",
+      "crowpocalypse",
+      "the crows have the numbers"
+     ],
+     "gp": 4,
+     "j": 4,
+     "avg": 7.55,
+     "hit": 1.0,
+     "lar": 1.5,
+     "trend": -0.4,
+     "seasons": [
+      5,
+      6
+     ],
+     "n_seasons": 2,
+     "first": {
+      "season": 5,
+      "episode": 11,
+      "title": "Meet The Parents"
+     },
+     "best": {
+      "season": 5,
+      "episode": 11,
+      "title": "Meet The Parents",
+      "text": "How did it end again? Like, a crowmageddon? / Crowpocalypse. But you didn't hear it from me.",
+      "score": 8.3
      }
     },
     {
@@ -3087,6 +3342,37 @@
      }
     },
     {
+     "name": "\"Who's to say?\"",
+     "summary": "Characters, especially Stevie, deploy \"who's to say?\" as a breezy deflection whenever confronted with an inconvenient truth or a question they don't want to answer.",
+     "phrases": [
+      "who's to say",
+      "who's to say?"
+     ],
+     "gp": 5,
+     "j": 5,
+     "avg": 7.35,
+     "hit": 0.6,
+     "lar": 0.8,
+     "trend": 0.19,
+     "seasons": [
+      1,
+      3
+     ],
+     "n_seasons": 3,
+     "first": {
+      "season": 1,
+      "episode": 11,
+      "title": "Little Sister"
+     },
+     "best": {
+      "season": 3,
+      "episode": 1,
+      "title": "Opening Night",
+      "text": "David: 'I don't know whether I want your sloppy seconds!' / Alexis: 'First of all, who says they're sloppy, and second, who's to say we're not getting his sloppy thirds?'",
+      "score": 7.94
+     }
+    },
+    {
      "name": "Community service couture",
      "summary": "Moira treats her court-ordered community service as a glamorous public appearance, dressing in designer clothes and citing celebrity precedents like Naomi Campbell.",
      "phrases": [
@@ -3118,37 +3404,6 @@
      }
     },
     {
-     "name": "\"Who's to say?\"",
-     "summary": "Characters, especially Stevie, deploy \"who's to say?\" as a breezy deflection whenever confronted with an inconvenient truth or a question they don't want to answer.",
-     "phrases": [
-      "who's to say",
-      "who's to say?"
-     ],
-     "gp": 4,
-     "j": 4,
-     "avg": 7.21,
-     "hit": 0.5,
-     "lar": 0.1,
-     "trend": -0.06,
-     "seasons": [
-      1,
-      3
-     ],
-     "n_seasons": 3,
-     "first": {
-      "season": 1,
-      "episode": 11,
-      "title": "Little Sister"
-     },
-     "best": {
-      "season": 2,
-      "episode": 13,
-      "title": "Happy Anniversary",
-      "text": "Stevie reveals she kissed Jake: 'I kissed him too.' — David: 'Well, that didn't happen.' Stevie: 'Who's to say?'",
-      "score": 7.92
-     }
-    },
-    {
      "name": "The whole family erupts",
      "summary": "Small personal victories, a bike ride, a voicemail, an announcement, trigger a disproportionately joyful eruption from the entire Rose family gathered together.",
      "phrases": [
@@ -3159,7 +3414,7 @@
      "j": 4,
      "avg": 6.93,
      "hit": 0.25,
-     "lar": -1.1,
+     "lar": -1.0,
      "trend": -0.08,
      "seasons": [
       1,
@@ -3216,69 +3471,6 @@
    "name": "Seinfeld",
    "gags": [
     {
-     "name": "McKigney the hand model cautionary tale",
-     "summary": "The story of doomed hand model Ray McKigney, who overused his hands and ended up with a frozen claw, dependent on Cub Scouts to feed him, is repeatedly invoked as a warning.",
-     "phrases": [
-      "cub scouts",
-      "few good years",
-      "mckigney had a few good years"
-     ],
-     "gp": 5,
-     "j": 8,
-     "avg": 8.36,
-     "hit": 0.875,
-     "lar": 7.3,
-     "trend": -0.8,
-     "seasons": [
-      4,
-      9
-     ],
-     "n_seasons": 4,
-     "first": {
-      "season": 4,
-      "episode": 9,
-      "title": "The Opera"
-     },
-     "best": {
-      "season": 5,
-      "episode": 2,
-      "title": "The Puffy Shirt",
-      "text": "Towards the end, his hands became so frozen he was unable to manipulate utensils and was dependent on Cub Scouts to feed him.",
-      "score": 8.79
-     }
-    },
-    {
-     "name": "buffer zone",
-     "summary": "Characters use the term 'buffer zone' to describe the uncomfortable collapse of physical or social distance between themselves and someone they want to avoid.",
-     "phrases": [
-      "buffer zone",
-      "my buffer zone"
-     ],
-     "gp": 5,
-     "j": 9,
-     "avg": 7.87,
-     "hit": 0.889,
-     "lar": 3.8,
-     "trend": 0.17,
-     "seasons": [
-      2,
-      8
-     ],
-     "n_seasons": 3,
-     "first": {
-      "season": 2,
-      "episode": 11,
-      "title": "The Chinese Restaurant"
-     },
-     "best": {
-      "season": 7,
-      "episode": 16,
-      "title": "The Shower Head",
-      "text": "My buffer zone just went from 1200 miles down to two feet.",
-      "score": 8.54
-     }
-    },
-    {
      "name": "The Tonight Show appearances",
      "summary": "Jerry's Tonight Show appearances and the social fallout from them recur as a running comic backdrop, with characters offering unsolicited critiques of his performance.",
      "phrases": [
@@ -3287,15 +3479,15 @@
      ],
      "gp": 6,
      "j": 10,
-     "avg": 7.77,
+     "avg": 7.81,
      "hit": 0.8,
-     "lar": 3.2,
-     "trend": 0.42,
+     "lar": 3.8,
+     "trend": 0.51,
      "seasons": [
       2,
       7
      ],
-     "n_seasons": 4,
+     "n_seasons": 5,
      "first": {
       "season": 2,
       "episode": 8,
@@ -3310,6 +3502,71 @@
      }
     },
     {
+     "name": "McKigney the hand model cautionary tale",
+     "summary": "The story of doomed hand model Ray McKigney, who overused his hands and ended up with a frozen claw, dependent on Cub Scouts to feed him, is repeatedly invoked as a warning.",
+     "phrases": [
+      "cub scouts",
+      "few good years",
+      "mckigney had a few good years"
+     ],
+     "gp": 3,
+     "j": 4,
+     "avg": 8.12,
+     "hit": 0.75,
+     "lar": 2.8,
+     "trend": -1.31,
+     "seasons": [
+      5,
+      9
+     ],
+     "n_seasons": 3,
+     "first": {
+      "season": 5,
+      "episode": 2,
+      "title": "The Puffy Shirt"
+     },
+     "best": {
+      "season": 5,
+      "episode": 2,
+      "title": "The Puffy Shirt",
+      "text": "Towards the end, his hands became so frozen he was unable to manipulate utensils and was dependent on Cub Scouts to feed him.",
+      "score": 8.79
+     }
+    },
+    {
+     "name": "puffy shirt / pirate look",
+     "summary": "The absurd puffy pirate shirt Kramer's low-talking girlfriend guilts Jerry into wearing on national television keeps resurfacing as a punchline.",
+     "phrases": [
+      "very unusual",
+      "puffy shirt",
+      "look like pirates",
+      "i think people wanna look like pirates"
+     ],
+     "gp": 5,
+     "j": 15,
+     "avg": 7.61,
+     "hit": 0.733,
+     "lar": 2.8,
+     "trend": -0.37,
+     "seasons": [
+      5,
+      6
+     ],
+     "n_seasons": 2,
+     "first": {
+      "season": 5,
+      "episode": 2,
+      "title": "The Puffy Shirt"
+     },
+     "best": {
+      "season": 5,
+      "episode": 2,
+      "title": "The Puffy Shirt",
+      "text": "Puffy shirt. Puffy shirt. — Can you spare a little change for an old buccaneer?",
+      "score": 8.57
+     }
+    },
+    {
      "name": "Jerry's closing stand-up",
      "summary": "Each episode ends with Jerry performing a stand-up bit that ties thematically back to the episode's events.",
      "phrases": [
@@ -3320,10 +3577,10 @@
      ],
      "gp": 11,
      "j": 11,
-     "avg": 7.62,
-     "hit": 0.545,
-     "lar": 1.9,
-     "trend": 0.47,
+     "avg": 7.63,
+     "hit": 0.636,
+     "lar": 2.2,
+     "trend": 0.58,
      "seasons": [
       1,
       4
@@ -3343,36 +3600,34 @@
      }
     },
     {
-     "name": "low-talker",
-     "summary": "Characters encounter people who speak so quietly they can't be heard, leading to accidental agreements and misunderstandings.",
+     "name": "buffer zone",
+     "summary": "Characters use the term 'buffer zone' to describe the uncomfortable collapse of physical or social distance between themselves and someone they want to avoid.",
      "phrases": [
-      "hear a word",
-      "low-talker",
-      "low talker",
-      "couldn't hear her"
+      "buffer zone",
+      "my buffer zone"
      ],
-     "gp": 5,
-     "j": 15,
-     "avg": 7.52,
-     "hit": 0.667,
-     "lar": 1.0,
-     "trend": -0.0,
+     "gp": 4,
+     "j": 5,
+     "avg": 7.81,
+     "hit": 0.8,
+     "lar": 1.9,
+     "trend": 0.79,
      "seasons": [
-      4,
-      6
+      2,
+      8
      ],
      "n_seasons": 3,
      "first": {
-      "season": 4,
-      "episode": 9,
-      "title": "The Opera"
+      "season": 2,
+      "episode": 11,
+      "title": "The Chinese Restaurant"
      },
      "best": {
-      "season": 5,
-      "episode": 3,
-      "title": "The Glasses",
-      "text": "Did you hear that? / That I heard.",
-      "score": 8.9
+      "season": 7,
+      "episode": 16,
+      "title": "The Shower Head",
+      "text": "My buffer zone just went from 1200 miles down to two feet.",
+      "score": 8.54
      }
     },
     {
@@ -3387,7 +3642,7 @@
      "j": 5,
      "avg": 7.61,
      "hit": 0.6,
-     "lar": 0.8,
+     "lar": 0.9,
      "trend": 0.11,
      "seasons": [
       2,
@@ -3416,17 +3671,17 @@
       "the executive",
       "cut off the loops"
      ],
-     "gp": 6,
-     "j": 8,
-     "avg": 7.49,
-     "hit": 0.5,
-     "lar": 0.4,
-     "trend": 0.83,
+     "gp": 4,
+     "j": 5,
+     "avg": 7.43,
+     "hit": 0.4,
+     "lar": -0.0,
+     "trend": 0.65,
      "seasons": [
       2,
       5
      ],
-     "n_seasons": 4,
+     "n_seasons": 3,
      "first": {
       "season": 2,
       "episode": 4,
@@ -3441,6 +3696,38 @@
      }
     },
     {
+     "name": "opposite George / ignoring instincts",
+     "summary": "George discovers that doing the opposite of his every instinct leads to success, and the show returns to the comedy of him deliberately ignoring common sense.",
+     "phrases": [
+      "completely ignoring",
+      "every urge towards common sense",
+      "completely ignoring every urge"
+     ],
+     "gp": 3,
+     "j": 3,
+     "avg": 7.41,
+     "hit": 0.333,
+     "lar": -0.1,
+     "trend": null,
+     "seasons": [
+      3,
+      5
+     ],
+     "n_seasons": 2,
+     "first": {
+      "season": 3,
+      "episode": 5,
+      "title": "The Library"
+     },
+     "best": {
+      "season": 5,
+      "episode": 22,
+      "title": "The Opposite",
+      "text": "A job with the New York Yankees! This has been the dream of my life ever since I was a child. It's all happening because I'm completely ignoring every urge towards common sense and good judgment I've ever had.",
+      "score": 8.02
+     }
+    },
+    {
      "name": "Del Boca Vista",
      "summary": "Jerry's parents keep moving to and causing drama at the Del Boca Vista retirement community in Florida.",
      "phrases": [
@@ -3448,12 +3735,12 @@
       "boca vista",
       "del boca"
      ],
-     "gp": 4,
-     "j": 5,
-     "avg": 7.37,
-     "hit": 0.4,
-     "lar": -0.4,
-     "trend": -0.24,
+     "gp": 3,
+     "j": 3,
+     "avg": 7.27,
+     "hit": 0.333,
+     "lar": -0.5,
+     "trend": null,
      "seasons": [
       7,
       9
@@ -3461,15 +3748,15 @@
      "n_seasons": 3,
      "first": {
       "season": 7,
-      "episode": 15,
-      "title": "The Cadillac (2)"
+      "episode": 16,
+      "title": "The Shower Head"
      },
      "best": {
-      "season": 7,
-      "episode": 15,
-      "title": "The Cadillac (2)",
-      "text": "I'm free! Where are they moving to? / Del Boca Vista! / That's where my parents are gonna live. We can visit together. / I know. / Every five years!",
-      "score": 7.87
+      "season": 8,
+      "episode": 13,
+      "title": "The Comeback",
+      "text": "It's too late. We bought a condo at Del Boca Vista. We're leaving tonight.",
+      "score": 7.75
      }
     },
     {
@@ -3481,17 +3768,17 @@
       "what kind of a sick woman",
       "what kind of a sick lowlife"
      ],
-     "gp": 6,
-     "j": 6,
-     "avg": 7.33,
-     "hit": 0.333,
-     "lar": -0.7,
-     "trend": 0.94,
+     "gp": 7,
+     "j": 7,
+     "avg": 7.28,
+     "hit": 0.286,
+     "lar": -1.1,
+     "trend": 0.73,
      "seasons": [
       3,
       8
      ],
-     "n_seasons": 4,
+     "n_seasons": 5,
      "first": {
       "season": 3,
       "episode": 7,
@@ -3506,70 +3793,6 @@
      }
     },
     {
-     "name": "opposite George / ignoring instincts",
-     "summary": "George discovers that doing the opposite of his every instinct leads to success, and the show returns to the comedy of him deliberately ignoring common sense.",
-     "phrases": [
-      "completely ignoring",
-      "every urge towards common sense",
-      "completely ignoring every urge"
-     ],
-     "gp": 5,
-     "j": 5,
-     "avg": 7.17,
-     "hit": 0.2,
-     "lar": -1.4,
-     "trend": 0.59,
-     "seasons": [
-      3,
-      5
-     ],
-     "n_seasons": 3,
-     "first": {
-      "season": 3,
-      "episode": 4,
-      "title": "The Dog"
-     },
-     "best": {
-      "season": 5,
-      "episode": 22,
-      "title": "The Opposite",
-      "text": "A job with the New York Yankees! This has been the dream of my life ever since I was a child. It's all happening because I'm completely ignoring every urge towards common sense and good judgment I've ever had.",
-      "score": 8.02
-     }
-    },
-    {
-     "name": "borrowing money changes the relationship",
-     "summary": "Characters repeatedly invoke the idea that lending money to a friend is like having sex with them because it completely changes the relationship.",
-     "phrases": [
-      "completely changes the relationship",
-      "completely changes",
-      "borrowing money from a friend is like having sex"
-     ],
-     "gp": 4,
-     "j": 4,
-     "avg": 6.99,
-     "hit": 0.25,
-     "lar": -1.8,
-     "trend": 0.67,
-     "seasons": [
-      4,
-      7
-     ],
-     "n_seasons": 3,
-     "first": {
-      "season": 4,
-      "episode": 9,
-      "title": "The Opera"
-     },
-     "best": {
-      "season": 7,
-      "episode": 20,
-      "title": "The Calzone",
-      "text": "And guess who's signed up for the truck? A free truck? Oh, boy, that completely changes our cost structure. Our G and A goes down 50 percent.",
-      "score": 7.63
-     }
-    },
-    {
      "name": "24 hours a day emanating sounds",
      "summary": "Characters mock George's delusion that he is in his prime by cataloguing his physical failings, culminating in the line that 'all kinds of sounds are emanating from your body 24 hours a day'.",
      "phrases": [
@@ -3577,12 +3800,12 @@
       "hours a day",
       "sounds are emanating from your body"
      ],
-     "gp": 9,
-     "j": 10,
-     "avg": 7.24,
-     "hit": 0.4,
-     "lar": -2.0,
-     "trend": -0.21,
+     "gp": 8,
+     "j": 9,
+     "avg": 7.23,
+     "hit": 0.444,
+     "lar": -1.8,
+     "trend": -0.46,
      "seasons": [
       2,
       9
@@ -3609,12 +3832,12 @@
       "cubans",
       "cigars"
      ],
-     "gp": 8,
-     "j": 24,
-     "avg": 7.35,
-     "hit": 0.417,
-     "lar": -2.3,
-     "trend": 0.74,
+     "gp": 9,
+     "j": 25,
+     "avg": 7.34,
+     "hit": 0.44,
+     "lar": -2.1,
+     "trend": 0.71,
      "seasons": [
       3,
       8
@@ -3642,21 +3865,21 @@
       "bad naked",
       "take it off"
      ],
-     "gp": 9,
-     "j": 13,
-     "avg": 7.03,
-     "hit": 0.308,
-     "lar": -5.4,
-     "trend": -0.36,
+     "gp": 11,
+     "j": 15,
+     "avg": 7.12,
+     "hit": 0.333,
+     "lar": -4.7,
+     "trend": 0.11,
      "seasons": [
-      3,
+      2,
       9
      ],
-     "n_seasons": 6,
+     "n_seasons": 7,
      "first": {
-      "season": 3,
-      "episode": 12,
-      "title": "The Red Dot"
+      "season": 2,
+      "episode": 10,
+      "title": "The Baby Shower"
      },
      "best": {
       "season": 6,

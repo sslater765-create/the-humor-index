@@ -7,7 +7,8 @@ type FilmLike = { slug: string; title: string; backdrop_path?: string | null };
 // points at a film. Methodology posts borrow a show that fits the topic, so no
 // card on the blog index is left blank.
 const BY_SLUG: Record<string, string> = {
-  'friends-most-jokes-ranked-eleventh': 'friends',
+  'brooklyn-nine-nine-most-jokes-per-minute': 'brooklyn-nine-nine',
+  'friends-was-never-the-fastest-show': 'friends',
   'chappelles-show-sketch-advantage': 'chappelles-show',
   'most-quotable-show': '30-rock',
   'most-consistent-show': 'parks-and-recreation',
@@ -20,9 +21,7 @@ const BY_SLUG: Record<string, string> = {
   'first-season-is-the-worst': 'parks-and-recreation',
   'parks-improved-every-season': 'parks-and-recreation',
   'arrested-development-netflix-seasons': 'arrested-development',
-  'density-vs-craft': 'broad-city',
   'is-the-office-actually-funny': 'the-office',
-  'always-sunny-fewer-jokes-better-with-age': 'its-always-sunny',
   'index-is-wrong-about-the-banana-stand': 'arrested-development',
   'index-is-wrong-about-festivus': 'seinfeld',
   'does-the-index-reward-famous-lines': 'seinfeld',

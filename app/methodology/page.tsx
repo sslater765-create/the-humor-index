@@ -111,10 +111,10 @@ export default async function MethodologyPage() {
               0.08 on the rubric: the jokes in an episode, on average, grading a twelfth of a point better.
             </p>
             <p>
-              Read the board with that in mind. The 17.5 points between 30 Rock and Freaks and Geeks are about 1.4 rubric points per joke,
+              Read the board with that in mind. The 19 points between 30 Rock and Freaks and Geeks are about 1.5 rubric points per joke,
               a large gap. A two-point gap between neighbors is about a sixth of a rubric point, inside most shows’ 95% intervals, which
               is why neighbors usually share a tier. Above 98 the scale bends toward 100 without reaching it, so episode scores near the
-              top are compressed; no show score is that high.
+              top are compressed. 30 Rock is the only show score above 98.
             </p>
           </div>
         </section>
@@ -407,7 +407,7 @@ export default async function MethodologyPage() {
               <span className="text-brand-text-primary">Individual episode rankings have ±5 point noise.</span> Two episodes within ~10 Humor Index points of each other are essentially tied under single-run scoring.
             </li>
             <li>
-              <span className="text-brand-text-primary">Extreme episodes still stand out.</span> The Office&apos;s &ldquo;The Duel&rdquo; (98.5) against that show&apos;s episode mean of 88.0 is comfortably above the noise. It&apos;s the close-finish ordering that&apos;s uncertain.
+              <span className="text-brand-text-primary">Extreme episodes still stand out.</span> The Office&apos;s &ldquo;The Duel&rdquo; (97.2) against that show&apos;s episode mean of 87.5 is comfortably above the noise. It&apos;s the close-finish ordering that&apos;s uncertain.
             </li>
           </ul>
           <p className="text-sm text-brand-text-secondary leading-relaxed mb-4">
@@ -614,8 +614,8 @@ export default async function MethodologyPage() {
                 desc: 'Earned versus cheap is a judgment, not a measurement: gross-out, shock and broad slapstick that are cheap on purpose lose points for doing what they meant to. Character integration favors ensemble sitcoms over sketch shows, where characters last one scene. Economy favors one-liners over slow builds. And jokes are scored against the rest of their own episode, which squeezes an episode where everything works. These are choices we made; they favor some kinds of comedy over others.',
               },
               {
-                title: 'JPM uses estimated runtime',
-                desc: 'Jokes Per Minute currently divides by an LLM-estimated episode runtime rather than an authoritative TMDB runtime. This makes JPM slightly self-correlated with joke count and format. Switching to TMDB runtime is planned.',
+                title: 'Running time comes from listings',
+                desc: 'Jokes per minute divides by each episode\'s real running time: TMDB\'s listed runtime, or the length of the subtitle file when the two differ by more than three minutes (extended cuts, two-parters). Listings are rounded to the minute, so an episode\'s rate can be off by a few percent. Until December 2026, TV running time was estimated from the word count, which understated fast-talking shows like Veep and overstated Friends.',
               },
               {
                 title: 'Scoring is not blind to show identity',
@@ -623,7 +623,7 @@ export default async function MethodologyPage() {
               },
               {
                 title: 'No audience data',
-                desc: 'We don\'t use ratings, streaming numbers, or social media sentiment in the score itself. Across the 1,695 episodes on our current model, the Humor Index correlates with IMDb audience ratings at r = 0.08 (it was −0.005 on 591 episodes under the earlier model): a weak relationship. They measure different things; see where they disagree most on the Index vs IMDb ranking.',
+                desc: 'We don\'t use ratings, streaming numbers, or social media sentiment in the score itself. Across the 1,848 episodes on our current model, the Humor Index correlates with IMDb audience ratings at r = 0.05 (it was −0.005 on 591 episodes under the earlier model): a weak relationship. They measure different things; see where they disagree most on the Index vs IMDb ranking.',
               },
               {
                 title: 'Only scripted comedy',

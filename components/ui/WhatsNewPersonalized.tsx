@@ -15,6 +15,7 @@ interface NewItem {
 // Show launches with their dates. Blog posts come in as a prop from the homepage,
 // built from posts.ts, so a new post appears here without editing this file.
 const SHOW_ITEMS: NewItem[] = [
+  { href: '/shows/brooklyn-nine-nine', label: 'Show Launch', labelColor: 'text-amber-400', title: 'Brooklyn Nine-Nine', subtitle: 'Fully scored · Dec 27, 2026', date: '2026-12-27' },
   { href: '/shows/broad-city', label: 'Show Launch', labelColor: 'text-amber-400', title: 'Broad City', subtitle: 'Fully scored · Jun 17, 2026', date: '2026-06-17' },
   { href: '/shows/chappelles-show', label: 'Show Launch', labelColor: 'text-emerald-400', title: "Chappelle's Show", subtitle: 'Fully scored · Jun 10, 2026', date: '2026-06-10' },
   { href: '/shows/freaks-and-geeks', label: 'Show Launch', labelColor: 'text-emerald-400', title: 'Freaks and Geeks', subtitle: 'Fully scored · Jun 9, 2026', date: '2026-06-09' },

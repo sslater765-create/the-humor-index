@@ -60,13 +60,17 @@ export default async function BlogPost({ params }: { params: { slug: string } })
   const board = rankable(allShows).filter(s => s.humor_index > 0).sort((a, b) => b.humor_index - a.humor_index);
   const named = `${post.title} ${post.description}`.toLowerCase();
   const standing = board
-    .map((s, i) => ({ s, rank: i + 1 }))
+    .map((s) => ({ s, rank: 1 + board.filter((o) => formatIndex(o.humor_index) > formatIndex(s.humor_index) && o.humor_index > s.humor_index).length }))
     .filter(({ s }) => {
       const n = s.name.toLowerCase().replace(/^the /, '');
       const short = n.replace(/ in philadelphia$/, '').replace(/ and recreation$/, '');
       return named.includes(n) || (short.length > 4 && named.includes(short));
     })
     .slice(0, 4);
+
+  // Posts from before the switch to real running times quote scores on the old
+  // basis. Film posts don't: movies always used real running times.
+  const oldBasis = post.date < '2026-12-27' && !/movies|mel-brooks|monty-python/.test(params.slug) && !post.content.includes("real running time");
 
   // Simple markdown-like rendering
   const paragraphs = post.content.trim().split('\n\n');
@@ -260,6 +264,12 @@ export default async function BlogPost({ params }: { params: { slug: string } })
                 <span className="font-mono text-brand-gold">#{rank}</span> of {board.length}, {formatIndex(s.humor_index)}
               </span>
             ))}
+          </p>
+        )}
+        {oldBasis && (
+          <p className="mt-3 text-xs text-brand-text-muted">
+            Scores in this post are from the day it ran. TV scores moved by up to 1.9 points in December 2026, when we{' '}
+            <Link href="/blog/friends-was-never-the-fastest-show/" className="text-brand-gold hover:underline">switched to real running times</Link>.
           </p>
         )}
       </div>

@@ -84,6 +84,7 @@ export const SHOW_STYLE: Record<string, { c: string; m: string }> = {
   'community': { c: '#1D9E75', m: 'CO' }, 'parks-and-recreation': { c: '#3FB6A8', m: 'PR' },
   'arrested-development': { c: '#D85A30', m: 'AD' }, 'taxi': { c: '#E8B931', m: 'TX' },
   'schitts-creek': { c: '#9C8CF0', m: 'SC' }, 'the-simpsons': { c: '#5BB0E8', m: 'SI' },
+  'brooklyn-nine-nine': { c: '#4F7FC9', m: 'B9' },
 };
 
 export function relLum(hex: string): number {

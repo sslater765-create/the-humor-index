@@ -102,7 +102,7 @@ export default async function JokesPerMinutePage() {
           name: 'How is jokes per minute measured?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'We run every episode transcript through an AI comedy analyst that detects each distinct joke, then divide total jokes by runtime. The same method is applied to every show so the numbers are directly comparable.',
+            text: 'We run every episode transcript through an AI comedy analyst that detects each distinct joke, then divide total jokes by the episode\'s real running time. The same method is applied to every show so the numbers are directly comparable.',
           },
         },
       ],
@@ -194,6 +194,15 @@ export default async function JokesPerMinutePage() {
               applied identically to every show, which is what makes the ranking a fair comparison
               rather than a pile of incompatible counts. Read more on{' '}
               <Link href="/methodology" className="text-brand-gold hover:underline">our methodology</Link>.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-lg font-medium text-brand-text-primary mb-2">If you saw a different order here before</h2>
+            <p className="text-sm text-brand-text-secondary leading-relaxed">
+              Until December 2026 we estimated each TV episode&rsquo;s length from its word count. That flattered
+              Friends, which used to lead this list, and undercounted Veep, where everyone talks fast. The
+              ranking now uses each episode&rsquo;s real running time, the same as our{' '}
+              <Link href="/movies/jokes-per-minute" className="text-brand-gold hover:underline">movie ranking</Link>.
             </p>
           </div>
           <div>

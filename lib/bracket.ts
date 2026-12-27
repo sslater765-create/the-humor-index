@@ -1,27 +1,8 @@
 // The running-gag bracket, run as a weekly tournament. The field is picked by
 // an editor (one gag per show, the one fans would name), seeded by LAR. Each
 // round is open for one week; the crowd's vote decides who advances, with the
-// higher seed winning a tie.
-
-/** Show slug -> gag name, exactly as in running-gags.json. Order is irrelevant; seeds come from LAR. */
-export const BRACKET_FIELD: Record<string, string> = {
-  'the-office': "Dwight's beet farm",
-  'the-simpsons': "Troy McClure's Introduction",
-  'parks-and-recreation': 'Bert Macklin / Janet Snakehole',
-  'arrested-development': '"I\'ve made a huge mistake"',
-  seinfeld: 'McKigney the hand model cautionary tale',
-  community: 'Jim Belushi as a Unit of Mediocrity',
-  'the-larry-sanders-show': 'Hank\'s "Hey Now"',
-  friends: 'Ugly Naked Guy',
-  'its-always-sunny': 'Bird law',
-  'schitts-creek': "Moira's Sunrise Bay past",
-  veep: '"Are you fucking kidding me"',
-  'broad-city': "Abbi's full name as battle cry",
-  'the-fresh-prince-of-bel-air': 'Will is from Philly',
-  '30-rock': 'The Rural Juror',
-  futurama: 'Bite my shiny metal ass',
-  'curb-your-enthusiasm': 'Pretty Pretty Pretty Good',
-};
+// higher seed winning a tie. The 2026 field and seeds live in
+// public/data/gag-bracket-2026.json.
 
 export const ROUND_NAMES = ['Round of 16', 'Quarterfinals', 'Semifinals', 'Final'];
 

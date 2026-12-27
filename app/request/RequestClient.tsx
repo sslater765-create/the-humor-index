@@ -5,7 +5,6 @@ const SUGGESTED_SHOWS = [
   { name: 'Frasier', slug: 'frasier' },
   { name: 'How I Met Your Mother', slug: 'how-i-met-your-mother' },
   { name: 'Ted Lasso', slug: 'ted-lasso' },
-  { name: 'Brooklyn Nine-Nine', slug: 'brooklyn-nine-nine' },
   { name: 'What We Do in the Shadows', slug: 'what-we-do-in-the-shadows' },
   { name: 'The Good Place', slug: 'the-good-place' },
   { name: 'Modern Family', slug: 'modern-family' },
@@ -116,7 +115,7 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
   // Derived from live show data (passed by the server) so these never go stale;
   // fall back to a static list if rendered without props.
   const completedList = completed?.length ? completed : ['The Office', 'Seinfeld', 'Friends', 'Parks and Recreation', "Schitt's Creek", 'Arrested Development', '30 Rock', 'Taxi', 'Community', 'The Simpsons', 'Veep', "It's Always Sunny in Philadelphia", 'Flight of the Conchords', 'The Larry Sanders Show', 'The Fresh Prince of Bel-Air'];
-  const upNextList = upNext?.length ? upNext : ['Brooklyn Nine-Nine', 'All in the Family', 'M*A*S*H', 'The Jeffersons',
+  const upNextList = upNext?.length ? upNext : ['All in the Family', 'M*A*S*H', 'The Jeffersons',
     'The Mary Tyler Moore Show', 'WKRP in Cincinnati',
     'Sanford and Son', 'Barney Miller', 'Two and a Half Men', 'The Big Bang Theory'];
 

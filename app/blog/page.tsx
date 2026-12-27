@@ -39,11 +39,11 @@ const CATEGORY_ACCENTS: Record<string, string> = {
 // cannot drift from the posts themselves. Only the card extras live here.
 // A post missing from CARDS still renders, with default extras.
 const CARDS: Record<string, { readTime: string; stat: string; statLabel: string }> = {
+  'brooklyn-nine-nine-most-jokes-per-minute': { readTime: '3 min read', stat: '3.96', statLabel: 'Brooklyn Nine-Nine jokes per minute, the most of any show' },
+  'friends-was-never-the-fastest-show': { readTime: '3 min read', stat: '11th', statLabel: 'Friends in jokes per minute with real running times; it was 1st' },
   'does-the-index-reward-famous-lines': { readTime: '4 min read', stat: '-0.01', statLabel: 'Extra drop for famous lines when show and character names are removed' },
   'index-is-wrong-about-festivus': { readTime: '3 min read', stat: '8.1', statLabel: 'Average Festivus joke in The Strike; the famous line was never scored' },
   'index-is-wrong-about-the-banana-stand': { readTime: '3 min read', stat: '-8.0', statLabel: 'Banana stand LAR, worst gag in Arrested Development' },
-  'always-sunny-fewer-jokes-better-with-age': { readTime: '5 min read', stat: '2.64', statLabel: "Sunny's jokes per minute, 13th of 15" },
-  'friends-most-jokes-ranked-eleventh': { readTime: '4 min read', stat: '4.01', statLabel: 'Friends jokes per minute, most on the board' },
   'chappelles-show-sketch-advantage': { readTime: '3 min read', stat: '7.70', statLabel: "Chappelle's Show per-joke impact" },
   'most-quotable-show': { readTime: '3 min read', stat: '37.5%', statLabel: '30 Rock jokes rated 8+ for quotability' },
   'most-consistent-show': { readTime: '3 min read', stat: '83.8', statLabel: 'Parks and Rec lowest episode of 122' },
@@ -56,7 +56,6 @@ const CARDS: Record<string, { readTime: string; stat: string; statLabel: string 
   'first-season-is-the-worst': { readTime: '3 min read', stat: '7 of 10', statLabel: 'Shows whose first season is the lowest' },
   'parks-improved-every-season': { readTime: '3 min read', stat: '7 for 7', statLabel: 'Seasons that beat the one before' },
   'arrested-development-netflix-seasons': { readTime: '3 min read', stat: '−21%', statLabel: 'Jokes per minute, Netflix vs Fox' },
-  'density-vs-craft': { readTime: '5 min read', stat: '10.6', statLabel: 'HI gap at the same joke density' },
   'scorer-noise-floor': { readTime: '9 min read', stat: 'ICC 0.28', statLabel: 'Single-run reliability' },
   'bayesian-credible-intervals': { readTime: '8 min read', stat: '7.9%', statLabel: 'Variance between shows' },
   'imdb-vs-humor-index': { readTime: '7 min read', stat: 'r = +0.27', statLabel: 'Within-show correlation' },
