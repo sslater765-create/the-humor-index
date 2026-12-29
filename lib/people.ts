@@ -26,7 +26,7 @@ export interface Person {
 export const personSlug = (name: string) =>
   name.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-export const getPeople = cache(async (): Promise<Person[]> => {
+async function buildPeople(): Promise<Person[]> {
   const shows = rankable(await getAllShows());
   const map = new Map<string, Person>();
   const showMean = new Map<string, number>();
@@ -66,6 +66,11 @@ export const getPeople = cache(async (): Promise<Person[]> => {
     p.episodes.sort((a, b) => b.hi - a.hi);
   }
   return people.sort((a, b) => b.plus - a.plus);
-});
+}
+
+// Reads every episode file, and every person page needs it: once per process, not
+// once per page.
+let memo: Promise<Person[]> | null = null;
+export const getPeople = () => (memo ??= buildPeople());
 
 export const getPerson = cache(async (slug: string) => (await getPeople()).find(p => p.slug === slug) ?? null);

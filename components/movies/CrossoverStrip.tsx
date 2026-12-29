@@ -19,7 +19,7 @@ export default function CrossoverStrip({ items, side, title, subtitle }: {
     <section>
       <h2 className="text-xl sm:text-2xl font-semibold text-brand-text-primary">{title}</h2>
       {subtitle && <p className="text-sm text-brand-text-secondary mt-1">{subtitle}</p>}
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4">
         {items.slice(0, 6).map(x => {
           const href = side === 'show' ? `/movies/${x.movie_slug}` : `/shows/${x.show_slug}`;
           const target = side === 'show' ? `${x.movie_title} (${x.movie_year})` : x.show_name;

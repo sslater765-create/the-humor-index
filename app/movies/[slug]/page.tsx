@@ -12,6 +12,11 @@ import MatchPill from '@/components/comedy-dna/MatchPill';
 import CrossoverStrip from '@/components/movies/CrossoverStrip';
 import InlineNewsletterCTA from '@/components/ui/InlineNewsletterCTA';
 import { crossoversForMovie, showsLikeMovie } from '@/lib/crossover';
+import { getMovieStat, directorPageSlugs, placeText, pct } from '@/lib/movieStats';
+import { personSlug } from '@/lib/people';
+import { tierName } from '@/lib/boardTiers';
+import MovieDna from '@/components/movies/MovieDna';
+import CallbackMap from '@/components/movies/CallbackMap';
 import { SITE_URL } from '@/lib/site';
 
 export const dynamic = 'force-static';
@@ -80,6 +85,9 @@ export default async function MoviePage({ params }: { params: { slug: string } }
   const m = await getMovie(params.slug);
   if (!m) notFound();
   const movies = await getMovies();
+  const stats = await getMovieStat(m.slug);
+  if (!stats) notFound();
+  const directorPages = await directorPageSlugs();
   const name = shortTitle(m.title);
   const byId = new Map(m.jokes.map(j => [j.id, j]));
   const top = [...m.jokes].sort((a, b) => b.score - a.score);
@@ -145,6 +153,7 @@ export default async function MoviePage({ params }: { params: { slug: string } }
                 {m.rank && (
                   <p className="text-xs uppercase tracking-[0.18em] text-brand-gold">
                     #{m.rank} of {movies.length} {movies.length === 1 ? 'movie' : 'movies'} scored
+                    {stats.tier > 0 && <> · <Link href="/movies#leaderboard" className="hover:underline">{tierName(stats.tier)}</Link></>}
                   </p>
                 )}
                 <MatchPill slug={m.slug} />
@@ -157,13 +166,20 @@ export default async function MoviePage({ params }: { params: { slug: string } }
                 <span className="sm:hidden ml-2 font-mono text-2xl text-brand-gold align-middle">{formatIndex(m.humor_index)}</span>
               </h1>
               <p className="mt-2 text-sm text-brand-text-secondary">
-                {m.year} · {m.director} · {m.runtime_minutes} min
+                {m.year} ·{' '}
+                {m.director.split(/,\s*/).map((d, i) => (
+                  <span key={d}>{i > 0 && ', '}{directorPages.has(personSlug(d))
+                    ? <Link href={`/people/${personSlug(d)}/`} className="hover:text-brand-gold underline decoration-brand-border underline-offset-4">{d}</Link>
+                    : d}</span>
+                ))}
+                {' '}· {m.runtime_minutes} min
                 {m.stars.length > 0 && <> · {m.stars.slice(0, 3).join(', ')}</>}
               </p>
               <p className="mt-4 max-w-2xl text-brand-text-secondary leading-relaxed">{m.overview || m.logline}</p>
             </div>
             <div className="shrink-0 hidden sm:block">
               <ScoreGauge score={m.humor_index} size={132} label="Humor Index" />
+              {stats.ci && <p className="mt-2 text-center font-mono text-[11px] text-brand-text-muted">95% CI: {stats.ci[0].toFixed(1)}–{stats.ci[1].toFixed(1)}</p>}
             </div>
           </div>
         </div>
@@ -177,6 +193,7 @@ export default async function MoviePage({ params }: { params: { slug: string } }
           {name} scores {formatIndex(m.humor_index)} out of 100 on the Humor Index{m.rank ? `, #${m.rank} of the ${movies.length} ${movies.length === 1 ? 'movie' : 'movies'} we've scored` : ''},
           based on {m.total_jokes} jokes in {m.runtime_minutes} minutes ({m.avg_jpm.toFixed(1)} a minute) with an average craft of {m.avg_craft.toFixed(1)} and impact of {m.avg_impact.toFixed(1)}.
           {peakJoke && <> Its funniest stretch is {filmTime(notes.peak.start)} to {filmTime(notes.peak.end)}.</>}
+          {stats.tier > 0 && stats.tierSize > 1 && <> It sits in {tierName(stats.tier)}, a tier of {stats.tierSize} films too close to separate statistically.</>}
         </p>
 
         {/* Laugh Map */}
@@ -225,6 +242,8 @@ export default async function MoviePage({ params }: { params: { slug: string } }
           </div>
         </section>
 
+        <CallbackMap stats={stats} total={movies.length} />
+
         {/* Top 10 */}
         <section>
           <div className="flex items-end justify-between gap-4 mb-4">
@@ -242,11 +261,15 @@ export default async function MoviePage({ params }: { params: { slug: string } }
 
         {/* Characters */}
         <section>
-          <h2 className="text-xl sm:text-2xl font-semibold text-brand-text-primary mb-4">Who&rsquo;s funniest in {name}</h2>
+          <h2 className="text-xl sm:text-2xl font-semibold text-brand-text-primary">Who&rsquo;s funniest in {name}</h2>
+          <p className="text-sm text-brand-text-secondary mt-1 mb-4">
+            By WAR: comedy added over a bench-level movie character.{' '}
+            <Link href="/movies/funniest-characters" className="text-brand-gold hover:underline">Compare across every movie</Link>
+          </p>
           <div className="grid sm:grid-cols-2 gap-3">
-            {m.characters.slice(0, 6).map((c, i) => {
+            {stats.characters.slice(0, 6).map((c, i) => {
               // Their own best line: a joke they lead, not one they are only in.
-              const b = top.find(j => j.characters[0] === c.name) ?? byId.get(c.best);
+              const b = top.find(j => j.characters[0] === c.name) ?? top.find(j => j.characters.includes(c.name));
               const line = b ? bestLine(b) : '';
               return (
                 <div key={c.name} className="rounded-xl border border-brand-border bg-brand-card p-4 flex gap-4">
@@ -261,14 +284,20 @@ export default async function MoviePage({ params }: { params: { slug: string } }
                     <p className="text-brand-text-primary font-medium">
                       <span className="text-brand-text-muted font-mono text-xs mr-2">#{i + 1}</span>{c.name}
                     </p>
-                    <p className="text-xs text-brand-text-muted">{c.actor ? `${c.actor} · ` : ''}{c.jokes} jokes</p>
+                    <p className="text-xs text-brand-text-muted">{c.actor ? `${c.actor} · ` : ''}{c.jokes} jokes ({pct(c.share)} of the film)</p>
                     {line && <p className="text-sm text-brand-text-secondary mt-1.5 line-clamp-2">&ldquo;{line}&rdquo;</p>}
+                  </div>
+                  <div className="text-right shrink-0">
+                    <p className="font-mono text-lg text-brand-gold">{c.war.toFixed(1)}</p>
+                    <p className="text-[11px] uppercase tracking-wider text-brand-text-muted">WAR</p>
                   </div>
                 </div>
               );
             })}
           </div>
         </section>
+
+        <MovieDna stats={stats} />
 
         {/* Score breakdown */}
         <section>
@@ -278,6 +307,9 @@ export default async function MoviePage({ params }: { params: { slug: string } }
               { label: 'Jokes per minute', value: m.avg_jpm.toFixed(2), note: `${m.total_jokes} jokes in ${m.runtime_minutes} minutes` },
               { label: 'Craft', value: m.avg_craft.toFixed(2), note: 'How well built the average joke is, out of 10' },
               { label: 'Impact', value: m.avg_impact.toFixed(2), note: 'How hard the average joke lands, out of 10' },
+              { label: 'Elite jokes', value: `${(stats.elite.share * 100).toFixed(1)}%`, note: `${stats.elite.count} jokes score 8.5 or higher, ${placeText(stats.elite.place)} of ${movies.length} movies` },
+              { label: 'Callbacks', value: pct(stats.callbacks.share), note: `Jokes that build on an earlier one, ${placeText(stats.callbacks.place)} of ${movies.length}` },
+              ...(stats.imdb ? [{ label: 'IMDb', value: stats.imdb.rating.toFixed(1), note: `${stats.imdb.votes.toLocaleString()} votes, ${placeText(stats.imdb.place)} of the ${stats.imdb.of} here` }] : []),
             ].map(x => (
               <div key={x.label} className="rounded-xl border border-brand-border bg-brand-card p-4">
                 <p className="text-[11px] uppercase tracking-wider text-brand-text-muted">{x.label}</p>
@@ -298,6 +330,16 @@ export default async function MoviePage({ params }: { params: { slug: string } }
               ))}
             </div>
           </div>
+          {stats.imdb && (
+            <p className="mt-4 rounded-xl border border-brand-border bg-brand-card px-4 py-3 text-sm text-brand-text-secondary leading-relaxed">
+              <strong className="text-brand-text-primary">Index vs IMDb.</strong>{' '}
+              {name} is #{m.rank} on the Humor Index and {placeText(stats.imdb.place)} on IMDb among the {stats.imdb.of} movies here.{' '}
+              {stats.imdb.gap >= 12 ? 'The jokes are better than its rating suggests.'
+                : stats.imdb.gap <= -12 ? 'People love it for more than its jokes.'
+                : 'The two roughly agree.'}{' '}
+              <Link href="/movies/index-vs-imdb" className="text-brand-gold hover:underline">Where the jokes and the fans disagree</Link>
+            </p>
+          )}
           <p className="mt-3 text-xs text-brand-text-muted">
             Movies are ranked against movies only. A film spends time on plot that a sitcom doesn&rsquo;t, so a movie&rsquo;s score and a TV show&rsquo;s score aren&rsquo;t directly comparable. <Link href="/methodology#movies" className="text-brand-gold hover:underline">How scoring works</Link>
           </p>

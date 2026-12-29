@@ -43,7 +43,7 @@ export default function MoviesTable({ movies, extras, tiers = {} }: { movies: Mo
       : { v: m.humor_index.toFixed(1), l: 'Humor Index' };
 
   return (
-    <section>
+    <section id="leaderboard" className="scroll-mt-20">
       <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
         <div>
           <h2 className="text-xl sm:text-2xl font-semibold text-brand-text-primary">The movie leaderboard</h2>

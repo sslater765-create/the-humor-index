@@ -577,6 +577,11 @@ export default async function MethodologyPage() {
               Humor Index and a show&apos;s are not directly comparable, even though they are built the same way. Where a film exists
               in several cuts, we score the most widely available home version, and the runtime on its page is the one we scored.
             </p>
+            <p>
+              Movie character WAR uses the TV formula with baselines taken from movie characters: a replacement level of 6.986 and a
+              median of 7.189, fixed from the first 65 films. Movie jokes score higher on average, so the TV baseline would flatter
+              every lead. Movie and TV WAR don&apos;t compare. An elite joke is one scoring 8.5 or higher, craft and impact averaged.
+            </p>
           </div>
         </section>
 

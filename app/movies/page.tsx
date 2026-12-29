@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { getMovies, getMovieQueue, getMovie, getMovieBoard, bestLine, jokeLines, lineSpeaker, featurable, shortTitle, filmTime, laughMapNotes, TMDB_IMG, type MovieJoke } from '@/lib/movies';
+import MovieLists from '@/components/movies/MovieLists';
 import MiniLaughMap from '@/components/movies/MiniLaughMap';
 import type { MovieRowExtra, MovieTier } from '@/components/movies/MoviesTable';
 import { boardTiers } from '@/lib/boardTiers';
@@ -76,10 +77,8 @@ export default async function MoviesPage() {
           <p className="mt-4 text-sm text-brand-text-muted">
             {movies.length} {movies.length === 1 ? 'movie' : 'movies'} scored · {totalJokes.toLocaleString()} jokes · new movies every week
           </p>
-          <Link href="/movies/jokes-per-minute" className="mt-5 mr-2 inline-flex text-xs px-3.5 py-2 rounded-full border border-brand-border text-brand-text-secondary hover:text-brand-gold hover:border-brand-gold/50">
-            Movies by jokes per minute →
-          </Link>
-          <Link href="/movies/letterboxd" className="mt-5 inline-flex text-xs px-3.5 py-2 rounded-full border border-brand-border text-brand-text-secondary hover:text-brand-gold hover:border-brand-gold/50">
+          <MovieLists current="/movies" className="mt-5" />
+          <Link href="/movies/letterboxd" className="mt-2 inline-flex text-xs px-3.5 py-2 rounded-full border border-brand-border text-brand-text-secondary hover:text-brand-gold hover:border-brand-gold/50">
             On Letterboxd? See your ratings vs the Index →
           </Link>
         </div>

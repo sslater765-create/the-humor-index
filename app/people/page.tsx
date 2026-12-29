@@ -50,6 +50,9 @@ export default async function PeoplePage() {
           <h2 className="font-serif text-2xl text-brand-text-primary mb-4">Directors</h2>
           <Table rows={directors} role="director" />
         </section>
+        <p className="lg:col-span-2 text-sm text-brand-text-secondary">
+          Looking for film? See <Link href="/movies/directors" className="text-brand-gold hover:underline">comedy movie directors, ranked by every joke</Link>.
+        </p>
       </div>
     </div>
   );

@@ -5,6 +5,7 @@ import { POSTS } from '@/app/blog/posts';
 import { SITE_URL } from '@/lib/site';
 import { isAwaitingRescore } from '@/lib/scale';
 import { getMovies } from '@/lib/movies';
+import { getMovieDirectors } from '@/lib/movieStats';
 import { getLikeCatalog } from '@/lib/likeThis';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -16,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Use a single rolling "freshness" date for pages that are refreshed every
   // time the underlying data is. Update this when major changes ship.
-  const SITE_REFRESHED = new Date('2026-12-27');
+  const SITE_REFRESHED = new Date('2026-12-29');
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${baseUrl}/`, lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 1.0 },
     { url: url('/shows'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.9 },
@@ -46,6 +47,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url('/rankings/least-funny-characters'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.7 },
     { url: url('/movies'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.9 },
     { url: url('/movies/jokes-per-minute'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
+    { url: url('/movies/index-vs-imdb'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
+    { url: url('/movies/funniest-characters'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
+    { url: url('/movies/callbacks'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
+    { url: url('/movies/directors'), lastModified: SITE_REFRESHED, changeFrequency: 'weekly', priority: 0.8 },
+    ...(await getMovieDirectors()).filter(d => d.films.length >= 2).map(d => ({ url: url(`/people/${d.slug}`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.6 })),
     ...(await getMovies()).flatMap(m => [
       { url: url(`/movies/${m.slug}`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.8 },
       { url: url(`/movies/${m.slug}/quotes`), lastModified: SITE_REFRESHED, changeFrequency: 'monthly' as const, priority: 0.8 },

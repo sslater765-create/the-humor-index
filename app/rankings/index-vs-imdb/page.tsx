@@ -92,7 +92,7 @@ export default async function IndexVsImdbPage() {
         </section>
         <p className="lg:col-span-2 text-xs text-brand-text-muted leading-relaxed">
           Shows with fewer than 10 rated episodes are left out. Percentiles are within each show, so a middling episode of a beloved show can still top the fans&rsquo; list.
-          IMDb ratings are from IMDb. <Link href="/methodology" className="text-brand-gold hover:underline">How we score</Link>.
+          IMDb ratings are from IMDb. For film, see <Link href="/movies/index-vs-imdb" className="text-brand-gold hover:underline">movies, Index vs IMDb</Link>. <Link href="/methodology" className="text-brand-gold hover:underline">How we score</Link>.
         </p>
       </div>
     </div>
