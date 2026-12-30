@@ -12,7 +12,7 @@ export interface MovieRowExtra { line: string; who?: string; bins: LaughBin[] }
 export interface MovieTier { tier: number; size: number; half: number }
 
 // "South Park" alone would read as the series, so that one keeps its subtitle.
-const short = (t: string) => { const s = t.split(':')[0].trim(); if (s === 'South Park') return t; return s.length >= 4 ? s : t; };
+const short = (t: string) => { if (t === 'Austin Powers: The Spy Who Shagged Me') return 'The Spy Who Shagged Me'; const s = t.split(':')[0].trim(); if (s === 'South Park') return t; return s.length >= 4 ? s : t; };
 
 export default function MoviesTable({ movies, extras, tiers = {} }: { movies: MovieSummary[]; extras: Record<string, MovieRowExtra>; tiers?: Record<string, MovieTier> }) {
   const [sort, setSort] = useState<SortKey>('humor_index');

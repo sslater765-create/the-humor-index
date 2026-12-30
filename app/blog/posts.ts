@@ -5,6 +5,49 @@ export const POSTS: Record<string, {
   category: string;
   content: string;
 }> = {
+  'five-more-movies-my-cousin-vinny-austin-powers': {
+    title: "Five More Movies, Scored: My Cousin Vinny Leads, and the Austin Powers Sequel Trails the Original",
+    description: "We scored every joke in My Cousin Vinny, Austin Powers: The Spy Who Shagged Me, Pineapple Express, Legally Blonde and Mrs. Doubtfire. The board is now 70 films and 17,294 jokes.",
+    date: '2026-12-30',
+    category: 'Analysis',
+    content: `
+The movie board is now 70 films and 17,294 scored jokes. All five films in this batch have had an episode of The Rewatchables, which brings our coverage of their comedies to 47 of about 74.
+
+| Rank | Film | Index | Jokes | Per minute | Tier |
+|---|---|---|---|---|---|
+| 43 | [My Cousin Vinny](/movies/my-cousin-vinny/) (1992) | 83.9 | 228 | 1.97 | The Bench |
+| 45 | [Austin Powers: The Spy Who Shagged Me](/movies/austin-powers-the-spy-who-shagged-me/) (1999) | 83.6 | 206 | 2.17 | The Waiver Wire |
+| 50 | [Pineapple Express](/movies/pineapple-express/) (2008) | 83.1 | 297 | 2.76 | The Waiver Wire |
+| 60 | [Legally Blonde](/movies/legally-blonde/) (2001) | 81.2 | 190 | 2.03 | The Waiver Wire |
+| 66 | [Mrs. Doubtfire](/movies/mrs-doubtfire/) (1993) | 80.0 | 240 | 1.99 | The Waiver Wire |
+
+No film already on the board changed its score. Two changed tier: [Stripes](/movies/stripes/) and [Meet the Parents](/movies/meet-the-parents/) drop from the Waiver Wire to the Minors, because The Spy Who Shagged Me now leads the Waiver Wire and their intervals don't reach its own.
+
+## My Cousin Vinny: 43rd
+
+My Cousin Vinny has the two best jokes in the batch, tied at 9.25: "dead-on balls accurate" and the two yoots. Its fourth reel, where the trial gets going, scores 92.5, the best reel in the batch by more than six points. The rest of the film runs from 78.6 to 85.6, and at 1.97 jokes a minute it is one of the slower films on the board. IMDb voters like it more than we do: its 7.6 there is tied for 15th among our 70 films. Director Jonathan Lynn's other film here, [Clue](/movies/clue/), is 59th.
+
+## The Spy Who Shagged Me: 45th
+
+The sequel has more jokes than [the original](/movies/austin-powers/), 206 to 191, and scores 1.5 points lower, 83.6 to 85.1. That puts it ten places behind. Austin is credited on 79 jokes and Dr. Evil on 72, but Dr. Evil's are better: he leads the film in character WAR, and the top joke is his, telling Mini-Me what he'd do without him: "I'd probably move on, get another replica. But there'd be a ten-minute period there when I would just be inconsolable."
+
+## Pineapple Express: 50th
+
+Pineapple Express is the steadiest film in the batch. All five reels land between 81.6 and 85.1. It also has the lowest share of elite jokes on the whole board: only 2 of its 297 score 8.5 or better. The best is Dale's "You've been served," at 8.93. It finishes one place ahead of [Superbad](/movies/superbad/), 83.1 to 82.9. Danny McBride's Red leads the film in character WAR on 58 jokes, ahead of James Franco's Saul, who has 128.
+
+## Legally Blonde: 60th
+
+"What, like it's hard?" is the top joke, at 9.04, and the perm cross-examination is second at 8.97. Elle Woods is credited on 99 of the 190 jokes. The film sits well behind the other two it usually gets grouped with: [Mean Girls](/movies/mean-girls/) is 13th at 91.0 and [Clueless](/movies/clueless/) is 28th at 86.9.
+
+## Mrs. Doubtfire: 66th
+
+Robin Williams's Daniel is credited on 167 of the 240 jokes. The top one is his run of bedroom euphemisms aimed at Stu, at 8.78, and the run-by fruiting is second at 8.72. The film holds steady through four reels and then drops: the last one scores 75.1, the lowest reel in the batch. Chris Columbus also directed [Home Alone](/movies/home-alone/), and the two score almost the same: 80.2 for Home Alone at 64th, 80.0 for Mrs. Doubtfire.
+
+## How films are scored
+
+Every film is split into reels of about 22 minutes, and each reel is scored like a sitcom episode: every joke graded for craft and impact by three independent runs, then combined. Tiers group films whose intervals overlap the tier leader's. The [movie board](/movies/) has the full ranking with tiers, every joke and each film's Laugh Map.
+`,
+  },
   'brooklyn-nine-nine-most-jokes-per-minute': {
     title: "Brooklyn Nine-Nine Tells More Jokes Per Minute Than Any Show We've Scored. It Ranks 7th.",
     description: "All 152 episodes of Brooklyn Nine-Nine, 13,212 jokes, scored. It leads the board at 3.96 jokes a minute, edges Parks and Recreation, and gets better after the move to NBC.",

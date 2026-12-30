@@ -133,6 +133,8 @@ export function filmTime(t: number | null | undefined): string {
 const KEEP_FULL_PREFIX = new Set(['South Park']);
 
 export function shortTitle(title: string): string {
+  // A sequel whose prefix is the first film's short title goes by its subtitle.
+  if (title === 'Austin Powers: The Spy Who Shagged Me') return 'The Spy Who Shagged Me';
   const t = title.split(':')[0].trim();
   if (KEEP_FULL_PREFIX.has(t)) return title;
   return t.length >= 4 ? t : title;
