@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { characterHref } from '@/lib/characterPages';
 import Link from 'next/link';
+import JokeLoop from '@/components/comedy-dna/JokeLoop';
 import { Joke } from '@/lib/types';
 import { JOKE_TYPE_LABELS , knownSpeakers, leansOnDelivery, worthRewatch } from '@/lib/scoring';
 
@@ -9,6 +10,8 @@ interface Props {
   joke: Joke;
   isStandout?: boolean;
   showSlug?: string;
+  /** Cartoon loop to play above the line (lib/jokeLoops.ts). */
+  loop?: number;
 }
 
 type DialogueLine = { speaker?: string; line: string };
@@ -28,7 +31,7 @@ function Dialogue({ lines, className = '' }: { lines: DialogueLine[]; className?
   );
 }
 
-export default function JokeRow({ joke, isStandout, showSlug }: Props) {
+export default function JokeRow({ joke, isStandout, showSlug, loop }: Props) {
   const [expanded, setExpanded] = useState(false);
 
   return (
@@ -39,6 +42,7 @@ export default function JokeRow({ joke, isStandout, showSlug }: Props) {
           : 'border-brand-border bg-brand-card'
       }`}
     >
+      {loop && <JokeLoop id={loop} className="max-w-md rounded-t-xl sm:rounded-tr-none sm:rounded-br-xl" />}
       <button
         className="w-full text-left p-4"
         onClick={() => setExpanded(!expanded)}

@@ -1,3 +1,4 @@
+import { JOKE_LOOPS, loopFor } from './jokeLoops';
 import { episodeTitle } from './episodeTitles';
 import { applyCharacterOverride } from './characterOverrides';
 import { cache } from 'react';
@@ -283,7 +284,10 @@ export async function getSimilarEpisodes(slug: string, season: number, episode: 
   return out;
 }
 
-export interface RouletteJoke { slug: string; show: string; text: string; who: string; score: number; s: number; e: number; t: string; movie?: boolean }
+export interface RouletteJoke { slug: string; show: string; text: string; who: string; score: number; s: number; e: number; t: string; movie?: boolean
+  /** Cartoon loop id, when the line has one (lib/jokeLoops.ts). */
+  loop?: number;
+}
 /** Clean single-speaker lines for the homepage "one more" roulette. */
 export const getJokeRoulette = cache(async (): Promise<RouletteJoke[]> => {
   let pool: RouletteJoke[] = [];
@@ -296,5 +300,16 @@ export const getJokeRoulette = cache(async (): Promise<RouletteJoke[]> => {
     .sort((a, b) => b.score - a.score)
     .filter(j => (counts[j.slug] = (counts[j.slug] ?? 0) + 1) <= 12)
     .map(j => ({ slug: j.slug, show: `${j.movie} (${j.year})`, text: j.text, who: j.who, score: +j.score.toFixed(1), s: 0, e: 0, t: filmTime(j.t), movie: true }));
-  return [...pool, ...movieLines];
+  // Lines with a cartoon loop, tagged so the box can play it.
+  const loops: RouletteJoke[] = [];
+  for (const j of (await getComedyDnaQuiz()).pool) {
+    const l = JOKE_LOOPS[j.id];
+    if (!l) continue;
+    const detail = await getEpisodeDetail(l.slug, l.s, l.e);
+    const scores = (detail?.jokes ?? []).filter(x => loopFor(l.slug, l.s, l.e, x.text) === j.id).map(x => (x.craft_total + x.impact_score) / 2);
+    if (!scores.length || !detail) continue;
+    loops.push({ slug: l.slug, show: j.show ?? '', text: j.text, who: j.speaker ?? '', score: +Math.max(...scores).toFixed(1), s: l.s, e: l.e, t: detail.title, loop: j.id });
+  }
+  const rest = pool.filter(p => loopFor(p.slug, p.s, p.e, p.text) === null);
+  return [...loops, ...rest, ...movieLines];
 });

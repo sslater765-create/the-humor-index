@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
+import JokeLoop from '@/components/comedy-dna/JokeLoop';
 import { trackEvent } from '@/lib/analytics';
 import type { RouletteJoke } from '@/lib/data';
 
@@ -25,15 +26,19 @@ export default function JokeRoulette({ pool, firstLabel = 'Today’s funniest li
       const j = Math.floor((seed / 233280) * (i + 1));
       [idx[i], idx[j]] = [idx[j], idx[i]];
     }
-    return idx;
+    // Lines with a cartoon are dealt first.
+    return [...idx.filter(i => pool[i].loop), ...idx.filter(i => !pool[i].loop)];
   }, [pool]);
   const [pos, setPos] = useState(0);
   const [start, setStart] = useState(0);
   const [spun, setSpun] = useState(0);
-  useEffect(() => { if (pool.length) setStart(dayIndex(pool.length)); }, [pool.length]);
+  useEffect(() => { if (pool.length) setStart(dayIndex(pool.filter(j => j.loop).length || pool.length)); }, [pool]);
   if (!pool.length) return null;
 
-  const j = pool[order[(start + pos) % order.length]];
+  // The day's line rotates within the animated ones, then the rest follow.
+  const lead = pool.filter(x => x.loop).length || pool.length;
+  const at = pos % order.length;
+  const j = pool[order[at < lead ? (start + at) % lead : at]];
   const next = () => {
     setPos(p => p + 1);
     setSpun(s => s + 1);
@@ -44,7 +49,8 @@ export default function JokeRoulette({ pool, firstLabel = 'Today’s funniest li
   return (
     <div className="relative overflow-hidden rounded-2xl border border-brand-gold/30 bg-gradient-to-br from-brand-card via-brand-card to-brand-gold/[0.06] px-5 sm:px-10 py-7 sm:py-9">
       <div aria-hidden className="pointer-events-none absolute -bottom-16 sm:-bottom-24 right-4 sm:right-10 font-serif italic text-[9rem] sm:text-[12rem] leading-none text-brand-gold/10 select-none">&rdquo;</div>
-      <div className="relative">
+      <div className={`relative ${j.loop ? 'sm:grid sm:grid-cols-[1fr_minmax(0,26rem)] sm:items-center sm:gap-8' : ''}`}>
+        <div className="min-w-0">
         <div className="flex items-center justify-between gap-3 mb-4">
           <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-brand-gold">{label}</p>
           <p className="text-[11px] sm:text-xs text-brand-text-muted font-mono">
@@ -91,6 +97,8 @@ export default function JokeRoulette({ pool, firstLabel = 'Today’s funniest li
             {j.movie ? 'Every joke in this movie, ranked' : 'Every joke in this episode, ranked'}
           </Link>
         </div>
+        </div>
+        {j.loop && <JokeLoop key={j.loop} id={j.loop} className="mt-6 rounded-xl border border-brand-border sm:mt-0" />}
       </div>
     </div>
   );

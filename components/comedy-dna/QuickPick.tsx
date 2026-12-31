@@ -7,6 +7,8 @@ import Link from 'next/link';
 import { trackEvent } from '@/lib/analytics';
 import { nextPair, readLevel, showStyle, tileText, isEdgy, titleHref, type QuizJoke } from '@/lib/comedyDna';
 import { useDna, MIN_PICKS } from './DnaProvider';
+import JokeLoop from './JokeLoop';
+import { hasLoop } from '@/lib/jokeLoops';
 
 interface Props {
   jokes: QuizJoke[];
@@ -37,7 +39,12 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
 
   const draw = useCallback(() => {
     if (!dna) return;
-    let p = nextPair(pool, dna.profile, dna.matches, { focus, exclude: shown.current });
+    // Jokes with a cartoon come first, until this visitor has seen them all.
+    const done = new Set(dna.profile.seen);
+    const animated = pool.filter(j => hasLoop(j.id) && !done.has(j.id) && !shown.current.has(j.id));
+    let p = !focus || animated.some(j => j.slug === focus)
+      ? nextPair(animated, dna.profile, dna.matches, { focus }) : null;
+    if (!p) p = nextPair(pool, dna.profile, dna.matches, { focus, exclude: shown.current });
     if (!p) { shown.current.clear(); p = nextPair(pool, dna.profile, dna.matches, { focus }); }
     if (p) { shown.current.add(p[0].id); shown.current.add(p[1].id); }
     setPair(p);
@@ -61,6 +68,7 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
     timer.current = setTimeout(draw, 900);
   };
 
+  const loops = pair.every(j => hasLoop(j.id)); // both or neither, so motion never tips the pick
   const picks = dna.profile.picks;
   const top = dna.hasProfile ? dna.matches[0] : null;
   const level = readLevel(picks);
@@ -92,6 +100,7 @@ export default function QuickPick({ jokes, focus, source, title = 'Which joke is
               className={`text-left rounded-xl border-[1.5px] bg-brand-surface px-4 py-4 sm:px-5 sm:py-5 flex flex-col gap-3 min-h-[150px] transition-ui duration-300
                 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold
                 ${isPick ? 'animate-settle border-brand-teal shadow-[0_0_0_2px_rgba(29,158,117,.25)]' : dim ? 'border-brand-border opacity-45' : 'border-brand-border hover:border-brand-gold hover:shadow-[0_8px_24px_-12px_rgba(232,185,49,0.45)]'}`}>
+              {loops && <span className="-mx-4 -mt-4 sm:-mx-5 sm:-mt-5 mb-1 block overflow-hidden rounded-t-[10px]"><JokeLoop id={j.id} /></span>}
               <span className="flex items-center gap-2">
                 <span className="inline-flex items-center px-2 h-[20px] rounded-md text-[11px] font-extrabold tracking-wide uppercase" style={{ background: st.c, color: tileText(st.c) }}>{j.show}</span>
                 {isPick && <span className="text-[11px] font-extrabold uppercase tracking-wide text-brand-teal">Your pick</span>}

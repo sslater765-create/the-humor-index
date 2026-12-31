@@ -1,3 +1,5 @@
+import JokeLoop from '@/components/comedy-dna/JokeLoop';
+import { loopFor } from '@/lib/jokeLoops';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getShow, getEpisodes } from '@/lib/data';
@@ -91,6 +93,12 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
   if (data.quotes.length === 0) notFound();
 
   const { quotes, totalJokes, totalEpisodes, topSpeakers, topEpisode, characterPages } = data;
+  // Cartoon loops by rank: each cartoon plays once, on its highest-ranked line.
+  const loops = new Map<number, number>();
+  for (const q of quotes) {
+    const id = loopFor(params.slug, q.season, q.episode, `${q.context ?? ''} ${q.text}`);
+    if (id && !Array.from(loops.values()).includes(id)) loops.set(q.rank, id);
+  }
   const pageSet = new Set(characterPages);
   const charHref = (name: string) => `/shows/${params.slug}/characters/${encodeURIComponent(name)}`;
   const epHref = (s: number, e: number) => `/shows/${params.slug}/${s}/${e}`;
@@ -270,6 +278,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                   {q.rank}
                 </span>
                 <div className="flex-1 min-w-0">
+                  {loops.has(q.rank) && <JokeLoop id={loops.get(q.rank)!} className="mb-4 max-w-md rounded-xl border border-brand-border" />}
                   {q.context && <p className="text-xs text-brand-text-muted italic mb-1">{q.context}</p>}
                   <blockquote className={`${q.rank === 1 ? 'text-lg sm:text-xl leading-snug' : 'text-[15px] leading-relaxed'} text-brand-text-primary`}>
                     <Turns text={q.text} />

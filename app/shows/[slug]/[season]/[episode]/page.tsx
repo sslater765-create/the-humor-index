@@ -13,6 +13,7 @@ import { SHOW_SLUGS } from '@/lib/constants';
 import ScoreCard from '@/components/ui/ScoreCard';
 import ScoreGauge from '@/components/ui/ScoreGauge';
 import JokeRow from '@/components/ui/JokeRow';
+import { loopFor } from '@/lib/jokeLoops';
 import SocialShare from '@/components/ui/SocialShare';
 import StreamingLinks from '@/components/ui/StreamingLinks';
 import StickyEpisodeBar from '@/components/ui/StickyEpisodeBar';
@@ -148,6 +149,12 @@ export default async function EpisodePage({
   const topJokeList = [...detail.jokes]
     .sort((a, b) => ((b.craft_total || 0) + (b.impact_score || 0)) - ((a.craft_total || 0) + (a.impact_score || 0)))
     .slice(0, 5);
+  // Cartoon loops: the best-scored telling of a line gets it, once per page.
+  const loops = new Map<number, number>();
+  for (const j of [...detail.jokes].sort((a, b) => (b.craft_total + b.impact_score) - (a.craft_total + a.impact_score))) {
+    const id = loopFor(params.slug, detail.season, detail.episode_number, j.text || '');
+    if (id && !Array.from(loops.values()).includes(id)) loops.set(j.index, id);
+  }
   const topJokeIdx = new Set(topJokeList.map(j => j.index));
   // Fan-favorite lines (the ones everyone quotes) are pinned on the episode
   // where they rank best, so they never hide inside the collapsed full list.
@@ -448,7 +455,7 @@ export default async function EpisodePage({
                         {fav.rank ? <> · #{fav.rank.toLocaleString()} of {fav.of.toLocaleString()} {show.name} jokes</> : null}
                       </p>
                     )}
-                    <JokeRow joke={joke} isStandout showSlug={params.slug} />
+                    <JokeRow joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} />
                   </div>
                 );
               })}
@@ -469,7 +476,7 @@ export default async function EpisodePage({
                   <span className="text-brand-text-secondary">{fav.label}</span>
                   {fav.rank ? <> · #{fav.rank.toLocaleString()} of {fav.of.toLocaleString()} {show.name} jokes</> : null}
                 </p>
-                <JokeRow joke={joke} isStandout showSlug={params.slug} />
+                <JokeRow joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} />
               </div>
             ))}
           </div>
@@ -486,7 +493,7 @@ export default async function EpisodePage({
           </p>
           <div className="space-y-3">
             {standoutJokes.map(joke => (
-              <JokeRow key={joke.index} joke={joke} isStandout showSlug={params.slug} />
+              <JokeRow key={joke.index} joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} />
             ))}
           </div>
         </section>
@@ -504,7 +511,7 @@ export default async function EpisodePage({
           </summary>
           <div className="space-y-2">
             {regularJokes.map(joke => (
-              <JokeRow key={joke.index} joke={joke} showSlug={params.slug} />
+              <JokeRow key={joke.index} joke={joke} showSlug={params.slug} loop={loops.get(joke.index)} />
             ))}
           </div>
         </details>
