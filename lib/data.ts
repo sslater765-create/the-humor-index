@@ -1,4 +1,4 @@
-import { JOKE_LOOPS, loopFor } from './jokeLoops';
+import { JOKE_LOOPS, loopFor, movieLoopFor } from './jokeLoops';
 import { episodeTitle } from './episodeTitles';
 import { applyCharacterOverride } from './characterOverrides';
 import { cache } from 'react';
@@ -286,7 +286,7 @@ export async function getSimilarEpisodes(slug: string, season: number, episode: 
 
 export interface RouletteJoke { slug: string; show: string; text: string; who: string; score: number; s: number; e: number; t: string; movie?: boolean
   /** Cartoon loop id, when the line has one (lib/jokeLoops.ts). */
-  loop?: number;
+  loop?: number | string;
 }
 /** Clean single-speaker lines for the homepage "one more" roulette. */
 export const getJokeRoulette = cache(async (): Promise<RouletteJoke[]> => {
@@ -299,7 +299,7 @@ export const getJokeRoulette = cache(async (): Promise<RouletteJoke[]> => {
     .filter(j => !j.explicit && j.score >= 8.2)
     .sort((a, b) => b.score - a.score)
     .filter(j => (counts[j.slug] = (counts[j.slug] ?? 0) + 1) <= 12)
-    .map(j => ({ slug: j.slug, show: `${j.movie} (${j.year})`, text: j.text, who: j.who, score: +j.score.toFixed(1), s: 0, e: 0, t: filmTime(j.t), movie: true }));
+    .map(j => ({ slug: j.slug, show: `${j.movie} (${j.year})`, text: j.text, who: j.who, score: +j.score.toFixed(1), s: 0, e: 0, t: filmTime(j.t), movie: true, loop: movieLoopFor(j.slug, j.id) ?? undefined }));
   // Lines with a cartoon loop, tagged so the box can play it.
   const loops: RouletteJoke[] = [];
   for (const j of (await getComedyDnaQuiz()).pool) {

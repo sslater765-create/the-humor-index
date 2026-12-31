@@ -4,6 +4,8 @@ import Image from 'next/image';
 import { getMovies, getMovie, jokeLines, bestLine, featurable, filmTime, shortTitle, TMDB_IMG } from '@/lib/movies';
 import NextUp from '@/components/ui/NextUp';
 import { nextForMovie } from '@/lib/nextUp';
+import JokeLoop from '@/components/comedy-dna/JokeLoop';
+import { movieLoopFor } from '@/lib/jokeLoops';
 import AdSlot from '@/components/ads/AdSlot';
 import CopyQuote from '@/components/movies/CopyQuote';
 import { SITE_URL } from '@/lib/site';
@@ -53,15 +55,22 @@ export default async function MovieQuotesPage({ params }: { params: { slug: stri
   const all = await getMovies();
   const rank = all.find(x => x.slug === m.slug)?.rank;
   const next = await nextForMovie(m.slug);
+  // The film's cartoon plays in its own row when that is near the top of the
+  // list; otherwise it leads the page, with a link down to the line.
+  const loopAt = ranked.findIndex(j => movieLoopFor(m.slug, j.id));
+  const loop = loopAt >= 0 ? movieLoopFor(m.slug, ranked[loopAt].id) : null;
+  // A line outside the top three opens the page instead, unless it swears.
+  const loopLeads = loop !== null && loopAt >= 3 && !/fuck|shit/i.test(ranked[loopAt].text);
   const row = (j: typeof ranked[number], i: number) => {
     const lines = jokeLines(j.text, j.characters);
     return (
-      <li key={j.id}>
+      <li key={j.id} id={i === loopAt ? 'cartoon-line' : undefined} className="scroll-mt-20">
         {i === 10 && <AdSlot placement="in-article" className="my-6" />}
         {i === 20 && <NextUp items={next} from="movie-quotes" spot="inline" heading={`More like ${name}`} className="my-8" />}
         <div className="rounded-xl border border-brand-border bg-brand-card p-4 flex gap-4">
           <span className="font-mono text-sm text-brand-text-muted w-8 shrink-0 pt-0.5">{i + 1}</span>
           <div className="flex-1 min-w-0 space-y-1">
+            {loop && !loopLeads && i === loopAt && <JokeLoop id={loop} className="!mb-3 rounded-xl border border-brand-border" />}
             {lines.map((l, k) => (
               <p key={k} className={`text-[15px] leading-relaxed ${l.note ? 'italic text-brand-text-secondary' : 'text-brand-text-primary'}`}>
                 {l.speaker && <span className="text-brand-gold font-medium mr-1.5">{l.speaker}:</span>}
@@ -120,6 +129,21 @@ export default async function MovieQuotesPage({ params }: { params: { slug: stri
       </header>
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
+      {loop && loopLeads && (
+        <figure className="mb-8 overflow-hidden rounded-xl border border-brand-border bg-brand-card">
+          <JokeLoop id={loop} />
+          <figcaption className="p-4 sm:p-5">
+            <blockquote className="space-y-1 text-[15px] leading-relaxed text-brand-text-primary sm:text-base">
+              {jokeLines(ranked[loopAt].text, ranked[loopAt].characters).filter(l => !l.note).map((l, k) => (
+                <p key={k}>{l.speaker && <span className="mr-1.5 font-medium text-brand-gold">{l.speaker}:</span>}{l.line}</p>
+              ))}
+            </blockquote>
+            <a href="#cartoon-line" className="mt-2 inline-block text-sm text-brand-text-muted hover:text-brand-gold">
+              No. {loopAt + 1} of {ranked.length}, scored <span className="font-mono text-brand-gold">{ranked[loopAt].score.toFixed(1)}</span>
+            </a>
+          </figcaption>
+        </figure>
+      )}
       <ol className="space-y-3">{ranked.slice(0, TOP).map(row)}</ol>
 
       {characters.length > 1 && (

@@ -47,3 +47,32 @@ export function loopFor(slug: string, s: number, e: number, text: string): numbe
   }
   return null;
 }
+
+/** Films: one cartoon each, as film slug to joke id. Files are <slug>-<id>.*. */
+export const MOVIE_LOOPS: Record<string, number> = {
+  'monty-python-and-the-holy-grail': 223,
+  'zoolander': 66,
+  'anchorman': 119,
+  'talladega-nights': 48,
+  'the-big-lebowski': 88,
+  'office-space': 100,
+  'this-is-spinal-tap': 55,
+  'the-princess-bride': 21,
+  'young-frankenstein': 75,
+  'mean-girls': 116,
+  'the-naked-gun': 77,
+  'airplane': 82,
+  'ghostbusters': 136,
+  'christmas-vacation': 175,
+  'napoleon-dynamite': 206,
+  'step-brothers': 141,
+  'the-hangover': 160,
+  'elf': 169,
+  'dumb-and-dumber': 209,
+  'caddyshack': 115,
+};
+
+/** The loop file for a film's joke, or null. */
+export function movieLoopFor(slug: string, jokeId: number): string | null {
+  return MOVIE_LOOPS[slug] === jokeId ? `${slug}-${jokeId}` : null;
+}

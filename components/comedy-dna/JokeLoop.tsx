@@ -5,7 +5,7 @@
 // and with reduced motion the still stays.
 import { useEffect, useRef } from 'react';
 
-export default function JokeLoop({ id, className = '' }: { id: number; className?: string }) {
+export default function JokeLoop({ id, className = '' }: { id: number | string; className?: string }) {
   const ref = useRef<HTMLVideoElement>(null);
   useEffect(() => {
     const v = ref.current;
