@@ -1,5 +1,7 @@
 import JokeLoop from '@/components/comedy-dna/JokeLoop';
 import { loopFor } from '@/lib/jokeLoops';
+import WatchClip from '@/components/ui/WatchClip';
+import { SHOW_CLIPS } from '@/lib/clips';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getShow, getEpisodes } from '@/lib/data';
@@ -256,6 +258,10 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
               )}
             </div>
           </div>
+        )}
+
+        {SHOW_CLIPS[params.slug] && (
+          <WatchClip clip={SHOW_CLIPS[params.slug]} name={show.name} image={show.backdrop_path} spot="show-quotes" className="mb-8" />
         )}
 
         <ol className="space-y-3">
