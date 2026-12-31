@@ -4,6 +4,7 @@ import Link from 'next/link';
 import type { EpisodeScore, ShowScore } from '@/lib/types';
 import { formatIndex } from '@/lib/scoring';
 import { isAwaitingRescore } from '@/lib/scale';
+import { GOLD_RAMP, INDEX_CUTS, LEGACY_CUTS } from '@/lib/episodeBands';
 import { trackEvent } from '@/lib/analytics';
 import ShareButton from '../ui/ShareButton';
 
@@ -12,7 +13,6 @@ interface Band { min: number; bg: string; fg: string; label: string }
 
 // Gold is the Index, white is IMDb, as on the Index vs IMDb pages. Red is the
 // one alarm colour, for the bottom band only.
-const GOLD: [string, string][] = [['#7E2A2A', '#FFE3E0'], ['#5E4517', '#F5E6C0'], ['#9A6D17', '#FFFFFF'], ['#E8B931', '#14100A'], ['#FFE9A8', '#14100A']];
 const WHITE: [string, string][] = [['#7E2A2A', '#FFE3E0'], ['#3C3C3C', '#E4E4E4'], ['#5F5F5F', '#FFFFFF'], ['#ADADAD', '#111111'], ['#F2F2F2', '#111111']];
 const bands = (cuts: number[], ramp: [string, string][], unit: (n: number) => string): Band[] =>
   ramp.map(([bg, fg], i) => ({ bg, fg, min: i === 0 ? -Infinity : cuts[i - 1], label: i === 0 ? `under ${unit(cuts[0])}` : `${unit(cuts[i - 1])}+` }));
@@ -24,7 +24,7 @@ export default function EpisodeGrid({ episodes, show }: { episodes: EpisodeScore
   // Shows on the earlier model score about 15 points lower across the board.
   const scale = mode === 'imdb'
     ? bands([7, 7.5, 8, 8.5], WHITE, n => n.toFixed(1))
-    : bands(isAwaitingRescore(show.slug) ? [70, 75, 80, 85] : [85, 90, 95, 98], GOLD, String);
+    : bands(isAwaitingRescore(show.slug) ? LEGACY_CUTS : INDEX_CUTS, GOLD_RAMP, String);
   const value = (e: EpisodeScore) => (mode === 'imdb' ? e.imdb_rating || 0 : e.humor_index);
   const bandOf = (v: number) => [...scale].reverse().find(b => v >= b.min)!;
 

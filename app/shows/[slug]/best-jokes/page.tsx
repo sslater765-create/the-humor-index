@@ -13,6 +13,8 @@ import { Fragment } from 'react';
 import AdSlot from '@/components/ads/AdSlot';
 import RankedRail from '@/components/ads/RankedRail';
 import type { JokeType } from '@/lib/types';
+import NextUp from '@/components/ui/NextUp';
+import { nextForShow } from '@/lib/nextUp';
 import QuoteShare from '@/components/shows/QuoteShare';
 
 export const dynamic = 'force-static';
@@ -315,6 +317,8 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
             </Fragment>
           ))}
         </ol>
+
+        <NextUp items={await nextForShow(params.slug)} from="show-quotes" heading={`If you like ${show.name}’s jokes`} bar className="mt-12" />
 
         <div className="mt-10 border-t border-brand-border pt-6 text-sm text-brand-text-muted leading-relaxed">
           More on {show.name}:{' '}

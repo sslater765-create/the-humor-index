@@ -2,7 +2,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { getShow, getCharacters, getCharacterJokes, getEpisodes } from '@/lib/data';
-import { isStageDirection } from '@/lib/quotes';
+import { isStageDirection, isNarration } from '@/lib/quotes';
+import NextUp from '@/components/ui/NextUp';
+import { nextForCharacter } from '@/lib/nextUp';
 import { cleanJokeText } from '@/lib/quotes';
 import { SHOW_SLUGS } from '@/lib/constants';
 import { JOKE_TYPE_LABELS } from '@/lib/scoring';
@@ -162,6 +164,8 @@ export default async function CharacterPage({
   // where they are only in the scene.
   const lname = character.name.toLowerCase();
   const best =
+    // A spoken line first: a scene description ("Erin begins braiding her hair...") is not a quote.
+    dedupedJokes.find(it => ((it.joke.characters as string[] | undefined)?.[0] ?? '').toLowerCase() === lname && !isNarration(it.joke.text as string, (it.joke.characters as string[]) ?? [])) ??
     dedupedJokes.find(it => ((it.joke.characters as string[] | undefined)?.[0] ?? '').toLowerCase() === lname) ??
     standouts[0];
   // Counted from the jokes themselves, so it never exceeds the episodes
@@ -351,7 +355,7 @@ export default async function CharacterPage({
                 {isMain ? `Episodes with the most ${character.name} jokes` : `Every ${character.name} episode`}
               </p>
               <div className="flex flex-wrap gap-2">
-                {episodeList.map(e => (
+                {episodeList.slice(0, 12).map(e => (
                   <Link
                     key={`${e.season}-${e.episode}`}
                     href={`/shows/${params.slug}/${e.season}/${e.episode}`}
@@ -363,6 +367,18 @@ export default async function CharacterPage({
                   </Link>
                 ))}
               </div>
+              {episodeList.length > 12 && (
+                <details className="mt-3">
+                  <summary className="cursor-pointer text-xs text-brand-gold hover:underline">All {episodeList.length} episodes</summary>
+                  <p className="mt-2 text-xs leading-relaxed text-brand-text-secondary">
+                    {episodeList.slice(12).map((e, i) => (
+                      <span key={`${e.season}-${e.episode}`}>{i > 0 && ' · '}
+                        <Link href={`/shows/${params.slug}/${e.season}/${e.episode}`} className="hover:text-brand-gold">{e.title}</Link>
+                      </span>
+                    ))}
+                  </p>
+                </details>
+              )}
             </div>
           )}
         </section>
@@ -482,6 +498,8 @@ export default async function CharacterPage({
             ))}
           </div>
         </section>
+
+        <NextUp items={await nextForCharacter(params.slug, character.name)} from="character" bar className="mt-12" />
 
         {castmates.length > 0 && (
           <section className="mt-10 border-t border-brand-border pt-6">

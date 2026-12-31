@@ -509,6 +509,15 @@ export default async function RankingsPage() {
           </Link>
         </div>
 
+        {/* Consistency: which shows never have an off week */}
+        <Link href="/rankings/no-bad-episodes"
+          className="block bg-brand-card border border-brand-border rounded-xl p-6 sm:p-7 hover:border-brand-gold/40 transition-colors group">
+          <p className="text-[11px] uppercase tracking-[0.3em] text-brand-gold font-medium mb-1">New list</p>
+          <h2 className="font-serif text-2xl text-brand-text-primary group-hover:text-brand-gold transition-colors mb-2">Sitcoms with no bad episodes</h2>
+          <p className="text-sm text-brand-text-secondary max-w-2xl">Every show ranked by how few weak episodes it has, with one square for every episode it made.</p>
+          <p className="text-xs text-brand-text-muted mt-4 group-hover:text-brand-gold transition-colors">See the list →</p>
+        </Link>
+
         {/* Index vs IMDb: the biggest disagreements */}
         <Link href="/rankings/index-vs-imdb"
           className="block bg-brand-card border border-brand-border rounded-xl p-6 sm:p-7 hover:border-brand-gold/40 transition-colors group">

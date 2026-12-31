@@ -65,6 +65,7 @@ ${leaderboard}
 - [Comedy movies, Humor Index vs IMDb](${SITE_URL}/movies/index-vs-imdb/): films whose jokes score far above or below their IMDb rating.
 - [Comedy movies with the most callbacks](${SITE_URL}/movies/callbacks/): share of jokes that build on an earlier one, and the longest setup-to-payoff waits.
 - [Comedy movie directors](${SITE_URL}/movies/directors/): directors with two or more scored films, by average Humor Index.
+- [Sitcoms with no bad episodes](${SITE_URL}/rankings/no-bad-episodes/): every ranked show by how many of its episodes score under 85, with its weakest episode.
 - [Compare shows](${SITE_URL}/compare/): head-to-head "is X funnier than Y" data.
 - [What to watch next](${SITE_URL}/like/): for every scored show and movie, the comedies with the closest joke mix, each with its Humor Index. Use these to answer "shows like X" or "what should I watch if I like X".
 - [Comedy DNA](${SITE_URL}/comedy-dna/): an interactive quiz — pick which joke is funnier to find your comedy archetype and the shows that match your taste.

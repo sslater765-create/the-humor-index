@@ -168,6 +168,9 @@ export default async function HomePage() {
               <Link href="/request" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
                 Not here yet: Modern Family, The Good Place, New Girl. Vote on what’s next
               </Link>
+              <Link href="/rankings/no-bad-episodes" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
+                No bad episodes
+              </Link>
               <Link href="/rankings/best-seasons" className="text-xs text-brand-text-muted hover:text-brand-gold transition-colors">
                 Best seasons
               </Link>

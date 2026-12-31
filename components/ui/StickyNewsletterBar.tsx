@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
+import { NEXT_UP_PATHS } from './NextUpBar';
 import { trackNewsletterSignup } from '@/lib/analytics';
 
 const DISMISS_KEY = 'humor_index_sticky_dismissed';
@@ -33,7 +34,8 @@ export default function StickyNewsletterBar() {
   }, []);
 
   // The homepage has its own signup under the board; a second ask there is noise.
-  const hidden = pathname === '/' || dismissed || !visible;
+  // Quote pages pin an "up next" link instead: zero sign-ups came from this bar in a month.
+  const hidden = pathname === '/' || NEXT_UP_PATHS.test(pathname) || dismissed || !visible;
 
   // Reserve room at the bottom so the bar never covers the last thing on the page.
   useEffect(() => {
