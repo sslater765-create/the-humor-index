@@ -14,9 +14,9 @@ export default function PageHeader({ label, title, subtitle, children, width = '
         {label && (
           <p className="text-xs uppercase tracking-widest text-brand-text-muted mb-2">{label}</p>
         )}
-        <h1 className="text-2xl sm:text-3xl font-medium text-brand-text-primary">{title}</h1>
+        <h1 className="font-serif italic text-3xl sm:text-5xl leading-[1.08] text-brand-text-primary text-balance">{title}</h1>
         {subtitle && (
-          <p className="mt-2 text-brand-text-secondary text-sm">{subtitle}</p>
+          <p className="mt-3 max-w-3xl text-brand-text-secondary text-sm sm:text-base leading-relaxed">{subtitle}</p>
         )}
         {children && <div className="mt-4">{children}</div>}
       </div>

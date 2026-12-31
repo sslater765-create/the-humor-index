@@ -3,6 +3,7 @@ import { getAllShows, getEpisodes } from './data';
 import { ShowScore } from './types';
 import { formatIndex } from './scoring';
 import { rankable } from './scale';
+import { withoutClips } from './clipShows';
 
 export interface SiteStats {
   showCount: number;        // scored shows, current model + awaiting rescore
@@ -79,7 +80,7 @@ export const getRankedEpisodeScores = cache(async (): Promise<number[]> => {
   const { leaderboard } = await getSiteStats();
   const out: number[] = [];
   for (const s of leaderboard) {
-    try { for (const e of await getEpisodes(s.slug)) if (e.humor_index > 0) out.push(e.humor_index); } catch { /* none */ }
+    try { for (const e of withoutClips(s.slug, await getEpisodes(s.slug))) if (e.humor_index > 0) out.push(e.humor_index); } catch { /* none */ }
   }
   return out.sort((a, b) => a - b);
 });

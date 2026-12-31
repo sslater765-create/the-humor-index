@@ -305,3 +305,25 @@ export async function getShowQuotes(slug: string, limit = 50, perEpisode = 3): P
     characterPages,
   };
 }
+
+/**
+ * Subjects that read badly out of context at the top of a page, or beside an
+ * ad. The joke keeps its score and its place on every list; it just isn't the
+ * one line used to sell an episode. Picking the next-best line costs nothing.
+ */
+const NOT_A_HEADLINE = /\b(shoot(?:er|ing|ings)?|shot (?:himself|herself|her|him)|gunman|massacre|killed|murder\w*|suicid\w*|rap(?:e|ed|ist)|molest\w*|nazis?|hitler|holocaust|terroris\w*|9\/11|abortion|cancer|aids|slave\w*|lynch\w*|retard\w*|fag\w*|n-word|fat (?:kids?|children)|pedophil\w*|fuck\w*|cunt\w*|cock\w*|whore\w*)\b/i;
+
+/** The best line in an episode that works as its headline, or null. */
+export async function headlineLine(slug: string, season: number, episode: number) {
+  const detail = await getEpisodeDetail(slug, season, episode);
+  const ranked = [...(detail?.jokes ?? [])].sort((a, b) => (b.craft_total + b.impact_score) - (a.craft_total + a.impact_score));
+  for (const j of ranked) {
+    if (!j.text || isNarration(j.text, j.characters ?? []) || isStageDirection(j.text)) continue;
+    const text = cleanJokeText(splitContext(j.text).line);
+    // One speaker, one line: an exchange needs names the headline has no room for.
+    if (text.includes(' / ') || /\[|^['"\u2018\u201C]|:\s*['"\u2018\u201C]/.test(text) || text.length < 15 || text.length > 160) continue;
+    if (NOT_A_HEADLINE.test(j.text)) continue;
+    return { text, who: j.characters?.[0], craft: j.craft_total, impact: j.impact_score };
+  }
+  return null;
+}

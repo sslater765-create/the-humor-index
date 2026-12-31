@@ -9,6 +9,8 @@ import { SITE_URL } from '@/lib/site';
 import { charImageSrc } from '@/lib/charImage';
 import { rankable, isAwaitingRescore } from '@/lib/scale';
 import ScaleNote from '@/components/ui/ScaleNote';
+import { isClipEpisode } from '@/lib/clipShows';
+import { headlineLine } from '@/lib/quotes';
 import { getTier } from '@/lib/tiers';
 import { getMovies, getMovie, shortTitle } from '@/lib/movies';
 import MiniLaughMap from '@/components/movies/MiniLaughMap';
@@ -78,7 +80,7 @@ export default async function RankingsPage() {
     try {
       const episodes = await getEpisodes(show.slug);
       for (const ep of episodes) {
-        if (ep.humor_index > 0) {
+        if (ep.humor_index > 0 && !isClipEpisode(show.slug, ep.season, ep.episode_number)) {
           allEpisodes.push({
             showName: show.name,
             showSlug: show.slug,
@@ -134,29 +136,8 @@ export default async function RankingsPage() {
   // rather than just the global craft+impact leader.
   const heroEp = topEpisodes[0];
   const heroShow = heroEp ? analyzedShows.find(s => s.slug === heroEp.showSlug) : null;
-  let heroTopJoke: TopJoke | null = null;
-  if (heroEp) {
-    try {
-      const detail = await getEpisodeDetail(heroEp.showSlug, heroEp.season, heroEp.episode_number);
-      if (detail?.jokes?.length) {
-        let bestScore = 0;
-        for (const j of detail.jokes) {
-          const s = (j.craft_total || 0) + (j.impact_score || 0);
-          if (s > bestScore && j.text) {
-            bestScore = s;
-            heroTopJoke = {
-              text: j.text,
-              characters: j.characters || [],
-              craft_total: j.craft_total,
-              impact_score: j.impact_score,
-              showName: heroEp.showName,
-              episodeTitle: heroEp.title,
-            };
-          }
-        }
-      }
-    } catch { /* fall back to no pull quote */ }
-  }
+  // Best line that also works out of context: this is the first joke on the page.
+  const heroLine = heroEp ? await headlineLine(heroEp.showSlug, heroEp.season, heroEp.episode_number) : null;
 
   // Top + bottom characters — pull from canonical characters.json per show (already de-duped + merged)
   const allCharacters: TopCharacter[] = [];
@@ -256,13 +237,13 @@ export default async function RankingsPage() {
               </h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-6 sm:gap-10 items-end">
-                {heroTopJoke && (
+                {heroLine && (
             <blockquote className="border-l-2 border-brand-gold/70 pl-4 max-w-2xl">
               <p className="text-sm sm:text-base text-white/85 italic leading-relaxed line-clamp-3">
-                &ldquo;{heroTopJoke.text}&rdquo;
+                &ldquo;{heroLine.text}&rdquo;
               </p>
               <footer className="mt-2 text-[11px] text-brand-text-muted uppercase tracking-widest">
-                {heroTopJoke.characters[0] || 'Top joke'} &middot; craft {heroTopJoke.craft_total.toFixed(1)} &middot; impact {heroTopJoke.impact_score.toFixed(1)}
+                {heroLine.who || 'Top joke'} &middot; craft {heroLine.craft.toFixed(1)} &middot; impact {heroLine.impact.toFixed(1)}
               </footer>
             </blockquote>
           )}
@@ -313,7 +294,7 @@ export default async function RankingsPage() {
           href="/rankings/funniest-episodes"
           className="block text-center text-sm text-brand-text-muted hover:text-brand-gold transition-colors py-2"
         >
-          View the full episode leaderboard — all {allEpisodes.length} ranked →
+          All {allEpisodes.length.toLocaleString()} episodes, ranked →
         </Link>
 
         {/* SECTION DIVIDER — magazine-y page break */}
@@ -335,15 +316,15 @@ export default async function RankingsPage() {
               href="/movies"
               className="block bg-brand-card border border-brand-border rounded-xl p-6 sm:p-7 hover:border-brand-gold/40 transition-colors group lg:col-span-2"
             >
-              <div className="grid sm:grid-cols-[1fr_1.2fr] gap-6 items-center">
-                <div>
+              <div className="grid grid-cols-[minmax(0,1fr)] sm:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] gap-6 items-center">
+                <div className="min-w-0">
                   <p className="text-[11px] uppercase tracking-[0.3em] text-brand-gold font-medium mb-1">New · Movies</p>
                   <h2 className="font-serif text-2xl text-brand-text-primary group-hover:text-brand-gold transition-colors">The Funniest Comedy Movies</h2>
                   <ol className="mt-4 space-y-2">
                     {movies.slice(0, 5).map(m => (
                       <li key={m.slug} className="flex items-baseline gap-3 text-sm">
                         <span className="font-mono text-brand-text-muted w-5">{m.rank}</span>
-                        <span className="text-brand-text-primary flex-1 truncate">{shortTitle(m.title)} <span className="text-brand-text-muted">({m.year})</span></span>
+                        <span className="text-brand-text-primary flex-1 min-w-0 truncate">{shortTitle(m.title)} <span className="text-brand-text-muted">({m.year})</span></span>
                         <span className="font-mono text-brand-gold">{formatIndex(m.humor_index)}</span>
                       </li>
                     ))}

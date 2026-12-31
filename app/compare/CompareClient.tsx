@@ -226,7 +226,7 @@ export default function CompareClient({ shows: tvShows, movies = [], dnaBySlug }
                     </p>
                   ) : tied ? (
                     <p className="text-sm text-brand-text-secondary font-serif italic">
-                      Within the noise floor — {diff.toFixed(1)} points separates them. Statistically tied.
+                      {diff.toFixed(1)} points apart, inside the margin of error. Statistically tied.
                     </p>
                   ) : (
                     <p className="text-sm text-brand-text-secondary font-serif italic">
@@ -285,7 +285,7 @@ export default function CompareClient({ shows: tvShows, movies = [], dnaBySlug }
             <section>
               <p className="text-xs uppercase tracking-widest text-brand-text-muted mb-2">Comedy DNA</p>
               <p className="font-serif italic text-xl text-brand-text-primary mb-5">
-                The joke-type fingerprint — what each show is actually made of.
+                The joke-type fingerprint: what each show is made of.
               </p>
               <JokeTypesCompareChart
                 showAName={showA.name}

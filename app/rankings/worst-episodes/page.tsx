@@ -1,3 +1,4 @@
+import { withoutClips } from '@/lib/clipShows';
 import Link from 'next/link';
 import { getAllShows, getEpisodes } from '@/lib/data';
 import PageHeader from '@/components/layout/PageHeader';
@@ -30,7 +31,7 @@ export default async function WorstEpisodesPage() {
   const allEpisodes: RankedEpisode[] = [];
   for (const show of shows) {
     try {
-      const episodes = await getEpisodes(show.slug);
+      const episodes = withoutClips(show.slug, await getEpisodes(show.slug));
       for (const ep of episodes) {
         if (ep.humor_index <= 0) continue;
         allEpisodes.push({

@@ -89,8 +89,8 @@ export default function Footer() {
       </div>
 
       {/* Footer links */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
+        <div className="flex flex-col lg:flex-row lg:items-center gap-3 lg:gap-6">
           <span className="text-sm text-brand-text-secondary font-medium">
             THE HUMOR INDEX: comedy analytics, not corporate sponsorship
           </span>
@@ -115,7 +115,7 @@ export default function Footer() {
             </a>
           </div>
         </div>
-        <div className="flex flex-wrap gap-x-6 gap-y-2 justify-center">
+        <div className="order-first grid grid-cols-3 sm:flex sm:flex-wrap gap-x-6 sm:gap-y-3">
           <Link href="/shows" className="text-xs text-brand-text-muted hover:text-brand-text-secondary transition-colors">
             TV
           </Link>

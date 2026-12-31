@@ -70,7 +70,7 @@ export default function JokeRow({ joke, isStandout, showSlug }: Props) {
                     <Link
                       key={c}
                       href={characterHref(showSlug, c)!}
-                      className="text-[11px] text-brand-text-muted border border-brand-border rounded px-1.5 py-0.5 hover:text-brand-gold hover:border-brand-gold/50 transition-colors"
+                      className="min-h-[24px] text-[11px] text-brand-text-muted border border-brand-border rounded px-1.5 py-0.5 hover:text-brand-gold hover:border-brand-gold/50 transition-colors"
                       onClick={e => e.stopPropagation()}
                     >
                       {c}

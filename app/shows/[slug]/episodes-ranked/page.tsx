@@ -1,3 +1,4 @@
+import { isClipEpisode, withoutClips } from '@/lib/clipShows';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getShow, getEpisodes } from '@/lib/data';
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!show) return {};
   let count = 0;
   try {
-    count = (await getEpisodes(params.slug)).length;
+    count = withoutClips(params.slug, await getEpisodes(params.slug)).length;
   } catch { /* none */ }
   return {
     title: `The Funniest ${show.name} Episodes: All ${count}, Ranked Best to Worst`,
@@ -49,8 +50,11 @@ export default async function EpisodesRankedPage({ params }: { params: { slug: s
   if (!show) notFound();
 
   let episodes: Awaited<ReturnType<typeof getEpisodes>> = [];
+  let clips: typeof episodes = [];
   try {
     episodes = await getEpisodes(params.slug);
+    clips = episodes.filter(e => isClipEpisode(params.slug, e.season, e.episode_number));
+    episodes = withoutClips(params.slug, episodes);
   } catch { /* none */ }
   if (episodes.length === 0) notFound();
 
@@ -91,7 +95,7 @@ export default async function EpisodesRankedPage({ params }: { params: { slug: s
       <PageHeader
         label="Episode Rankings"
         title={`All ${show.name} Episodes, Ranked`}
-        subtitle={`Every ${ranked.length} ${show.name} episode scored by the Humor Index — joke density, craft, and impact. Best to worst.`}
+        subtitle={`Every ${ranked.length} ${show.name} episode scored by the Humor Index for joke density, craft and impact. Best to worst.`}
       />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8">
@@ -150,6 +154,17 @@ export default async function EpisodesRankedPage({ params }: { params: { slug: s
             </Link>
           ))}
         </div>
+
+        {clips.length > 0 && (
+          <p className="mt-6 text-sm text-brand-text-muted leading-relaxed">
+            Not ranked, because they replay jokes from earlier episodes:{' '}
+            {clips.map((e, i) => (
+              <span key={`${e.season}-${e.episode_number}`}>{i > 0 && ', '}
+                <Link href={`/shows/${params.slug}/${e.season}/${e.episode_number}`} className="text-brand-text-secondary hover:text-brand-gold">{e.title}</Link>
+              </span>
+            ))}.
+          </p>
+        )}
 
         <div className="mt-10 border-t border-brand-border pt-6 text-sm text-brand-text-muted">
           See also the{' '}

@@ -15,7 +15,7 @@ export default function MovieLists({ current, className = '' }: { current?: stri
     <nav aria-label="Movie rankings" className={`flex flex-wrap gap-2 ${className}`}>
       {LISTS.filter(l => l.href !== current).map(l => (
         <Link key={l.href} href={l.href}
-          className="text-xs px-3.5 py-2 rounded-full border border-brand-border text-brand-text-secondary hover:text-brand-gold hover:border-brand-gold/50">
+          className="inline-flex items-center text-xs px-3.5 py-2 rounded-full border border-brand-border text-brand-text-secondary hover:text-brand-gold hover:border-brand-gold/50">
           {l.label} →
         </Link>
       ))}

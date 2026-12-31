@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!show) return {};
   return {
     title: `${show.name} Humor Index Explorer: Score Any Season or Episode Cut`,
-    description: `Pick any seasons or episodes of ${show.name} and see the average Humor Index of that cut, with 95% confidence intervals. Compare eras, isolate a hot streak, or drop a weak season — every episode scored by AI.`,
+    description: `Pick any seasons or episodes of ${show.name} and see the average Humor Index of that cut, with 95% confidence intervals. Compare eras, isolate a hot streak, or drop a weak season. Every episode scored by AI.`,
     alternates: { canonical: `${SITE_URL}/shows/${params.slug}/explore/` },
     openGraph: {
       title: `${show.name} Humor Index Explorer`,
@@ -101,7 +101,7 @@ export default async function ExplorePage({ params }: { params: { slug: string }
       <PageHeader
         label="Humor Index Explorer"
         title={`Build Any Cut of ${show.name}`}
-        subtitle={`Select seasons or episodes and see the average Humor Index of that slice — with 95% confidence intervals. Every episode scored by AI.`}
+        subtitle={`Select seasons or episodes and see the average Humor Index of that slice, with 95% confidence intervals. Every episode scored by AI.`}
       />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8">

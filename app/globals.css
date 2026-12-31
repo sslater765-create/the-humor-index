@@ -38,6 +38,8 @@ a, button {
 @media (max-width: 640px) {
   button, a, select {
     min-height: 44px;
+    /* Keep the text in the middle of the taller box, not at its top edge. */
+    align-content: center;
   }
 }
 

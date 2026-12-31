@@ -239,7 +239,7 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
         <span>Humor Index</span>
         {COLS.map(c => (
           c.key === 'imdb'
-            ? <Link key={c.key} href="/rankings/index-vs-imdb/" title={isMovies ? 'IMDb user rating for the film.' : 'Average IMDb episode rating: what viewers felt. The Index and IMDb barely move together; see where they disagree.'} className="underline decoration-dotted underline-offset-2 hover:text-brand-gold">{c.label}</Link>
+            ? <Link key={c.key} href={isMovies ? '/movies/index-vs-imdb/' : '/rankings/index-vs-imdb/'} title={isMovies ? 'IMDb user rating for the film.' : 'Average IMDb episode rating: what viewers felt. The Index and IMDb barely move together; see where they disagree.'} className="underline decoration-dotted underline-offset-2 hover:text-brand-gold">{c.label}</Link>
             : <span key={c.key}>{c.label}</span>
         ))}
       </div>

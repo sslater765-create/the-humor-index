@@ -3,7 +3,11 @@ import { getJokeRoulette } from '@/lib/data';
 import JokeRoulette from '@/components/home/JokeRoulette';
 
 export default async function NotFound() {
-  const roulette = await getJokeRoulette();
+  // Next embeds this page in the HTML of every other page, so keep it to a
+  // dozen lines spread across the pool: the full pool added 220 KB to each one.
+  const pool = await getJokeRoulette();
+  const step = Math.max(1, Math.floor(pool.length / 12));
+  const roulette = pool.filter((_, i) => i % step === 0).slice(0, 12);
   return (
     <div className="max-w-2xl mx-auto px-4 sm:px-6 py-24 text-center">
       <p className="font-mono text-6xl text-brand-gold mb-4">404</p>

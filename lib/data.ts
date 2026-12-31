@@ -1,3 +1,4 @@
+import { episodeTitle } from './episodeTitles';
 import { applyCharacterOverride } from './characterOverrides';
 import { cache } from 'react';
 import { ShowScore, SeasonScore, EpisodeScore, EpisodeDetail, CharacterProfile } from './types';
@@ -48,7 +49,8 @@ export async function getSeasons(slug: string): Promise<SeasonScore[]> {
 
 export const getEpisodes = cache(async (slug: string): Promise<EpisodeScore[]> => {
   try {
-    return readJson<EpisodeScore[]>(`${slug}/episodes.json`);
+    return readJson<EpisodeScore[]>(`${slug}/episodes.json`)
+      .map(e => ({ ...e, title: episodeTitle(slug, e.season, e.episode_number, e.title) }));
   } catch {
     return [];
   }
@@ -62,7 +64,8 @@ export async function getEpisodeDetail(
   const s = String(season).padStart(2, '0');
   const e = String(episode).padStart(2, '0');
   try {
-    return readJson<EpisodeDetail>(`${slug}/s${s}e${e}.json`);
+    const d = readJson<EpisodeDetail>(`${slug}/s${s}e${e}.json`);
+    return { ...d, title: episodeTitle(slug, season, episode, d.title) };
   } catch {
     return null;
   }

@@ -1,3 +1,4 @@
+import { withoutClips } from '@/lib/clipShows';
 import Link from 'next/link';
 import { getSiteStats } from '@/lib/siteStats';
 import { getEpisodes, getTopJokes, type TopJoke } from '@/lib/data';
@@ -29,7 +30,7 @@ export default async function CardsPage() {
   // Top episode scorecards across all scored shows.
   const eps: Array<{ show: string; slug: string; season: number; ep: number; title: string; hi: number; craft: number; impact: number; jokes: number }> = [];
   for (const s of stats.leaderboard) {
-    const list = await getEpisodes(s.slug);
+    const list = withoutClips(s.slug, await getEpisodes(s.slug));
     for (const e of list) {
       eps.push({ show: s.name, slug: s.slug, season: e.season, ep: e.episode_number, title: e.title, hi: e.humor_index, craft: e.avg_craft, impact: e.avg_impact, jokes: e.total_jokes });
     }

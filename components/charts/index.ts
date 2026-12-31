@@ -4,5 +4,5 @@ export { default as CharacterBubbleChart } from './CharacterBubbleChart';
 export { default as CharacterBarChart } from './CharacterBarChart';
 export { default as RadarCompareChart } from './RadarCompareChart';
 export { default as ComedyDNADonut } from './ComedyDNADonut';
-export { default as HeatmapGrid } from './HeatmapGrid';
+export { default as EpisodeGrid } from './EpisodeGrid';
 export { default as JokeTypesCompareChart } from './JokeTypesCompareChart';

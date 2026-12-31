@@ -1,3 +1,4 @@
+import { withoutClips } from '@/lib/clipShows';
 import Link from 'next/link';
 import PageHeader from '@/components/layout/PageHeader';
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd';
@@ -20,7 +21,7 @@ export default async function MostRewatchablePage() {
   const rows: Row[] = [];
   for (const s of rankable(await getAllShows())) {
     let eps;
-    try { eps = await getEpisodes(s.slug); } catch { continue; }
+    try { eps = withoutClips(s.slug, await getEpisodes(s.slug)); } catch { continue; }
     for (const e of eps) {
       if (!(e.humor_index > 0)) continue;
       const d = await getEpisodeDetail(s.slug, e.season, e.episode_number).catch(() => null);

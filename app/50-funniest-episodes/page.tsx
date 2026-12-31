@@ -1,3 +1,4 @@
+import { withoutClips } from '@/lib/clipShows';
 import Link from 'next/link';
 import { getAllShows, getEpisodes } from '@/lib/data';
 import { formatIndex, byHumorIndexDesc } from '@/lib/scoring';
@@ -42,7 +43,7 @@ export default async function FunniestEpisodesPage() {
   const all: Row[] = [];
   for (const s of shows) {
     try {
-      const eps = await getEpisodes(s.slug);
+      const eps = withoutClips(s.slug, await getEpisodes(s.slug));
       for (const e of eps) {
         if (e.humor_index > 0) {
           all.push({

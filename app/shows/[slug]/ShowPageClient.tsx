@@ -11,10 +11,11 @@ import Link from 'next/link';
 import TabBar from '@/components/ui/TabBar';
 import { getTier } from '@/lib/tiers';
 import { isAwaitingRescore } from '@/lib/scale';
+import { withoutClips } from '@/lib/clipShows';
 import EpisodeRow from '@/components/ui/EpisodeRow';
 import { formatIndex, scoreToColor } from '@/lib/scoring';
 import { charImageSrc } from '@/lib/charImage';
-import { EpisodeArcChart, SeasonBarChart, CharacterBubbleChart, CharacterBarChart, ComedyDNADonut, HeatmapGrid } from '@/components/charts';
+import { EpisodeArcChart, SeasonBarChart, CharacterBubbleChart, CharacterBarChart, ComedyDNADonut, EpisodeGrid } from '@/components/charts';
 
 const TABS = [
   { id: 'overview', label: 'Overview' },
@@ -83,8 +84,9 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
 
       {/* Overview Tab */}
       {activeTab === 'overview' && (() => {
-        const top5 = [...episodes].sort(byHumorIndexDesc).slice(0, 5);
-        const bottom3 = [...episodes].sort((a, b) => a.humor_index - b.humor_index).slice(0, 3);
+        const rankedEps = withoutClips(show.slug, episodes);
+        const top5 = [...rankedEps].sort(byHumorIndexDesc).slice(0, 5);
+        const bottom3 = [...rankedEps].sort((a, b) => a.humor_index - b.humor_index).slice(0, 3);
         const avgIndex = episodes.length > 0
           ? episodes.reduce((sum, e) => sum + e.humor_index, 0) / episodes.length
           : 0;
@@ -230,7 +232,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
                   </div>
                 </div>
                 <p className="text-[11px] text-brand-text-muted mt-3">
-                  Like baseball&apos;s WAR — measures total comedy value above a &quot;replacement-level&quot; baseline (craft 6.0, impact 6.0). Higher = more valuable.
+                  Like baseball&apos;s WAR: it measures total comedy value above a &quot;replacement-level&quot; baseline (craft 6.0, impact 6.0). Higher = more valuable.
                 </p>
               </div>
             )}
@@ -259,11 +261,11 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
             )}
 
             {/* Charts */}
-            <EpisodeArcChart episodes={episodes} showName={show.name} />
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <EpisodeArcChart episodes={episodes} showName={show.name} />
               <SeasonBarChart seasons={seasons} showName={show.name} />
-              <HeatmapGrid episodes={episodes} seasons={seasons} showName={show.name} />
-            </div>
+              </div>
+            <EpisodeGrid episodes={episodes} show={show} />
           </motion.div>
         );
       })()}
@@ -322,7 +324,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
           <div className="bg-brand-card border border-brand-border rounded-xl overflow-hidden">
             <div className="px-4 py-3 border-b border-brand-border">
               <p className="text-xs uppercase tracking-widest text-brand-text-muted">
-                {selectedSeason === 'all' ? `All ${seasonEpisodes.length} episodes` : `Season ${selectedSeason} — ${seasonEpisodes.length} episodes`}{episodeSort === 'airdate' ? ', in air date order' : `, ranked by ${sortLabel}`}
+                {selectedSeason === 'all' ? `All ${seasonEpisodes.length} episodes` : `Season ${selectedSeason}: ${seasonEpisodes.length} episodes`}{episodeSort === 'airdate' ? ', in air date order' : `, ranked by ${sortLabel}`}
               </p>
             </div>
             <div className="divide-y divide-brand-border/50">

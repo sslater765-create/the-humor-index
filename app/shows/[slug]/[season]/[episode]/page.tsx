@@ -8,6 +8,7 @@ import RankedRail from '@/components/ads/RankedRail';
 import { formatIndex, parseStandoutIds, byHumorIndexDesc } from '@/lib/scoring';
 import { getTier } from '@/lib/tiers';
 import { isAwaitingRescore } from '@/lib/scale';
+import { isClipEpisode, withoutClips } from '@/lib/clipShows';
 import { SHOW_SLUGS } from '@/lib/constants';
 import ScoreCard from '@/components/ui/ScoreCard';
 import ScoreGauge from '@/components/ui/ScoreGauge';
@@ -103,6 +104,13 @@ export async function generateMetadata({
   };
 }
 
+function insightHolds(d: { slug: string; total_jokes: number }): boolean {
+  const text = (d as { insight?: string }).insight;
+  if (!text || !isAwaitingRescore(d.slug)) return false;
+  const n = text.match(/(\d+) (?:total )?jokes/);
+  return !n || Math.abs(Number(n[1]) - d.total_jokes) <= 3;
+}
+
 export default async function EpisodePage({
   params,
 }: {
@@ -120,7 +128,8 @@ export default async function EpisodePage({
 
   if (!show || !detail) notFound();
 
-  const allEpisodes = episodes.sort(byHumorIndexDesc);
+  const isClip = isClipEpisode(params.slug, seasonNum, episodeNum);
+  const allEpisodes = withoutClips(params.slug, episodes).sort(byHumorIndexDesc);
   const rank = allEpisodes.findIndex(e => e.season === seasonNum && e.episode_number === episodeNum) + 1;
 
   // Find next/prev episodes in season order
@@ -266,9 +275,10 @@ export default async function EpisodePage({
             <p className="text-sm text-brand-text-muted mt-1">
               Ranked{' '}
               <span className="font-mono text-brand-gold">#{rank}</span>{' '}
-              out of {episodes.length} episodes in {show.name}
+              out of {allEpisodes.length} episodes in {show.name}
             </p>
           )}
+          {isClip && <p className="text-sm text-brand-text-muted mt-1">Clip show, not ranked</p>}
         </div>
       </div>
 
@@ -281,8 +291,9 @@ export default async function EpisodePage({
           </p>
         )}
 
-        {/* AI insight one-liner */}
-        {(detail as any).insight && (
+        {/* AI insight one-liner. Written against the earlier model's numbers, so it
+            only runs on shows still on that model, and only if its joke count holds. */}
+        {insightHolds(detail) && (
           <p className="text-sm italic text-brand-gold/90 leading-relaxed mb-4 border-l-2 border-brand-gold/40 pl-3">
             {(detail as any).insight}
           </p>
@@ -380,11 +391,12 @@ export default async function EpisodePage({
       {/* Data-driven comedy summary — unique per episode */}
       <p className="text-sm text-brand-text-secondary leading-relaxed mb-8">
         {rank > 0 ? (
-          <>&ldquo;{detail.title}&rdquo; ranks <span className="text-brand-text-primary">#{rank} of {episodes.length}</span> {show.name} episodes on the Humor Index, scoring <span className="text-brand-gold font-mono">{formatIndex(detail.humor_index)}</span> — {epTier.label}. </>
+          <>&ldquo;{detail.title}&rdquo; ranks <span className="text-brand-text-primary">#{rank} of {allEpisodes.length}</span> {show.name} episodes on the Humor Index, scoring <span className="text-brand-gold font-mono">{formatIndex(detail.humor_index)}</span> ({epTier.label}). </>
         ) : (
-          <>&ldquo;{detail.title}&rdquo; scores <span className="text-brand-gold font-mono">{formatIndex(detail.humor_index)}</span> on the Humor Index — {epTier.label}. </>
+          <>&ldquo;{detail.title}&rdquo; scores <span className="text-brand-gold font-mono">{formatIndex(detail.humor_index)}</span> on the Humor Index ({epTier.label}). </>
         )}
-        {!isAwaitingRescore(params.slug) && allEpScores.length > 0 && (
+        {isClip && <>It isn&rsquo;t ranked, because it replays jokes from earlier episodes. </>}
+        {!isClip && !isAwaitingRescore(params.slug) && allEpScores.length > 0 && (
           <>That puts it in the <span className="text-brand-text-primary">{topShare(detail.humor_index, allEpScores)}</span> of all {allEpScores.length.toLocaleString()} episodes we rank. </>
         )}
         The episode packs <span className="text-brand-text-primary">{detail.total_jokes} scored jokes</span> at {detail.jpm.toFixed(1)} per minute, averaging {detail.avg_craft.toFixed(1)} on craft and {detail.avg_impact.toFixed(1)} on impact{topChar ? <>, with <span className="text-brand-text-primary">{topChar}</span> landing the most laughs</> : ''}. Every joke is ranked below with its individual craft and impact scores.
@@ -485,7 +497,7 @@ export default async function EpisodePage({
         <details className="group">
           <summary className="list-none cursor-pointer flex items-center justify-between mb-3 select-none">
             <p className="text-xs uppercase tracking-widest text-brand-text-muted">
-              All Jokes — {detail.jokes.length} analyzed
+              All {detail.jokes.length} jokes
             </p>
             <span className="text-xs text-brand-gold group-open:hidden">Show all ↓</span>
             <span className="text-xs text-brand-gold hidden group-open:inline">Hide ↑</span>
@@ -521,10 +533,10 @@ export default async function EpisodePage({
         {prevEp ? (
           <Link
             href={`/shows/${params.slug}/${prevEp.season}/${prevEp.episode_number}`}
-            className="group flex flex-col p-3 rounded-xl hover:bg-brand-surface transition-colors"
+            className="group flex min-w-0 flex-col p-3 rounded-xl hover:bg-brand-surface transition-colors"
           >
             <span className="text-xs text-brand-text-muted group-hover:text-brand-gold transition-colors">← Previous</span>
-            <span className="text-sm text-brand-text-secondary group-hover:text-brand-text-primary transition-colors truncate">
+            <span className="text-sm text-brand-text-secondary group-hover:text-brand-text-primary transition-colors line-clamp-2">
               S{prevEp.season}E{String(prevEp.episode_number).padStart(2, '0')}: {prevEp.title}
             </span>
           </Link>
@@ -532,10 +544,10 @@ export default async function EpisodePage({
         {nextEp ? (
           <Link
             href={`/shows/${params.slug}/${nextEp.season}/${nextEp.episode_number}`}
-            className="group flex flex-col items-end p-3 rounded-xl hover:bg-brand-surface transition-colors"
+            className="group flex min-w-0 flex-col items-end text-right p-3 rounded-xl hover:bg-brand-surface transition-colors"
           >
             <span className="text-xs text-brand-text-muted group-hover:text-brand-gold transition-colors">Next →</span>
-            <span className="text-sm text-brand-text-secondary group-hover:text-brand-text-primary transition-colors truncate">
+            <span className="text-sm text-brand-text-secondary group-hover:text-brand-text-primary transition-colors line-clamp-2">
               S{nextEp.season}E{String(nextEp.episode_number).padStart(2, '0')}: {nextEp.title}
             </span>
           </Link>
@@ -572,7 +584,7 @@ export default async function EpisodePage({
       {topEpisodes.length > 0 && (
         <section className="mt-10 border-t border-brand-border pt-6">
           <p className="text-xs uppercase tracking-widest text-brand-text-muted mb-3">
-            Top Episodes — {show.name}
+            Top {show.name} episodes
           </p>
           <div className="space-y-2">
             {topEpisodes.map((ep, i) => (

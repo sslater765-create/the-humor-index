@@ -304,7 +304,7 @@ export default async function CharacterPage({
                 </p>
               )}
               <p className="text-xs text-brand-text-muted mt-1">
-                {character.total_jokes} jokes across {epCount} episodes of {show.name}
+                {character.total_jokes.toLocaleString()} jokes across {epCount} episodes of {show.name}
               </p>
             </div>
           </div>
@@ -384,7 +384,7 @@ export default async function CharacterPage({
 
         {/* Data-driven summary — unique per character (SEO: "is X funny") */}
         <p className="text-sm text-brand-text-secondary leading-relaxed mb-8 max-w-2xl">
-          {character.name} delivers <span className="text-brand-text-primary">{character.total_jokes} scored jokes</span> across{' '}
+          {character.name} delivers <span className="text-brand-text-primary">{character.total_jokes.toLocaleString()} scored jokes</span> across{' '}
           {epCount} episodes of {show.name}, averaging {character.avg_craft.toFixed(1)} on craft and{' '}
           {character.avg_impact.toFixed(1)} on impact
           {character.war != null ? <> for a career WAR of <span className="text-brand-text-primary">{character.war.toFixed(1)}</span></> : ''}.
@@ -441,11 +441,11 @@ export default async function CharacterPage({
         {/* All jokes */}
         <section>
           <p className="text-xs uppercase tracking-widest text-brand-text-muted mb-1">
-            {capped ? `More of the funniest ${character.name} lines, #${standouts.length + 1} to #${JOKE_LIST_CAP}` : `All jokes — ${jokes.length} total`}
+            {capped ? `More of the funniest ${character.name} lines, #${standouts.length + 1} to #${JOKE_LIST_CAP}` : `All ${jokes.length} jokes`}
           </p>
           {capped && (
             <p className="text-xs text-brand-text-muted mb-3">
-              Ranked by craft and impact, from {jokes.length.toLocaleString()} scored lines. Every episode page lists the rest.
+              Ranked by craft and impact, from the {jokes.length.toLocaleString()} jokes {character.name} has a part in. Every episode page lists the rest.
             </p>
           )}
           <div className="space-y-2">
