@@ -2,6 +2,20 @@ import type { MovieJoke } from './movies';
 
 export type Line = { speaker?: string; line: string; note?: boolean };
 
+// A quotation, not the apostrophes in "It's ... you've".
+const HAS_QUOTE = /(?:^|[\s(,:])['‘“][^\s].{2,}?['’”](?=[\s.,!?;:)—]|$)/;
+const SPOKEN_START = /^(?:And|Or|But|So|Because|Was|If|Pretty)\b/;
+const SPOKEN_WORD = /\b(?:I|I'm|I'll|I've|I'd|you|you're|you've|your|we|we're|we've|we'll|my|me|us|our)\b/;
+const PLAIN_START = /^(?:It|They|There|That|This|He|She|Male|No|Not|What|Let|Every|Like)\b/;
+/** Speech that the stage-note test would otherwise catch. */
+function isSpoken(p: string, characters: string[]): boolean {
+  if (/:\s*["“'‘]/.test(p) || /^It's revealed/.test(p)) return false;
+  if (HAS_QUOTE.test(p)) return SPOKEN_START.test(p);
+  const first = p.split(/[\s'’,.]/)[0].toLowerCase();
+  if (characters.some(c => c.toLowerCase().split(' ').includes(first))) return false;
+  return PLAIN_START.test(p) || SPOKEN_WORD.test(p);
+}
+
 const QUOTED = /^['"‘“](.+?)['"’”][.!?]?$/;
 
 /**
@@ -66,7 +80,7 @@ export function jokeLines(rawText: string, characters: string[]): Line[] {
       continue;
     }
     // A description that carries a quote inside it reads as a stage note.
-    if (/['‘“].{4,}['’”]/.test(p) && /^[A-Z][a-z]+(?:'s)? [a-z]/.test(p)) {
+    if (!isSpoken(p, characters) && /['‘“].{4,}['’”]/.test(p) && /^[A-Z][a-z]+(?:'s)? [a-z]/.test(p)) {
       out.push({ line: p, note: true });
       continue;
     }
