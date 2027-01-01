@@ -19,6 +19,8 @@ import AdSlot from '@/components/ads/AdSlot';
 import RankedRail from '@/components/ads/RankedRail';
 import type { JokeType } from '@/lib/types';
 import NextUp from '@/components/ui/NextUp';
+import QuickPick from '@/components/comedy-dna/QuickPick';
+import { getShowDnaJokes } from '@/lib/data';
 import { nextForShow } from '@/lib/nextUp';
 import QuoteShare from '@/components/shows/QuoteShare';
 
@@ -94,6 +96,8 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
   if (!show) notFound();
   const data = await getShowQuotes(params.slug, LIMIT);
   if (data.quotes.length === 0) notFound();
+  // One face-off, a few jokes in: this show's jokes against other shows'.
+  const dna = await getShowDnaJokes(params.slug);
 
   const { quotes, totalJokes, totalEpisodes, topSpeakers, topEpisode, characterPages } = data;
   // Cartoon loops by rank: each cartoon plays once, on its highest-ranked line.
@@ -270,6 +274,13 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
           {quotes.map((q, qi) => (
             <Fragment key={`${q.season}-${q.episode}-${q.rank}`}>
             {/* One ad after the 10th quote, one after the 30th. */}
+            {qi === 5 && dna.show.length >= 3 && (
+              <li className="list-none">
+                <QuickPick jokes={[...dna.show, ...dna.others]} focus={params.slug} source="show_quotes" className="my-5"
+                  title={`Is ${show.name} your kind of funny?`}
+                  subtitle="Pick the funnier joke. A few picks and every show and film here gets a match for your taste." />
+              </li>
+            )}
             {(qi === 10 || qi === 30) && <li className="list-none"><AdSlot placement="in-article" className="my-2" /></li>}
             <li
               key={`${q.season}-${q.episode}-${q.rank}`}

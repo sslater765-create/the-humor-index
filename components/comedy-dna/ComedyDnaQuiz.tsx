@@ -11,13 +11,13 @@ import {
 } from '@/lib/comedyDna';
 import { MemeScene } from './MemeScene';
 import { MIN_PICKS, useDna } from './DnaProvider';
-import DnaResults, { type ResultPayload } from './DnaResults';
+import DnaResults, { PCT_PICKS, type ResultPayload } from './DnaResults';
 import WatchClip from '@/components/ui/WatchClip';
 import type { DnaClip } from '@/lib/dnaClips';
 import type { Clip } from '@/lib/clips';
 import { SITE_URL } from '@/lib/site';
 
-const N_BASE = 10, N_MAX = 30, N_STEP = 10;
+const N_BASE = 10;
 /** How long the "why it lands" note holds before the next pair. A tap skips it. */
 const REVEAL_MS = 2200;
 
@@ -34,12 +34,16 @@ function wholeSentences(why?: string): string {
   return end > 30 ? cut.slice(0, end + 1) : t;
 }
 
+const jumpTop = () => window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+
 function decodeChallenge(s: string): ResultPayload | null {
   try { return JSON.parse(decodeURIComponent(escape(atob(s)))) as ResultPayload; } catch { return null; }
 }
 
 /** Share of rounds that try for two jokes we have a TikTok of, while unseen ones last. */
 const CLIP_ROUNDS = 0.75;
+/** Longest line, in characters, for a newcomer's opening pair. */
+const OPENER_MAX = 90;
 
 export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdrops = {}, clips = {}, extras = [], titleClips = {} }: {
   quiz: QuizData; fingerprints: ShowFingerprint[]; posters?: Record<string, string>; backdrops?: Record<string, string>;
@@ -56,7 +60,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
   const dnaRef = useRef(dna);
   dnaRef.current = dna;
 
-  const [screen, setScreen] = useState<'play' | 'extend' | 'results'>('play');
+  const [screen, setScreen] = useState<'play' | 'results'>('play');
   const [cleanMode, setCleanMode] = useState(false);
   const [pairs, setPairs] = useState<Pair[]>([]);
   const [totalRounds, setTotalRounds] = useState(N_BASE);
@@ -67,6 +71,8 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
   const [challenger, setChallenger] = useState<ResultPayload | null>(null);
   /** Picks the visitor already had when this page opened (a returning player). */
   const [priorPicks, setPriorPicks] = useState<number | null>(null);
+  /** Bumped on each replay, so the page returns to the top. */
+  const [runId, setRunId] = useState(0);
   const revealTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const shareTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -87,10 +93,15 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
     const d = dnaRef.current; if (!d) return null;
     const opts = { clean: cleanRef.current, hard: hardRef.current, exclude: sessionIds.current };
     let p: [QuizJoke, QuizJoke] | null = null;
-    if (firstDeal.current || Math.random() < CLIP_ROUNDS) {
-      const seen = new Set(d.profile.seen);
-      p = nextPair(gamePool.filter(j => clips[j.id] && !seen.has(j.id)), d.profile, d.matches, opts);
+    const seen = new Set(d.profile.seen);
+    const withClip = gamePool.filter(j => clips[j.id] && !seen.has(j.id));
+    if (firstDeal.current && d.profile.picks < MIN_PICKS) {
+      // A newcomer's first pair: two short, clean lines, so nobody opens on the roughest joke in the pool.
+      const gentle = (j: QuizJoke) => !isEdgy(j) && j.text.length <= OPENER_MAX;
+      p = nextPair(withClip.filter(j => gentle(j) && clips[j.id].still), d.profile, d.matches, opts)
+        ?? nextPair(gamePool.filter(gentle), d.profile, d.matches, opts);
     }
+    if (!p && (firstDeal.current || Math.random() < CLIP_ROUNDS)) p = nextPair(withClip, d.profile, d.matches, opts);
     firstDeal.current = false;
     if (!p) p = nextPair(gamePool, d.profile, d.matches, opts);
     if (!p) return null;
@@ -109,8 +120,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
     const first = makePair(); if (!first) return;
     pairsRef.current = [first]; setPairs([first]);
     setTotalRounds(rounds); setCur(0); setPicks([]);
-    setScreen('play');
-    if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
+    setScreen('play'); setRunId(n => n + 1);
   }, [makePair, clearReveal]);
 
   // First pair: dealt once the saved profile has been read, so a returning
@@ -134,21 +144,20 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
     clearReveal();
     setScreen('results');
     try { window.history.replaceState(null, '', '#results'); } catch { /* ignore */ }
-    window.scrollTo({ top: 0 });
+    jumpTop();
   }, [clearReveal]);
 
   const topRef = useRef<HTMLDivElement>(null);
   const toTop = useCallback(() => {
     const el = topRef.current; if (!el) return;
-    if (el.getBoundingClientRect().top < 0) window.scrollTo({ top: 0 });
+    if (el.getBoundingClientRect().top < 0) jumpTop();
   }, []);
 
   const advance = useCallback((nextCur: number) => {
     clearReveal();
     toTop();
     if (nextCur >= totalRounds) {
-      if (totalRounds < N_MAX) { setScreen('extend'); window.scrollTo({ top: 0 }); trackEvent('cdna_reach_extend'); }
-      else openResults();
+      openResults();
       return;
     }
     if (!pairsRef.current[nextCur]) {
@@ -207,6 +216,14 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
     }
   }, [cur, revealing, makePair]);
 
+  // Jump to the top after a change of screen has rendered (a replay from the
+  // bottom of results used to leave the page scrolled into the six types).
+  const firstScreen = useRef(true);
+  useEffect(() => {
+    if (firstScreen.current) { firstScreen.current = false; return; }
+    jumpTop();
+  }, [screen, runId]);
+
   useEffect(() => () => {
     if (revealTimer.current) clearTimeout(revealTimer.current);
     if (shareTimer.current) clearTimeout(shareTimer.current);
@@ -249,8 +266,6 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
     return () => window.removeEventListener('keydown', h);
   }, [screen, choose, back, revealing, cur, advance]);
 
-  const btnPrimary = 'rounded-full bg-brand-gold text-brand-dark font-semibold px-5 py-3 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold';
-  const btnLine = 'rounded-full border border-brand-border text-brand-text-primary font-semibold px-5 py-3 transition hover:border-brand-text-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold';
 
   const R = pairs[cur];
   const done = picks.filter(p => p?.winner).length; // picks made this run
@@ -283,7 +298,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
             ) : returning && dna ? (
               <p>
                 Welcome back: {priorPicks} {priorPicks === 1 ? 'pick' : 'picks'} so far
-                {dna.hasProfile && dna.matches[0] ? <>, top match {dna.matches[0].name} <span className="font-mono text-brand-text-primary">{dna.matches[0].pct}%</span></> : null}.{' '}
+                {dna.hasProfile && dna.matches[0] ? <>, top match {dna.matches[0].name}{(priorPicks ?? 0) >= PCT_PICKS ? <> <span className="font-mono text-brand-text-primary">{dna.matches[0].pct}%</span></> : null}</> : null}.{' '}
                 {dna.hasProfile
                   ? <button onClick={() => { trackEvent('cdna_results_return'); openResults(); }} className="font-semibold text-brand-gold underline-offset-2 hover:underline">See my results</button>
                   : <>Tap the one that lands harder.</>}
@@ -340,14 +355,9 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
                         <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden><path d="M1 6l3 3 7-7" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
                         Your pick
                       </span>
-                    ) : !revealing && !bothClips ? (
+                    ) : !revealing ? (
                       <span className="hidden sm:flex absolute top-2 right-2.5 w-[22px] h-[22px] rounded-md bg-black/55 border border-white/25 text-white text-xs font-mono items-center justify-center" aria-hidden>{idx + 1}</span>
                     ) : null}
-                    {bothClips && !revealing && (
-                      <span className="absolute z-10 pointer-events-auto right-2.5 bottom-2 sm:bottom-2.5">
-                        <WatchClip variant="chip" clip={clips[j.id]} name={j.show ?? ''} spot="dna-card" className="bg-black/75 backdrop-blur-sm" />
-                      </span>
-                    )}
                   </span>
                   <span className="relative pointer-events-none flex flex-1 flex-col gap-2 px-4 py-3 sm:px-5 sm:py-4 min-h-[112px] sm:min-h-[140px]">
                     <span className="text-[15px] sm:text-[16.5px] font-semibold leading-snug">
@@ -356,6 +366,12 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
                     <span className="mt-auto text-xs text-brand-text-muted">
                       {[j.speaker, revealing ? j.ep : null, revealing && j.etitle ? `“${j.etitle}”` : null].filter(Boolean).join(' · ')}
                     </span>
+                    {/* The clip prints our score for the joke, so it is offered only after the pick. */}
+                    {chosen && clips[j.id] && (
+                      <span className="relative z-10 pointer-events-auto self-start" onClickCapture={holdReveal}>
+                        <WatchClip variant="chip" clip={clips[j.id]} name={j.show ?? ''} spot="dna-reveal" />
+                      </span>
+                    )}
                     {chosen && wholeSentences(j.why) && (
                       <span className="sm:hidden border-t border-brand-border pt-2 text-[13px] text-brand-text-secondary leading-relaxed line-clamp-4">
                         <span className="text-brand-teal font-semibold">Why it lands. </span>{wholeSentences(j.why)}
@@ -393,7 +409,6 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
                 )}
                 <div className="mt-2.5 flex items-center justify-between gap-3">
                   <span className="flex items-center gap-2" onClickCapture={holdReveal}>
-                    {clips[winner.id] && <WatchClip variant="chip" clip={clips[winner.id]} name={winner.show ?? ''} spot="dna-reveal" />}
                   <button type="button" onClick={() => shareThisPick(winner, loser)}
                     className="text-sm text-brand-text-secondary hover:text-brand-text-primary border border-brand-border hover:border-brand-text-muted rounded-full px-3.5 py-1.5 transition">
                     {shareCopied ? 'Copied' : <><span className="sm:hidden">Share</span><span className="hidden sm:inline">Share this matchup</span></>}
@@ -409,28 +424,6 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
           </div>
         </section>
       )}
-
-      {screen === 'extend' && (() => {
-        const nextTotal = Math.min(N_MAX, totalRounds + N_STEP);
-        const more = nextTotal - totalRounds;
-        return (
-          <section className="rounded-xl border border-brand-border bg-brand-card text-center px-6 py-10 animate-rise-in">
-            <p className="text-[11px] uppercase tracking-[0.25em] text-brand-gold mb-2">{totalRounds} picks in</p>
-            <h1 className="font-serif italic text-3xl sm:text-4xl mb-2">Your read is ready</h1>
-            <p className="text-brand-text-secondary max-w-md mx-auto mb-6">
-              That is enough to name your type.{more > 0 ? <> {more} more picks sharpen the show and film matches.</> : null}
-            </p>
-            <div className="flex gap-3 justify-center flex-wrap">
-              <button className={btnPrimary} onClick={openResults}>See my results</button>
-              {more > 0 && (
-                <button className={btnLine} onClick={() => { setTotalRounds(nextTotal); setScreen('play'); advanceAfterExtend(); }}>
-                  {more} more picks
-                </button>
-              )}
-            </div>
-          </section>
-        );
-      })()}
 
       {screen === 'results' && dna && (
         <DnaResults
@@ -449,13 +442,4 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
       )}
     </div>
   );
-
-  // After "more picks" the next pair has to exist before the play screen renders.
-  function advanceAfterExtend() {
-    if (!pairsRef.current[cur + 1]) {
-      const np = makePair();
-      if (np) { pairsRef.current = [...pairsRef.current, np]; setPairs(pairsRef.current); }
-    }
-    setCur(cur + 1);
-  }
 }

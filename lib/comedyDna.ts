@@ -161,7 +161,8 @@ export function whyText(show: { name: string; fp: number[] }, pref: number[], w:
   const overlap = mine.filter(t => show.fp[TI[t]] > meanFp[TI[t]]);
   const use = (overlap.length ? overlap : mine).slice(0, 2).map(t => TYPE_LABEL[t]);
   const phrase = use.length === 2 ? `${use[0]} and ${use[1]}` : (use[0] || 'this exact mix');
-  return `You leaned into ${phrase}. That's right in ${show.name}'s wheelhouse.`;
+  const title = show.name.replace(/ \(\d{4}\)$/, ''); // films carry their year
+  return `You leaned into ${phrase}. That's right in ${title}${/s$/i.test(title) ? '’' : '’s'} wheelhouse.`;
 }
 
 // For each archetype, the live show whose joke-type fingerprint matches it most

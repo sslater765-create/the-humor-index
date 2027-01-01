@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import { getShow, getCharacters, getCharacterJokes, getEpisodes } from '@/lib/data';
 import { isStageDirection, isNarration } from '@/lib/quotes';
 import NextUp from '@/components/ui/NextUp';
+import QuickPick from '@/components/comedy-dna/QuickPick';
+import { getShowDnaJokes } from '@/lib/data';
 import { nextForCharacter } from '@/lib/nextUp';
 import { cleanJokeText } from '@/lib/quotes';
 import { SHOW_SLUGS } from '@/lib/constants';
@@ -111,6 +113,8 @@ export default async function CharacterPage({
 
   const { character, jokes } = await getCharacterJokes(params.slug, characterName);
   if (!character) notFound();
+  // One face-off after the character's best lines: this show's jokes against other shows'.
+  const dna = await getShowDnaJokes(params.slug);
 
   // Other main characters from the same show: the next page for a visitor who
   // arrived from a search for one character's name.
@@ -499,6 +503,11 @@ export default async function CharacterPage({
           </div>
         </section>
 
+        {dna.show.length >= 3 && (
+          <QuickPick jokes={[...dna.show, ...dna.others]} focus={params.slug} source="character" className="mt-12"
+            title={`Is ${show.name} your kind of funny?`}
+            subtitle="Pick the funnier joke. A few picks and every show and film here gets a match for your taste." />
+        )}
         <NextUp items={await nextForCharacter(params.slug, character.name)} from="character" bar className="mt-12" />
 
         {castmates.length > 0 && (

@@ -18,6 +18,8 @@ import type { Clip } from '@/lib/clips';
 export interface ResultPayload { archeIdx: number; axes: number[]; shows: { name: string; slug: string; pct: number; href?: string }[]; }
 
 const TOP_N = 5;
+/** Below this many picks the matches are shown in order, without a percent: at ten picks the top few sit a point or two apart. */
+export const PCT_PICKS = 20;
 const POSTER = (p: string) => `https://image.tmdb.org/t/p/w154${p}`;
 
 function Emblem({ i, size }: { i: number; size: number }) {
@@ -180,9 +182,9 @@ export default function DnaResults({ quiz, fingerprints, posters, backdrops, cli
       x.fillStyle = tileText(st.c); x.font = '900 26px Inter, sans-serif'; x.textAlign = 'center'; x.fillText(st.m, 102, y + 42); x.textAlign = 'left';
       const bx = 160, bw = 850;
       x.fillStyle = '#2D2D2D'; roundRect(x, bx, y + 6, bw, 52, 10); x.fill();
-      x.fillStyle = '#1D9E75'; roundRect(x, bx, y + 6, bw * (s.pct / 100), 52, 10); x.fill();
+      if (showPct) { x.fillStyle = '#1D9E75'; roundRect(x, bx, y + 6, bw * (s.pct / 100), 52, 10); x.fill(); }
       x.fillStyle = '#F5F5F5'; x.font = '800 30px Inter, sans-serif'; x.fillText(fit(x, `${i + 1}. ${s.name}`, bw - 150), bx + 22, y + 44);
-      x.textAlign = 'right'; x.fillText(`${s.pct}%`, bx + bw - 20, y + 44); x.textAlign = 'left';
+      if (showPct) { x.textAlign = 'right'; x.fillText(`${s.pct}%`, bx + bw - 20, y + 44); x.textAlign = 'left'; }
     });
     x.fillStyle = '#A0A0A0'; x.font = '600 26px Inter, sans-serif'; x.fillText("What's yours?  thehumorindex.com/comedy-dna", 70, 1014);
   }
@@ -222,6 +224,8 @@ export default function DnaResults({ quiz, fingerprints, posters, backdrops, cli
   const btnPrimary = 'rounded-full bg-brand-gold text-brand-dark font-semibold px-5 py-3 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold';
   const btnLine = 'rounded-full border border-brand-border text-brand-text-primary font-semibold px-5 py-3 transition hover:border-brand-text-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold';
   const level = readLevel(totalPicks);
+  const showPct = totalPicks >= PCT_PICKS;
+  const an = (w: string) => (/^[aeiou]/i.test(w) ? 'an' : 'a');
   const top = result.all[0];
 
   const matchList = (title: string, rows: ShowMatch[], from: string) => (
@@ -241,12 +245,14 @@ export default function DnaResults({ quiz, fingerprints, posters, backdrops, cli
             <Link href={titleHref(s)} onClick={() => trackEvent('cdna_show_click', { slug: s.slug, from })} className="group min-w-0 flex-1">
               <span className="flex items-baseline justify-between gap-3">
                 <span className="truncate font-medium text-brand-text-primary group-hover:underline underline-offset-2">{s.name}</span>
-                <span className="font-mono text-sm tabular-nums text-brand-text-primary shrink-0">{s.pct}%</span>
+                {showPct && <span className="font-mono text-sm tabular-nums text-brand-text-primary shrink-0">{s.pct}%</span>}
               </span>
-              <span className="mt-1.5 block h-1.5 rounded-full bg-brand-border overflow-hidden" aria-hidden>
-                <span className="block h-full w-full origin-left rounded-full bg-brand-teal transition-transform duration-500 ease-out motion-reduce:transition-none"
-                  style={{ transform: `scaleX(${revealed ? s.pct / 100 : 0})`, transitionDelay: `${i * 50}ms` }} />
-              </span>
+              {showPct && (
+                <span className="mt-1.5 block h-1.5 rounded-full bg-brand-border overflow-hidden" aria-hidden>
+                  <span className="block h-full w-full origin-left rounded-full bg-brand-teal transition-transform duration-500 ease-out motion-reduce:transition-none"
+                    style={{ transform: `scaleX(${revealed ? s.pct / 100 : 0})`, transitionDelay: `${i * 50}ms` }} />
+                </span>
+              )}
             </Link>
           </li>
         ))}
@@ -275,7 +281,7 @@ export default function DnaResults({ quiz, fingerprints, posters, backdrops, cli
         <p className="text-lg text-brand-text-primary mt-2">{result.best.tag}</p>
         <p className="text-sm text-brand-text-muted mt-1">
           {result.conf === 'Leaning' ? 'A lean, not a lock' : `${result.conf} your type`}
-          {result.margin <= 0.18 ? <>, with a {result.second.name.replace(/^The /, '')} streak</> : null}
+          {result.margin <= 0.18 ? <>, with {an(result.second.name.replace(/^The /, ''))} {result.second.name.replace(/^The /, '')} streak</> : null}
         </p>
         <p className="max-w-xl mx-auto text-brand-text-secondary mt-4">{result.best.blurb}</p>
         <div className="flex gap-2.5 justify-center flex-wrap mt-6">
@@ -290,7 +296,12 @@ export default function DnaResults({ quiz, fingerprints, posters, backdrops, cli
       {/* Matches: a top five each for TV and films; the rest folds away. */}
       <div className="mt-10">
         <h2 className={h2}>Built for your taste</h2>
-        {top && <p className="text-brand-text-secondary mt-2 mb-6">{whyText(top, pref, weights, meanFp)} Your match now shows on every show and film page.</p>}
+        {top && (
+          <p className="text-brand-text-secondary mt-2 mb-6">
+            {whyText(top, pref, weights, meanFp)}{' '}
+            {showPct ? 'Your match now shows on every show and film page.' : `In order of fit. A percent for each comes at ${PCT_PICKS} picks; you have ${totalPicks}.`}
+          </p>
+        )}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-8">
           {result.tv.length > 0 && matchList('TV', result.tv, 'tv')}
           {result.films.length > 0 && matchList('Films', result.films, 'films')}
@@ -307,7 +318,7 @@ export default function DnaResults({ quiz, fingerprints, posters, backdrops, cli
                   <li key={s.slug} className="flex items-baseline gap-2.5 py-1 break-inside-avoid border-b border-brand-border/60">
                     <span className="font-mono text-xs text-brand-text-muted w-6 shrink-0 text-right">{i + 1}</span>
                     <Link href={titleHref(s)} onClick={() => trackEvent('cdna_show_click', { slug: s.slug, from: 'all' })} className="min-w-0 flex-1 truncate text-brand-text-primary hover:underline underline-offset-2">{s.name}</Link>
-                    <span className="font-mono tabular-nums text-brand-text-secondary shrink-0">{s.pct}%</span>
+                    {showPct && <span className="font-mono tabular-nums text-brand-text-secondary shrink-0">{s.pct}%</span>}
                   </li>
                 ))}
               </ol>
@@ -384,7 +395,9 @@ export default function DnaResults({ quiz, fingerprints, posters, backdrops, cli
         {top && (
           <>
             <h2 className={h2}>Start with {top.name}</h2>
-            <p className="text-brand-text-secondary mt-2 mb-5">Your closest match, at <span className="font-mono text-brand-text-primary">{top.pct}%</span>.</p>
+            <p className="text-brand-text-secondary mt-2 mb-5">
+              {showPct ? <>Your closest match, at <span className="font-mono text-brand-text-primary">{top.pct}%</span>.</> : <>Your closest match of the {result.all.length} shows and films we&apos;ve scored.</>}
+            </p>
             {titleClips[top.slug] && (
               <WatchClip clip={titleClips[top.slug]} name={top.name} image={backdrops[top.slug]} spot="dna-results-top" className="mb-5" />
             )}

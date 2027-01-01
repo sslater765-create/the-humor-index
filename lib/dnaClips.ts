@@ -39,7 +39,11 @@ function brief(note?: string): string | undefined {
  * clip out of the game: songs, montages and bits that need the picture.
  */
 /** A clip filed under a different line of the same bit as a pool joke: clip id to pool joke id. */
-const SAME_JOKE: Record<string, number> = { '7668692250154618125': 97581 };
+const SAME_JOKE: Record<string, number> = {
+  '7668692250154618125': 97581,  // Seinfeld, the soup line
+  '7667208156451278094': 194809, // Friends, "take thee, Rachel" (the pool has the recap's telling)
+  '7676855912438484255': 215679, // Sunny, "wild card" (the pool has the clip show's telling)
+};
 
 const CLIP_LINE: Record<string, string | null> = {
   '7672031810116701454': null, // 30 Rock, a song

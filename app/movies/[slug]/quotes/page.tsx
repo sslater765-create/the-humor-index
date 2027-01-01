@@ -10,6 +10,8 @@ import { jokeClips } from '@/lib/jokeClips';
 import AdSlot from '@/components/ads/AdSlot';
 import CopyQuote from '@/components/movies/CopyQuote';
 import { SITE_URL } from '@/lib/site';
+import QuickPick from '@/components/comedy-dna/QuickPick';
+import { getFilmDnaJokes } from '@/lib/dnaFilm';
 
 export const dynamic = 'force-static';
 
@@ -57,11 +59,18 @@ export default async function MovieQuotesPage({ params }: { params: { slug: stri
   const rank = all.find(x => x.slug === m.slug)?.rank;
   const next = await nextForMovie(m.slug);
   const clip = MOVIE_CLIPS[m.slug];
+  // One face-off, a few lines in: this film's jokes against other films'.
+  const dna = await getFilmDnaJokes(m.slug);
   const clips = jokeClips(m.slug, ranked.map(j => ({ key: j.id, text: j.text, score: j.score })));
   const row = (j: typeof ranked[number], i: number) => {
     const lines = jokeLines(j.text, j.characters);
     return (
       <li key={j.id}>
+        {i === 5 && dna.film.length > 0 && (
+          <QuickPick jokes={[...dna.film, ...dna.others]} focus={m.slug} source="movie_quotes" className="my-8"
+            title={`Is ${name} your kind of funny?`}
+            subtitle={`Pick the funnier line. A few picks and every film and show here gets a match for your taste.`} />
+        )}
         {i === 10 && <AdSlot placement="in-article" className="my-6" />}
         {i === 20 && <NextUp items={next} from="movie-quotes" spot="inline" heading={`More like ${name}`} className="my-8" />}
         <div className="rounded-xl border border-brand-border bg-brand-card p-4 flex gap-4">
