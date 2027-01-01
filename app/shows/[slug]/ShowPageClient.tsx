@@ -210,7 +210,7 @@ export default function ShowPageClient({ show, seasons, episodes: rawEpisodes, c
               <div className="bg-brand-card border border-brand-border rounded-xl p-4 text-center">
                 <p className="font-mono text-2xl text-brand-text-primary font-bold">{stdDev.toFixed(1)}</p>
                 <p className="text-[11px] text-brand-text-muted mt-1">Consistency (σ)</p>
-                <p className="text-[9px] text-brand-text-muted">lower = more consistent</p>
+                <p className="text-[11px] text-brand-text-muted">lower = more consistent</p>
               </div>
             </div>
 

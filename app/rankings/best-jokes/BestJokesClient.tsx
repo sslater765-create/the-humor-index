@@ -117,7 +117,7 @@ export default function BestJokesClient({ jokes }: { jokes: RankedJoke[] }) {
             </p>
             {joke.characters?.length > 0 && (
               <div className="flex items-center gap-1.5 mb-2">
-                {joke.characters.map(c => {
+                {Array.from(new Set(joke.characters)).map(c => {
                   const href = characterHref(joke.showSlug, c);
                   return href ? (
                     <Link

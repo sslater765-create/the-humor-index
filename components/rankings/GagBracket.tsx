@@ -121,7 +121,7 @@ export default function GagBracket({ gags }: { gags: BracketGag[] }) {
               <h2 className="font-serif text-2xl text-brand-text-primary">{ROUND_NAMES[r]}</h2>
               <span className={`text-xs ${r === open ? 'text-brand-gold' : 'text-brand-text-muted'}`}>{status(r)}</span>
             </div>
-            <div className="grid gap-3 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {Array.from({ length: list.length / 2 }, (_, m) => {
                 const a = list[2 * m], b = list[2 * m + 1];
                 if (!a || !b) return null;
@@ -133,7 +133,7 @@ export default function GagBracket({ gags }: { gags: BracketGag[] }) {
                 const total = va + vb;
                 const showSplit = closed || !!myPick;
                 return (
-                  <div key={key} className="rounded-xl border border-brand-border bg-brand-card p-2">
+                  <div key={key} className="min-w-0 rounded-xl border border-brand-border bg-brand-card p-2">
                     {[a, b].map((g, k) => {
                       const n = k === 0 ? va : vb;
                       const hl = closed ? w?.id === g.id : myPick === g.id;

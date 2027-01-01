@@ -63,7 +63,7 @@ export default async function PersonPage({ params }: { params: { slug: string } 
     if (!d) notFound();
     return (
       <div>
-        <PageHeader label="People" title={`${d.name} movies, ranked by every joke`}
+        <PageHeader width="max-w-3xl" label="People" title={`${d.name} movies, ranked by every joke`}
           subtitle={`${d.films.length} ${d.films.length === 1 ? 'comedy' : 'comedies'} we've scored, ${d.jokes.toLocaleString()} jokes. Average Humor Index ${formatIndex(d.avg)}.`} />
         <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10">
           <Films d={d} />
@@ -75,7 +75,7 @@ export default async function PersonPage({ params }: { params: { slug: string } 
   const roles = [p.writerCount ? `wrote ${p.writerCount}` : '', p.directorCount ? `directed ${p.directorCount}` : ''].filter(Boolean).join(' and ');
   return (
     <div>
-      <PageHeader label="People" title={p.name}
+      <PageHeader width="max-w-3xl" label="People" title={p.name}
         subtitle={`${roles.charAt(0).toUpperCase() + roles.slice(1)} episode${p.episodes.length === 1 ? '' : 's'} we've scored, across ${p.shows.join(', ')}. Average Humor Index ${formatIndex(p.avg)}, ${p.plus >= 0 ? '+' : ''}${p.plus.toFixed(1)} (±${p.plusCi.toFixed(1)}) against the show’s average episode.`} />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10">
         {d && (

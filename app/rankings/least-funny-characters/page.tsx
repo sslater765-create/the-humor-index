@@ -121,7 +121,7 @@ export default async function LeastFunnyCharactersPage() {
           { name: 'Below Cast Average', path: '/rankings/least-funny-characters' },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Rankings"
         title="Characters Who Rate Below Their Own Castmates"
         subtitle="For each episode, we compare a character's average joke quality to the rest of their cast in that same episode. Same prompt, same show, same LLM — the cleanest controlled comparison we can run. These are the recurring characters who trail their ensemble."

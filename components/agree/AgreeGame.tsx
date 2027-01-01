@@ -137,7 +137,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
         <div className="flex flex-col items-center justify-center px-1">
           <span className={`text-xl leading-none ${local.streak > 0 ? '' : 'opacity-30 grayscale'}`}>🔥</span>
           <span className="font-serif text-lg text-brand-text-primary leading-none mt-1">{local.streak}</span>
-          <span className="text-[9px] uppercase tracking-[0.15em] text-brand-text-muted mt-1">streak</span>
+          <span className="text-[11px] uppercase tracking-[0.15em] text-brand-text-muted mt-1">streak</span>
         </div>
         <div className="bg-brand-card border border-brand-border rounded-xl px-4 py-3 text-center">
           <p className="font-serif italic text-3xl text-brand-text-primary leading-none">{globalPct === null ? <span className="text-base not-italic text-brand-text-muted">Tallying</span> : `${globalPct}%`}</p>
@@ -179,7 +179,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
               className={`relative text-left bg-brand-card border rounded-2xl transition-ui flex flex-col min-h-[210px] overflow-hidden ${stateClass}`}
             >
               {revealed && isPick && (
-                <span className="absolute top-3 right-3 text-[9px] font-bold tracking-[0.15em] text-black bg-brand-gold px-2 py-1 rounded-md z-10">
+                <span className="absolute top-3 right-3 text-[11px] font-bold tracking-[0.15em] text-black bg-brand-gold px-2 py-1 rounded-md z-10">
                   YOUR PICK
                 </span>
               )}
@@ -194,7 +194,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
                 </span>
                 <span className="flex flex-col min-w-0">
                   <span className="text-[13px] font-semibold text-brand-text-primary truncate">{j.who}</span>
-                  <span className="text-[10.5px] text-brand-text-muted truncate">
+                  <span className="text-[11px] text-brand-text-muted truncate">
                     <span className="text-brand-text-secondary font-semibold">{j.show}</span>
                     {j.se === 0 && j.ep === 0
                       ? <>{' · '}Movie{j.et ? `, ${j.et}` : ''}</>
@@ -218,7 +218,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
                     {revealed ? j.s.toFixed(1) : '?'}
                   </span>
                   <span className="text-[11px] text-brand-text-muted">/10</span>
-                  <span className="text-[9px] uppercase tracking-widest text-brand-text-muted ml-1">Impact</span>
+                  <span className="text-[11px] uppercase tracking-widest text-brand-text-muted ml-1">Impact</span>
                 </span>
                 {!revealed && (
                   <span className="text-[11px] uppercase tracking-[0.18em] text-brand-gold border border-brand-gold/40 rounded-lg px-3 py-2">

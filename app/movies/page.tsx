@@ -67,7 +67,7 @@ export default async function MoviesPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(232,185,49,0.14),transparent_55%)]" />
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-10 sm:pt-16">
           <p className="text-xs uppercase tracking-[0.2em] text-brand-gold mb-3">Movies</p>
-          <h1 className="text-3xl sm:text-5xl font-semibold tracking-tight text-brand-text-primary max-w-3xl">
+          <h1 className="font-serif italic text-3xl sm:text-5xl leading-[1.08] text-brand-text-primary max-w-3xl">
             The funniest comedy movies, ranked by every joke in them
           </h1>
           <p className="mt-4 max-w-2xl text-brand-text-secondary leading-relaxed">

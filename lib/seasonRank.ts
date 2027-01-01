@@ -1,3 +1,4 @@
+import { possessive } from './text';
 import type { SeasonScore } from './types';
 import { formatIndex } from './scoring';
 import { ordinal } from './claims';
@@ -59,7 +60,7 @@ export function getsGoodText(name: string, a: SeasonAnswers): string {
   if (!a.getsGood) return '';
   const first = [...a.ranked].sort((x, y) => x.season - y.season)[0];
   if (a.getsGood.season === first.season) {
-    return `Right away. ${name}'s season ${first.season} scores ${formatIndex(first.humor_index)}, already at or above the show's average season.`;
+    return `Right away. ${possessive(name)} season ${first.season} scores ${formatIndex(first.humor_index)}, already at or above the show's average season.`;
   }
   return `Season ${a.getsGood.season} is the first to reach the show's average season score (${formatIndex(a.average)}). Season ${first.season} scores ${formatIndex(first.humor_index)}, ${first.rank === a.ranked.length ? 'the lowest of the run' : `${ordinal(first.rank)} of ${a.ranked.length}`}.`;
 }

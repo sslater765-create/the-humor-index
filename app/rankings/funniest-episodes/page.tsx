@@ -115,7 +115,7 @@ export default async function FunniestEpisodesPage() {
           { name: 'Funniest Episodes', path: '/rankings/funniest-episodes' },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Rankings"
         title="The Funniest Sitcom Episodes of All Time"
         subtitle="Every joke scored by AI, every episode ranked. Scores within about a point of each other are effectively tied."

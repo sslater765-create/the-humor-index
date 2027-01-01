@@ -1,3 +1,4 @@
+import { possessive } from '@/lib/text';
 import Link from 'next/link';
 import { featurable, filmTime, type MovieJoke } from '@/lib/movies';
 import { placeText, pct, type CallbackLink, type MovieStats } from '@/lib/movieStats';
@@ -44,7 +45,7 @@ export default function CallbackMap({ stats, total }: { stats: MovieStats; total
     <section>
       <h2 className="text-xl sm:text-2xl font-semibold text-brand-text-primary">Callbacks</h2>
       <p className="text-sm text-brand-text-secondary mt-1 mb-4">
-        {cb.count} of {name}&rsquo;s {film.jokes.length} jokes ({pct(cb.share)}) build on an earlier one, {placeText(cb.place)} of {total} movies.{' '}
+        {cb.count} of {possessive(name)} {film.jokes.length} jokes ({pct(cb.share)}) build on an earlier one, {placeText(cb.place)} of {total} movies.{' '}
         <Link href="/movies/callbacks" className="text-brand-gold hover:underline">See the ranking</Link>
       </p>
       {rows.length > 0 && (

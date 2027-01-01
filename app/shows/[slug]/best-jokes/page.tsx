@@ -1,3 +1,4 @@
+import { possessive } from '@/lib/text';
 import JokeLoop from '@/components/comedy-dna/JokeLoop';
 import { loopFor } from '@/lib/jokeLoops';
 import WatchClip from '@/components/ui/WatchClip';
@@ -303,7 +304,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                     <Turns text={q.text} />
                   </blockquote>
                   <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-brand-text-muted">
-                    {q.characters.slice(0, 3).map((name, i) => (
+                    {Array.from(new Set(q.characters)).slice(0, 3).map((name, i) => (
                       <span key={name}>
                         {pageSet.has(name) ? (
                           <Link href={charHref(name)} className="inline-flex items-center text-brand-text-secondary hover:text-brand-gold transition-colors">
@@ -347,7 +348,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
           ))}
         </ol>
 
-        <NextUp items={await nextForShow(params.slug)} from="show-quotes" heading={`If you like ${show.name}’s jokes`} bar className="mt-12" />
+        <NextUp items={await nextForShow(params.slug)} from="show-quotes" heading={`If you like ${possessive(show.name)} jokes`} bar className="mt-12" />
 
         <div className="mt-10 border-t border-brand-border pt-6 text-sm text-brand-text-muted leading-relaxed">
           More on {show.name}:{' '}

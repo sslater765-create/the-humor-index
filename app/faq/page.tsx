@@ -105,7 +105,7 @@ export default async function FAQPage() {
           })),
         }) }}
       />
-      <PageHeader
+      <PageHeader width="max-w-3xl"
         label="Questions"
         title="FAQ"
         subtitle="Everything you want to know about how The Humor Index works."

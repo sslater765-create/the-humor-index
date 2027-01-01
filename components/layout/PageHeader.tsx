@@ -4,7 +4,7 @@ interface Props {
   subtitle?: string;
   children?: React.ReactNode;
   /** Match the content column below so the header and body share a left edge. */
-  width?: 'max-w-4xl' | 'max-w-6xl' | 'max-w-7xl';
+  width?: 'max-w-2xl' | 'max-w-3xl' | 'max-w-4xl' | 'max-w-5xl' | 'max-w-6xl' | 'max-w-7xl';
 }
 
 export default function PageHeader({ label, title, subtitle, children, width = 'max-w-7xl' }: Props) {

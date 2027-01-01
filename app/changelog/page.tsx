@@ -67,7 +67,7 @@ const LOG: Array<{ date: string; what: string; detail: string; link?: string }> 
 export default function ChangelogPage() {
   return (
     <div>
-      <PageHeader label="Changelog" title="What changed, and when"
+      <PageHeader width="max-w-3xl" label="Changelog" title="What changed, and when"
         subtitle="Scores on this site move when a show is rescored, when the method changes, or when we find a data error. Every change that moved a published number is listed here." />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10">
         <ol className="divide-y divide-brand-border border border-brand-border rounded-xl overflow-hidden">

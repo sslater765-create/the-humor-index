@@ -15,7 +15,7 @@ export default async function LetterboxdPage() {
   const movies = (await getMovies()).map(m => ({ slug: m.slug, title: m.title, short: shortTitle(m.title), year: m.year, hi: m.humor_index, rank: m.rank }));
   return (
     <div>
-      <PageHeader label="Movies" title="You vs the Index"
+      <PageHeader width="max-w-3xl" label="Movies" title="You vs the Index"
         subtitle="Drop in your Letterboxd ratings and see where your stars and our joke-by-joke scores agree. The file is read in your browser and never uploaded." />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10">
         <LetterboxdImport movies={movies} />

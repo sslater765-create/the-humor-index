@@ -30,7 +30,7 @@ export default async function BracketPage() {
   return (
     <div>
       <BreadcrumbJsonLd crumbs={[{ name: 'Rankings', path: '/rankings' }, { name: 'Running gags', path: '/rankings/running-gags' }, { name: 'Bracket', path: '/rankings/running-gags/bracket' }]} />
-      <PageHeader
+      <PageHeader width="max-w-5xl"
         label="Running gags"
         title="The running gag bracket"
         subtitle={`Sixteen shows, one gag each: the one fans would name. Seeded by Laughs Above Replacement, played one round a week from November 21 to December 20, 2026. Readers’ votes decided who advanced.`}

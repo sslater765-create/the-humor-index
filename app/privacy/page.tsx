@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 export default function PrivacyPage() {
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-3xl"
         label="Legal"
         title="Privacy Policy"
         subtitle="Last updated: November 21, 2026"

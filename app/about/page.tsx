@@ -33,7 +33,7 @@ export default async function AboutPage() {
 
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-3xl"
         label="About"
         title="The Story"
         subtitle="One late night, one dumb question, one very large spreadsheet."
@@ -46,7 +46,7 @@ export default async function AboutPage() {
           {[
             { value: totalJokes.toLocaleString(), label: 'Jokes Scored, TV and Film' },
             { value: String(analyzedShows.length), label: 'Shows Scored' },
-            { value: String(totalEpisodes), label: 'Episodes Analyzed' },
+            { value: totalEpisodes.toLocaleString(), label: 'Episodes Analyzed' },
             { value: '18', label: 'Joke Categories' },
           ].map(stat => (
             <div key={stat.label} className="bg-brand-card border border-brand-border rounded-xl p-4 text-center">

@@ -110,7 +110,7 @@ export default async function WorstEpisodesPage() {
           { name: 'Worst Episodes', path: '/rankings/worst-episodes' },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Rankings"
         title="The Worst Sitcom Episodes of All Time"
         subtitle="The episodes that scored below the bottom-quartile floor — plus every show's individual lowest. Ranked by data, not spite."

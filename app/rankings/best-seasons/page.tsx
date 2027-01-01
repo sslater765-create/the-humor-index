@@ -50,7 +50,7 @@ export default async function BestSeasonsPage() {
   return (
     <div>
       <BreadcrumbJsonLd crumbs={[{ name: 'Rankings', path: '/rankings' }, { name: 'Best seasons', path: '/rankings/best-seasons' }]} />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Rankings"
         title="The best seasons, across every show"
         subtitle={`Every season of the ${new Set(rows.map((r) => r.slug)).size} ranked shows on one list. Early Office against late Office is a lookup here, not an argument. Seasons with fewer than ${MIN_EPS} scored episodes are listed separately: a short season’s average rests on very little.`}

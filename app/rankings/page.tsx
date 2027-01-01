@@ -197,7 +197,7 @@ export default async function RankingsPage() {
 
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-7xl"
         label="Rankings"
         title="Comedy Rankings"
         subtitle={`${allEpisodes.length.toLocaleString()} episodes and ${totalJokesScored.toLocaleString()} jokes from the ${analyzedShows.length} shows on our current scoring model.`}

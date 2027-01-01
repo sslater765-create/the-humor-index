@@ -25,7 +25,7 @@ const PERKS = [
 export default function InsiderPage() {
   return (
     <div>
-      <PageHeader label="Insider" title="For people who want the whole spreadsheet" subtitle="The leaderboard, show pages and games stay free. Insider is a paid tier we are planning for readers who want everything underneath them." />
+      <PageHeader width="max-w-3xl" label="Insider" title="For people who want the whole spreadsheet" subtitle="The leaderboard, show pages and games stay free. Insider is a paid tier we are planning for readers who want everything underneath them." />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10">
         <div className="grid gap-4 sm:grid-cols-2">
           {PERKS.map((p) => (

@@ -1,3 +1,4 @@
+import { possessive } from '@/lib/text';
 import { JOKE_TYPE_LABELS } from '@/lib/scoring';
 import type { MovieStats } from '@/lib/movieStats';
 
@@ -12,7 +13,7 @@ export default function MovieDna({ stats }: { stats: MovieStats }) {
   const max = Math.max(...rows.flatMap(r => [r.share, r.board]), 0.01);
   return (
     <section>
-      <h2 className="text-xl sm:text-2xl font-semibold text-brand-text-primary">{name}&rsquo;s Comedy DNA</h2>
+      <h2 className="text-xl sm:text-2xl font-semibold text-brand-text-primary">{possessive(name)} Comedy DNA</h2>
       <p className="text-sm text-brand-text-secondary mt-1 mb-4">
         {sig
           ? <>What sets it apart is <strong className="text-brand-text-primary">{typeLabel(sig.type)}</strong>: {(sig.share * 100).toFixed(0)}% of its jokes, {sig.lift.toFixed(1)}x the average movie.</>

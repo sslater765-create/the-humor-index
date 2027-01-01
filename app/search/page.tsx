@@ -30,7 +30,7 @@ export default async function SearchPage() {
 
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Search"
         title="Search Every Joke"
         subtitle={`Every scored line from ${scoredShows.length} shows${movies.length ? ` and ${movies.length} ${movies.length === 1 ? 'movie' : 'movies'}` : ''}. Find any moment.`}

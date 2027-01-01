@@ -38,7 +38,7 @@ export default async function MostRewatchablePage() {
   return (
     <div>
       <BreadcrumbJsonLd crumbs={[{ name: 'Rankings', path: '/rankings' }, { name: 'Most rewatchable', path: '/rankings/most-rewatchable' }]} />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Rankings"
         title="The most rewatchable episodes"
         subtitle="Ranked by how many lines earn the Rewatch star: jokes that pay off more the second time (callbacks, setups you only catch once you know the ending) and that score high on quotability. Long episodes have more chances, so the joke count is shown beside each."

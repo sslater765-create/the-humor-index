@@ -313,13 +313,13 @@ export default async function EpisodePage({
           <p className="text-xs text-brand-text-muted mb-3">
             {(detail as any).director?.length > 0 && (
               <>
-                Directed by {(detail as any).director.map((n: string, i: number) => <span key={n}>{i > 0 && ', '}{isAwaitingRescore(params.slug) ? <span className="text-brand-text-secondary">{n}</span> : <Link href={`/people/${personSlug(n)}/`} className="text-brand-text-secondary hover:text-brand-gold">{n}</Link>}</span>)}
+                Directed by {Array.from(new Set<string>((detail as any).director)).map((n: string, i: number) => <span key={n}>{i > 0 && ', '}{isAwaitingRescore(params.slug) ? <span className="text-brand-text-secondary">{n}</span> : <Link href={`/people/${personSlug(n)}/`} className="text-brand-text-secondary hover:text-brand-gold">{n}</Link>}</span>)}
               </>
             )}
             {(detail as any).director?.length > 0 && (detail as any).writers?.length > 0 && ' · '}
             {(detail as any).writers?.length > 0 && (
               <>
-                Written by {(detail as any).writers.slice(0, 3).map((n: string, i: number) => <span key={n}>{i > 0 && ', '}{isAwaitingRescore(params.slug) ? <span className="text-brand-text-secondary">{n}</span> : <Link href={`/people/${personSlug(n)}/`} className="text-brand-text-secondary hover:text-brand-gold">{n}</Link>}</span>)}
+                Written by {Array.from(new Set<string>((detail as any).writers)).slice(0, 3).map((n: string, i: number) => <span key={n}>{i > 0 && ', '}{isAwaitingRescore(params.slug) ? <span className="text-brand-text-secondary">{n}</span> : <Link href={`/people/${personSlug(n)}/`} className="text-brand-text-secondary hover:text-brand-gold">{n}</Link>}</span>)}
               </>
             )}
           </p>

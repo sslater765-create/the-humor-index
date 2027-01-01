@@ -246,7 +246,7 @@ export default async function BlogPost({ params }: { params: { slug: string } })
             By <a href="/about" className="text-brand-text-secondary hover:text-brand-gold">Sam Slater</a> · {formatDate(post.date)}
           </span>
         </div>
-        <h1 className="text-2xl sm:text-3xl font-medium text-brand-text-primary leading-tight mb-4">
+        <h1 className="font-serif italic text-3xl sm:text-4xl text-brand-text-primary leading-tight mb-4">
           {post.title}
         </h1>
         <SocialShare

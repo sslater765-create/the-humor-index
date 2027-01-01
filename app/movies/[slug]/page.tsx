@@ -161,9 +161,9 @@ export default async function MoviePage({ params }: { params: { slug: string } }
                   item={{ kind: 'movie', ref: m.slug, title: m.title, subtitle: `${m.year} · ${m.director}`, href: `/movies/${m.slug}/`, hi: m.humor_index }}
                 />
               </div>
-              <h1 className="text-3xl sm:text-5xl font-semibold tracking-tight text-brand-text-primary">
+              <h1 className="font-serif italic text-3xl sm:text-5xl leading-[1.08] text-brand-text-primary">
                 {m.title}
-                <span className="sm:hidden ml-2 font-mono text-2xl text-brand-gold align-middle">{formatIndex(m.humor_index)}</span>
+                <span className="sm:hidden ml-2 font-mono not-italic text-2xl text-brand-gold align-middle">{formatIndex(m.humor_index)}</span>
               </h1>
               <p className="mt-2 text-sm text-brand-text-secondary">
                 {m.year} ·{' '}

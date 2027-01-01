@@ -1,3 +1,4 @@
+import { clip } from '@/lib/text';
 import WhereToWatch from '@/components/WhereToWatch';
 import LogButton from '@/components/log/LogButton';
 import CrossoverStrip from '@/components/movies/CrossoverStrip';
@@ -58,7 +59,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const ogImg = `/api/og?title=${encodeURIComponent(show.name)}&score=${formatIndex(show.humor_index)}&subtitle=${encodeURIComponent(`${show.total_jokes_analyzed.toLocaleString()} jokes analyzed`)}`;
   return {
     title: `Is ${show.name} Funny? Every Joke Scored, Humor Index ${formatIndex(show.humor_index)}`,
-    description: `Is ${show.name} actually funny? We analyzed ${show.total_jokes_analyzed.toLocaleString()} jokes across ${show.total_seasons} seasons. Humor Index: ${formatIndex(show.humor_index)}. ${show.description}`,
+    description: clip(`Is ${show.name} actually funny? We analyzed ${show.total_jokes_analyzed.toLocaleString()} jokes across ${show.total_seasons} seasons. Humor Index: ${formatIndex(show.humor_index)}. ${show.description}`),
     openGraph: {
       title: `${show.name}: Humor Index ${formatIndex(show.humor_index)}`,
       description: `${show.total_jokes_analyzed.toLocaleString()} jokes analyzed across ${show.total_seasons} seasons. See the data.`,

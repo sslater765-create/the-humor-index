@@ -20,7 +20,7 @@ type Row = RunningGag & { slug: string; show: string; legacy?: boolean };
 function Stat({ k, v, tone = '' }: { k: string; v: string; tone?: string }) {
   return (
     <span className="inline-flex flex-col items-end">
-      <span className="text-[10px] uppercase tracking-wider text-brand-text-muted">{k}</span>
+      <span className="text-[11px] uppercase tracking-wider text-brand-text-muted">{k}</span>
       <span className={`font-mono text-sm ${tone || 'text-brand-text-primary'}`}>{v}</span>
     </span>
   );
@@ -35,7 +35,7 @@ function GagRow({ g, i }: { g: Row; i: number }) {
           <p className="text-brand-text-primary font-medium">{g.name}</p>
           <p className="text-xs text-brand-text-muted">
             <Link href={`/shows/${g.slug}/`} className="hover:text-brand-gold">{g.show}</Link> · {seasonSpan(g)}
-            {g.legacy && <span className="ml-1.5 rounded border border-brand-border px-1 py-px text-[10px] uppercase tracking-wider" title="This show's jokes were scored on our earlier model. LAR compares each gag with its own show, so it still reads fairly.">earlier model</span>}
+            {g.legacy && <span className="ml-1.5 rounded border border-brand-border px-1 py-px text-[11px] uppercase tracking-wider" title="This show's jokes were scored on our earlier model. LAR compares each gag with its own show, so it still reads fairly.">earlier model</span>}
           </p>
           {g.summary && <p className="mt-1.5 text-sm text-brand-text-secondary">{g.summary}</p>}
           <Link href={`/shows/${g.slug}/${g.best.season}/${g.best.episode}/`} className="mt-2 block text-sm text-brand-text-secondary hover:text-brand-gold">
@@ -73,7 +73,7 @@ export default async function RunningGagsPage() {
   return (
     <div>
       <BreadcrumbJsonLd crumbs={[{ name: 'Rankings', path: '/rankings' }, { name: 'Running gags', path: '/rankings/running-gags' }]} />
-      <PageHeader
+      <PageHeader width="max-w-5xl"
         label="Rankings"
         title="The running gags, scored"
         subtitle={`${gags.length} running gags across ${showCount} shows, each with a stat line. Every joke on the Index is scored on its own, which tells you nothing about a bit the writers kept coming back to. This page does.`}

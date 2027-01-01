@@ -32,7 +32,7 @@ export default async function DraftPage() {
 
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-5xl"
         label="Draft"
         title="The ensemble draft"
         subtitle="Five rounds, snake order, against the Index or up to three friends on one phone. Every character carries their Comedy WAR: the laughs they added over a replacement-level character. Score by career or by season. One character per show on each team. Highest total wins."

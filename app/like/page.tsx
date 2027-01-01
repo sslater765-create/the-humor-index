@@ -53,7 +53,7 @@ export default async function LikeIndexPage() {
   return (
     <div>
       <BreadcrumbJsonLd crumbs={[{ name: 'Home', path: '/' }, { name: 'Watch Next', path: '/like' }]} />
-      <PageHeader
+      <PageHeader width="max-w-6xl"
         label="Watch next"
         title="Shows and Movies Like the Ones You Love"
         subtitle={`Pick a favorite. We match it to the ${all.length - 1} other comedies we've scored by how their jokes work, then show which match is funniest.`}

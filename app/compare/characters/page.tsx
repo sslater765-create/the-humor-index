@@ -68,7 +68,7 @@ export default async function CompareCharactersPage() {
 
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-6xl"
         label="Compare"
         title="Character Head-to-Head"
         subtitle="Michael Scott vs George Costanza. Dwight vs Kramer. Pick any two."

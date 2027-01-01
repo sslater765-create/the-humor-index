@@ -74,7 +74,7 @@ export default function JokeRow({ joke, isStandout, showSlug, loop, clip, showNa
                 return <p className="text-sm text-brand-text-primary leading-relaxed">{joke.text}</p>;
               })()}
               <div className="flex flex-wrap items-center gap-1 mt-2">
-                {knownSpeakers(joke.characters).map(c => (
+                {Array.from(new Set(knownSpeakers(joke.characters))).map(c => (
                   characterHref(showSlug, c) ? (
                     <Link
                       key={c}

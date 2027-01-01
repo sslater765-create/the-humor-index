@@ -92,7 +92,7 @@ export default async function EpisodesRankedPage({ params }: { params: { slug: s
           { name: 'Episodes Ranked', path: `/shows/${params.slug}/episodes-ranked` },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Episode Rankings"
         title={`All ${show.name} Episodes, Ranked`}
         subtitle={`Every ${ranked.length} ${show.name} episode scored by the Humor Index for joke density, craft and impact. Best to worst.`}

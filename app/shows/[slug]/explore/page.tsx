@@ -1,3 +1,4 @@
+import { possessive } from '@/lib/text';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getShow, getEpisodes, getSeasons } from '@/lib/data';
@@ -98,7 +99,7 @@ export default async function ExplorePage({ params }: { params: { slug: string }
           { name: 'Explorer', path: `/shows/${params.slug}/explore` },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Humor Index Explorer"
         title={`Build Any Cut of ${show.name}`}
         subtitle={`Select seasons or episodes and see the average Humor Index of that slice, with 95% confidence intervals. Every episode scored by AI.`}
@@ -116,7 +117,7 @@ export default async function ExplorePage({ params }: { params: { slug: string }
         <HumorIndexExplorer slug={params.slug} showName={show.name} episodes={episodes} seriesIndex={seriesIndex} seasonIndex={seasonIndex} />
 
         <p className="text-xs text-brand-text-muted mt-4 leading-relaxed">
-          Cut scores use {show.name}&apos;s official Humor Index for the full series and for
+          Cut scores use {possessive(show.name)} official Humor Index for the full series and for
           whole seasons; a custom mix of episodes shows the average of those episodes&apos; scores.
           A show&apos;s headline score weights its best season, so a custom cut can differ slightly.
         </p>

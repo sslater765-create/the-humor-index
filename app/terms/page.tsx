@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 export default function TermsPage() {
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-3xl"
         label="Legal"
         title="Terms of Use"
         subtitle="Last updated: April 18, 2026"

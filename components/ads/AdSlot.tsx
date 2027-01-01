@@ -59,7 +59,7 @@ export default function AdSlot({ placement, className = '' }: { placement: AdPla
 
   return (
     <aside aria-label="Advertisement" className={`not-prose ${className}`}>
-      <p className="text-[9px] uppercase tracking-[0.2em] text-brand-text-muted/70 mb-1.5 text-center">Advertisement</p>
+      <p className="text-[11px] uppercase tracking-[0.2em] text-brand-text-muted/70 mb-1.5 text-center">Advertisement</p>
       <div className={`${MIN_HEIGHT[placement]} w-full bg-brand-surface/40 rounded-lg overflow-hidden`}>
         <ins
           className="adsbygoogle"

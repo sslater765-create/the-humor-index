@@ -2,6 +2,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { characterHref } from '@/lib/characterPages';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { JokeType } from '@/lib/types';
 import SurpriseButton from '@/components/ui/SurpriseButton';
 import { jokeLines } from '@/lib/movieText';
@@ -56,7 +57,14 @@ function expand(j: CompactJoke): SearchableJoke {
 
 // search-rev: server-side search (v4). The 33 MB index stays on the server; this
 // page asks /api/search for the top 50 matches as you type.
+/** True when the line already opens with its speaker ("Jeff: '...'"), so the name isn't printed twice. */
+function saysSpeaker(text: string, characters: string[]): boolean {
+  const t = text.trim().toLowerCase();
+  return characters.some(c => t.startsWith(`${c.toLowerCase()}:`) || t.startsWith(`${c.toLowerCase().split(' ')[0]}:`));
+}
+
 export default function SearchClient() {
+  const router = useRouter();
   const [results, setResults] = useState<SearchableJoke[]>([]);
   const [suggestions, setSuggestions] = useState<{ label: string; type: 'character' | 'episode' | 'show' | 'movie'; count: number; slug?: string; href?: string }[]>([]);
   const [meta, setMeta] = useState<{ total: number; types: string[] }>({ total: 0, types: [] });
@@ -237,9 +245,9 @@ export default function SearchClient() {
             </div>
           )}
           <div className="space-y-3">
-            {results.map((joke) => (
+            {results.map((joke, ri) => (
               <Link
-                key={`${joke.movieSlug ?? joke.showSlug}-${joke.season}-${joke.episodeNumber}-${joke.index}`}
+                key={`${joke.movieSlug ?? joke.showSlug}-${joke.season}-${joke.episodeNumber}-${ri}`}
                 href={joke.movieSlug ? `/movies/${joke.movieSlug}/quotes` : `/shows/${joke.showSlug}/${joke.season}/${joke.episodeNumber}`}
                 className="block bg-brand-card border border-brand-border rounded-xl p-4 hover:border-brand-gold/40 transition-colors group"
               >
@@ -255,19 +263,22 @@ export default function SearchClient() {
                   </div>
                 </div>
                 <p className="text-sm text-brand-text-primary leading-relaxed mb-2">
-                  {joke.characters && joke.characters.length > 0 && (
+                  {joke.characters && joke.characters.length > 0 && !saysSpeaker(joke.text, joke.characters) && (
                     <span className="font-medium mr-1.5">
-                      {joke.characters.map((c, i) => (
+                      {Array.from(new Set(joke.characters)).map((c, i) => (
                         <span key={c}>
                           {i > 0 && <span className="text-brand-text-muted"> · </span>}
                           {!joke.movieSlug && characterHref(joke.showSlug, c) ? (
-                            <Link
-                              href={characterHref(joke.showSlug, c)!}
-                              className="text-brand-gold hover:underline"
-                              onClick={e => e.stopPropagation()}
+                            // The whole card is a link, so this one is a span that navigates (a link inside a link is invalid).
+                            <span
+                              role="link"
+                              tabIndex={0}
+                              className="text-brand-gold hover:underline cursor-pointer"
+                              onClick={e => { e.preventDefault(); e.stopPropagation(); router.push(characterHref(joke.showSlug, c)!); }}
+                              onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); router.push(characterHref(joke.showSlug, c)!); } }}
                             >
                               {c}
-                            </Link>
+                            </span>
                           ) : (
                             <span className="text-brand-gold">{c}</span>
                           )}

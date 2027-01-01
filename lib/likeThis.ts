@@ -1,3 +1,4 @@
+import { possessive } from './text';
 // "Shows like X" / "Movies like X": the recommendation pages at /like/<slug>/.
 //
 // Every show and movie on the site has a joke-type fingerprint (what share of its
@@ -205,7 +206,7 @@ export const getLikePage = cache(async (slug: string): Promise<LikePage | null> 
 export function pickReason(me: LikeItem, p: LikePick): string {
   const parts: string[] = [];
   if (p.shared.length === 2) parts.push(`leans on ${p.shared[0]} and ${p.shared[1]} like ${me.name} does`);
-  else if (p.shared.length === 1) parts.push(`shares ${me.name}'s ${p.shared[0]}`);
+  else if (p.shared.length === 1) parts.push(`shares ${possessive(me.name)} ${p.shared[0]}`);
   if (p.sameFormat) parts.push(`it's ${FORMAT_PHRASE[formatFamily(p.item.format)]} too`);
   if (!parts.length) return `The closest joke mix to ${me.name} among the ${p.item.kind === 'tv' ? 'shows' : 'movies'} we've scored.`;
   const s = parts.join(', and ');

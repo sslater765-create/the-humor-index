@@ -1,3 +1,4 @@
+import { possessive } from '@/lib/text';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -134,7 +135,7 @@ export default async function LikePage({ params }: { params: { slug: string } })
         name: `What ${otherNoun.toLowerCase()} should ${me.name} fans watch?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `${cross.map(p => p.item.name).join(', ')}: the ${otherNoun.toLowerCase()} whose jokes are built most like ${me.name}'s.`,
+          text: `${cross.map(p => p.item.name).join(', ')}: the ${otherNoun.toLowerCase()} whose jokes are built most like ${possessive(me.name)}.`,
         },
       }] : []),
     ],
@@ -151,10 +152,10 @@ export default async function LikePage({ params }: { params: { slug: string } })
           { name: `${noun} Like ${me.name}`, path: `/like/${me.slug}` },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-6xl"
         label="Watch next"
         title={`${noun} Like ${me.name}`}
-        subtitle={`The ${same.length} ${noun.toLowerCase()} whose jokes work most like ${me.name}'s, matched on ${me.jokes.toLocaleString()} scored jokes and ranked by fit.`}
+        subtitle={`The ${same.length} ${noun.toLowerCase()} whose jokes work most like ${possessive(me.name)}, matched on ${me.jokes.toLocaleString()} scored jokes and ranked by fit.`}
       />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-14">

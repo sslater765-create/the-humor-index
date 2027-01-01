@@ -1,3 +1,4 @@
+import { possessive } from '@/lib/text';
 import Link from 'next/link';
 import { fmtLar, seasonSpan, type RunningGag } from '@/lib/runningGags';
 
@@ -39,7 +40,7 @@ export default function RunningGagsPanel({ slug, name, gags }: { slug: string; n
         ))}
       </div>
       <p className="mt-3 text-xs text-brand-text-muted">
-        LAR is Laughs Above Replacement: each appearance’s margin over {name}’s median joke, added up.
+        LAR is Laughs Above Replacement: each appearance’s margin over {possessive(name)} median joke, added up.
       </p>
     </section>
   );

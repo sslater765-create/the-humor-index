@@ -258,7 +258,7 @@ export default function HumorIndexExplorer({ slug, showName, episodes, seriesInd
               { k: 'Worst in cut', v: r ? formatIndex(r.worst.humor_index) : '—', sub: r?.worst.title },
             ].map((s, i) => (
               <div key={i} className="bg-brand-card border border-brand-border rounded-xl p-3">
-                <div className="text-[10.5px] uppercase tracking-wide text-brand-text-muted">{s.k}</div>
+                <div className="text-[11px] uppercase tracking-wide text-brand-text-muted">{s.k}</div>
                 <div className={`font-mono text-lg font-semibold mt-0.5 ${s.cls ?? ''}`}>{s.v}</div>
                 {s.sub && <div className="text-[11px] text-brand-text-muted truncate">{s.sub}</div>}
               </div>
@@ -338,7 +338,7 @@ export default function HumorIndexExplorer({ slug, showName, episodes, seriesInd
           return (
             <button key={s} onClick={() => toggleSeason(s)}
               className={`font-medium text-[13px] px-3 py-1.5 rounded-full border transition-colors ${any ? 'bg-brand-surface border-brand-border text-brand-text-primary' : 'bg-transparent border-brand-border text-brand-text-muted'}`}>
-              S{s}{config.eras?.[s] && <span className="text-[9px] opacity-70 ml-1.5">{config.eras[s]}</span>}
+              S{s}{config.eras?.[s] && <span className="text-[11px] opacity-70 ml-1.5">{config.eras[s]}</span>}
             </button>
           );
         })}

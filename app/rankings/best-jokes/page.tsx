@@ -77,7 +77,7 @@ export default async function BestJokesPage() {
           { name: 'Best Jokes', path: '/rankings/best-jokes' },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Rankings"
         title="The Best Sitcom Jokes Ever Written"
         subtitle="Scored by AI on craft, impact, and quotability. The cream of the crop."

@@ -23,7 +23,7 @@ const GAMES = [
 export default function PlayPage() {
   return (
     <div>
-      <PageHeader label="Play" title="Argue with the Index" subtitle="The numbers are one judge’s read. These are the ways to push back, pick sides, or just find out what makes you laugh." />
+      <PageHeader width="max-w-5xl" label="Play" title="Argue with the Index" subtitle="The numbers are one judge’s read. These are the ways to push back, pick sides, or just find out what makes you laugh." />
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 grid gap-4 sm:grid-cols-2">
         {GAMES.map((g) => (
           <Link key={g.href} href={g.href} className="group block rounded-xl border border-brand-border bg-brand-card p-5 hover:border-brand-gold/50 transition-colors">

@@ -3,7 +3,7 @@ import PageHeader from '@/components/layout/PageHeader';
 export default function SearchLoading() {
   return (
     <div>
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Search"
         title="Search Every Joke"
         subtitle="Indexing thousands of analyzed jokes across every show…"

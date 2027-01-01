@@ -1,3 +1,4 @@
+import { possessive } from './text';
 // Comedy DNA — shared constants + pure recommender math (safe in client & server).
 // Ported from the validated prototype: baseline-centered, inverse-frequency-weighted
 // cosine with small-sample shrinkage. No fs/DOM here so it can be imported anywhere.
@@ -161,8 +162,7 @@ export function whyText(show: { name: string; fp: number[] }, pref: number[], w:
   const overlap = mine.filter(t => show.fp[TI[t]] > meanFp[TI[t]]);
   const use = (overlap.length ? overlap : mine).slice(0, 2).map(t => TYPE_LABEL[t]);
   const phrase = use.length === 2 ? `${use[0]} and ${use[1]}` : (use[0] || 'this exact mix');
-  const title = show.name.replace(/ \(\d{4}\)$/, ''); // films carry their year
-  return `You leaned into ${phrase}. That's right in ${title}${/s$/i.test(title) ? '’' : '’s'} wheelhouse.`;
+  return `You leaned into ${phrase}. That's right in ${possessive(show.name)} wheelhouse.`;
 }
 
 // For each archetype, the live show whose joke-type fingerprint matches it most

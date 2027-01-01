@@ -95,7 +95,7 @@ export default async function ArcPage({ params }: { params: { slug: string } }) 
           { name: 'Seasons Ranked', path: `/shows/${params.slug}/arc` },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label={multi ? 'Seasons Ranked' : 'By Season'}
         title={multi ? `${show.name} Seasons, Ranked` : `${show.name} by Season`}
         subtitle={answers && multi ? `${bestSeasonText(show.name, answers)} ${worstText}` : `${show.name} on the Humor Index, season by season.`}

@@ -66,7 +66,7 @@ export default async function FunniestCharactersPage() {
           { name: 'Funniest Characters', path: '/rankings/funniest-characters' },
         ]}
       />
-      <PageHeader
+      <PageHeader width="max-w-4xl"
         label="Rankings"
         title="The Funniest Characters in Sitcom History"
         subtitle="Ranked by career WAR — total comedic value across every episode. Filter by show, tier, and sort by total or per-episode contribution."

@@ -28,7 +28,7 @@ export default async function WhyPage() {
   return (
     <div>
       <BreadcrumbJsonLd crumbs={[{ name: 'Why', path: '/why' }]} />
-      <PageHeader
+      <PageHeader width="max-w-2xl"
         label="Why this exists"
         title="The box score for comedy"
         subtitle="Every argument about which show is funnier runs on taste, nostalgia and fan votes. Baseball had the same problem and solved it by counting. So do we."

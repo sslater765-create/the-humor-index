@@ -1,3 +1,4 @@
+import { possessive } from '@/lib/text';
 import Link from 'next/link';
 import { formatIndex, byHumorIndexDesc } from '@/lib/scoring';
 import type { HolidayEpisode } from '@/lib/holidays';
@@ -111,7 +112,7 @@ export default function HolidayRanking({ holiday, path, episodes, intro, sibling
             name: `What is the funniest ${holiday} sitcom episode?`,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: `By Humor Index score, it is ${top.showName}'s "${top.title}" (${epCode(top.season, top.episode)}), at ${formatIndex(top.humorIndex)}. ${ranked[1] ? `${ranked[1].showName}'s "${ranked[1].title}" is second.` : ''}`.trim(),
+              text: `By Humor Index score, it is ${possessive(top.showName)} "${top.title}" (${epCode(top.season, top.episode)}), at ${formatIndex(top.humorIndex)}. ${ranked[1] ? `${ranked[1].showName}'s "${ranked[1].title}" is second.` : ''}`.trim(),
             },
           },
           ...Array.from(bestPerShow.values()).slice(0, 6).map(x => ({
