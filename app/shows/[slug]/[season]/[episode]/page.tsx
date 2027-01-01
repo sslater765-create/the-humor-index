@@ -14,6 +14,7 @@ import ScoreCard from '@/components/ui/ScoreCard';
 import ScoreGauge from '@/components/ui/ScoreGauge';
 import JokeRow from '@/components/ui/JokeRow';
 import { loopFor } from '@/lib/jokeLoops';
+import { jokeClips } from '@/lib/jokeClips';
 import SocialShare from '@/components/ui/SocialShare';
 import StreamingLinks from '@/components/ui/StreamingLinks';
 import StickyEpisodeBar from '@/components/ui/StickyEpisodeBar';
@@ -155,6 +156,7 @@ export default async function EpisodePage({
     const id = loopFor(params.slug, detail.season, detail.episode_number, j.text || '');
     if (id && !Array.from(loops.values()).includes(id)) loops.set(j.index, id);
   }
+  const clips = jokeClips(params.slug, detail.jokes.map(j => ({ key: j.index, text: j.text || '', score: j.craft_total + j.impact_score, s: detail.season, e: detail.episode_number })));
   const topJokeIdx = new Set(topJokeList.map(j => j.index));
   // Fan-favorite lines (the ones everyone quotes) are pinned on the episode
   // where they rank best, so they never hide inside the collapsed full list.
@@ -455,7 +457,7 @@ export default async function EpisodePage({
                         {fav.rank ? <> · #{fav.rank.toLocaleString()} of {fav.of.toLocaleString()} {show.name} jokes</> : null}
                       </p>
                     )}
-                    <JokeRow joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} />
+                    <JokeRow joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} clip={clips.get(joke.index)} showName={show.name} />
                   </div>
                 );
               })}
@@ -476,7 +478,7 @@ export default async function EpisodePage({
                   <span className="text-brand-text-secondary">{fav.label}</span>
                   {fav.rank ? <> · #{fav.rank.toLocaleString()} of {fav.of.toLocaleString()} {show.name} jokes</> : null}
                 </p>
-                <JokeRow joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} />
+                <JokeRow joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} clip={clips.get(joke.index)} showName={show.name} />
               </div>
             ))}
           </div>
@@ -493,7 +495,7 @@ export default async function EpisodePage({
           </p>
           <div className="space-y-3">
             {standoutJokes.map(joke => (
-              <JokeRow key={joke.index} joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} />
+              <JokeRow key={joke.index} joke={joke} isStandout showSlug={params.slug} loop={loops.get(joke.index)} clip={clips.get(joke.index)} showName={show.name} />
             ))}
           </div>
         </section>
@@ -511,7 +513,7 @@ export default async function EpisodePage({
           </summary>
           <div className="space-y-2">
             {regularJokes.map(joke => (
-              <JokeRow key={joke.index} joke={joke} showSlug={params.slug} loop={loops.get(joke.index)} />
+              <JokeRow key={joke.index} joke={joke} showSlug={params.slug} loop={loops.get(joke.index)} clip={clips.get(joke.index)} showName={show.name} />
             ))}
           </div>
         </details>

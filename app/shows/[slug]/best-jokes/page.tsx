@@ -2,6 +2,7 @@ import JokeLoop from '@/components/comedy-dna/JokeLoop';
 import { loopFor } from '@/lib/jokeLoops';
 import WatchClip from '@/components/ui/WatchClip';
 import { SHOW_CLIPS } from '@/lib/clips';
+import { jokeClips } from '@/lib/jokeClips';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getShow, getEpisodes } from '@/lib/data';
@@ -101,6 +102,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
     const id = loopFor(params.slug, q.season, q.episode, `${q.context ?? ''} ${q.text}`);
     if (id && !Array.from(loops.values()).includes(id)) loops.set(q.rank, id);
   }
+  const clips = jokeClips(params.slug, quotes.map(q => ({ key: q.rank, text: `${q.context ?? ''} ${q.text}`, score: q.score, s: q.season, e: q.episode })));
   const pageSet = new Set(characterPages);
   const charHref = (name: string) => `/shows/${params.slug}/characters/${encodeURIComponent(name)}`;
   const epHref = (s: number, e: number) => `/shows/${params.slug}/${s}/${e}`;
@@ -284,7 +286,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                   {q.rank}
                 </span>
                 <div className="flex-1 min-w-0">
-                  {loops.has(q.rank) && <JokeLoop id={loops.get(q.rank)!} className="mb-4 max-w-md rounded-xl border border-brand-border" />}
+                  {loops.has(q.rank) && !clips.has(q.rank) && <JokeLoop id={loops.get(q.rank)!} className="mb-4 max-w-md rounded-xl border border-brand-border" />}
                   {q.context && <p className="text-xs text-brand-text-muted italic mb-1">{q.context}</p>}
                   <blockquote className={`${q.rank === 1 ? 'text-lg sm:text-xl leading-snug' : 'text-[15px] leading-relaxed'} text-brand-text-primary`}>
                     <Turns text={q.text} />
@@ -307,6 +309,7 @@ export default async function ShowBestJokesPage({ params }: { params: { slug: st
                       {q.episodeTitle} <span className="font-mono">{epCode(q.season, q.episode)}</span>
                     </Link>
                   </div>
+                  {clips.has(q.rank) && <WatchClip clip={clips.get(q.rank)!} name={show.name} spot="joke" variant="chip" className="mt-3" />}
                   {q.why && (
                     <p className="mt-2 text-xs text-brand-text-muted leading-relaxed">
                       <span className="text-brand-text-secondary">Why it lands:</span> {q.why}

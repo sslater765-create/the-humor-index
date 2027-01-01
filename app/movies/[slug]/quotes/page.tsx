@@ -6,6 +6,7 @@ import NextUp from '@/components/ui/NextUp';
 import { nextForMovie } from '@/lib/nextUp';
 import WatchClip from '@/components/ui/WatchClip';
 import { MOVIE_CLIPS } from '@/lib/clips';
+import { jokeClips } from '@/lib/jokeClips';
 import AdSlot from '@/components/ads/AdSlot';
 import CopyQuote from '@/components/movies/CopyQuote';
 import { SITE_URL } from '@/lib/site';
@@ -56,6 +57,7 @@ export default async function MovieQuotesPage({ params }: { params: { slug: stri
   const rank = all.find(x => x.slug === m.slug)?.rank;
   const next = await nextForMovie(m.slug);
   const clip = MOVIE_CLIPS[m.slug];
+  const clips = jokeClips(m.slug, ranked.map(j => ({ key: j.id, text: j.text, score: j.score })));
   const row = (j: typeof ranked[number], i: number) => {
     const lines = jokeLines(j.text, j.characters);
     return (
@@ -72,6 +74,7 @@ export default async function MovieQuotesPage({ params }: { params: { slug: stri
               </p>
             ))}
             <p className="text-[11px] text-brand-text-muted pt-1">{filmTime(j.t)}</p>
+            {clips.has(j.id) && <WatchClip clip={clips.get(j.id)!} name={name} spot="joke" variant="chip" className="!mt-2" />}
           </div>
           <div className="flex flex-col items-end gap-2 shrink-0">
             <span className="font-mono text-base text-brand-gold">{j.score.toFixed(1)}</span>

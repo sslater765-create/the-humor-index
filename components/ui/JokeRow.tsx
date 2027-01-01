@@ -3,6 +3,8 @@ import { useState } from 'react';
 import { characterHref } from '@/lib/characterPages';
 import Link from 'next/link';
 import JokeLoop from '@/components/comedy-dna/JokeLoop';
+import WatchClip from './WatchClip';
+import type { JokeClip } from '@/lib/jokeClips';
 import { Joke } from '@/lib/types';
 import { JOKE_TYPE_LABELS , knownSpeakers, leansOnDelivery, worthRewatch } from '@/lib/scoring';
 
@@ -12,6 +14,9 @@ interface Props {
   showSlug?: string;
   /** Cartoon loop to play above the line (lib/jokeLoops.ts). */
   loop?: number;
+  /** Our TikTok of this joke (lib/jokeClips.ts). */
+  clip?: JokeClip;
+  showName?: string;
 }
 
 type DialogueLine = { speaker?: string; line: string };
@@ -31,7 +36,7 @@ function Dialogue({ lines, className = '' }: { lines: DialogueLine[]; className?
   );
 }
 
-export default function JokeRow({ joke, isStandout, showSlug, loop }: Props) {
+export default function JokeRow({ joke, isStandout, showSlug, loop, clip, showName }: Props) {
   const [expanded, setExpanded] = useState(false);
 
   return (
@@ -42,7 +47,7 @@ export default function JokeRow({ joke, isStandout, showSlug, loop }: Props) {
           : 'border-brand-border bg-brand-card'
       }`}
     >
-      {loop && <JokeLoop id={loop} className="max-w-md rounded-t-xl sm:rounded-tr-none sm:rounded-br-xl" />}
+      {loop && !clip && <JokeLoop id={loop} className="max-w-md rounded-t-xl sm:rounded-tr-none sm:rounded-br-xl" />}
       <button
         className="w-full text-left p-4"
         onClick={() => setExpanded(!expanded)}
@@ -121,6 +126,8 @@ export default function JokeRow({ joke, isStandout, showSlug, loop }: Props) {
           </div>
         </div>
       </button>
+
+      {clip && <div className="px-6 pb-4"><WatchClip clip={clip} name={showName ?? 'show'} spot="joke" variant="chip" /></div>}
 
       {expanded && (
         <div className="px-4 pb-4 pt-0 border-t border-brand-border space-y-3">

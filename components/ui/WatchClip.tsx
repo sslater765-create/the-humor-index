@@ -5,21 +5,20 @@
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { trackEvent } from '@/lib/analytics';
-import type { Clip } from '@/lib/clips';
 
 const dayOf = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 interface Props {
-  clip: Clip;
+  clip: { id: string; posted: string; line?: string };
   /** Film or show name, for labels. */
   name: string;
   /** TMDB path of the still behind the play button. */
   image?: string | null;
   /** Where it sits, for analytics. */
   spot: string;
-  /** "row" is a card with its own text; "tile" is only the picture and button. */
-  variant?: 'row' | 'tile';
+  /** "row" is a card with its own text, "tile" only the picture, "chip" a small button on a joke. */
+  variant?: 'row' | 'tile' | 'chip';
   className?: string;
 }
 
@@ -53,7 +52,12 @@ export default function WatchClip({ clip, name, image, spot, variant = 'row', cl
 
   return (
     <>
-      {variant === 'tile' ? (
+      {variant === 'chip' ? (
+        <button type="button" onClick={play} aria-label={`Watch this ${name} joke`} className={`inline-flex min-h-8 items-center gap-1.5 rounded-full border border-brand-border px-3 text-xs text-brand-text-primary transition-colors hover:border-brand-gold/50 hover:text-brand-gold ${className}`}>
+          <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 fill-current" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+          Watch it
+        </button>
+      ) : variant === 'tile' ? (
         <button type="button" onClick={play} aria-label={`Watch our ${name} clip`} className={`group/clip relative block aspect-video w-full overflow-hidden bg-brand-surface ${className}`}>
           {still}
         </button>
@@ -87,7 +91,7 @@ export default function WatchClip({ clip, name, image, spot, variant = 'row', cl
               className="aspect-[9/16] w-full rounded-xl border border-brand-border bg-black"
             />
             <p className="flex items-center justify-between gap-3 pt-3 text-sm text-neutral-300">
-              <span>Posted {dayOf(clip.posted)}</span>
+              <span>Posted {dayOf(clip.posted)}, with that day&rsquo;s numbers</span>
               <a href={`https://www.tiktok.com/@thehumorindex/video/${clip.id}`} target="_blank" rel="noopener noreferrer" className="text-white underline underline-offset-4 hover:text-brand-gold">Open on TikTok</a>
             </p>
           </div>
