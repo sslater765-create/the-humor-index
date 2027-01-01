@@ -2,6 +2,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getComedyDnaQuiz, getComedyDnaFingerprints, getAllShows } from '@/lib/data';
 import { getMovies } from '@/lib/movies';
+import { getDnaClips } from '@/lib/dnaClips';
+import { MOVIE_CLIPS, SHOW_CLIPS } from '@/lib/clips';
+import WatchClip from '@/components/ui/WatchClip';
 import { archetypeExemplars, emblemSVG, EMBLEMS } from '@/lib/comedyDna';
 import ComedyDnaQuiz from '@/components/comedy-dna/ComedyDnaQuiz';
 import { SITE_URL } from '@/lib/site';
@@ -49,7 +52,14 @@ export default async function ComedyDnaPage() {
   // Poster thumbnails for the results lists (shows and films).
   const posters: Record<string, string> = {};
   for (const s of shows) if (s.poster_path) posters[s.slug] = s.poster_path;
-  for (const m of movies) if (m.poster_path) posters[m.slug] = m.poster_path;
+  for (const m of movies) {
+    if (m.poster_path) posters[m.slug] = m.poster_path;
+    if (m.backdrop_path) backdropBySlug[m.slug] = m.backdrop_path;
+  }
+  // Our TikToks: the jokes that have one (and the TikTok'd jokes outside the
+  // curated pool, which join the game), and one clip per title for the results.
+  const { clips, extras } = await getDnaClips(fingerprints);
+  const titleClips = { ...SHOW_CLIPS, ...MOVIE_CLIPS };
   // Each type's example is a sitcom, the same rule the six type pages use.
   const exemplars = archetypeExemplars(fingerprints.filter(f => !f.href)).map(e =>
     EXEMPLAR_OVERRIDE[e.arche.slug] ? { ...e, ...EXEMPLAR_OVERRIDE[e.arche.slug] } : e
@@ -57,7 +67,7 @@ export default async function ComedyDnaPage() {
 
   return (
     <main className="mx-auto max-w-3xl px-4 pt-6 pb-10 sm:pt-10 md:pb-14">
-      <ComedyDnaQuiz quiz={quiz} fingerprints={fingerprints} posters={posters} />
+      <ComedyDnaQuiz quiz={quiz} fingerprints={fingerprints} posters={posters} backdrops={backdropBySlug} clips={clips} extras={extras} titleClips={titleClips} />
 
       {/* Static, crawlable: the six types, each linking to its own page and to
           the sitcom that fits it best. */}
@@ -72,13 +82,15 @@ export default async function ComedyDnaPage() {
             const c = EMBLEMS[arche.emblem].c;
             return (
               <div key={arche.name} className="rounded-xl border border-brand-border bg-brand-card overflow-hidden flex flex-col">
-                {hero && (
+                {hero && slug && SHOW_CLIPS[slug] ? (
+                  <WatchClip variant="tile" clip={SHOW_CLIPS[slug]} name={name ?? ''} image={hero} spot="dna-types" className="!aspect-[16/7]" />
+                ) : hero ? (
                   <div className="relative aspect-[16/7] w-full">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={`https://image.tmdb.org/t/p/w780${hero}`} alt={name ?? ''} loading="lazy" className="absolute inset-0 w-full h-full object-cover object-[center_30%] opacity-80" />
                     <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-card" />
                   </div>
-                )}
+                ) : null}
                 <div className="p-5 flex gap-4">
                   <span
                     className="shrink-0 inline-flex items-center justify-center rounded-full border-2 bg-brand-surface"

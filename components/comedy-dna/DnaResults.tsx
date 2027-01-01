@@ -11,6 +11,9 @@ import {
   type QuizData, type QuizJoke, type ShowFingerprint, type ShowMatch,
 } from '@/lib/comedyDna';
 import { useDna } from './DnaProvider';
+import WatchClip from '@/components/ui/WatchClip';
+import type { DnaClip } from '@/lib/dnaClips';
+import type { Clip } from '@/lib/clips';
 
 export interface ResultPayload { archeIdx: number; axes: number[]; shows: { name: string; slug: string; pct: number; href?: string }[]; }
 
@@ -34,8 +37,9 @@ function Tile({ slug, size = 30 }: { slug: string; size?: number }) {
   );
 }
 
-export default function DnaResults({ quiz, fingerprints, posters, cleanMode, challenger, onReplay, onReset }: {
-  quiz: QuizData; fingerprints: ShowFingerprint[]; posters: Record<string, string>; cleanMode: boolean;
+export default function DnaResults({ quiz, fingerprints, posters, backdrops, clips, extras, titleClips, cleanMode, challenger, onReplay, onReset }: {
+  quiz: QuizData; fingerprints: ShowFingerprint[]; posters: Record<string, string>; backdrops: Record<string, string>;
+  clips: Record<number, DnaClip>; extras: QuizJoke[]; titleClips: Record<string, Clip>; cleanMode: boolean;
   challenger: ResultPayload | null; onReplay: (hard: boolean) => void; onReset: () => void;
 }) {
   const dna = useDna();
@@ -85,13 +89,15 @@ export default function DnaResults({ quiz, fingerprints, posters, cleanMode, cha
     const all: ShowMatch[] = matches ?? [];
     const tv = all.filter(m => !m.href), films = all.filter(m => m.href);
     const seen = new Set(seenList ?? []);
-    const cands = [...quiz.reco, ...quiz.pool.filter(j => !seen.has(j.id))].filter(j => !cleanMode || !isEdgy(j));
+    const cands = [...quiz.reco, ...[...quiz.pool, ...extras].filter(j => !seen.has(j.id))].filter(j => !cleanMode || !isEdgy(j));
     const ranked = cands.map(j => ({ j, s: dot(j.vec.map((v, d) => v - baseline[d]), pref) + (j.quot || 0) * 0.04 })).sort((a, b) => b.s - a.s);
     const sig: QuizJoke[] = []; const per: Record<string, number> = {};
-    for (const r of ranked) { if (per[r.j.slug]) continue; per[r.j.slug] = 1; sig.push(r.j); if (sig.length >= 4) break; }
+    // Two with a TikTok to watch when there are any, then the best of the rest; one per show.
+    for (const r of ranked) { if (sig.length >= 2) break; if (!clips[r.j.id] || per[r.j.slug]) continue; per[r.j.slug] = 1; sig.push(r.j); }
+    for (const r of ranked) { if (sig.length >= 4) break; if (per[r.j.slug]) continue; per[r.j.slug] = 1; sig.push(r.j); }
     const payload: ResultPayload = { archeIdx: ARCHES.indexOf(best), axes: axisVals.map(a => +a.pr.toFixed(2)), shows: all.slice(0, 3).map(s => ({ name: s.name, slug: s.slug, pct: s.pct, href: s.href })) };
     return { best, second, margin, conf, axisVals, compare, all, tv, films, sig, payload };
-  }, [pref, winCounts, weights, normFps, baseline, quiz.reco, quiz.pool, seenList, cleanMode, matches]);
+  }, [pref, winCounts, weights, normFps, baseline, quiz.reco, quiz.pool, extras, clips, seenList, cleanMode, matches]);
 
   // Episode fingerprints load only here, so the game itself stays light.
   useEffect(() => {
@@ -223,23 +229,23 @@ export default function DnaResults({ quiz, fingerprints, posters, cleanMode, cha
       <h3 className="text-base font-medium text-brand-text-primary mb-3">{title}</h3>
       <ol className="space-y-3">
         {rows.slice(0, TOP_N).map((s, i) => (
-          <li key={s.slug}>
-            <Link href={titleHref(s)} onClick={() => trackEvent('cdna_show_click', { slug: s.slug, from })}
-              className="group flex items-center gap-3">
-              <span className="font-mono text-xs text-brand-text-muted w-3 shrink-0">{i + 1}</span>
-              {posters[s.slug]
+          <li key={s.slug} className="flex items-center gap-3">
+            <span className="font-mono text-xs text-brand-text-muted w-3 shrink-0">{i + 1}</span>
+            {/* A title with one of our TikToks: its poster plays the clip. */}
+            {titleClips[s.slug]
+              ? <WatchClip variant="poster" clip={titleClips[s.slug]} name={s.name} image={posters[s.slug]} spot={`dna-results-${from}`} />
+              : posters[s.slug]
                 // eslint-disable-next-line @next/next/no-img-element
                 ? <img src={POSTER(posters[s.slug])} alt="" width={40} height={60} loading="lazy" className="w-10 h-[60px] rounded object-cover bg-brand-surface shrink-0" />
                 : <Tile slug={s.slug} size={40} />}
-              <span className="min-w-0 flex-1">
-                <span className="flex items-baseline justify-between gap-3">
-                  <span className="truncate font-medium text-brand-text-primary group-hover:underline underline-offset-2">{s.name}</span>
-                  <span className="font-mono text-sm tabular-nums text-brand-text-primary shrink-0">{s.pct}%</span>
-                </span>
-                <span className="mt-1.5 block h-1.5 rounded-full bg-brand-border overflow-hidden" aria-hidden>
-                  <span className="block h-full w-full origin-left rounded-full bg-brand-teal transition-transform duration-500 ease-out motion-reduce:transition-none"
-                    style={{ transform: `scaleX(${revealed ? s.pct / 100 : 0})`, transitionDelay: `${i * 50}ms` }} />
-                </span>
+            <Link href={titleHref(s)} onClick={() => trackEvent('cdna_show_click', { slug: s.slug, from })} className="group min-w-0 flex-1">
+              <span className="flex items-baseline justify-between gap-3">
+                <span className="truncate font-medium text-brand-text-primary group-hover:underline underline-offset-2">{s.name}</span>
+                <span className="font-mono text-sm tabular-nums text-brand-text-primary shrink-0">{s.pct}%</span>
+              </span>
+              <span className="mt-1.5 block h-1.5 rounded-full bg-brand-border overflow-hidden" aria-hidden>
+                <span className="block h-full w-full origin-left rounded-full bg-brand-teal transition-transform duration-500 ease-out motion-reduce:transition-none"
+                  style={{ transform: `scaleX(${revealed ? s.pct / 100 : 0})`, transitionDelay: `${i * 50}ms` }} />
               </span>
             </Link>
           </li>
@@ -339,11 +345,16 @@ export default function DnaResults({ quiz, fingerprints, posters, cleanMode, cha
           <h2 className={h2}>Jokes in your register</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
             {result.sig.map(j => (
-              <Link key={j.id} href={`/shows/${j.slug}/`} onClick={() => trackEvent('cdna_show_click', { slug: j.slug, from: 'signature' })}
-                className="rounded-xl border border-brand-border bg-brand-card px-5 py-4 flex flex-col gap-3 hover:border-brand-text-muted transition">
+              <div key={j.id} className="rounded-xl border border-brand-border bg-brand-card px-5 py-4 flex flex-col gap-3">
                 <span className="font-medium leading-snug"><span className="text-brand-gold">&ldquo;</span>{j.text}<span className="text-brand-gold">&rdquo;</span></span>
-                <span className="mt-auto flex items-center gap-2 text-xs text-brand-text-muted"><Tile slug={j.slug} size={20} />{[j.speaker, j.show].filter(Boolean).join(' · ')}</span>
-              </Link>
+                <span className="mt-auto flex items-center justify-between gap-3">
+                  <Link href={`/shows/${j.slug}/`} onClick={() => trackEvent('cdna_show_click', { slug: j.slug, from: 'signature' })}
+                    className="flex min-w-0 items-center gap-2 text-xs text-brand-text-muted hover:text-brand-text-primary">
+                    <Tile slug={j.slug} size={20} /><span className="truncate">{[j.speaker, j.show].filter(Boolean).join(' · ')}</span>
+                  </Link>
+                  {clips[j.id] && <WatchClip variant="chip" clip={clips[j.id]} name={j.show ?? ''} spot="dna-results-joke" className="shrink-0" />}
+                </span>
+              </div>
             ))}
           </div>
         </div>
@@ -369,22 +380,25 @@ export default function DnaResults({ quiz, fingerprints, posters, cleanMode, cha
       )}
 
       {/* One next step, then the email line. */}
-      <div className="mt-12 rounded-xl border border-brand-border bg-brand-card px-5 py-7 sm:px-8 text-center">
+      <div className="mt-12">
         {top && (
           <>
             <h2 className={h2}>Start with {top.name}</h2>
             <p className="text-brand-text-secondary mt-2 mb-5">Your closest match, at <span className="font-mono text-brand-text-primary">{top.pct}%</span>.</p>
+            {titleClips[top.slug] && (
+              <WatchClip clip={titleClips[top.slug]} name={top.name} image={backdrops[top.slug]} spot="dna-results-top" className="mb-5" />
+            )}
             <Link className={`${btnPrimary} inline-block`} href={titleHref(top)} onClick={() => trackEvent('cdna_show_click', { slug: top.slug, from: 'cta' })}>See {top.name}</Link>
           </>
         )}
-        <div className="mt-7 pt-6 border-t border-brand-border">
+        <div className="mt-8 pt-6 border-t border-brand-border">
           {emailDone ? (
             <p className="text-brand-teal font-medium" role="status">You&apos;re on the list.</p>
           ) : (
-            <form className="flex flex-col sm:flex-row gap-2 max-w-md mx-auto" onSubmit={submitEmail}>
+            <form className="flex flex-col sm:flex-row gap-2 max-w-lg" onSubmit={submitEmail}>
               <input name="email" type="email" required placeholder="you@email.com" aria-label="Email address"
                 className="flex-1 px-4 py-3 rounded-full bg-brand-surface border border-brand-border text-brand-text-primary placeholder:text-brand-text-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold" />
-              <button className={btnLine} type="submit">Send me new matches</button>
+              <button className={`${btnLine} whitespace-nowrap`} type="submit">Send me new matches</button>
             </form>
           )}
           <p className="text-xs text-brand-text-muted mt-2.5">One email a week when new shows and films are scored. No spam.</p>
@@ -414,7 +428,7 @@ export default function DnaResults({ quiz, fingerprints, posters, cleanMode, cha
           )}
         </p>
         <p className="mt-5 text-xs text-brand-text-muted leading-relaxed max-w-2xl mx-auto">
-          Built from all {totalPicks} of your picks on the site. The face-offs draw on {quiz.pool.length} jokes from {new Set(quiz.pool.map(j => j.slug)).size} shows; matches cover all {normFps.length} scored shows and films.
+          Built from all {totalPicks} of your picks on the site. The face-offs draw on {quiz.pool.length + extras.length} jokes from {new Set([...quiz.pool, ...extras].map(j => j.slug)).size} shows; matches cover all {normFps.length} scored shows and films.
           A match blends how closely a title&apos;s mix of joke types fits the jokes you pick with how its own jokes did in your face-offs, and it stays near 50% until there are enough picks to say more.
           For fun, not an assessment. Jokes are short quotations from their series, shown for commentary and criticism.
         </p>

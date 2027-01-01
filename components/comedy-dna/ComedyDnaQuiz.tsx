@@ -3,7 +3,7 @@
 // The Comedy DNA page: a run of "which joke is funnier" face-offs, then results.
 // The page opens on a live face-off. There is no start screen: the first tap is
 // pick one. Results live in DnaResults.tsx.
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { trackEvent } from '@/lib/analytics';
 import {
   ARCHES, EMBLEMS, showStyle, tileText, rankArchetypes, nextPair, isEdgy,
@@ -12,6 +12,9 @@ import {
 import { MemeScene } from './MemeScene';
 import { MIN_PICKS, useDna } from './DnaProvider';
 import DnaResults, { type ResultPayload } from './DnaResults';
+import WatchClip from '@/components/ui/WatchClip';
+import type { DnaClip } from '@/lib/dnaClips';
+import type { Clip } from '@/lib/clips';
 import { SITE_URL } from '@/lib/site';
 
 const N_BASE = 10, N_MAX = 30, N_STEP = 10;
@@ -35,8 +38,17 @@ function decodeChallenge(s: string): ResultPayload | null {
   try { return JSON.parse(decodeURIComponent(escape(atob(s)))) as ResultPayload; } catch { return null; }
 }
 
-export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
-  quiz: QuizData; fingerprints: ShowFingerprint[]; posters?: Record<string, string>;
+/** Share of rounds that try for two jokes we have a TikTok of, while unseen ones last. */
+const CLIP_ROUNDS = 0.75;
+
+export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdrops = {}, clips = {}, extras = [], titleClips = {} }: {
+  quiz: QuizData; fingerprints: ShowFingerprint[]; posters?: Record<string, string>; backdrops?: Record<string, string>;
+  /** Jokes we have a TikTok of, by joke id. */
+  clips?: Record<number, DnaClip>;
+  /** TikTok'd jokes that are not in the curated pool. They join the face-offs. */
+  extras?: QuizJoke[];
+  /** One TikTok per show or film, by slug. */
+  titleClips?: Record<string, Clip>;
 }) {
   // Shared taste profile (site-wide). Every pick here also feeds the match % on
   // show pages and the leaderboard, and picks made there count here.
@@ -68,13 +80,23 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
 
   // Face-offs are made one at a time from the live profile: early rounds spread
   // across shows, later rounds pit the current top contenders against each other.
+  // Jokes with a TikTok are dealt first, two at a time, so both cards can play.
+  const gamePool = useMemo(() => [...quiz.pool, ...extras], [quiz.pool, extras]);
+  const firstDeal = useRef(true);
   const makePair = useCallback((): Pair | null => {
     const d = dnaRef.current; if (!d) return null;
-    const p = nextPair(quiz.pool, d.profile, d.matches, { clean: cleanRef.current, hard: hardRef.current, exclude: sessionIds.current });
+    const opts = { clean: cleanRef.current, hard: hardRef.current, exclude: sessionIds.current };
+    let p: [QuizJoke, QuizJoke] | null = null;
+    if (firstDeal.current || Math.random() < CLIP_ROUNDS) {
+      const seen = new Set(d.profile.seen);
+      p = nextPair(gamePool.filter(j => clips[j.id] && !seen.has(j.id)), d.profile, d.matches, opts);
+    }
+    firstDeal.current = false;
+    if (!p) p = nextPair(gamePool, d.profile, d.matches, opts);
     if (!p) return null;
     sessionIds.current.add(p[0].id); sessionIds.current.add(p[1].id);
     return { a: p[0], b: p[1] };
-  }, [quiz.pool]);
+  }, [gamePool, clips]);
 
   const clearReveal = useCallback(() => {
     if (revealTimer.current) { clearTimeout(revealTimer.current); revealTimer.current = null; }
@@ -214,6 +236,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (document.querySelector('dialog[open]')) return; // a clip is playing
       if (revealing) {
         if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight' || e.key === '1' || e.key === '2') { e.preventDefault(); advance(cur + 1); }
         return;
@@ -236,6 +259,10 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
   const lead = dna && totalPicks >= 3 ? rankArchetypes(dna.profile.pref, dna.weights)[0]?.arche : null;
   const winner = revealing && R ? (picks[cur]?.winner === 'a' ? R.a : R.b) : null;
   const loser = revealing && R ? (picks[cur]?.winner === 'a' ? R.b : R.a) : null;
+  // Both or neither: a play button on one card only would tip the pick.
+  const bothClips = !!R && !!clips[R.a.id] && !!clips[R.b.id];
+  const bothStills = bothClips && !!clips[R!.a.id].still && !!clips[R!.b.id].still;
+  const holdReveal = () => { if (revealTimer.current) { clearTimeout(revealTimer.current); revealTimer.current = null; } };
 
   return (
     <div ref={topRef} className="text-brand-text-primary">
@@ -287,18 +314,25 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
               const st = showStyle(j.slug);
               return (
                 <div key={`${cur}-${j.id}`} className="animate-rise-in flex">
-                <button onClick={() => choose(side)}
-                  aria-label={revealing
-                    ? `${chosen ? 'Your pick' : 'Not picked'}: ${j.text}. ${j.show ?? ''}${j.ep ? `, ${j.ep}` : ''}. Continue`
-                    : `Option ${idx + 1}: "${j.text}"${j.speaker ? `, ${j.speaker}` : ''}, ${j.show ?? ''}`}
-                  className={`group w-full text-left rounded-xl overflow-hidden flex flex-col bg-brand-surface border-[1.5px]
+                {/* The whole card picks. The pick button lies under the content, so
+                    the clip's own play button can sit on top of it. */}
+                <div className={`group relative w-full rounded-xl overflow-hidden flex flex-col bg-brand-surface border-[1.5px]
                     transition-ui duration-300 ease-out motion-reduce:transition-none
-                    focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold
                     ${chosen ? 'border-brand-teal shadow-[0_0_0_2px_rgba(29,158,117,.25)]' : lost ? 'border-brand-border opacity-50' : 'border-brand-border hover:border-brand-gold active:scale-[0.99]'}`}>
+                  <button onClick={() => choose(side)}
+                    aria-label={revealing
+                      ? `${chosen ? 'Your pick' : 'Not picked'}: ${j.text}. ${j.show ?? ''}${j.ep ? `, ${j.ep}` : ''}. Continue`
+                      : `Option ${idx + 1}: "${j.text}"${j.speaker ? `, ${j.speaker}` : ''}, ${j.show ?? ''}`}
+                    className="absolute inset-0 z-0 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-gold" />
                   {/* Art is a short strip on a phone so both jokes fit one screen. */}
-                  <span className="relative block">
-                    <MemeScene scene={j.scene} color={st.c} mono={st.m} props={j.props} jokeId={j.id} art={j.art} muted={!chosen}
-                      className="block w-full h-[56px] sm:h-[190px] [&_img]:object-[center_22%] sm:[&_img]:object-top" />
+                  <span className="relative block pointer-events-none">
+                    {bothStills ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={`https://image.tmdb.org/t/p/w500${clips[j.id].still}`} alt="" className={`block w-full h-[56px] sm:h-[190px] object-cover object-[center_30%] ${chosen ? '' : 'opacity-80'}`} />
+                    ) : (
+                      <MemeScene scene={j.scene} color={st.c} mono={st.m} props={j.props} jokeId={j.id} art={j.art} muted={!chosen}
+                        className="block w-full h-[56px] sm:h-[190px] [&_img]:object-[center_22%] sm:[&_img]:object-top" />
+                    )}
                     <span className="absolute top-2 left-2.5 inline-flex items-center px-2 h-[22px] rounded-md text-[11px] font-extrabold tracking-wide uppercase shadow-sm"
                       style={{ background: st.c, color: tileText(st.c) }}>{j.show}</span>
                     {chosen ? (
@@ -306,11 +340,16 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
                         <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden><path d="M1 6l3 3 7-7" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
                         Your pick
                       </span>
-                    ) : !revealing ? (
+                    ) : !revealing && !bothClips ? (
                       <span className="hidden sm:flex absolute top-2 right-2.5 w-[22px] h-[22px] rounded-md bg-black/55 border border-white/25 text-white text-xs font-mono items-center justify-center" aria-hidden>{idx + 1}</span>
                     ) : null}
+                    {bothClips && !revealing && (
+                      <span className="absolute z-10 pointer-events-auto right-2.5 bottom-2 sm:bottom-2.5">
+                        <WatchClip variant="chip" clip={clips[j.id]} name={j.show ?? ''} spot="dna-card" className="bg-black/75 backdrop-blur-sm" />
+                      </span>
+                    )}
                   </span>
-                  <span className="flex flex-1 flex-col gap-2 px-4 py-3 sm:px-5 sm:py-4 min-h-[112px] sm:min-h-[140px]">
+                  <span className="relative pointer-events-none flex flex-1 flex-col gap-2 px-4 py-3 sm:px-5 sm:py-4 min-h-[112px] sm:min-h-[140px]">
                     <span className="text-[15px] sm:text-[16.5px] font-semibold leading-snug">
                       <span className="text-brand-gold">&ldquo;</span>{j.text}<span className="text-brand-gold">&rdquo;</span>
                     </span>
@@ -323,7 +362,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
                       </span>
                     )}
                   </span>
-                </button>
+                </div>
                 </div>
               );
             })}
@@ -353,10 +392,13 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
                   </p>
                 )}
                 <div className="mt-2.5 flex items-center justify-between gap-3">
+                  <span className="flex items-center gap-2" onClickCapture={holdReveal}>
+                    {clips[winner.id] && <WatchClip variant="chip" clip={clips[winner.id]} name={winner.show ?? ''} spot="dna-reveal" />}
                   <button type="button" onClick={() => shareThisPick(winner, loser)}
                     className="text-sm text-brand-text-secondary hover:text-brand-text-primary border border-brand-border hover:border-brand-text-muted rounded-full px-3.5 py-1.5 transition">
-                    {shareCopied ? 'Copied' : 'Share this matchup'}
+                    {shareCopied ? 'Copied' : <><span className="sm:hidden">Share</span><span className="hidden sm:inline">Share this matchup</span></>}
                   </button>
+                  </span>
                   <button type="button" onClick={() => advance(cur + 1)}
                     className="text-sm font-semibold text-brand-text-primary border border-brand-border hover:border-brand-gold rounded-full px-4 py-1.5 transition">
                     {cur + 1 >= totalRounds ? 'Finish' : 'Next pair'} &rarr;
@@ -395,6 +437,10 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {} }: {
           quiz={quiz}
           fingerprints={fingerprints}
           posters={posters}
+          backdrops={backdrops}
+          clips={clips}
+          extras={extras}
+          titleClips={titleClips}
           cleanMode={cleanMode}
           challenger={challenger}
           onReplay={(hard) => { trackEvent('cdna_replay', { hard }); try { window.history.replaceState(null, '', window.location.pathname); } catch { /* ignore */ } startWith(N_BASE, hard); }}

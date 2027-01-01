@@ -17,8 +17,8 @@ interface Props {
   image?: string | null;
   /** Where it sits, for analytics. */
   spot: string;
-  /** "row" is a card with its own text, "tile" only the picture, "chip" a small button on a joke. */
-  variant?: 'row' | 'tile' | 'chip';
+  /** "row" is a card with its own text, "tile" only the picture, "chip" a small button on a joke, "poster" a small poster with a play mark (image is then a poster path). */
+  variant?: 'row' | 'tile' | 'chip' | 'poster';
   className?: string;
 }
 
@@ -56,6 +56,15 @@ export default function WatchClip({ clip, name, image, spot, variant = 'row', cl
         <button type="button" onClick={play} aria-label={`Watch this ${name} joke`} className={`inline-flex min-h-8 items-center gap-1.5 rounded-full border border-brand-border px-3 text-xs text-brand-text-primary transition-colors hover:border-brand-gold/50 hover:text-brand-gold ${className}`}>
           <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 fill-current" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
           Watch it
+        </button>
+      ) : variant === 'poster' ? (
+        <button type="button" onClick={play} aria-label={`Watch our ${name} clip`} className={`group/clip relative block h-[60px] w-10 shrink-0 overflow-hidden rounded bg-brand-surface ${className}`}>
+          {image && <Image src={`https://image.tmdb.org/t/p/w154${image}`} alt="" fill sizes="40px" className="object-cover opacity-70 transition-opacity group-hover/clip:opacity-100" />}
+          <span className="absolute inset-0 flex items-center justify-center">
+            <span className="flex h-6 w-6 items-center justify-center rounded-full border border-white/40 bg-black/75 transition-colors group-hover/clip:border-brand-gold">
+              <svg viewBox="0 0 24 24" className="ml-px h-3 w-3 fill-white" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+            </span>
+          </span>
         </button>
       ) : variant === 'tile' ? (
         <button type="button" onClick={play} aria-label={`Watch our ${name} clip`} className={`group/clip relative block aspect-video w-full overflow-hidden bg-brand-surface ${className}`}>
