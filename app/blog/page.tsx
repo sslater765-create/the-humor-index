@@ -39,7 +39,7 @@ const CATEGORY_ACCENTS: Record<string, string> = {
 // cannot drift from the posts themselves. Only the card extras live here.
 // A post missing from CARDS still renders, with default extras.
 const CARDS: Record<string, { readTime: string; stat: string; statLabel: string }> = {
-  'brooklyn-nine-nine-most-jokes-per-minute': { readTime: '3 min read', stat: '3.96', statLabel: 'Brooklyn Nine-Nine jokes per minute, the most of any show' },
+  'brooklyn-nine-nine-most-jokes-per-minute': { readTime: '3 min read', stat: '3.96', statLabel: 'Brooklyn Nine-Nine jokes per minute, the most of any show when we scored it' },
   'friends-was-never-the-fastest-show': { readTime: '3 min read', stat: '11th', statLabel: 'Friends in jokes per minute with real running times; it was 1st' },
   'does-the-index-reward-famous-lines': { readTime: '4 min read', stat: '-0.01', statLabel: 'Extra drop for famous lines when show and character names are removed' },
   'index-is-wrong-about-festivus': { readTime: '3 min read', stat: '8.1', statLabel: 'Average Festivus joke in The Strike; the famous line was never scored' },

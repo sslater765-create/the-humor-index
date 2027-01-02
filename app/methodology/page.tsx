@@ -143,15 +143,15 @@ export default async function MethodologyPage() {
           <h2 className="font-serif text-3xl text-brand-text-primary mb-4 leading-tight">The earlier-model adjustment</h2>
           <div className="space-y-3 text-sm text-brand-text-secondary leading-relaxed">
             <p>
-              Four shows (The Simpsons, Futurama, Taxi and The Fresh Prince of Bel-Air) were scored on our earlier
+              Three shows (The Simpsons, Taxi and The Fresh Prince of Bel-Air) were scored on our earlier
               model. Moving a show to the current model has raised its score every time: Friends by 13.9, Sunny by 8.3, Community by 14.0,
-              Curb Your Enthusiasm by 7.4.
+              Curb Your Enthusiasm by 7.4, Futurama by 16.5.
               Like a pollster’s house effect, that is a property of the instrument, not of the shows.
             </p>
             <p>
-              On the leaderboard these four appear at their published score plus the average gain (10.9 points), marked ≈, with the
+              On the leaderboard these three appear at their published score plus the average gain (12.0 points), marked ≈, with the
               range from the smallest to the largest gain underneath. They sit where that estimate puts them but take no rank and join no
-              tier: four rescores are too few to know a given show’s gain, and the range is 6.6 points wide.
+              tier: five rescores are too few to know a given show’s gain, and the range is 9.1 points wide.
             </p>
           </div>
         </section>

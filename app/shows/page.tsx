@@ -109,7 +109,7 @@ export default async function ShowsPage() {
             </h2>
             <p className="text-sm text-brand-text-secondary max-w-2xl mb-8 leading-relaxed">
               These {pending.length} shows are fully scored, but on our earlier model, so they stay unranked. Friends,
-              Sunny and Community gained 8 to 14 points when they moved to the current model; each card below shows
+              Sunny, Community, Curb and Futurama gained 7 to 17 points when they moved to the current model; each card below shows
               where that range would put the show. Estimates, not scores. Their episode pages are still open.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">

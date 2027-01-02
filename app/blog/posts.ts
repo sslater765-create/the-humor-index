@@ -49,11 +49,13 @@ Every film is split into reels of about 22 minutes, and each reel is scored like
 `,
   },
   'brooklyn-nine-nine-most-jokes-per-minute': {
-    title: "Brooklyn Nine-Nine Tells More Jokes Per Minute Than Any Show We've Scored. It Ranks 7th.",
-    description: "All 152 episodes of Brooklyn Nine-Nine, 13,212 jokes, scored. It leads the board at 3.96 jokes a minute, edges Parks and Recreation, and gets better after the move to NBC.",
+    title: "Brooklyn Nine-Nine Told More Jokes Per Minute Than Any Show We'd Scored. It Ranks 7th.",
+    description: "All 152 episodes of Brooklyn Nine-Nine, 13,212 jokes, scored. It tells 3.96 jokes a minute, edges Parks and Recreation, and gets better after the move to NBC.",
     date: '2026-12-27',
     category: 'Analysis',
     content: `
+**Update, January 2027.** [Futurama](/shows/futurama/) has since been rescored and now leads in jokes per minute, 4.01 to 3.96. Nine-Nine is still 7th. The rest of this post is as it ran on December 27.
+
 [Brooklyn Nine-Nine](/shows/brooklyn-nine-nine/) scores **93.1**, 7th of the 18 shows we rank. We found 13,212 jokes in 152 episodes. That is 3.96 a minute, the fastest rate of any show we've scored, just ahead of [30 Rock](/shows/30-rock/) at 3.91.
 
 | Rank | Show | Index | Jokes per minute | Avg craft | Avg impact |
@@ -126,7 +128,7 @@ We now use the listed running time for all 2,798 TV episodes. The movie rankings
 | The Office | 3.02 | 3.24 | 87.4 | 88.0 | 14 | 11 |
 | Friends | 3.25 | 4.01 | 85.4 | 87.1 | 17 | 14 |
 
-No show moved more than 1.9 points, because pace is a small part of the score. [30 Rock](/shows/30-rock/) is still first, now at 98.2. The [jokes per minute ranking](/rankings/jokes-per-minute/) changed far more. Its new leader is [Brooklyn Nine-Nine](/blog/brooklyn-nine-nine-most-jokes-per-minute/), which we've just added, at 3.96.
+No show moved more than 1.9 points, because pace is a small part of the score. [30 Rock](/shows/30-rock/) is still first, now at 98.2. The [jokes per minute ranking](/rankings/jokes-per-minute/) changed far more. Its new leader is [Brooklyn Nine-Nine](/blog/brooklyn-nine-nine-most-jokes-per-minute/), which we've just added, at 3.96. (Futurama passed it in January 2027.)
 
 ## Wrong transcripts
 

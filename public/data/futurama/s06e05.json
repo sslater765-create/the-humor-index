@@ -3,1167 +3,739 @@
   "slug": "futurama",
   "season": 6,
   "episode_number": 5,
-  "title": "The Duh Vinci Code",
-  "humor_index": 76.0,
-  "jpm": 3.36,
-  "avg_craft": 6.87,
-  "avg_impact": 6.5,
-  "total_jokes": 74,
-  "war": 50.7,
-  "dominant_joke_types": "[\"character_comedy\", \"setup_punchline\", \"wordplay_pun\"]",
-  "standout_joke_ids": "[68, 21, 58]",
+  "title": "The Duh-Vinci Code",
+  "humor_index": 95.2,
+  "jpm": 3.91,
+  "avg_craft": 7.59,
+  "avg_impact": 7.34,
+  "total_jokes": 86,
+  "war": 126.0,
+  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"deadpan_understatement\"]",
+  "standout_joke_ids": "[74, 64, 17]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "So, Fry, what do you do for a living? Me? Um... can I phone a friend?",
+      "text": "Morbo hosting a game show called 'Who Dares To Be A Millionaire?' and commanding 'Silence, puny audience!'",
+      "characters": [
+        "Morbo"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Standard game show opening with applauding audience",
+      "punchline": "Morbo threatens the audience while hosting a show premised on his 'likability,' a trait he demonstrably lacks",
+      "craft_total": 7.62,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Morbo's defining trait is explosive contempt for humanity, so placing him as a warm game show host is perfect character irony. 'Tremble before Morbo's mighty likability' is a beautifully constructed oxymoron \u2014 the word 'likability' used in a context of trembling is sharp. High character integration because only Morbo can make 'chitchat' sound threatening."
+    },
+    {
+      "index": 2,
+      "text": "'Tremble before Morbo's mighty likability, as I chitchat with our first contestant'",
+      "characters": [
+        "Morbo"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Morbo is supposed to be a warm, likable game show host",
+      "punchline": "The words 'tremble' and 'mighty likability' are oxymoronically paired \u2014 Morbo cannot suppress his threatening nature even when trying to be charming",
+      "craft_total": 8.23,
+      "impact_score": 7.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Mighty likability' is an exceptional phrase \u2014 two words that annihilate each other. Only Morbo could deliver this. The joke is beautifully economical and deeply character-specific. Justifies the 8+ score."
+    },
+    {
+      "index": 3,
+      "text": "Morbo asks Fry what he does for a living. Fry responds 'Me? Can I phone a friend?' Morbo declares 'Chitchat achieved!'",
       "characters": [
         "Morbo",
         "Fry"
       ],
       "joke_types": [
-        "setup_punchline",
-        "character_comedy"
+        "character_comedy",
+        "deadpan_understatement"
       ],
-      "setup": "Host asks standard opening question on game show",
-      "punchline": "Fry treats it like a game show question instead of chitchat",
-      "craft_total": 6.91,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect character moment - Fry's confusion is genuine and fits his personality while subverting the format"
-    },
-    {
-      "index": 2,
-      "text": "I didn't come to play; I came to win. Now let's play.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Fry declares he came to win, not play",
-      "punchline": "Immediately says 'let's play' contradicting himself",
-      "craft_total": 6.31,
-      "impact_score": 5.75,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Simple contradiction joke that fits Fry's character but not particularly clever"
-    },
-    {
-      "index": 3,
-      "text": "B: Nail! Final answer!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Game show question presumably about hammers or tools",
-      "punchline": "Fry confidently chooses 'Nail' as answer to wrong category",
-      "craft_total": 6.13,
-      "impact_score": 5.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Fry stupidity - confident wrong answer delivered with game show enthusiasm"
-    },
-    {
-      "index": 4,
-      "text": "Sweet dodo of Lesotho!",
-      "characters": [
-        "Hermes"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Hermes needs an exclamation for Fry's wrong answer",
-      "punchline": "Bizarre specific oath combining extinct bird and African country",
-      "craft_total": 6.97,
-      "impact_score": 6.0,
+      "setup": "Morbo announces he will 'chitchat' with Fry as a pre-game warmup, asking the simplest small-talk question imaginable",
+      "punchline": "Fry uses a lifeline to avoid answering a basic social question; Morbo accepts this as a successful social interaction",
+      "craft_total": 7.82,
+      "impact_score": 7.5,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent Hermes-specific exclamation - absurd specificity that's perfectly in character"
+      "explanation": "Triple-layered joke: (1) Fry is so dim he needs a lifeline for 'what do you do?', (2) Morbo's alien social incomprehension means 'chitchat achieved' with no actual exchange, (3) the game show format is inverted \u2014 lifelines are for hard questions. The economy is excellent, the structure is airtight, and both characters' defining traits are weaponized simultaneously. 'Chitchat achieved!' is highly quotable as robotic social victory. Earns its 8."
+    },
+    {
+      "index": 4,
+      "text": "'Chitchat achieved!' \u2014 Morbo's satisfied declaration after the exchange",
+      "characters": [
+        "Morbo"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "The chitchat was absurd and Fry answered with a lifeline request",
+      "punchline": "Morbo treats this broken social exchange as a successfully completed task, revealing his alien literalism",
+      "craft_total": 7.82,
+      "impact_score": 7.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Two words of perfect comedic economy. 'Chitchat achieved' captures Morbo's alien-bureaucratic relationship with human social rituals. Highly quotable and character-specific."
     },
     {
       "index": 5,
-      "text": "Don't you ever stop to think before you speak? I never stop to think about it.",
+      "text": "For the $1 question 'what tool is used to hammer a nail?', Fry immediately blurts 'B, Nail! Final answer!' without reading option A (hammer)",
+      "characters": [
+        "Morbo",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Fry confidently says 'I didn't come to play, I came to win' before the easiest possible question on the board",
+      "punchline": "He guesses 'nail' instead of 'hammer' on a $1 question, failing before reading all options, validating all doubts about his intelligence",
+      "craft_total": 7.61,
+      "impact_score": 8.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The setup is beautifully constructed: Fry's bravado ('I came to win'), the $1 entry point, and the question requiring zero knowledge all stack perfectly. The nail answer is clever because it IS in the domain of nails \u2014 he's not random, he's wrong in a specifically Fry-shaped way. The 'B, Nail! Final answer!' rushing past the obvious 'A, hammer' is a great structural beat. High impact because the joke delivers exactly what was promised by the episode cold open."
+    },
+    {
+      "index": 6,
+      "text": "Hermes: 'Don't you ever stop to think before you speak?' Fry: 'I never stop to think about it.'",
       "characters": [
         "Hermes",
         "Fry"
       ],
       "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Hermes asks if Fry thinks before speaking",
-      "punchline": "Fry admits he never thinks about thinking",
-      "craft_total": 7.22,
-      "impact_score": 7.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Fry response - he doesn't even think about whether he thinks, showing depth of stupidity"
-    },
-    {
-      "index": 6,
-      "text": "His intelligence is just a little... differenty.",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
         "wordplay_pun",
         "character_comedy"
       ],
-      "setup": "Leela tries to diplomatically describe Fry's intelligence",
-      "punchline": "Makes up word 'differenty' trying to be nice",
-      "craft_total": 6.53,
-      "impact_score": 5.75,
-      "quotability": 6.0,
+      "setup": "Hermes asks a rhetorical question meaning 'you should pause and reflect'",
+      "punchline": "Fry takes it literally: he confirms he never stops to think, which is simultaneously an answer and a perfect accidental description of his character",
+      "craft_total": 7.74,
+      "impact_score": 7.25,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Leela's attempt at politeness backfires with made-up word, showing her awkwardness with tact"
+      "explanation": "Clean, elegant wordplay: Hermes's idiomatic 'stop to think before you speak' is parsed literally by Fry, producing a confession that is also accidentally profound. Works on the linguistic level (idiom vs. literal) and the character level (this is exactly how Fry's brain works). Economy is nearly perfect \u2014 nine words of setup, seven words of punchline, complete joke."
     },
     {
       "index": 7,
-      "text": "(imitates Redd Foxx): You a big dummy!",
+      "text": "Amy: 'Leave Fry alone. His intelligence is just a little differenty.'",
       "characters": [
-        "Bender"
+        "Amy"
       ],
       "joke_types": [
-        "callback",
-        "character_comedy"
+        "character_comedy",
+        "deadpan_understatement"
       ],
-      "setup": "Discussion of Fry's intelligence",
-      "punchline": "Bender does Sanford and Son reference",
-      "craft_total": 5.57,
-      "impact_score": 5.0,
-      "quotability": 5.0,
+      "setup": "Everyone is piling on Fry for being stupid",
+      "punchline": "Amy defends him using a made-up word ('differenty') while trying to be kind, undermining her own defense",
+      "craft_total": 7.16,
+      "impact_score": 6.33,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Simple pop culture reference without much added value - relies on recognition"
+      "is_callback": 0,
+      "explanation": "The joke is Amy's malapropism/neologism 'differenty' \u2014 she means well but her vocabulary fails her, which is character-consistent (Amy uses Martian-influenced slang throughout the series). The irony of defending someone's intelligence with bad grammar is efficient. Not exceptional but solid character comedy."
     },
     {
       "index": 8,
-      "text": "You can barely remember your own name, Einstein. Einstein is a hard name to remember.",
+      "text": "Zoidberg: 'You a big dummy!' then Fry: 'Hey, I'm beginning to think you guys don't think I'm very smart.'",
       "characters": [
-        "Professor",
+        "Zoidberg",
         "Fry"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Professor sarcastically calls Fry 'Einstein'",
-      "punchline": "Fry takes it literally and agrees Einstein is hard to remember",
-      "craft_total": 6.42,
-      "impact_score": 5.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Fry misunderstanding - takes sarcastic 'Einstein' literally and finds reasonable justification"
-    },
-    {
-      "index": 9,
-      "text": "Don't have a shmaneurysm.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Fry tells Professor not to have an aneurysm",
-      "punchline": "Mispronounces it as 'shmaneurysm'",
-      "craft_total": 6.08,
-      "impact_score": 5.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Typical Fry mispronunciation - adds 'shm' prefix unnecessarily, showing his verbal confusion"
-    },
-    {
-      "index": 10,
-      "text": "I'll be a monkey's uncle if I'm this monkey's nephew.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "setup_punchline"
-      ],
-      "setup": "Professor expresses disbelief about family relation",
-      "punchline": "Twists common phrase to specifically reference their evolutionary relationship",
-      "craft_total": 7.42,
-      "impact_score": 6.83,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Clever wordplay that works on multiple levels - common expression twisted to reference evolution and their actual relationship"
-    },
-    {
-      "index": 11,
-      "text": "Who will hug me if I achieve something?",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Fry realizes he has no family support",
-      "punchline": "Pathetic question about who would celebrate his rare achievements",
-      "craft_total": 6.8,
-      "impact_score": 6.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Touching character moment that's both funny and sad - reveals Fry's need for validation"
-    },
-    {
-      "index": 12,
-      "text": "What turned them to stone?",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Looking at marble busts of great thinkers",
-      "punchline": "Fry thinks they were real people turned to stone",
-      "craft_total": 6.85,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Fry stupidity - doesn't understand that busts are sculptures, thinks they're petrified people"
-    },
-    {
-      "index": 13,
-      "text": "Uh-oh. Nibbler died in the wall.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "misdirection",
-        "character_comedy"
-      ],
-      "setup": "Strange discovery behind wall panel",
-      "punchline": "Fry's first assumption is that pet died in wall",
-      "craft_total": 6.74,
-      "impact_score": 6.17,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Fry jumps to morbid conclusion about mysterious discovery, showing his illogical thinking"
-    },
-    {
-      "index": 14,
-      "text": "Oh, I suppose if I have an Achilles' heel, it's because I bought it at that same auction.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "setup_punchline"
-      ],
-      "setup": "Professor mentions having an Achilles' heel (weakness)",
-      "punchline": "Reveals he literally bought Achilles' actual heel at auction",
-      "craft_total": 7.67,
-      "impact_score": 7.33,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent wordplay taking idiom literally - Professor actually owns the physical heel, making the expression literal"
-    },
-    {
-      "index": 15,
-      "text": "Indeed so. Most indeededly.",
-      "characters": [
-        "Zoidberg"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Zoidberg agrees with Professor's statement",
-      "punchline": "Makes up word 'indeededly' to sound more intellectual",
-      "craft_total": 5.84,
-      "impact_score": 5.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Zoidberg tries to sound smart by adding unnecessary suffix, typical of his pretentious tendencies"
-    },
-    {
-      "index": 16,
-      "text": "But possibly yes.",
-      "characters": [
-        "Professor"
       ],
       "joke_types": [
         "deadpan_understatement",
-        "reaction_beat"
-      ],
-      "setup": "Professor says 'No!' to something breaking",
-      "punchline": "Immediately reconsiders with calm 'but possibly yes'",
-      "craft_total": 6.7,
-      "impact_score": 5.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Professor's immediate reversal from dramatic 'No!' to casual acceptance shows his scattered nature"
-    },
-    {
-      "index": 17,
-      "text": "And now, at last, neither do I!",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "irony_sarcasm"
-      ],
-      "setup": "Professor explains scholars didn't know what device was for",
-      "punchline": "Proudly declares he also doesn't know",
-      "craft_total": 7.15,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Professor's pride in his ignorance subverts expectation that he'd solve the mystery"
-    },
-    {
-      "index": 18,
-      "text": "Well, I may not have brain smarts, but at least I have street smarts.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Fry acknowledges he lacks intelligence",
-      "punchline": "Claims to have street smarts instead",
-      "craft_total": 6.93,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Sets up for immediate contradiction - Fry's confidence before fall"
-    },
-    {
-      "index": 19,
-      "text": "I was in the hospital two weeks. No one visited me.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Horn honk and thud sound effects after Fry claims street smarts",
-      "punchline": "Reveals he was hit by car and abandoned",
-      "craft_total": 6.66,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Perfect payoff to street smarts claim - he was hit by car AND nobody cared, doubling the failure"
-    },
-    {
-      "index": 20,
-      "text": "Not even a card.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Fry already said no one visited him in hospital",
-      "punchline": "Makes it worse by adding that no one sent a card either",
-      "craft_total": 6.59,
-      "impact_score": 6.0,
+      "setup": "Everyone has been insulting Fry repeatedly and overtly",
+      "punchline": "Fry's 'beginning to think' signals comically delayed realization \u2014 as if the explicit insults just now registered",
+      "craft_total": 6.19,
+      "impact_score": 5.5,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Escalates the sadness of his situation - not only no visits but not even minimal effort of a card"
+      "explanation": "Standard slow-on-the-uptake joke. The 'beginning to think' framing is the joke's engine \u2014 implying the very obvious has taken time to land. Functional but not particularly inventive. Zoidberg's 'You a big dummy!' is a blunt instrument; the real payoff is Fry's oblivious reaction beat."
     },
     {
-      "index": 21,
-      "text": "Everybody at Kinko's was an idiot, so I just brought the original.",
+      "index": 9,
+      "text": "Farnsworth: 'You can barely remember your own name, Einstein.' Fry: 'Einstein is a hard name to remember.'",
       "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Professor sent Bender to get copy of The Last Supper",
-      "punchline": "Bender stole original painting instead of getting photocopy",
-      "craft_total": 7.63,
-      "impact_score": 7.83,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Bender solution - theft disguised as problem-solving, completely in character and escalates absurdly"
-    },
-    {
-      "index": 22,
-      "text": "That's the great thing about that hand.",
-      "characters": [
+        "Professor Farnsworth",
         "Fry"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Mysterious extra hand pointing knife at apostle",
-      "punchline": "Fry finds the threatening gesture appealing",
-      "craft_total": 6.28,
-      "impact_score": 5.5,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Fry's casual appreciation for violence is unexpectedly dark and fits his oblivious nature"
-    },
-    {
-      "index": 23,
-      "text": "My doctorate is in art history.",
-      "characters": [
-        "Zoidberg"
       ],
       "joke_types": [
         "misdirection",
         "character_comedy"
       ],
-      "setup": "Zoidberg displays unexpected knowledge about pentimento",
-      "punchline": "Reveals he actually has relevant expertise",
-      "craft_total": 7.43,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent character revelation - subverts expectations about Zoidberg being completely incompetent"
-    },
-    {
-      "index": 24,
-      "text": "Wait a second! I'm not big-boned; I'm just fat.",
-      "characters": [
-        "Hermes"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "X-ray reveals what's under painting and Hermes sees himself",
-      "punchline": "Hermes has honest revelation about his body",
-      "craft_total": 6.6,
-      "impact_score": 6.17,
-      "quotability": 6.0,
+      "setup": "Farnsworth uses 'Einstein' sarcastically to mean someone famous for being smart",
+      "punchline": "Fry takes it as a literal statement about himself being named Einstein and defends the difficulty of the name",
+      "craft_total": 7.96,
+      "impact_score": 7.67,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Hermes' moment of self-awareness about common euphemism for weight"
+      "explanation": "Beautiful misdirect: Farnsworth deploys 'Einstein' as a sarcastic honorific (you're no Einstein), Fry hears it as his own name and defends it. The literal/figurative parsing creates a double joke \u2014 Fry's stupidity is demonstrated by the exact mechanism Farnsworth was mocking. Tight economy, strong character work. The non-sequitur also has a mild self-referential layer: he can't remember his name, so he defends not remembering it."
     },
     {
-      "index": 25,
-      "text": "My God! I'm looking!",
+      "index": 10,
+      "text": "Fry gets hit (implied 'Ow!') followed by 'Smeesh, Professor. Don't have a shmaneurysm.'",
       "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "escalation",
-        "reaction_beat"
-      ],
-      "setup": "Professor says 'My God! Look!'",
-      "punchline": "Leela matches his dramatic tone just to confirm she's looking",
-      "craft_total": 6.67,
-      "impact_score": 6.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Simple escalation of dramatic exclamations - matches Professor's intensity for mundane confirmation"
-    },
-    {
-      "index": 26,
-      "text": "My God! This is the greatest mystery of all time.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Series of dramatic 'My God!' exclamations",
-      "punchline": "Fry caps it with grandiose assessment",
-      "craft_total": 5.94,
-      "impact_score": 5.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Continues escalation pattern but Fry's hyperbole is predictable"
-    },
-    {
-      "index": 27,
-      "text": "Didn't we used to be a delivery company?",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "observational",
-        "meta_self_referential"
-      ],
-      "setup": "Professor declares they must fly to Rome for investigation",
-      "punchline": "Leela points out they've abandoned their actual job",
-      "craft_total": 7.02,
-      "impact_score": 6.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Meta-commentary on how the show often abandons its premise for adventures - self-aware humor"
-    },
-    {
-      "index": 28,
-      "text": "PST! Leela, wanna join the mile-deep club?",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Underground in Roman catacombs",
-      "punchline": "Bender proposes sex club based on depth instead of height",
-      "craft_total": 6.99,
-      "impact_score": 6.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Typical Bender horniness adapted to location - mile-high club twisted for underground setting"
-    },
-    {
-      "index": 29,
-      "text": "Roman numerals?! I've got it! We're in Rome.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Leela points out Roman numerals as clue",
-      "punchline": "Fry deduces they're in Rome from Roman numerals",
-      "craft_total": 6.77,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Fry logic - makes obvious connection and treats it as brilliant deduction"
-    },
-    {
-      "index": 30,
-      "text": "One... Okay, we're there.",
-      "characters": [
-        "Professor",
-        "Fry"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Professor counts paces according to ancient instructions",
-      "punchline": "Fry declares journey complete after one step",
-      "craft_total": 7.05,
-      "impact_score": 6.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Fry's impatience and lack of understanding of the process - wants instant results"
-    },
-    {
-      "index": 31,
-      "text": "I bet he's up in Robot Heaven right now. So he won't miss his eyes.",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "character_comedy"
-      ],
-      "setup": "Discovering Saint James was a robot",
-      "punchline": "Bender justifies grave robbing by claiming victim is in heaven",
-      "craft_total": 7.33,
-      "impact_score": 7.17,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark humor with twisted logic - Bender uses religious belief to justify theft, perfectly in character"
-    },
-    {
-      "index": 32,
-      "text": "My God! Robot Saint James is a zombie.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Robot saint suddenly moves",
-      "punchline": "Fry adds 'zombie' to already complex situation",
-      "craft_total": 6.36,
-      "impact_score": 6.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Escalates already weird situation - robot + saint + zombie = comedy overload"
-    },
-    {
-      "index": 33,
-      "text": "Nay, I am not Saint James. Enough of your lies, Saint James.",
-      "characters": [
-        "Animatronio",
-        "Fry"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Robot denies being Saint James",
-      "punchline": "Fry accuses him of lying about not being Saint James",
-      "craft_total": 6.81,
-      "impact_score": 6.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Fry's stubborn refusal to accept correction - assumes robot is lying about his own identity"
-    },
-    {
-      "index": 34,
-      "text": "When I took repose in this coffin, I carefully tossed the real Saint James in yonder heap.",
-      "characters": [
-        "Animatronio"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "deadpan_understatement"
-      ],
-      "setup": "Explaining how he ended up in Saint James's tomb",
-      "punchline": "Casually mentions disposing of actual saint's body",
-      "craft_total": 6.7,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark casual mention of body disposal - treats grave desecration as minor housekeeping"
-    },
-    {
-      "index": 35,
-      "text": "Ah, I told him I'd be back in five minutes. Ah, well, he'll make a nice heap.",
-      "characters": [
-        "Animatronio"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "callback"
-      ],
-      "setup": "Animatronio mentions Pope John waiting",
-      "punchline": "Casually accepts Pope died waiting, will join the body heap",
-      "craft_total": 6.76,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Continues dark humor theme - casual attitude toward death and body disposal"
-    },
-    {
-      "index": 36,
-      "text": "(girlish squeal) Was he nice? How did his hair smell?",
-      "characters": [
+        "Fry",
         "Amy"
       ],
       "joke_types": [
         "character_comedy",
         "physical_slapstick"
       ],
-      "setup": "Amy learns robot knew Da Vinci personally",
-      "punchline": "Reacts like teenager meeting celebrity crush",
-      "craft_total": 6.59,
-      "impact_score": 6.17,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Amy's shallow celebrity obsession applied to historical figure - perfectly fits her character"
-    },
-    {
-      "index": 37,
-      "text": "The what, now?",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "reaction_beat"
-      ],
-      "setup": "Robot mentions shadow society",
-      "punchline": "Fry's casual confusion about important plot point",
-      "craft_total": 7.04,
-      "impact_score": 7.0,
+      "setup": "Tension escalates as Farnsworth insults Fry",
+      "punchline": "Amy's invented slang ('Smeesh,' 'shmaneurysm') deployed to calm a situation, with 'shmaneurysm' being a portmanteau of 'sh-' prefix and 'aneurysm' \u2014 absurdist medical word",
+      "craft_total": 6.61,
+      "impact_score": 5.67,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Fry's characteristic response to complex information - casual dismissal of important details"
+      "explanation": "'Shmaneurysm' is a good portmanteau \u2014 it softens the medical severity of 'aneurysm' with a dismissive prefix, which is character-consistent for Amy. Not the strongest joke in the episode but has a decent wordplay component."
     },
     {
-      "index": 38,
-      "text": "Why does a robot need a codpiece?",
+      "index": 11,
+      "text": "Farnsworth: 'Not distant enough. I'll be a monkey's uncle if I'm this monkey's nephew.'",
       "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Interrogating the medieval robot",
-      "punchline": "Leela asks practical question about robot anatomy",
-      "craft_total": 6.75,
-      "impact_score": 6.25,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Smart observational humor - questions the logic of robot having medieval armor for genitals"
-    },
-    {
-      "index": 39,
-      "text": "Fie, thou fen-suckled bumbailey!",
-      "characters": [
-        "Animatronio"
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "wordplay_pun",
         "character_comedy"
       ],
-      "setup": "Robot refuses to give information",
-      "punchline": "Uses elaborate Shakespearean-style insult",
-      "craft_total": 6.99,
-      "impact_score": 6.33,
-      "quotability": 7.5,
+      "setup": "Fry weeps that Farnsworth is his 'only family'; Farnsworth had said the relationship isn't 'distant enough'",
+      "punchline": "Farnsworth inverts the idiom 'I'll be a monkey's uncle' by making himself the nephew \u2014 simultaneously denying kinship and calling Fry a monkey",
+      "craft_total": 7.75,
+      "impact_score": 7.5,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Creative archaic insult that sounds authentic but is likely made up - great character voice"
+      "explanation": "Genuinely clever wordplay. The idiom 'I'll be a monkey's uncle' expresses surprise; Farnsworth subverts it by making the phrase literal and inverted \u2014 he refuses the uncle role, making himself the nephew to the monkey (Fry). It's a triple-layered insult: denying family, calling Fry a monkey, and doing so through elegant idiom inversion. The construction is tight and surprising. Quotable as a standalone insult. Earns its 8."
     },
     {
-      "index": 40,
-      "text": "Trey... V... Trey... Trevi! It's the Trevi Fountain!",
+      "index": 12,
+      "text": "Fry: 'But you're my only family. Who will hug me if I achieve something?' (sniffles)",
       "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "observational"
-      ],
-      "setup": "Leela analyzes Neptune statue for clues",
-      "punchline": "Makes logical leap to famous fountain",
-      "craft_total": 7.27,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Decent puzzle-solving moment - shows Leela's intelligence but feels somewhat contrived"
-    },
-    {
-      "index": 41,
-      "text": "There can be no question! But Professor...? There can be no question!",
-      "characters": [
-        "Professor",
-        "Leela"
-      ],
-      "joke_types": [
-        "running_gag",
-        "character_comedy"
-      ],
-      "setup": "Professor declares certainty",
-      "punchline": "Cuts off objection by repeating declaration",
-      "craft_total": 6.31,
-      "impact_score": 5.75,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Professor's stubborn refusal to hear contradictions - typical of his character"
-    },
-    {
-      "index": 42,
-      "text": "What are you, senile? I'm not jumping in there. Hey, look... coins.",
-      "characters": [
-        "Bender"
+        "Fry"
       ],
       "joke_types": [
         "character_comedy",
-        "misdirection"
+        "deadpan_understatement"
       ],
-      "setup": "Professor tells everyone to jump in fountain",
-      "punchline": "Bender refuses then immediately enters for money",
-      "craft_total": 7.18,
-      "impact_score": 7.25,
+      "setup": "Farnsworth has rejected Fry as family",
+      "punchline": "Fry's pathetic plea assumes achieving something \u2014 an event so unlikely it's the real joke \u2014 and his main concern is who will hug him",
+      "craft_total": 7.38,
+      "impact_score": 6.83,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Bender behavior - principled refusal immediately abandoned for profit"
+      "explanation": "Sweet and sad joke. The conditional 'if I achieve something' is the comedy \u2014 it's framed as a real possibility but the entire episode has established it as absurd. Fry's priorities (hug > achievement) are also characteristically backwards. Works because it's simultaneously pathetic and endearing."
     },
     {
-      "index": 43,
-      "text": "I got 48 cents.",
+      "index": 13,
+      "text": "Farnsworth: 'Come, lad, take my hand and I'll explain why I find you so repugnant.'",
       "characters": [
-        "Bender"
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth says 'Oh, perhaps I've been too harsh' \u2014 implying he'll soften",
+      "punchline": "His version of making amends is to walk hand-in-hand while explaining in detail why he finds Fry repugnant",
+      "craft_total": 8.14,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The setup ('perhaps I've been too harsh') primes us for an apology. The punchline delivers the exact opposite \u2014 a warm gesture (holding hands) combined with the cruelest possible content (itemizing repugnance). The juxtaposition of tenderness and clinical contempt is quintessential Farnsworth. 'Why I find you so repugnant' is so specific and formal that it becomes absurd. Highly quotable, strong character specificity. Earns its 8."
+    },
+    {
+      "index": 14,
+      "text": "Farnsworth's list of great minds: 'Euclid, Copernicus, Braino.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth lists history's great minds who inspired him",
+      "punchline": "'Braino' dropped in among real historical geniuses as if equally legendary",
+      "craft_total": 7.04,
+      "impact_score": 6.25,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Braino' is a good absurdist gag \u2014 a made-up name that sounds like a discount brain supplement dropped between two titans of science. The joke is in the confidence and the placement: third in a list of three (the rule of three punchline position). Economy is excellent; it's a one-word joke that lands on the list's final beat."
+    },
+    {
+      "index": 15,
+      "text": "Fry looks at statues and asks 'What turned them to stone?'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Farnsworth is reverently showing Fry sculptures of great thinkers (presumably busts or statues)",
+      "punchline": "Fry thinks the statues are people who were petrified, revealing he doesn't understand what statues are \u2014 or at least asking a question only he would ask",
+      "craft_total": 7.18,
+      "impact_score": 6.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A quick, efficient Fry-stupidity joke. The question implies he genuinely doesn't understand what statues are (or is confused about mythology). Short and character-consistent. Not exceptional but earns a chuckle."
+    },
+    {
+      "index": 16,
+      "text": "Fry: 'Uh-oh. Nibbler died in the wall.' Farnsworth: 'That's not Nibbler. That's my most precious possession. Leonardo's beard!'",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Something is discovered inside a wall \u2014 Fry assumes it's his dead pet",
+      "punchline": "It's actually da Vinci's beard, which Farnsworth treasures above all else \u2014 a wildly specific and absurd possession",
+      "craft_total": 7.32,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Two-part joke: Fry's morbid Nibbler assumption is the setup, but 'Leonardo's beard' as Farnsworth's 'most precious possession' is the real punchline. The specificity of 'beard' over any other da Vinci artifact (painting, notebook, etc.) makes it funnier. Farnsworth's reverence for a clump of facial hair is character-consistent with his eccentric obsessions."
+    },
+    {
+      "index": 17,
+      "text": "Farnsworth: 'I suppose if I have an Achilles' heel, it's because I bought it at that same auction.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth has just revealed he bought da Vinci's beard at an auction of historic body parts",
+      "punchline": "He takes the idiom 'Achilles' heel' (meaning weakness) literally \u2014 implying he actually purchased Achilles' heel at the same auction",
+      "craft_total": 8.73,
+      "impact_score": 8.67,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes. The setup (auction of historic body parts) is planted, then Farnsworth deploys 'Achilles' heel' in its idiomatic sense, then immediately re-literalizes it \u2014 he HAS an Achilles' heel because he bought it. The joke works on three levels: idiom subversion, absurdist world-building (such an auction exists), and Farnsworth's self-deprecating confession of his collecting addiction. The economy is impeccable \u2014 it's a single sentence that lands perfectly. Highly quotable. Comparable in construction to the 'Never go with a hippie' anchor \u2014 sharp, unexpected, maximum compression."
+    },
+    {
+      "index": 18,
+      "text": "Farnsworth regarding the lost invention: 'But possibly yes.'",
+      "characters": [
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Underwater fight scene with guns and violence",
-      "punchline": "Bender calmly reports small financial gain",
-      "craft_total": 7.62,
-      "impact_score": 7.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent understatement - treats dramatic action sequence as minor coin collection exercise"
-    },
-    {
-      "index": 44,
-      "text": "(gasps) There's one more nickel, and it's a big one!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Bender already collected coins",
-      "punchline": "Spots giant nickel worth pursuing despite danger",
-      "craft_total": 6.76,
-      "impact_score": 6.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Continues Bender's money obsession - willing to risk life for larger coin"
-    },
-    {
-      "index": 45,
-      "text": "Note how the perspective lines draw the eye right to his dong.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "observational",
-        "dark_subversive"
-      ],
-      "setup": "Professor admires Da Vinci's Vitruvian Man artwork",
-      "punchline": "Academic analysis focuses on genitals",
-      "craft_total": 7.07,
-      "impact_score": 7.17,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Combines high art appreciation with juvenile focus - Professor's academic tone makes it funnier"
-    },
-    {
-      "index": 46,
-      "text": "I mean... that flying machine's as aerodynamic as a sofa!",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "observational",
-        "setup_punchline"
-      ],
-      "setup": "Professor explaining why machines don't work",
-      "punchline": "Specific comparison to furniture emphasizes poor design",
-      "craft_total": 6.79,
-      "impact_score": 6.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good specific comparison - sofa is unexpectedly accurate analogy for poor aerodynamics"
-    },
-    {
-      "index": 47,
-      "text": "In a way thou shalt ne'er discover!",
-      "characters": [
-        "Animatronio"
-      ],
-      "joke_types": [
-        "misdirection",
-        "character_comedy"
-      ],
-      "setup": "Professor says machine can't fly",
-      "punchline": "Hidden robot dramatically contradicts him",
-      "craft_total": 6.97,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good dramatic entrance with information contradiction - sets up mystery"
-    },
-    {
-      "index": 48,
-      "text": "Porco metallico! Ne'er shall I reveal how these wondrous machines fit together!",
-      "characters": [
-        "Animatronio"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Robot refuses to give secrets",
-      "punchline": "Accidentally reveals machines fit together while denying it",
-      "craft_total": 7.07,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic 'saying too much' moment - robot reveals secret while trying to hide it"
-    },
-    {
-      "index": 49,
-      "text": "No wonder this contraption isn't aerodynamic! It's not an aircraft, it's a spacecraft!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "misdirection",
-        "character_comedy"
-      ],
-      "setup": "Machine reconfigures around Fry",
-      "punchline": "Fry makes correct deduction for once",
-      "craft_total": 7.44,
-      "impact_score": 7.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Rare moment of Fry intelligence - makes logical leap that others missed"
-    },
-    {
-      "index": 50,
-      "text": "I am Leonardo. guy.",
-      "characters": [
-        "Leonardo"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "awkward_silence"
-      ],
-      "setup": "Dramatic reveal of Leonardo Da Vinci",
-      "punchline": "Awkward casual delivery with unnecessary 'guy' addition",
-      "craft_total": 7.13,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Anticlimactic introduction - undercuts dramatic moment with casual speech"
-    },
-    {
-      "index": 51,
-      "text": "That's what I was gonna say!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "reaction_beat"
-      ],
-      "setup": "Professor says 'My God!' at Leonardo reveal",
-      "punchline": "Fry claims he would have said the same thing",
-      "craft_total": 5.9,
-      "impact_score": 5.5,
+      "setup": "Someone says something negative or expresses doubt (implied from '[No! No!]' moments before)",
+      "punchline": "Farnsworth's 'but possibly yes' as a pivot \u2014 suggesting he's reconsidering after dramatic negation",
+      "craft_total": 6.71,
+      "impact_score": 5.75,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Simple Fry moment - wants credit for obvious reaction"
+      "explanation": "Context is partially obscured by subtitle-only format, but the beat appears to be Farnsworth reversing a moment of despair with comedic understatement. Economy is good but the joke doesn't fully land without the visual."
     },
     {
-      "index": 52,
-      "text": "And might I say, you were great in Titanic. The Beach... eh.",
+      "index": 19,
+      "text": "Farnsworth: 'And now, at last, neither do I!' regarding da Vinci's lost invention",
       "characters": [
-        "Fry"
+        "Professor Farnsworth"
       ],
       "joke_types": [
-        "character_comedy",
-        "misdirection"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Fry expresses honor to meet Leonardo",
-      "punchline": "Confuses Da Vinci with DiCaprio",
-      "craft_total": 6.9,
-      "impact_score": 6.83,
-      "quotability": 6.5,
+      "setup": "Farnsworth builds up the mystery of da Vinci's device: 'Even the scholars who wrote of this device had no idea what it was for'",
+      "punchline": "The expected conclusion is 'and NOW I do' \u2014 but Farnsworth confirms he also has no idea, puncturing his own excitement",
+      "craft_total": 8.18,
+      "impact_score": 8.17,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Fry confusion - mixes up historical figure with modern actor who played him"
+      "explanation": "Beautiful structural subversion. The speech pattern sets up an 'and NOW we know' revelation \u2014 the whole point of mystery-solving stories. 'Neither do I' destroys the expectation with perfect economy. It's the joke format of the false build followed by deflation, executed cleanly. Farnsworth's breathless excitement about being equally ignorant is peak character comedy."
     },
     {
-      "index": 53,
-      "text": "Heh. Looks like eating rocks wasn't as dumb as you said.",
+      "index": 20,
+      "text": "Fry: 'Well, I may not have brain smarts, but at least I have street smarts.' Cut to: 'I was in the hospital two weeks. No one visited me.'",
       "characters": [
         "Fry"
       ],
       "joke_types": [
-        "callback",
-        "character_comedy"
+        "irony_sarcasm",
+        "visual_gag"
       ],
-      "setup": "Fry apparently ate rocks on alien planet",
-      "punchline": "Claims vindication for seemingly stupid behavior",
-      "craft_total": 6.61,
-      "impact_score": 6.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Fry finds justification for apparently stupid behavior - typical of his character"
-    },
-    {
-      "index": 54,
-      "text": "How's your football team? Learned.",
-      "characters": [
-        "Fry",
-        "Leonardo"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Fry asks about sports at university planet",
-      "punchline": "Leonardo replies with academic assessment instead of wins/losses",
-      "craft_total": 7.29,
-      "impact_score": 6.75,
+      "setup": "Fry claims he compensates for lack of brain smarts with street smarts",
+      "punchline": "The immediate cut reveals his 'street smarts' resulted in a two-week hospital stay with zero visitors \u2014 both the injury and the social isolation undercut his claim",
+      "craft_total": 7.77,
+      "impact_score": 7.67,
       "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good culture clash - academic planet values learning over athletic performance"
+      "explanation": "The editing is the joke \u2014 juxtaposition comedy at its best. The cut from 'street smarts' bravado to a hospital flashback is a classic mockumentary-style ironic reveal. The two-week stay plus zero visitors is a double indictment: his street smarts got him hospitalized, and his social skills couldn't generate one card. The 'Not even a card' follow-up adds a sad coda that deepens the joke."
     },
     {
-      "index": 55,
-      "text": "All this knowledge is giving me a raging 'brainer.'",
+      "index": 21,
+      "text": "'I sent Bender out for a copy of The Last Supper.' Bender: 'I'm back! Everybody at Kinko's was an idiot, so I just brought the original.'",
       "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Professor excited by academic environment",
-      "punchline": "Sexual innuendo applied to intellectual arousal",
-      "craft_total": 6.83,
-      "impact_score": 6.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Obvious sexual pun - Professor's horniness for knowledge, but predictable"
-    },
-    {
-      "index": 56,
-      "text": "No. It would just go in one ear and our some other hole.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Offered chance to attend math lecture",
-      "punchline": "Corrupts 'in one ear, out the other' saying with crude anatomy",
-      "craft_total": 6.82,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Fry mangles common expression with crude twist - fits his character but somewhat cheap"
-    },
-    {
-      "index": 57,
-      "text": "I have a terrible secret to confess, Mr. DiCaprio.",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Fry talking to Leonardo",
-      "punchline": "Still thinks he's DiCaprio despite correction",
-      "craft_total": 6.66,
-      "impact_score": 6.25,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Continues DiCaprio mistake despite correction - shows Fry doesn't listen"
-    },
-    {
-      "index": 58,
-      "text": "Duh! I'm Leonardo!",
-      "characters": [
-        "Leonardo"
+        "Professor Farnsworth",
+        "Bender"
       ],
       "joke_types": [
         "character_comedy",
+        "escalation"
+      ],
+      "setup": "Farnsworth says he sent Bender to get a copy of The Last Supper (a famous painting)",
+      "punchline": "Bender, failing to get a print made, simply stole the actual painting from wherever it lives \u2014 treating grand theft as a reasonable alternative to copy shop incompetence",
+      "craft_total": 8.01,
+      "impact_score": 8.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Perfect Bender joke. His logic is impeccable within his moral framework: the copy shop was incompetent, the obvious solution is theft of the original. 'Everybody at Kinko's was an idiot' as justification for international art theft is peak Bender \u2014 self-righteous, amoral, practical. The specificity of 'Kinko's' (a real print shop) grounds the absurdity. High character integration: only Bender could deliver this with this logic. Earns its 8+."
+    },
+    {
+      "index": 22,
+      "text": "'Not even a card.' \u2014 Zoidberg continues lamenting his hospital stay after being told 'Quiet, you!'",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Farnsworth dismisses Zoidberg's complaint",
+      "punchline": "Zoidberg, undeterred, adds the small specificity that not even a card was sent \u2014 the escalating specificity of his loneliness is tragicomic",
+      "craft_total": 6.67,
+      "impact_score": 6.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Zoidberg's pathetic persistence against dismissal is his signature character move. 'Not even a card' is the perfect beat of escalation \u2014 specific enough to be sad, brief enough to land as comedy."
+    },
+    {
+      "index": 23,
+      "text": "Farnsworth examining The Last Supper: 'Jesus Christ, and his 12 Apostles.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
         "irony_sarcasm"
       ],
-      "setup": "Leonardo explains he's considered stupid on his planet",
-      "punchline": "Uses 'duh' ironically while being the smartest human in history",
-      "craft_total": 7.69,
-      "impact_score": 7.75,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent irony - history's greatest genius using 'duh' because he's the dumb one on smart planet"
-    },
-    {
-      "index": 59,
-      "text": "Duh! I have to draw in pencil, 'cause I don't know how to use rendering software.",
-      "characters": [
-        "Leonardo"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Leonardo continues explaining his stupidity",
-      "punchline": "Drawing skills are primitive compared to digital art",
-      "craft_total": 7.51,
-      "impact_score": 7.25,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant perspective flip - Renaissance art techniques are primitive by future standards"
-    },
-    {
-      "index": 60,
-      "text": "Stupid Biff! Thinks he's so smart. He looks stronger than you, too.",
-      "characters": [
-        "Leonardo"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "callback"
-      ],
-      "setup": "Leonardo points out another person",
-      "punchline": "Adds insult about physical weakness to intellectual inadequacy",
-      "craft_total": 6.29,
+      "setup": "Everyone gathers around the stolen painting",
+      "punchline": "Farnsworth narrates the obvious content of the world's most famous painting as if making a groundbreaking observation",
+      "craft_total": 6.45,
       "impact_score": 6.0,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Simple escalation of insults - adds physical inadequacy to intellectual"
+      "explanation": "The joke is in the deadpan obvious statement \u2014 also works as a mild profanity gag (using 'Jesus Christ' both as the subject of the painting and as an expletive). Efficient but not particularly inventive. Farnsworth's professorial manner applied to the obvious is the comedic engine."
     },
     {
-      "index": 61,
-      "text": "I can see myself in your shiny button.",
+      "index": 24,
+      "text": "Fry: 'That's the great thing about that hand.' (referring to the mysterious disembodied hand pointing a knife at James the Lesser)",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Farnsworth notes an anomaly: a hand in the painting doesn't belong to anyone and is pointing a knife",
+      "punchline": "Fry endorses the threatening disembodied hand as simply 'great,' with no explanation \u2014 pure non-sequitur appreciation",
+      "craft_total": 6.71,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Fry's approval of the knife-wielding mystery hand is a good character beat \u2014 he's drawn to the violent/absurd element and responds with artless enthusiasm. Works as a quick Fry-stupidity joke but isn't a standout."
+    },
+    {
+      "index": 25,
+      "text": "Fry: 'And what about these funky table legs? It's like they're from some other, funkier painting.'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "The group is analyzing anomalies in The Last Supper",
+      "punchline": "Fry actually contributes a valid artistic observation (pentimento \u2014 painted-over elements), but frames it as 'funky' legs from a 'funkier painting' \u2014 accidentally correct through aesthetic instinct",
+      "craft_total": 6.86,
+      "impact_score": 6.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry moment \u2014 he's accidentally astute. The word 'funkier' applied to Renaissance painting is the joke, but there's an underlying sweetness: Fry's intuition detects something real. Sets up Zoidberg's reveal nicely."
+    },
+    {
+      "index": 26,
+      "text": "Farnsworth: 'That's true, Dr. Zoidberg. How did you know that?' Zoidberg: 'My doctorate is in art history.'",
+      "characters": [
+        "Professor Farnsworth",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "misdirection",
+        "character_comedy"
+      ],
+      "setup": "Zoidberg correctly identifies 'pentimento' \u2014 the practice of painting over older work \u2014 shocking everyone",
+      "punchline": "His doctorate is in art history, not medicine \u2014 which recontextualizes his incompetent medical practice as technically unlicensed fraud",
+      "craft_total": 8.36,
+      "impact_score": 8.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's standout jokes. It works on every level: (1) Zoidberg's medical incompetence has been a running joke across the entire series \u2014 this retroactively explains it as credential fraud; (2) 'art history' is the funniest possible doctorate for someone whose entire arc is being a terrible doctor; (3) the rewatch value is immense because it recolors every previous Zoidberg medical disaster. Farnsworth's genuine curiosity before the reveal is perfect straight-man setup. This is a callback to years of series history delivered in four words. Comparable in impact to the anchor examples \u2014 character integration is a 9 because only Zoidberg's specific character history makes this land."
+    },
+    {
+      "index": 27,
+      "text": "Zoidberg under the X-ray of The Last Supper: 'Wait a second! I'm not big-boned, I'm just fat.'",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Everyone is studying what's beneath the painted surface of The Last Supper using some scanning device",
+      "punchline": "Zoidberg has been using the scanner to examine himself and has an unrelated personal revelation mid-discovery",
+      "craft_total": 7.63,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Great non-sequitur character beat. Everyone is focused on a world-historical discovery; Zoidberg is using the technology for a personal body image crisis. The confession 'I'm just fat' rather than 'big-boned' lands because (a) Zoidberg is an alien crustacean so neither applies straightforwardly, (b) it's a real-world human self-delusion applied to a cartoon lobster, and (c) the timing \u2014 mid-revelation \u2014 is perfect. Self-deprecating, absurd, and economical."
+    },
+    {
+      "index": 28,
+      "text": "Multiple characters saying 'My God!' in sequence: 'My God! Look!' / 'My God! I'm looking!' / 'My God! Saint James was a robot!' / 'My God! Da Vinci left his legs unpainted as a clue.' / 'My God! This is the greatest mystery of all time.'",
+      "characters": [
+        "Professor Farnsworth",
+        "Fry",
+        "Leela",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "running_gag",
+        "escalation"
+      ],
+      "setup": "An astonishing discovery is made under The Last Supper",
+      "punchline": "Everyone announces their reactions with 'My God!' including Fry confirming he heard the first 'My God' \u2014 each exclamation escalates in content but maintains the same format, including Fry's non-discovery",
+      "craft_total": 7.68,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good escalating running gag in miniature. Fry's contribution ('My God! I'm looking!') is a perfect Fry beat \u2014 responding to the call rather than the content. The format creates comedic momentum. The reveals ('Saint James was a robot!') are also funny in their own right as absurdist plot developments."
+    },
+    {
+      "index": 29,
+      "text": "Farnsworth: 'We must fly to Rome and exhume the body of Saint James.' Fry: 'Didn't we used to be a delivery company? To the ship.'",
+      "characters": [
+        "Professor Farnsworth",
+        "Fry"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth declares they must fly to Rome on a historical/religious investigation",
+      "punchline": "Fry notes the company has completely abandoned its ostensible purpose, then immediately moves past his own observation with 'to the ship' \u2014 accepting the mission",
+      "craft_total": 7.0,
+      "impact_score": 6.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Solid meta-joke about the show's own premise \u2014 Planet Express is ostensibly a delivery company but goes on wild adventures constantly. Fry acknowledging this and then immediately capitulating ('To the ship') is a good self-aware beat that doesn't overstay its welcome."
+    },
+    {
+      "index": 30,
+      "text": "Fry to Leela in the ship: 'Psst. Leela, wanna join the mile-deep club?' Leela: 'Sure, why not?' \u2014 immediately followed by Fry: 'No time! I've found a clue...'",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "misdirection",
+        "character_comedy"
+      ],
+      "setup": "Fry propositions Leela with a space-travel spin on 'mile-high club'; she surprisingly agrees",
+      "punchline": "Fry immediately abandons his own proposition because he's found a clue \u2014 and Leela's frustrated groan at being rejected after agreeing is the real punchline",
+      "craft_total": 7.81,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Double-misdirect joke. First misdirect: we expect Leela to refuse, she agrees. Second misdirect: we expect Fry to be delighted, instead he pivots to the plot. Leela's groan is the earned punchline \u2014 she was rejected after consenting, which is a uniquely humiliating reversal. The 'mile-deep club' wordplay is also clean. Strong structure and character work: only Fry could be this oblivious about sex in favor of adventure."
+    },
+    {
+      "index": 31,
+      "text": "Fry invites Leela to join the 'mile-deep club'; she agrees; he immediately cancels because he found a clue",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "'Leela, wanna join the mile-deep club?' (riff on 'mile-high club'). She says yes.",
+      "punchline": "Fry immediately dismisses the opportunity he just created because a clue is more exciting \u2014 inverting the usual male-desire vs. intellectual-duty tension",
+      "craft_total": 7.52,
+      "impact_score": 7.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good subversion \u2014 Leela says yes (already a joke), then Fry blows it for a clue. The 'mile-deep club' wordplay is efficient. Leela's groan sells it."
+    },
+    {
+      "index": 32,
+      "text": "Farnsworth pulls out massive ancient books to decode Roman numerals, then announces: 'I've got it! We're in Rome!'",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Fry sees 'Roman numerals' and says 'I've got it! We're in Rome!' Farnsworth dismisses this as stupid",
+      "punchline": "Actually it IS Fry who has the right answer \u2014 they are in Rome \u2014 while Farnsworth over-complicates it with ancient writings about Fibonacci sequences (wrong answer delivered with academic confidence)",
+      "craft_total": 7.6,
+      "impact_score": 7.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good reversal \u2014 the idiot is right, the genius is wrong. Works as a theme-establishing joke for the episode (intelligence vs. instinct) and as pure situational irony. The professor's condescending dismissal ('Don't be stupid') followed by the obvious truth being correct is well-executed."
+    },
+    {
+      "index": 33,
+      "text": "Following ancient mathematical code for paces to walk \u2014 'One... Okay, we're there.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "setup_punchline"
+      ],
+      "setup": "Farnsworth dramatically announces he's decoded a long-lost mathematical code indicating how many paces to take",
+      "punchline": "The answer is one pace \u2014 building to nothing",
+      "craft_total": 7.58,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Anti-climax joke with excellent economy. The elaborate setup of decoding ancient paces ends with the most deflating possible answer (one step). The 'Okay, we're there' delivery makes it. Short but effective \u2014 this is the kind of compressed joke Futurama executes well."
+    },
+    {
+      "index": 34,
+      "text": "'Brothers and sisters, let us pry.' (said before prying open a tomb)",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "deadpan_understatement"
+      ],
+      "setup": "The group is about to open the tomb of Saint James",
+      "punchline": "'Pry' used as a double meaning: the prayer-meeting 'let us pray' and the physical action of prying open a coffin",
+      "craft_total": 7.78,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Elegant pun. 'Let us pry' vs 'let us pray' is a one-letter substitution that captures both the reverent context (they're in a church/tomb) and the literal action (prying open a coffin). Maximum economy \u2014 three words carry the whole joke. Quotable in the right context. The religious-irreverence dimension gives it mild dark comedy flavor."
+    },
+    {
+      "index": 35,
+      "text": "'I bet he's up in robot heaven right now. So he won't miss his eyes.'",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Saint James's tomb is opened and he appears to be a deactivated robot",
+      "punchline": "Bender immediately rationalizes stealing the robot's eyes by noting he's presumably in robot heaven \u2014 a theologically convenient loophole for theft",
+      "craft_total": 8.01,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Pure Bender. The theological reasoning ('he's in robot heaven') used to justify theft from a corpse is his signature move: self-serving logic wrapped in pseudo-spiritual justification. 'So he won't miss his eyes' is the cold punchline. Character integration is a 9 because this joke is impossible without Bender's specific moral DNA."
+    },
+    {
+      "index": 36,
+      "text": "Animatronio: 'When I took repose in this coffin, I carefully tossed the real Saint James in yonder heap.'",
+      "characters": [
+        "Animatronio"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "deadpan_understatement"
+      ],
+      "setup": "Animatronio explains he was built as an artist's model and needed a place to wait",
+      "punchline": "He casually mentions displacing (and presumably killing) the actual Saint James into 'yonder heap' \u2014 delivered with the lightness of mentioning where he left his keys",
+      "craft_total": 7.35,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Dark comedy delivered through period-appropriate understatement. 'Yonder heap' as a casual description for where he dumped a saint's body is the joke \u2014 the archaic language makes the casual body disposal even funnier. Good dark subversive comedy."
+    },
+    {
+      "index": 37,
+      "text": "Animatronio: 'I told him [Pope John the Patient] I'd be back in five minutes.' Pause. 'Well, he'll make a nice heap.'",
+      "characters": [
+        "Animatronio"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "deadpan_understatement"
+      ],
+      "setup": "Animatronio mentions he promised the Pope he'd be back in five minutes \u2014 500+ years ago",
+      "punchline": "Realizing the Pope is dead, Animatronio immediately classifies him as 'heap material' \u2014 same casual disposal as Saint James",
+      "craft_total": 7.73,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Callback to the 'heap' joke that escalates the running gag \u2014 now the Pope gets added to the heap. The pattern of Animatronio casually discarding religious figures is funnier for being repeated. 'Well, he'll make a nice heap' as a philosophical acceptance is great deadpan. The pause before the conclusion is the structural key."
+    },
+    {
+      "index": 38,
+      "text": "'Was he nice? How did his hair smell?' \u2014 Fry's questions for a 500-year-old robot about da Vinci",
       "characters": [
         "Fry"
       ],
@@ -1171,267 +743,961 @@
         "character_comedy",
         "absurdist"
       ],
-      "setup": "Leonardo sharing personal story about being outcast",
-      "punchline": "Fry distracted by reflective button",
-      "craft_total": 6.93,
-      "impact_score": 6.67,
-      "quotability": 6.0,
+      "setup": "Animatronio personally knew da Vinci; the group asks questions",
+      "punchline": "Fry's questions \u2014 which he delivers with total sincerity \u2014 are 'Was he nice?' and 'How did his hair smell?' instead of anything historically relevant",
+      "craft_total": 7.88,
+      "impact_score": 7.5,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Fry moment - completely ignores emotional confession for shiny object"
+      "explanation": "Perfect Fry priorities \u2014 given access to a witness to history, he asks about hair smell. The specificity of 'how did his hair smell' is what makes this sing. Could only be Fry."
     },
     {
-      "index": 62,
-      "text": "We had to answer every question in the form of an opera.",
+      "index": 39,
+      "text": "Animatronio: 'Then thou art not members of the shadow society! The what now?'",
       "characters": [
-        "Amy"
-      ],
-      "joke_types": [
-        "escalation",
-        "observational"
-      ],
-      "setup": "Amy describes calculus lecture difficulty",
-      "punchline": "Academic rigor includes artistic performance requirements",
-      "craft_total": 6.96,
-      "impact_score": 6.75,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation of academic planet's excessive requirements - combines math and opera"
-    },
-    {
-      "index": 63,
-      "text": "I have a lot of homework for tomorrow, if I don't want to be... \u266a embarrassed. \u266a",
-      "characters": [
-        "Amy"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Amy mentions homework",
-      "punchline": "Demonstrates opera requirement by singing last word",
-      "craft_total": 6.94,
-      "impact_score": 6.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Nice payoff to opera joke - shows Amy absorbed the planet's requirements"
-    },
-    {
-      "index": 64,
-      "text": "Ladies and gentlemen... Leonardo DiCaprio! I mean DaVinci!",
-      "characters": [
-        "Announcer"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Announcer introducing Leonardo for show",
-      "punchline": "Makes same DiCaprio mistake as Fry, then corrects",
-      "craft_total": 6.65,
-      "impact_score": 6.67,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Continues DiCaprio running gag - even announcer makes same mistake"
-    },
-    {
-      "index": 65,
-      "text": "Nice hat! AUDIENCE: Ooh!",
-      "characters": [
-        "Biff",
-        "Audience"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Leonardo tries to show invention",
-      "punchline": "Biff delivers weak insult that crowd finds devastating",
-      "craft_total": 7.08,
-      "impact_score": 6.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Smart planet humor - mild insult is devastating because their standards for wit are higher"
-    },
-    {
-      "index": 66,
-      "text": "Wait... you told me it was an unstoppable ice cream machine.",
-      "characters": [
+        "Animatronio",
         "Fry"
       ],
       "joke_types": [
-        "misdirection",
+        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Leonardo reveals doomsday machine",
-      "punchline": "Fry was told it made ice cream instead",
-      "craft_total": 7.24,
-      "impact_score": 7.25,
-      "quotability": 7.0,
+      "setup": "Animatronio reveals there's a 'shadow society of intellectuals' and demands to know if our heroes are members",
+      "punchline": "'The what now?' \u2014 an extremely modern, casual response to a medieval robot's dramatic revelation",
+      "craft_total": 6.55,
+      "impact_score": 6.25,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good misdirection - Leonardo lied about machine's true purpose to get Fry's help"
+      "explanation": "'The what now?' is a good register-clash joke \u2014 extremely casual modern phrasing responding to archaic dramatic exposition. Works but is a relatively common sitcom device. Economy is excellent."
     },
     {
-      "index": 67,
-      "text": "Ice cream is just a byproduct of the machine.",
+      "index": 40,
+      "text": "Animatronio: 'Not even about the great fountain where thou mayest find the... Wait... Thou didst not know about the fountain, didst thou? Curses! I must be punished.'",
       "characters": [
-        "Leonardo"
-      ],
-      "joke_types": [
-        "escalation",
-        "dark_subversive"
-      ],
-      "setup": "Fry questions ice cream vs. doomsday machine",
-      "punchline": "Leonardo admits death machine coincidentally makes ice cream",
-      "craft_total": 7.42,
-      "impact_score": 7.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark humor - death machine happens to make ice cream as side effect"
-    },
-    {
-      "index": 68,
-      "text": "I hate these nerds! Just 'cause I'm stupider than them, they think they're smarter than me.",
-      "characters": [
-        "Professor"
+        "Animatronio"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Professor joins Leonardo's revenge plan",
-      "punchline": "Illogical complaint about people correctly assessing intelligence",
-      "craft_total": 7.78,
-      "impact_score": 7.75,
+      "setup": "Animatronio dramatically refuses to reveal any information",
+      "punchline": "He accidentally reveals the next clue (the fountain), realizes it mid-sentence, and then self-flagellates \u2014 the information security fails in the funniest possible way",
+      "craft_total": 7.84,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Brilliant structure: the character's dramatic refusal is undercut by his own inability to stop talking. The mid-sentence self-correction and instant self-punishment is a well-constructed three-beat joke. Works as a parody of mystery-guardian tropes (they always reveal too much) and as pure character comedy."
+    },
+    {
+      "index": 41,
+      "text": "'Curses! I must be punished.' \u2014 Animatronio begins self-flagellating",
+      "characters": [
+        "Animatronio"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "absurdist"
+      ],
+      "setup": "Animatronio has accidentally revealed a secret",
+      "punchline": "His immediate response is self-punishment \u2014 a parody of flagellant monks \u2014 played completely straight",
+      "craft_total": 7.07,
+      "impact_score": 6.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Medieval monk parody that's more Da Vinci Code satire. The self-flagellation as a race-against-death gag works adequately. Not exceptional."
+    },
+    {
+      "index": 42,
+      "text": "While Animatronio is flagellating himself, Leela: 'Where is the great fountain?' Fry: 'What makes it so great?' Bender: 'Why does a robot need a codpiece?'",
+      "characters": [
+        "Leela",
+        "Fry",
+        "Bender"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "The group is rapid-fire questioning a self-flagellating robot who won't answer",
+      "punchline": "Bender's non-sequitur question about the robot's codpiece is the perfect escalating third beat \u2014 completely unrelated to the mystery but mechanically relevant to the robot",
+      "craft_total": 7.73,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Rule-of-three joke executed well. The first two questions are plot-relevant; Bender's third question pivots to pure Bender-curiosity about robot anatomy. 'Why does a robot need a codpiece?' is both absurd and legitimately puzzling \u2014 it's also a slightly dirty question that earns its place. Character integration is high for Bender specifically."
+    },
+    {
+      "index": 43,
+      "text": "Animatronio: 'Fie, thou fen-suckled bum-bailey! Thou willst never pry information from these mechanical lips!' Leela: 'Just tell us, already.' Animatronio: 'Okay, the fountain thou seekest is...' (immediately starts dying again)",
+      "characters": [
+        "Animatronio",
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Animatronio dramatically refuses with elaborate Shakespearean insults",
+      "punchline": "One simple 'just tell us' immediately breaks his resolve \u2014 he capitulates instantly before dying again",
+      "craft_total": 7.65,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good subversion of the dramatic-guardian trope: all his elaborate refusal collapses at the first direct, non-dramatic request. The Shakespearean insults ('fen-suckled bum-bailey') are also funny \u2014 authentic to the period and amusingly flowery as insults go."
+    },
+    {
+      "index": 44,
+      "text": "Farnsworth's Trevi Fountain deduction: Neptune's trident has three points = 'trey.' The 'U' in his name is written like 'V.' Trey + V = 'Trevi!'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "The group needs to figure out which fountain Animatronio referenced",
+      "punchline": "Farnsworth's 'deduction' is a chain of tenuous wordplay associations that sounds intellectual but is basically nonsense \u2014 yet arrives at the correct answer",
+      "craft_total": 7.47,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Parody of Da Vinci Code-style 'clever' deduction: elaborate reasoning that sounds impressive but is transparently silly. The joke is that it works despite being absurd logic. 'There can be no question!' repeated twice is a good character beat (Farnsworth's certainty in the face of absurdity)."
+    },
+    {
+      "index": 45,
+      "text": "Farnsworth: 'There can be no question!' (Professor interrupts Fry) 'There can be no question!'",
+      "characters": [
+        "Professor Farnsworth",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Fry tries to point out a flaw in Farnsworth's reasoning",
+      "punchline": "Farnsworth repeats his assertion with MORE conviction when challenged, refusing to hear any objection",
+      "craft_total": 6.99,
+      "impact_score": 6.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Farnsworth character beat \u2014 his intellectual arrogance means he responds to challenges by simply restating his position louder. Works as character comedy but isn't a sophisticated joke."
+    },
+    {
+      "index": 46,
+      "text": "Farnsworth: 'Okay, everyone, into the fountain.' Amy: 'What are you, senile? I'm not jumping in there.' Bender: 'Hey, look. Coins.'",
+      "characters": [
+        "Professor Farnsworth",
+        "Amy",
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Farnsworth declares they must enter the fountain",
+      "punchline": "Amy's objection is immediately abandoned when Bender \u2014 motivated purely by greed \u2014 spots coins and jumps in, dragging the plot forward through avarice",
+      "craft_total": 7.07,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good three-character beat: Farnsworth's mad-scientist logic, Amy's reasonable resistance, and Bender solving the plot through greed. The 'Hey, look. Coins' as the motivational force for a major plot move is peak Bender character comedy."
+    },
+    {
+      "index": 47,
+      "text": "Extended scene of Bender shooting at things in the fountain and ultimately recovering coins. 'I got 48 cents.' Then: '(GASPS) There's one more nickel, and it's a big one!'",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Bender dives into the Trevi Fountain ostensibly to find a clue but is actually collecting coins",
+      "punchline": "After shooting his way through the fountain (implied by gunshots), his haul is a pathetic 48 cents \u2014 then his gasp of discovery for 'a big nickel' treats a coin as a momentous find",
+      "craft_total": 7.43,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good sustained Bender bit. The gunshots in a Roman fountain are implied visual comedy, and the 48-cent payoff deflates the action-movie energy perfectly. 'It's a big one!' applied to a nickel is excellent scale-mismatch comedy. The 'big nickel' is also the secret Pantheon key, making Bender's greed accidentally plot-relevant \u2014 a good structural joke."
+    },
+    {
+      "index": 48,
+      "text": "Leela: 'What could possibly be left to discover?' Fry: 'Maybe something about ourselves, Leela.'",
+      "characters": [
+        "Leela",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "They've discovered the secret Pantheon chamber, 3,000 years old",
+      "punchline": "Fry delivers a genuinely profound-sounding statement with complete earnestness, which is immediately undercut by the rest of the scene",
+      "craft_total": 6.43,
+      "impact_score": 5.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Mild ironic beat \u2014 Fry accidentally being philosophical while the episode codes him as a dummy. The joke is the contrast between the profound sentiment and its source. Works subtly."
+    },
+    {
+      "index": 49,
+      "text": "Professor describing the Vitruvian Man: 'Note how the perspective lines draw the eye right to his dong.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Da Vinci's Vitruvian Man is revealed as a masterpiece in the Pantheon",
+      "punchline": "Farnsworth's academic art analysis concludes by noting the composition directs the viewer to the subject's genitals \u2014 delivered in the same register as a legitimate art observation",
+      "craft_total": 7.46,
+      "impact_score": 7.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The joke lands on 'dong' \u2014 specifically because it comes from Farnsworth in the voice of an art professor. The use of 'dong' vs. any more clinical term is the choice that makes it funny rather than just crass. The observation is also semi-accurate art criticism (the Vitruvian Man IS famously naked). Great character integration: the collision of academic framing and crude punchline."
+    },
+    {
+      "index": 50,
+      "text": "Bender: 'It's a coin slot.' Then inserting the giant nickel to activate the Vitruvian Man.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "character_comedy"
+      ],
+      "setup": "An ancient mechanism is discovered on the priceless Vitruvian Man",
+      "punchline": "The 'big nickel' Bender grabbed from the fountain is literally the key to the secret chamber \u2014 Bender's greed accidentally advanced the plot",
+      "craft_total": 8.29,
+      "impact_score": 8.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Elegant callback payoff. The 'giant nickel' Bender grabbed out of greed is revealed to be da Vinci's secret key \u2014 a perfect Chekhov's gun. The Vitruvian Man having a coin slot is also a good visual gag (only visible once the painting is revealed). The joke rewards attentive viewers. Earns its 8 as a structural/callback achievement."
+    },
+    {
+      "index": 51,
+      "text": "Farnsworth reacts to the Vitruvian Man moving aggressively: 'I withdraw the question, Vitruvian Man.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth asks 'What's your game, Vitruvian Man?' \u2014 addressed to a suddenly animated priceless artwork",
+      "punchline": "When it starts thrashing, Farnsworth formally withdraws his inquiry as if in a parliamentary debate",
+      "craft_total": 7.68,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Farnsworth's formal register ('I withdraw the question') applied to being attacked by an animated da Vinci drawing is wonderfully in character. The legalistic phrasing as a panic response is hilarious. Economy is near-perfect \u2014 five words of retreat delivered with total composure."
+    },
+    {
+      "index": 52,
+      "text": "Fry: 'At the risk of sounding stupid, do these things actually work?' Farnsworth: 'Of course not, stupid! I mean, that flying machine's as aerodynamic as a sofa!'",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "setup_punchline"
+      ],
+      "setup": "Da Vinci's workshop is revealed full of legendary inventions",
+      "punchline": "Farnsworth dismisses da Vinci's flying machine as impossible \u2014 only for the episode to later reveal it IS possible (as a spacecraft) \u2014 making this dramatic irony",
+      "craft_total": 7.2,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Aerodynamic as a sofa' is a good simile \u2014 specific, visual, and slightly absurd. The setup-punchline where the expert is wrong (rewatch bonus: the machine IS a spacecraft so it doesn't need aerodynamics) adds a layer. The 'at the risk of sounding stupid' from Fry, followed by Farnsworth calling him stupid, is also a solid beat."
+    },
+    {
+      "index": 53,
+      "text": "Bender: 'All right, buddy, we want secrets! And they'd better be ancient!'",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The group confronts Animatronio demanding to know da Vinci's secrets",
+      "punchline": "'They'd better be ancient!' as a threat/demand is absurdist \u2014 the 'age' of the secrets is Bender's quality criterion, which is backwards (ancient secrets are the good ones, not a threat)",
+      "craft_total": 7.47,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Bender threat \u2014 the 'they'd better be ancient' qualifier is oddly specific and backward as a demand. It suggests Bender's criteria for acceptable secrets is their age, which is the opposite of a useful demand. Pure Bender aggression with absurdist logic."
+    },
+    {
+      "index": 54,
+      "text": "Animatronio: 'Never shall I reveal how these wondrous machines fit together!' Fry: 'They fit together?' Animatronio: 'I said no such thing. And then I died!'",
+      "characters": [
+        "Animatronio",
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Animatronio dramatically refuses to reveal da Vinci's secrets",
+      "punchline": "He accidentally reveals that the machines fit together; when Fry catches it, Animatronio denies saying it and immediately 'dies' to escape the conversation",
+      "craft_total": 8.04,
+      "impact_score": 8.0,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the episode's funniest jokes. The structure is perfect: dramatic denial accidentally reveals the secret, gets caught, denies the denial, then immediately 'dies' as an escape \u2014 all in four lines. 'I said no such thing. And then I died!' is extraordinarily quotable \u2014 the 'and then I died' as a narrative self-termination device is a brilliant comedic construction. Works as an escalation of the running gag (Animatronio can't keep secrets) and as a standalone absurdist masterpiece. The economy is excellent."
+    },
+    {
+      "index": 55,
+      "text": "Fry sits in da Vinci's flying machine. Farnsworth: 'Don't sit in there, you idiot! That's dangerous!' Machine launches Fry.",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth has just dismissed da Vinci's flying machine as non-functional",
+      "punchline": "Fry's casual trespass into the machine activates it, proving Farnsworth wrong and launching Fry into space \u2014 Fry's stupidity solving the plot",
+      "craft_total": 7.42,
+      "impact_score": 7.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good visual comedy beat (inferred). Fry casually sitting down in a thing he shouldn't touch and immediately launching into space is a classic slapstick escalation. Also pays off Farnsworth's 'aerodynamic as a sofa' dismissal \u2014 the machine actually works."
+    },
+    {
+      "index": 56,
+      "text": "Farnsworth: '(GASPS) No wonder this contraption isn't aerodynamic! It's not an aircraft, it's a spacecraft!'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Everyone assumed da Vinci's 'flying machine' was a failed aircraft concept",
+      "punchline": "It's actually a spacecraft \u2014 which explains why it's aerodynamically terrible (it doesn't need to be aerodynamic in space) and recontextualizes the entire mystery",
+      "craft_total": 7.83,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Strong plot-twist joke that works on multiple levels. It's a satisfying Chekhov's gun payoff (the 'aerodynamic as a sofa' criticism is retroactively the right observation for the wrong reason), it's an elegant sci-fi twist on da Vinci mythology, and it recontextualizes the episode's mystery. The 'No wonder it isn't aerodynamic' callback to his own earlier dismissal gives it extra structural satisfaction. Earns an 8."
+    },
+    {
+      "index": 57,
+      "text": "Fry and Farnsworth arrive on an alien planet. Farnsworth: 'My God!' Fry: 'That's what I was gonna say!'",
+      "characters": [
+        "Professor Farnsworth",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "running_gag"
+      ],
+      "setup": "They arrive at Planet Vinci and Farnsworth exclaims 'My God!'",
+      "punchline": "Fry's complaint that he was going to say that \u2014 a callback to the 'My God' running gag earlier in the episode",
+      "craft_total": 6.78,
+      "impact_score": 6.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Cute callback to the 'My God!' running gag. Not exceptional but rewarding for attentive viewers. Fry's complaint that Farnsworth 'took' his exclamation is a good small character beat."
+    },
+    {
+      "index": 58,
+      "text": "Fry meeting da Vinci: 'It's an honor to meet you, Leonardo. And may I say, you were great in Titanic. The Beach...' Farnsworth: 'That's Leonardo DiCaprio, you blockhead!'",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Fry finally meets Leonardo da Vinci in person",
+      "punchline": "He confuses Renaissance genius da Vinci with actor Leonardo DiCaprio, citing his films \u2014 while standing in front of the actual da Vinci",
+      "craft_total": 7.47,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry-stupidity joke. The confusion is maximally humiliating (same first name, wildly different legacy) and the citation of specific DiCaprio films makes it feel genuinely Fry-brained rather than generic. 'The Beach' is a funnier choice than 'Titanic' alone because it's a lesser-known film \u2014 Fry's brain went to a random DiCaprio filmography entry."
+    },
+    {
+      "index": 59,
+      "text": "Fry: 'Looks like eating rocks wasn't as dumb as you said.' (smugly, after Farnsworth called him a blockhead for the DiCaprio confusion)",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Farnsworth has just called Fry a 'blockhead' as an insult",
+      "punchline": "Fry takes 'blockhead' literally (a head made of block/rock) and claims vindication for eating rocks \u2014 a completely unrelated, previously established behavior he's apparently proud of",
+      "craft_total": 7.68,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good wordplay joke. Farnsworth's idiomatic 'blockhead' is literalized by Fry into a physiological condition that justifies rock consumption. The confidence in the delivery \u2014 'I told you so' energy about eating rocks \u2014 is character-perfect. Implies Fry has eaten rocks before and been criticized for it, which is funnier than it needs to be."
+    },
+    {
+      "index": 60,
+      "text": "'Do you enjoy partying all night, with plenty of ale and lusty women? I sure do! Not us.'",
+      "characters": [
+        "Fry",
+        "Da Vinci"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Da Vinci asks what the visitors enjoy doing for fun",
+      "punchline": "Fry enthusiastically endorses the fun option ('I sure do!') but Da Vinci's 'Not us' reveals the Planet Vinci preference for mathematics museums \u2014 deflating Fry's excitement",
+      "craft_total": 7.49,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good misdirect \u2014 we think Fry and da Vinci are bonding, then the complete rejection of fun. The 'Not us' is a clean deflation."
+    },
+    {
+      "index": 61,
+      "text": "da Vinci describes Planet Vinci: 'We spend our leisure time in the mathematics museum.' Fry: 'How's your football team?' da Vinci: 'Learned.'",
+      "characters": [
+        "da Vinci",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "da Vinci describes Planet Vinci as 'a single colossal university'",
+      "punchline": "Fry asks about football \u2014 the most anti-intellectual question possible. da Vinci's answer 'Learned' works simultaneously as 'the team is called The Learned' and as a description of their playing style/the planet's culture",
+      "craft_total": 8.19,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Brilliant economy. Four words of exchange ('How's your football team?' / 'Learned.') do enormous comedic work. The single-word answer 'Learned' functions as a team name, a description of the planet's values, and a gentle condescension toward Fry. The joke also works as a character contrast \u2014 Fry's first instinct on a planet of geniuses is to ask about sports. Near-perfect compression. Among the episode's best jokes."
+    },
+    {
+      "index": 62,
+      "text": "Farnsworth: 'All this knowledge is giving me a raging brainer.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "wordplay_pun"
+      ],
+      "setup": "Farnsworth is overwhelmed with excitement at the prospect of Planet Vinci's academic offerings",
+      "punchline": "'Raging brainer' as a parallel construction to 'raging boner' \u2014 intellectual excitement described in sexual terms",
+      "craft_total": 7.81,
+      "impact_score": 7.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Raging brainer' is a great Farnsworth-specific euphemism. The joke is the collision of academic excitement and crude slang \u2014 Farnsworth's arousal by knowledge expressed in sexual terminology. The word 'raging' makes it land harder. High quotability because it works both as a standalone expression and as a reusable phrase. Strong character integration \u2014 Farnsworth's intellectualism weaponized into innuendo."
+    },
+    {
+      "index": 63,
+      "text": "Fry to da Vinci: 'No. It would just go in one ear and out some other hole.'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "wordplay_pun"
+      ],
+      "setup": "da Vinci asks if Fry would like to attend the lecture; Fry declines",
+      "punchline": "'Go in one ear and out some other hole' \u2014 a mangled version of 'in one ear and out the other,' implying Fry's brain has random exit points for information",
+      "craft_total": 7.81,
+      "impact_score": 7.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry-specific mangling of an idiom. 'Some other hole' implies his brain is so disorganized that the usual 'other ear' exit point isn't guaranteed \u2014 information might leak out anywhere. The uncertainty in 'some other hole' is the funniest part. Character integration is high: only Fry would mangle the idiom in exactly this way, and the mangling itself demonstrates the point."
+    },
+    {
+      "index": 64,
+      "text": "da Vinci: 'I, too, have a confession. You see, here on Planet Vinci, I am the stupidest person.'",
+      "characters": [
+        "da Vinci"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "setup_punchline"
+      ],
+      "setup": "Fry has confessed he's not very smart; da Vinci seems sympathetic",
+      "punchline": "da Vinci reveals his entire Earth career was him fleeing from being the dumbest person on his home planet \u2014 the greatest genius in human history is the village idiot of Planet Vinci",
+      "craft_total": 8.59,
+      "impact_score": 8.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best and most structurally elegant jokes. The premise \u2014 that da Vinci was a below-average intellect on his home planet who went to Earth because he could dominate there \u2014 is both deeply funny and thematically resonant with the episode's intelligence-is-relative theme. The revelation recontextualizes everything: the entire Renaissance was the output of an alien dunce. The irony that the greatest human genius is the dumbest alien is perfectly constructed. Earned, original, and the joke rewards the episode's entire setup. Near-anchor level quality."
+    },
+    {
+      "index": 65,
+      "text": "da Vinci: 'Duh! I'm Leonardo! I don't know the mass of the Higgs boson. Duh! I have to draw in pencil, 'cause I don't know how to use rendering software.'",
+      "characters": [
+        "da Vinci"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "da Vinci has just revealed he's the stupidest Vincian",
+      "punchline": "He enacts self-mocking stupidity by doing a 'duh' voice while listing things he can't do \u2014 drawing in pencil and not knowing the Higgs boson \u2014 both of which from a human perspective are incredible or irrelevant",
+      "craft_total": 8.2,
+      "impact_score": 8.33,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent circular logic - Professor angry that smart people recognize they're smarter than him"
+      "explanation": "Perfect escalation of the da Vinci-is-a-dunce joke. 'I have to draw in pencil because I don't know how to use rendering software' as a humiliation is extraordinary \u2014 from a human perspective, his pencil drawings are transcendent masterpieces. The collision between what Planet Vinci considers remedial and what humans consider genius is the joke's engine. The 'duh' voice adds comedic performance energy. Highly quotable and deeply funny as a standalone premise."
+    },
+    {
+      "index": 66,
+      "text": "da Vinci and Fry laughing together about 'Stupid Biff! Thinks he's so smart.' Fry: 'He looks stronger than you, too.'",
+      "characters": [
+        "da Vinci",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "da Vinci and Fry bond over being the dumbest/weakest members of their respective peer groups",
+      "punchline": "Fry's unsolicited observation that Biff also looks stronger than da Vinci is an extra gratuitous insult \u2014 Fry doubles down on da Vinci's humiliation without realizing it",
+      "craft_total": 6.82,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry beat \u2014 he's trying to bond but accidentally deepens the insult. 'He looks stronger than you, too' is a Fry-specific social fumble. The 'too' is the key word \u2014 implying da Vinci already knew about the brains disadvantage, and Fry is adding the physical comparison."
+    },
+    {
+      "index": 67,
+      "text": "'I went to Earth because I could no longer stand the ridicule. But being surrounded by even stupider people was equally infuriating.'",
+      "characters": [
+        "Da Vinci"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Da Vinci explains why he went to Earth",
+      "punchline": "He went to Earth to escape being the dumbest \u2014 but found humans 'even stupider', which was equally maddening. Earth's greatest genius was slumming it.",
+      "craft_total": 7.65,
+      "impact_score": 7.25,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good extension of the central premise. The idea that da Vinci found humans 'even stupider' but it was still maddening captures a specific kind of frustration \u2014 you can't enjoy being the smartest if everyone else is too dumb to appreciate anything."
+    },
+    {
+      "index": 68,
+      "text": "da Vinci: 'I can see myself in your shiny button.'",
+      "characters": [
+        "da Vinci"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "da Vinci is mid-conversation about leaving Earth due to ridicule",
+      "punchline": "He randomly fixates on Fry's shiny button, implying he's distracted by reflective surfaces \u2014 either a sign of alien intelligence (observing everything) or childlike distraction (the village idiot fascinated by shiny things)",
+      "craft_total": 7.15,
+      "impact_score": 6.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Odd little joke that works as a non-sequitur characterization beat for da Vinci as a distracted genius/dunce. The absolute randomness of it in conversation is the joke. Slightly underwritten but charming."
     },
     {
       "index": 69,
-      "text": "I've got one single nail, and another nail to nail it in with",
+      "text": "Farnsworth returns from lecture: 'That calculus lecture was harder than I expected. We had to answer every question in the form of an opera.'",
       "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth went to a lecture on Planet Vinci expecting to be in his element",
+      "punchline": "The format of the exam is answering calculus questions in operatic form \u2014 an absurd academic hybrid that humbles even the Professor",
+      "craft_total": 7.9,
+      "impact_score": 7.75,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Excellent absurdist worldbuilding joke. 'Answering calculus questions in the form of an opera' is a brilliantly specific detail that makes Planet Vinci feel genuinely alien-intellectual rather than just 'people who are good at math.' The image of Farnsworth struggling through operatic differential equations is inherently funny. Good economy and solid character work \u2014 Farnsworth humbled by academia is a satisfying reversal."
+    },
+    {
+      "index": 70,
+      "text": "Farnsworth: 'I have a lot of homework for tomorrow, if I don't want to be embarrassed.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Farnsworth, a professor with multiple degrees and centuries of experience, has just been humbled by a lecture",
+      "punchline": "The universe's oldest working scientist is worried about homework \u2014 reduced to student status",
+      "craft_total": 6.9,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good status-inversion joke. Farnsworth as the student worried about homework is the same reversal as da Vinci being the village idiot \u2014 everyone is below average somewhere. Works thematically but isn't as sharp as the da Vinci revelation."
+    },
+    {
+      "index": 71,
+      "text": "Act at Planet Vinci talent show \u2014 playing an instrument rhythmically to audience booing. Announcer: 'And if you like that, you'll love our main event. Ladies and gentlemen, Leonardo DiCaprio!' (crowd cheers) 'I mean, da Vinci!' (crowd boos)",
+      "characters": [
+        "Announcer",
+        "Crowd"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "callback"
+      ],
+      "setup": "An announcer introduces the main act at what appears to be a Planet Vinci performance",
+      "punchline": "The crowd cheers for 'Leonardo DiCaprio' and boos for 'da Vinci' \u2014 inverting the human-centric hierarchy of which Leonardo is more famous",
+      "craft_total": 7.87,
+      "impact_score": 8.25,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Strong callback payoff. On Planet Vinci, DiCaprio apparently IS more famous than da Vinci (perhaps as a legendary actor), reversing human assumptions. The crowd's immediate reversal from cheering to booing on the name correction is a great theatrical gag. Sets up da Vinci's revenge arc perfectly. The earlier Fry/DiCaprio confusion is paid off here \u2014 Fry's 'mistake' may actually reflect alien pop culture."
+    },
+    {
+      "index": 72,
+      "text": "da Vinci: 'For centuries, you've ridiculed me. Especially you, Biff.' Biff: 'Nice hat!'",
+      "characters": [
+        "da Vinci",
+        "Biff"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "da Vinci dramatically confronts his tormentor Biff during what should be his moment of triumph",
+      "punchline": "Biff's response to the dramatic confrontation is 'Nice hat!' \u2014 utterly dismissive, possibly sincere, and more humiliating than any counter-insult could be",
+      "craft_total": 7.68,
+      "impact_score": 7.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Brilliant two-word punchline. 'Nice hat!' as the response to a centuries-long grudge confrontation is devastating comedy \u2014 it's ambiguous (genuine compliment? mockery? distraction?), utterly dismissive of the drama, and immediately undercuts da Vinci's vindication moment. The crowd whooping suggests they find it funny too. Economy is near-perfect: the entire comedic weight lands on two words. Comparable to the better anchor examples for compression and impact."
+    },
+    {
+      "index": 73,
+      "text": "da Vinci unveils his 'unstoppable doomsday machine.' Fry: 'And I helped!' da Vinci: 'Wait. You told me it was an unstoppable ice cream machine.' da Vinci: 'Ice cream is just a by-product of the machine!'",
+      "characters": [
+        "Fry",
+        "da Vinci"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "escalation"
+      ],
+      "setup": "da Vinci dramatically reveals his purpose: a doomsday machine to destroy all who mocked him. Fry cheerfully claims credit.",
+      "punchline": "Fry correctly notes he was told it was an ice cream machine; da Vinci confirms ice cream is a 'by-product' of his planet-killing device \u2014 a deranged engineering priority",
+      "craft_total": 8.17,
+      "impact_score": 8.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the best jokes in the episode. The revelation that a doomsday machine also makes ice cream \u2014 and that this is an explicit design feature, albeit a 'by-product' \u2014 is brilliantly absurdist. da Vinci defending this engineering choice with 'Ice cream is just a by-product' is extraordinary: it implies he genuinely designed in ice cream production and is now downplaying it. Fry's innocent confusion and pride ('And I helped!') makes it land even harder. The structure is perfect: pride \u2192 correction \u2192 defensive escalation. Among the episode's top three jokes."
+    },
+    {
+      "index": 74,
+      "text": "'Wait. You told me it was an unstoppable ice cream machine.' / 'Ice cream is just a by-product of the machine!'",
+      "characters": [
+        "Fry",
+        "Da Vinci"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Fry is confused about the machine's purpose",
+      "punchline": "Da Vinci lied to get Fry's help by calling it an ice cream machine \u2014 and ice cream IS a by-product, which is simultaneously a justification AND a damning admission about his plan",
+      "craft_total": 8.6,
+      "impact_score": 9.0,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Ice cream is just a by-product of the machine!' is one of the funniest lines in the episode. The logic \u2014 yes it makes ice cream, but it PRIMARILY destroys all life \u2014 is exactly the kind of escalating absurdist reveal Futurama excels at. The line structure is perfect: the confession (you said ice cream), the justification (it IS), and the horror (by-product only). Earns 8.5+."
+    },
+    {
+      "index": 75,
+      "text": "'Its primary purpose is to exterminate everyone who ever made me feel inferior!'",
+      "characters": [
+        "Da Vinci"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Da Vinci reveals the true purpose of his machina magnifica",
+      "punchline": "The centuries-long mystery device is a machine for personal revenge against bullies \u2014 the greatest unsolved invention of history is essentially a petty grudge weapon",
+      "craft_total": 7.89,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good dark comedy \u2014 the episode's central mystery resolves to 'da Vinci built a doomsday machine because kids were mean to him'. The scale of his reaction (planetary genocide) vs. the motivation (hurt feelings) is the comedic engine here."
+    },
+    {
+      "index": 76,
+      "text": "da Vinci: 'Let's see how hard you're laughing when my doomsday machine chops off your face!'",
+      "characters": [
+        "da Vinci"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "da Vinci's tormentors are laughing at him and his machine",
+      "punchline": "The specific threat \u2014 'chops off your face' \u2014 is both gruesome and absurdly specific as a doomsday function",
+      "craft_total": 7.39,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good dark comedy line. 'Chops off your face' as the specific doomsday threat is funnier than 'kills you all' because it's physically specific and slightly absurd as a machine function. da Vinci's vengeful nerd rage makes it work characterologically."
+    },
+    {
+      "index": 77,
+      "text": "Farnsworth: 'Are you crazy, Professor?' Professor Farnsworth: 'I hate these nerds! Just 'cause I'm stupider than them, they think they're smarter than me. Kill them all, starting with the math teacher!'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Farnsworth is asked if he wants to join da Vinci's genocide",
+      "punchline": "'Just 'cause I'm stupider than them, they think they're smarter than me' \u2014 a statement that is simultaneously logically incoherent and emotionally understandable. Also, Farnsworth's specific grudge against the math teacher.",
+      "craft_total": 8.54,
+      "impact_score": 8.83,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional joke. 'Just 'cause I'm stupider than them, they think they're smarter than me' is a masterpiece of illogical logic \u2014 Farnsworth's pride refuses to accept the implication of his own stupidity even as he acknowledges it. It's infuriatingly self-consistent within a broken worldview. 'Starting with the math teacher' as a specific target adds perfect character detail (Farnsworth's operatic calculus homework grievance). Highly quotable. Among the episode's best lines. Earns 8+."
+    },
+    {
+      "index": 78,
+      "text": "'Kill them all, starting with the math teacher!'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth has allied with da Vinci's genocidal plan",
+      "punchline": "His specific request \u2014 start with the math teacher \u2014 reveals Farnsworth has a personal, specific grudge against math instruction despite being a genius scientist",
+      "craft_total": 7.8,
+      "impact_score": 7.75,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Starting with the math teacher' is a specific and personal-feeling addition to genocide planning that's very funny. Even a super-genius has a math teacher they hated."
+    },
+    {
+      "index": 79,
+      "text": "Farnsworth: 'I knew this final invention would be a humdinger.' da Vinci: 'Yes. We three idiots will finally have our revenge!'",
+      "characters": [
+        "Professor Farnsworth",
+        "da Vinci"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Two of history's/fiction's greatest minds are allying to commit mass murder out of nerd rage",
+      "punchline": "'We three idiots will finally have our revenge' \u2014 the greatest human genius and a future Nobel-equivalent scientist self-identifying as 'idiots' in an alliance of mutual grievance",
+      "craft_total": 7.36,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good thematic joke \u2014 the episode's 'intelligence is relative' theme lands with da Vinci and Farnsworth as the 'three idiots' (with Fry). The grandiosity of 'finally have our revenge' matched with the self-descriptor 'idiots' is a well-constructed ironic juxtaposition."
+    },
+    {
+      "index": 80,
+      "text": "'I knew this final invention would be a humdinger. Yes. We three idiots will finally have our revenge!'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Farnsworth joins the doomsday coalition",
+      "punchline": "'We three idiots' \u2014 Farnsworth categorizing himself alongside da Vinci and Fry as 'idiots' while gleefully planning mass murder, delivered with old-man enthusiasm",
+      "craft_total": 6.84,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'We three idiots' is a mild gag. The 'humdinger' word choice is funny coming from a 160-year-old. Functional but not exceptional."
+    },
+    {
+      "index": 81,
+      "text": "Fry: 'You two make me ashamed to call myself an idiot.'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Fry is confronting da Vinci and Farnsworth who want to kill everyone who made them feel stupid",
+      "punchline": "Fry uses 'idiot' as a term of pride and identity \u2014 and invokes shame for abusing that identity through mass murder",
+      "craft_total": 8.53,
+      "impact_score": 8.67,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes and its emotional thesis delivered as comedy. The construction is elegant: Fry, the actual idiot of the group, invokes idiot pride while the 'smart' characters debase themselves. 'Ashamed to call myself an idiot' is a perfect inversion of the normal dignity/shame dynamic. It's both the moral and the punchline, which is excellent writing. Highly quotable, character-specific (only Fry could say this with sincerity), and thematically resonant. Near-anchor quality."
+    },
+    {
+      "index": 82,
+      "text": "da Vinci: 'But you've got nothing.' Fry: 'Oh, no? I've got one single nail, and another nail to nail it in with. And I'm gonna stop this infernal ice cream machine once and for all!'",
+      "characters": [
+        "da Vinci",
         "Fry"
       ],
       "joke_types": [
         "character_comedy",
         "callback"
       ],
-      "setup": "Fry declares he'll stop the machine",
-      "punchline": "Plans to use two nails, somehow nailing one with the other",
-      "craft_total": 7.19,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Fry claims he'll stop the doomsday machine with what he has",
+      "punchline": "'Another nail to nail it in with' \u2014 Fry's solution to stopping a doomsday machine is two nails, and he correctly identifies the machine as 'the ice cream machine' (callback to Joke 67)",
+      "craft_total": 8.52,
+      "impact_score": 8.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Callback to opening game show - Fry's knowledge of nails becomes useful"
+      "explanation": "Double callback: the nail references the episode's opening joke (the $1 question about hammering a nail) and 'the ice cream machine' callbacks Fry's earlier confusion. 'Another nail to nail it in with' is also a slight malapropism \u2014 you nail with a hammer, not another nail \u2014 which is perfect Fry logic. The heroic speech built around two nails is the perfect payoff for the episode's intelligence theme. Strong structure as a Chekhov's gun callback."
     },
     {
-      "index": 70,
-      "text": "Some doomsday machine! It barely killed anyone!",
+      "index": 83,
+      "text": "'Some doomsday machine! It barely killed anyone!'",
       "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "deadpan_understatement"
-      ],
-      "setup": "Machine malfunctions and stops working",
-      "punchline": "Bender disappointed by low death toll",
-      "craft_total": 7.22,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Bender - disappointed by machine's failure to cause mass death"
-    },
-    {
-      "index": 71,
-      "text": "Poor Leonardo DaVinci. He sure was stupid.",
-      "characters": [
-        "Professor"
+        "Planet Vinci crowd member"
       ],
       "joke_types": [
         "irony_sarcasm",
-        "character_comedy"
+        "dark_subversive"
       ],
-      "setup": "Leonardo killed by own machine",
-      "punchline": "Professor calls history's greatest genius stupid",
-      "craft_total": 6.62,
-      "impact_score": 6.25,
-      "quotability": 6.0,
+      "setup": "da Vinci's doomsday machine has apparently failed catastrophically as a doomsday device",
+      "punchline": "The crowd's complaint is that it 'barely killed anyone' \u2014 treating mass murder failure as a product disappointment",
+      "craft_total": 7.53,
+      "impact_score": 7.17,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Ironic eulogy - Professor calls Leonardo stupid after his death by own invention"
+      "explanation": "Good dark comedy. 'It barely killed anyone' framed as a consumer complaint about a failed doomsday device is a great comedic inversion. The crowd's disappointment implies they were invested in a good doomsday \u2014 they're the villain audience. Works as a dark subversive joke with solid economy."
     },
     {
-      "index": 72,
-      "text": "Your tiny, tiny intellect. Oops! There I go again, you dope. Uh, I mean, dummy.",
+      "index": 84,
+      "text": "da Vinci: 'Oh, my.' (dies) Fry: 'Poor Leonardo da Vinci. He sure was stupid.'",
       "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Professor tries to apologize to Fry",
-      "punchline": "Keeps accidentally insulting him while apologizing",
-      "craft_total": 7.07,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Professor behavior - can't help insulting Fry even when trying to be nice"
-    },
-    {
-      "index": 73,
-      "text": "That's what my mom used to say. She was a wise woman. Also that I'm not much to look at.",
-      "characters": [
-        "Fry",
-        "Professor"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Fry says his mom called him good-hearted",
-      "punchline": "Adds that she also said he was ugly",
-      "craft_total": 7.13,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good Fry moment - adds self-deprecating detail that undermines the compliment"
-    },
-    {
-      "index": 74,
-      "text": "I can't believe it! I'm gonna die! Next Thursday...",
-      "characters": [
+        "da Vinci",
         "Fry"
       ],
       "joke_types": [
-        "misdirection",
+        "irony_sarcasm",
+        "deadpan_understatement"
+      ],
+      "setup": "da Vinci has just died in the explosion/failure of his own machine",
+      "punchline": "Fry's eulogy for the greatest Renaissance genius is 'He sure was stupid' \u2014 delivered with genuine sympathy but catastrophically wrong from a human perspective",
+      "craft_total": 7.89,
+      "impact_score": 8.0,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Perfect episode-closing ironic beat. The episode has established that da Vinci WAS, by Vincian standards, stupid \u2014 so Fry's eulogy is technically accurate and sympathetic, but from a human frame of reference it's blasphemous. The juxtaposition of 'Leonardo da Vinci' (the pinnacle of human genius) with 'He sure was stupid' lands with maximum ironic force. 'Oh, my' as da Vinci's last words \u2014 understated to the point of comedy \u2014 is also a good beat. Highly quotable, strong thematic resonance."
+    },
+    {
+      "index": 85,
+      "text": "Farnsworth's 'apology' to Fry: 'Fry, I admire what you did today, and I'm deeply sorry for insulting your intellect. Your tiny, tiny intellect. Oops. There I go again, you dope. I mean, dummy.'",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Farnsworth attempts to apologize sincerely to Fry for insulting his intelligence",
+      "punchline": "He immediately insults him three more times mid-apology ('tiny, tiny intellect,' 'you dope,' 'dummy'), each with a fake-out correction that makes it worse",
+      "craft_total": 8.28,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Excellent character comedy and strong callback to the episode's opening dynamic. The structure is a classic three-escalation joke: 'tiny, tiny intellect' (oops), 'you dope' (double-oops), 'dummy' (gives up). Farnsworth's refusal/inability to apologize sincerely is his defining character trait weaponized perfectly. The pattern of false-starts and accidental re-insults has perfect comedic rhythm. Earns its 8+."
+    },
+    {
+      "index": 86,
+      "text": "Fry: 'I may not be clever, but I have a good heart. That's what my mom used to say.' Farnsworth: 'She was a wise woman.' Fry: 'Also, that I'm not much to look at.' Farnsworth: 'A wise woman, indeed.'",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Fry dramatically declares he's going to die",
-      "punchline": "Adds specific day, making it sound like scheduled appointment",
-      "craft_total": 6.78,
-      "impact_score": 6.25,
-      "quotability": 6.0,
+      "setup": "Fry shares his mother's comforting words about having a good heart",
+      "punchline": "He then reveals she also told him he's not much to look at \u2014 two backhanded maternal assessments. Farnsworth's 'wise woman indeed' doubly endorsing BOTH statements is the kicker.",
+      "craft_total": 7.78,
+      "impact_score": 7.5,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Anticlimactic ending - treats death like calendar appointment rather than tragedy"
+      "explanation": "Beautiful closing joke. The structure is elegant: mom's kind words \u2192 secret second assessment \u2192 Farnsworth endorsing both with equal 'wisdom' attribution. 'A wise woman, indeed' applied to 'not much to look at' is Farnsworth's cruelty perfectly calibrated \u2014 he's technically just agreeing with Fry's mother, which gives him plausible deniability while being maximally insulting. The episode ends on a warm note that is also a put-down, which is quintessential Futurama. Strong character integration for both characters."
     }
   ],
-  "imdb_rating": 7.3,
-  "imdb_votes": 2393,
+  "air_date": "2010-07-15",
   "tmdb_overview": "The Planet Express crew races to future Rome to unearth the shocking secret of Leonardo da Vinci.",
-  "still_path": "/pF13CQVyPpKUMBdR980U1zw7BAx.jpg"
+  "still_path": "/pF13CQVyPpKUMBdR980U1zw7BAx.jpg",
+  "director": [
+    "Raymie Muzquiz"
+  ],
+  "writers": [
+    "Maiya Williams"
+  ],
+  "imdb_rating": 7.3,
+  "imdb_votes": 2445
 }

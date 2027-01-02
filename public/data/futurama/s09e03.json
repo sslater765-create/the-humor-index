@@ -4,1121 +4,1515 @@
   "season": 9,
   "episode_number": 3,
   "title": "The Temp",
-  "humor_index": 77.4,
-  "jpm": 2.75,
-  "avg_craft": 7.12,
-  "avg_impact": 6.58,
-  "total_jokes": 60,
-  "war": 51.0,
-  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"absurdist\"]",
-  "standout_joke_ids": "[20, 53, 12]",
+  "humor_index": 88.4,
+  "jpm": 4.13,
+  "avg_craft": 7.22,
+  "avg_impact": 7.07,
+  "total_jokes": 90,
+  "war": 103.0,
+  "dominant_joke_types": "[\"character_comedy\", \"setup_punchline\", \"irony_sarcasm\"]",
+  "standout_joke_ids": "[83, 26, 73]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "Mr. Professor, fuel status. If I'm reading this correctly, we're underwater. You're not reading it correctly.",
+      "text": "Mr. Professor! Fuel status? / If I'm reading this correctly, we're underwater. / You're not reading it correctly.",
       "characters": [
         "Leela",
-        "Professor"
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Leela asks for a professional fuel readout from the ship's professor/scientist.",
+      "punchline": "Farnsworth reads the gauge as 'underwater,' a hilariously wrong interpretation, then is flatly corrected with no apology or embarrassment.",
+      "craft_total": 7.07,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Farnsworth incompetence gag. The economy is sharp \u2014 three lines, fully realized. The flat correction without consequence is perfectly in character and earns the laugh."
+    },
+    {
+      "index": 2,
+      "text": "Mr. Bender. Wedding cake readout? / Frosting at maximum cream-cheesiness! All systems tasty!",
+      "characters": [
+        "Leela",
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "A captain's formal crew status check before a mission, played completely straight.",
+      "punchline": "Bender, assigned to wedding cake duty, responds with a mock-serious space-crew readout about frosting 'at maximum cream-cheesiness' \u2014 treating cake as mission-critical telemetry.",
+      "craft_total": 6.88,
+      "impact_score": 6.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The joke works by applying the formal grammar of a Star Trek-style bridge readout to something as trivial as cake frosting. 'Maximum cream-cheesiness' is a funny phrase. Well-constructed, character-appropriate for Bender's robotic bluster."
+    },
+    {
+      "index": 3,
+      "text": "Medical officer Zoidberg. Are you reaching for the cake? / Affirmative, Captain. / Stick to fish flakes, you overgrown sea monkey!",
+      "characters": [
+        "Leela",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "running_gag"
+      ],
+      "setup": "Leela conducts a formal status check of all officers. Zoidberg is addressed as 'Medical Officer.'",
+      "punchline": "He's been caught reaching for the wedding cake mid-check and responds with a military 'Affirmative' \u2014 making his gluttony and low status funnier by surrounding it with mock formality.",
+      "craft_total": 6.72,
+      "impact_score": 6.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Pure Zoidberg character comedy. The 'Affirmative, Captain' elevates what could be a cheap sight gag by making him play it straight. 'Overgrown sea monkey' is a good insult specific to his species. Well-integrated into the scene's running military-parody structure."
+    },
+    {
+      "index": 4,
+      "text": "Is that Crab Rangoon? / No, he's Dr. Zoidberg.",
+      "characters": [
+        "Omicronian Guest",
+        "Fry"
       ],
       "joke_types": [
         "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Leela asks for fuel status in professional captain voice",
-      "punchline": "Professor's incompetent reading of instruments gets dry correction",
-      "craft_total": 7.12,
-      "impact_score": 6.33,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect character moment - Professor's scientific incompetence played straight against Leela's competence. Economy is excellent."
-    },
-    {
-      "index": 2,
-      "text": "Medical Officer Zoidberg, are you reaching for the cake? Affirmative, Captain. Ow! Stick to fish flakes, you overgrown sea monkey.",
-      "characters": [
-        "Leela",
-        "Zoidberg"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "character_comedy"
-      ],
-      "setup": "Formal military protocol applied to cake protection",
-      "punchline": "Zoidberg gets physically stopped, insulted as sea monkey",
-      "craft_total": 6.43,
-      "impact_score": 5.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Zoidberg food obsession bit. 'Overgrown sea monkey' is a nice insult but predictable setup."
-    },
-    {
-      "index": 3,
-      "text": "Is that crab Rangoon? No, he's Dr. Zoidberg.",
-      "characters": [
-        "Guest",
-        "Crew member"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "Guest mistakes character for appetizer",
-      "punchline": "Deadpan correction that Zoidberg is crew, not food",
+      "setup": "An alien guest at the catering event spots Zoidberg and asks about a food item.",
+      "punchline": "The punchline rests on Zoidberg being mistaken for a food \u2014 specifically crab rangoon \u2014 which both degrades him and is anatomically plausible given his crustacean appearance.",
       "craft_total": 7.58,
-      "impact_score": 7.0,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant economy - entire joke in 7 words. Works because Zoidberg does look like seafood. Highly quotable."
-    },
-    {
-      "index": 4,
-      "text": "Here, place my lead-lined overcape in the Closet of Heavy Things. [groans] I love my job.",
-      "characters": [
-        "Lrrr",
-        "Crew member"
-      ],
-      "joke_types": [
-        "physical_slapstick",
-        "irony_sarcasm"
-      ],
-      "setup": "Alien royalty has absurdly heavy formal wear",
-      "punchline": "Crew member struggles with weight, sarcastically loves job",
-      "craft_total": 6.26,
-      "impact_score": 5.25,
-      "quotability": 6.0,
+      "impact_score": 7.5,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "'Closet of Heavy Things' is nice worldbuilding humor. Physical comedy lands but sarcasm is predictable."
+      "explanation": "Compact and elegant. Five words of setup, four words of punchline. The joke works on multiple levels: Zoidberg's low status, his alien appearance, and the alien guest's genuine confusion. Economy is nearly perfect. One of the episode's tidier constructions."
     },
     {
       "index": 5,
-      "text": "Wrong! Ndnd got them from an inspirational placemat. It was a quality placemat.",
+      "text": "Here. Place my lead-lined overcape in the Closet of Heavy Things.",
       "characters": [
-        "Lrrr",
-        "Ndnd"
+        "Lrrr"
       ],
       "joke_types": [
-        "escalation",
-        "absurdist"
+        "absurdist",
+        "character_comedy"
       ],
-      "setup": "Wedding vows should be personal and meaningful",
-      "punchline": "Borrowed from restaurant placemat, defended as 'quality'",
-      "craft_total": 7.4,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
+      "setup": "A giant Omicronian ruler arrives at his own vow renewal and gives an instruction to staff.",
+      "punchline": "The 'Closet of Heavy Things' is an absurdly literal naming convention delivered with regal authority, implying an entire architectural category for items too heavy for normal storage.",
+      "craft_total": 7.07,
+      "impact_score": 6.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Subverts romantic expectations beautifully. 'Quality placemat' defense makes it even funnier. Original concept."
+      "explanation": "The comedy is in the absurd specificity. 'Overcape' and 'Closet of Heavy Things' are both funny nouns \u2014 the first because it implies he wears multiple capes, the second because of its blunt literalism. Quick and well-executed."
     },
     {
       "index": 6,
-      "text": "Your dress covered in the blood of three B'dnkian warriors. You took me in your arms and ate the morsel of B'dnkian entrail lodged in my cleavage. It was delicious.",
+      "text": "I love my job. (Zoidberg, alone, after being assigned menial tasks at an alien ceremony)",
       "characters": [
-        "Lrrr",
-        "Ndnd"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "absurdist"
-      ],
-      "setup": "Reading romantic wedding vows about their first meeting",
-      "punchline": "Grotesquely violent and cannibalistic 'romantic' memory",
-      "craft_total": 7.47,
-      "impact_score": 7.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect alien romance parody - takes romantic tropes and makes them horrifying. Character-specific humor that only works for these aliens."
-    },
-    {
-      "index": 7,
-      "text": "Hey, you got any B'dnkian entrail on that tray? No, but we have lettuce-wrapped cucumbers, which are even grosser.",
-      "characters": [
-        "Guest",
-        "Crew member"
-      ],
-      "joke_types": [
-        "callback",
-        "observational"
-      ],
-      "setup": "Guest wants the gross alien food just mentioned",
-      "punchline": "Earth vegetables somehow grosser than alien entrails",
-      "craft_total": 7.08,
-      "impact_score": 6.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Smart callback that reverses expectations about what's gross. Quick callback timing works well."
-    },
-    {
-      "index": 8,
-      "text": "Can you stop eating for one second? If you want me to not eat, then you should have done the cooking.",
-      "characters": [
-        "Guest",
         "Zoidberg"
       ],
       "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
+        "reaction_beat",
+        "character_comedy"
       ],
-      "setup": "Someone complains about Zoidberg eating during ceremony",
-      "punchline": "Zoidberg's logic: complaint invalid because they didn't cook",
-      "craft_total": 6.67,
+      "setup": "Zoidberg has just been told to stick to fish flakes and not touch the cake, treating him as low-status help.",
+      "punchline": "His complete sincerity and gratitude at being there at all \u2014 'I love my job' \u2014 deepens his pathos-comedy. The joke is how little it takes to make him happy.",
+      "craft_total": 6.57,
       "impact_score": 6.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Four words, maximum character expression. Zoidberg's cheerful self-delusion is his defining trait, and this is a distilled version of it. Not a groundbreaking joke but perfectly executed."
+    },
+    {
+      "index": 7,
+      "text": "expressing their most personal feelings. / Wrong! / Ndnd got them from an inspirational placemat.",
+      "characters": [
+        "Officiant",
+        "Lrrr"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "The wedding officiant describes how the couple will 'express their most personal feelings' \u2014 a romantic convention.",
+      "punchline": "Lrrr immediately shouts 'Wrong!' and explains the vows came from an inspirational placemat, puncturing the romantic framing and revealing total lack of sentimentality.",
+      "craft_total": 7.25,
+      "impact_score": 6.83,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Zoidberg logic - completely wrong but delivered with confidence. Decent character moment."
+      "explanation": "Good subversion: the setup builds toward a sincere romantic moment, then Lrrr's combative 'Wrong!' followed by the placemat detail deflates it completely. Character-specific: Lrrr's species never shows vulnerability, and this is exactly right for him."
+    },
+    {
+      "index": 8,
+      "text": "It was a quality placemat!",
+      "characters": [
+        "Ndnd"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Lrrr has just humiliatingly revealed Ndnd got her vows from a placemat.",
+      "punchline": "Rather than being embarrassed, Ndnd doubles down and defends the placemat's quality \u2014 both alien dignity and marital stubbornness in one line.",
+      "craft_total": 7.17,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect escalation off the previous joke. The defensive dignity of 'It was a quality placemat!' is funnier than the setup. Economy is excellent \u2014 one sentence does the full job."
     },
     {
       "index": 9,
-      "text": "Oh, snap.",
+      "text": "your dress covered in the blood of three B'dnkian warriors. / You took me in your arms and ate the morsel of B'dnkian entrail lodged in my cleavage. / It was delicious.",
       "characters": [
-        "Crew member"
-      ],
-      "joke_types": [
-        "reaction_beat",
-        "observational"
-      ],
-      "setup": "Zoidberg delivers surprisingly good comeback",
-      "punchline": "Someone genuinely impressed by his burn",
-      "craft_total": 4.73,
-      "impact_score": 4.33,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Simple reaction that acknowledges Zoidberg's rare win. Economy is good but otherwise unremarkable."
-    },
-    {
-      "index": 10,
-      "text": "Having completed the sacred vows, the groom will now crush the skull of his father-in-law, if it please the Lord? Yeah, I love that kind of stuff.",
-      "characters": [
-        "Officiant",
         "Lrrr"
       ],
       "joke_types": [
         "dark_subversive",
         "character_comedy"
       ],
-      "setup": "Formal wedding ceremony language about sacred traditions",
-      "punchline": "Tradition is skull-crushing, groom enthusiastically agrees",
-      "craft_total": 7.41,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Great subversion of wedding ceremony expectations. Lrrr's casual enthusiasm makes it funnier."
-    },
-    {
-      "index": 11,
-      "text": "Keep it clean. My father's crushed skull is here. Intelligent, loyal, brave. A great leader. But enough about me.",
-      "characters": [
-        "Lrrr",
-        "Best man"
-      ],
-      "joke_types": [
-        "callback",
-        "setup_punchline"
-      ],
-      "setup": "Best man giving speech about groom's good qualities",
-      "punchline": "Reveals he was describing himself, not the groom",
-      "craft_total": 7.24,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Classic misdirection structure executed well. Callback to skull-crushing adds context."
-    },
-    {
-      "index": 12,
-      "text": "Uh, nobody invited the help. Nobody invited me to kick your ass either. Yet here we are.",
-      "characters": [
-        "Guest",
-        "Crew member"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "escalation"
-      ],
-      "setup": "Snooty guest dismisses working crew as uninvited help",
-      "punchline": "Crew member threatens violence using same logical structure",
-      "craft_total": 7.72,
+      "setup": "Lrrr begins delivering what sounds like a tender romantic recollection of meeting Ndnd \u2014 'the hairy hills of B'dnkdnk.'",
+      "punchline": "The romantic memory escalates to blood-soaked violence and eating entrails from her cleavage, played as entirely sincere and loving.",
+      "craft_total": 7.54,
       "impact_score": 7.67,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent structure - mirrors the setup's logic perfectly. 'Yet here we are' is perfectly delivered. Very quotable."
-    },
-    {
-      "index": 13,
-      "text": "Ah. That takes care of the dishes. You want me to get started on the floors, Hermes? Or should I scrub down Dr. Zoidberg? Scrub-a-dub-dub.",
-      "characters": [
-        "Frank",
-        "Zoidberg"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Frank asking about cleaning priorities after washing dishes",
-      "punchline": "Suggests cleaning Zoidberg like an object, Zoidberg agrees",
-      "craft_total": 6.36,
-      "impact_score": 5.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good absurdist humor treating Zoidberg as cleanable object. His enthusiastic agreement sells it."
-    },
-    {
-      "index": 14,
-      "text": "How are you so energetic? Oh, I'll never get tired of this job. I have the best life ever. That's our Fry. It sure is. It most definitely is.",
-      "characters": [
-        "Amy",
-        "Frank",
-        "Hermes",
-        "Leela"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "escalation"
-      ],
-      "setup": "Frank being extremely enthusiastic about menial temp job",
-      "punchline": "Crew's increasingly forced agreement that this is 'typical Fry'",
-      "craft_total": 6.56,
-      "impact_score": 5.83,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Sets up the identity swap mystery with forced responses. Works as setup but not a strong standalone joke."
-    },
-    {
-      "index": 15,
-      "text": "How will we stay in business without our ace delivery boy? Extremely easily.",
-      "characters": [
-        "Professor",
-        "Professor"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Professor worries about losing their essential delivery boy",
-      "punchline": "Immediately contradicts himself - they don't need Fry at all",
-      "craft_total": 7.52,
-      "impact_score": 7.33,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect character moment and structure. Professor's absent-minded reversal is economically delivered."
-    },
-    {
-      "index": 16,
-      "text": "Come on, let's get a temp dimwit to replace our permanent one.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Need to hire temporary replacement worker",
-      "punchline": "Calls Fry permanent dimwit, temp will be dimwit too",
-      "craft_total": 6.97,
-      "impact_score": 6.17,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Nice wordplay on temp/permanent. Professor's casual cruelty toward Fry is in character."
-    },
-    {
-      "index": 17,
-      "text": "I'm sorry to keep you waiting. I don't know what happened to our office manager, Evans. Is that him? Maybe.",
-      "characters": [
-        "Temp agency worker",
-        "Professor"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "absurdist"
-      ],
-      "setup": "Temp agency apologizes for missing office manager",
-      "punchline": "Manager might be the unidentifiable corpse/mess in office",
-      "craft_total": 6.52,
-      "impact_score": 6.17,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark visual gag about workplace safety. 'Maybe' is perfectly casual response to possible death."
-    },
-    {
-      "index": 18,
-      "text": "Well, let's see. It's a thankless job. He'll never be thanked. Any skills? Absolutely not. I'll need to berate him for being incompetent.",
-      "characters": [
-        "Professor",
-        "Temp agency worker"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Describing job requirements for temp worker",
-      "punchline": "Escalates from thankless to actively abusive treatment",
-      "craft_total": 6.95,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation structure. Professor's honest cruelty is perfectly in character."
-    },
-    {
-      "index": 19,
-      "text": "Then I've got just the schlep for you. Frank, you're going to be working at Planet Express for two weeks. Lucky me.",
-      "characters": [
-        "Temp agency worker",
-        "Frank"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Agency has perfect match for terrible job described",
-      "punchline": "Frank's sarcastic response to 'lucky' assignment",
-      "craft_total": 6.13,
-      "impact_score": 5.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Frank's deadpan sarcasm establishes his character. 'Schlep' is good word choice."
-    },
-    {
-      "index": 20,
-      "text": "Hi, Frank. Tell us about yourself. I have no characteristics, and people forget me as soon as I leave the room. And, sometimes, before that.",
-      "characters": [
-        "Leela",
-        "Frank"
-      ],
-      "joke_types": [
-        "escalation",
-        "meta_self_referential"
-      ],
-      "setup": "Standard new employee introduction request",
-      "punchline": "Frank describes his forgettability, escalates to being forgotten while present",
-      "craft_total": 8.15,
-      "impact_score": 7.67,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant character establishment. Escalation from 'leave room' to 'before that' is perfect. Sets up entire episode premise."
-    },
-    {
-      "index": 21,
-      "text": "Pfft. That's ridiculous. Um...",
-      "characters": [
-        "Amy"
-      ],
-      "joke_types": [
-        "reaction_beat",
-        "irony_sarcasm"
-      ],
-      "setup": "Amy dismisses Frank's claim about being forgettable",
-      "punchline": "Immediately forgets what she was going to say",
-      "craft_total": 7.36,
-      "impact_score": 7.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Immediate proof of Frank's claim through Amy's memory lapse. Perfect timing and economy."
-    },
-    {
-      "index": 22,
-      "text": "Frank. Is this my cubicle? No, that's an empty space between three stacks of boxes. Well, I guess I'll stand in there.",
-      "characters": [
-        "Frank",
-        "Hermes",
-        "Frank"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "escalation"
-      ],
-      "setup": "Frank asks about workspace assignment",
-      "punchline": "Assigned to non-space between boxes, accepts it resignedly",
-      "craft_total": 7.27,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good visual gag about temp worker treatment. Frank's resignation to terrible conditions is character-perfect."
-    },
-    {
-      "index": 23,
-      "text": "I don't have time for that. Temping is a full-time job.",
-      "characters": [
-        "Frank"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "observational"
-      ],
-      "setup": "Suggestion Frank could easily travel to Paris for 5 cents",
-      "punchline": "Claims temp work too demanding for any personal life",
-      "craft_total": 7.36,
-      "impact_score": 6.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good observational humor about temp work paradox. Frank's dedication to terrible jobs is absurd."
-    },
-    {
-      "index": 24,
-      "text": "Those are beautiful. Thanks a lot, uh, I want to say, Dave. Frank. I'm the temp. I've been here two weeks, the best two weeks of my life.",
-      "characters": [
-        "Leela",
-        "Frank"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Leela tries to thank Frank but can't remember his name",
-      "punchline": "Guesses wrong name, Frank corrects and reveals this as life's peak",
-      "craft_total": 6.97,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Reinforces Frank's forgettability theme. His genuine happiness at terrible job is both sad and funny."
-    },
-    {
-      "index": 25,
-      "text": "Ugh, he's so enthusiastic. I can't stand his toxic positivity. He likes everyone, even me. It's pathetic.",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Bender complaining about Frank's positive attitude",
-      "punchline": "Specifically bothered that someone likes him - reveals his self-hatred",
-      "craft_total": 6.98,
-      "impact_score": 6.33,
       "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Bender character moment - hates positivity, especially when directed at him. 'Toxic positivity' is modern term used well."
+      "explanation": "The joke builds on a well-established Futurama template (alien culture parodies human romance by swapping in violence/gore) but executes it well. 'It was delicious' as a sincere romantic sentiment is the perfect button. Strong character integration for both Omicronians."
     },
     {
-      "index": 26,
-      "text": "Wow. Fry's not even here, and you remember his name? He must be quite a guy.",
+      "index": 10,
+      "text": "Hey, you got any B'dnkian entrail on that tray? / No, but we have lettuce-wrapped cucumbers, which are even grosser.",
       "characters": [
-        "Frank"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "meta_self_referential"
-      ],
-      "setup": "Crew mentions Fry by name while forgetting Frank's",
-      "punchline": "Frank notes the irony - absent person remembered, present person forgotten",
-      "craft_total": 7.62,
-      "impact_score": 6.83,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Smart meta observation about his own situation. Frank's resigned amazement at the irony is perfectly delivered."
-    },
-    {
-      "index": 27,
-      "text": "Who the hell is he?",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "callback",
-        "reaction_beat"
-      ],
-      "setup": "Frank has been working there for weeks, interacting with everyone",
-      "punchline": "Professor has no memory of him whatsoever",
-      "craft_total": 6.97,
-      "impact_score": 6.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect callback to forgettability theme. Professor's complete bafflement after two weeks is absurd."
-    },
-    {
-      "index": 28,
-      "text": "You're throwing out all the liberry books? Look, nobody's checked a book out since 2029. It was this one. 'A Novelization of the TikTok Video, Peanut Butter-Eating Dog Lip Syncs to Olivia Rodrigo'",
-      "characters": [
-        "Frank",
-        "Librarian"
-      ],
-      "joke_types": [
-        "absurdist",
-        "observational"
-      ],
-      "setup": "All library books being discarded due to no use",
-      "punchline": "Last book checked out was adaptation of adaptation of social media content",
-      "craft_total": 6.95,
-      "impact_score": 6.67,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant satire of content degradation - book of TikTok video is peak absurdity. Very quotable title."
-    },
-    {
-      "index": 29,
-      "text": "Ooh, I'd watch that. It's a book. You'd read it. [scoffs] No, I wouldn't.",
-      "characters": [
-        "Bender",
-        "Frank",
-        "Bender"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Bender expresses interest in the ridiculous book title",
-      "punchline": "Reminded it's a book, immediately loses all interest",
-      "craft_total": 7.48,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Bender character moment - interested until learning effort required. Structure and economy are excellent."
-    },
-    {
-      "index": 30,
-      "text": "It's been illegal to dump hazardous waste in the ocean for over a year now.",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "observational",
-        "dark_subversive"
-      ],
-      "setup": "Need to dispose of books responsibly",
-      "punchline": "Ocean dumping only recently became illegal (implying it was legal before)",
-      "craft_total": 6.94,
-      "impact_score": 6.33,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good environmental satire - 'over a year' suggests recent change. Books as hazardous waste is nice touch."
-    },
-    {
-      "index": 31,
-      "text": "Ew, I got book on me! It's so weird that reading used to be a thing.",
-      "characters": [
-        "Amy"
-      ],
-      "joke_types": [
-        "observational",
-        "absurdist"
-      ],
-      "setup": "Amy disgusted by contact with books",
-      "punchline": "Treats reading as bizarre historical practice",
-      "craft_total": 7.02,
-      "impact_score": 6.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Good future satire - books as contamination, reading as ancient weirdness. 'Book on me' like toxic substance."
-    },
-    {
-      "index": 32,
-      "text": "Let's get out of here before some dork says trashing books is a travesty. That's the last of them. Hey, guys? Guys, the ship is abandoning us! Guys? Oh.",
-      "characters": [
-        "Leela",
-        "Frank"
-      ],
-      "joke_types": [
-        "irony_sarcasm"
-      ],
-      "setup": "Leela wants to leave before anyone objects to book destruction",
-      "punchline": "Frank immediately expresses that exact sentiment, gets abandoned",
-      "craft_total": 7.59,
-      "impact_score": 7.33,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent dramatic irony - Leela's prediction immediately comes true. Frank's isolated 'Oh.' is perfect."
-    },
-    {
-      "index": 33,
-      "text": "Only a delivery to book hell. We're just lucky we made it back without reading anything. We did all make it back, right? Well, let's see. Here's me, Bender, and some other people. We're good.",
-      "characters": [
-        "Bender",
-        "Leela",
-        "Leela"
-      ],
-      "joke_types": [
-        "callback",
-        "irony_sarcasm"
-      ],
-      "setup": "Leela checking if everyone returned from dangerous mission",
-      "punchline": "Counts 'some other people' instead of names, misses Frank entirely",
-      "craft_total": 6.98,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Reinforces forgettability theme through imprecise head count. Sets up 23-year abandonment."
-    },
-    {
-      "index": 34,
-      "text": "Five, six, seven, eight. All eight crew members present and accounted for. Yep. Mmm-hmm.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "callback"
-      ],
-      "setup": "Professor doing official head count after mission",
-      "punchline": "Counts wrong number but declares everyone present anyway",
-      "craft_total": 7.0,
-      "impact_score": 6.17,
-      "quotability": 5.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Professor's incompetent counting completes the abandonment setup. His confident confirmation despite error is character-perfect."
-    },
-    {
-      "index": 35,
-      "text": "I can get through this. I'm a temp, damn it. I'm sure they'll be back soon.",
-      "characters": [
-        "Frank"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Frank stranded alone on desolate planet",
-      "punchline": "Uses temp worker identity as source of strength, maintains false hope",
-      "craft_total": 7.36,
-      "impact_score": 6.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Great character moment - temp worker pride as survival mechanism. 'Damn it' adds determination to hopeless situation."
-    },
-    {
-      "index": 36,
-      "text": "After this wedding cake delivery, you should take a vacation. When's the last time you took one? Twenty three years ago, after that horrific snu-snu incident.",
-      "characters": [
-        "Hermes",
-        "Leela",
+        "Omicronian Guest",
         "Fry"
       ],
       "joke_types": [
-        "callback"
+        "setup_punchline",
+        "dark_subversive"
       ],
-      "setup": "Suggestion Fry needs vacation, asking about his last one",
-      "punchline": "Exact timeframe that coincides with Frank's abandonment",
-      "craft_total": 6.77,
-      "impact_score": 6.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Good setup for revelation - timing coincidence will expose the truth. Callback to Amazonia."
+      "setup": "An alien guest, inspired by the vows, asks the caterer for the violent food Lrrr just described.",
+      "punchline": "Fry admits they don't have entrail but offers lettuce-wrapped cucumbers as a substitute \u2014 and claims they are 'even grosser,' inverting human health food vs. alien violence food.",
+      "craft_total": 7.45,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Clever subversion: from the alien perspective, healthy vegetables are more disgusting than entrails. The joke inverts our value system without belaboring the point. Fry's matter-of-fact delivery makes it land cleanly."
     },
     {
-      "index": 37,
-      "text": "Or did we? Oh, right. The temp! What's-his-name! He had a name? Even I looked down on him.",
+      "index": 11,
+      "text": "Can you stop eating for one second? / If you want me to not eat, then you should have done the cooking! / Snap!",
       "characters": [
         "Leela",
-        "Bender"
+        "Zoidberg",
+        "Fry"
       ],
       "joke_types": [
-        "escalation",
-        "character_comedy"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Crew slowly remembering they hired a temp",
-      "punchline": "Can't remember name, Bender admits to looking down on already-forgotten person",
-      "craft_total": 7.08,
-      "impact_score": 6.67,
-      "quotability": 6.5,
+      "setup": "Leela tells Zoidberg to stop eating on the job at the catering event.",
+      "punchline": "Zoidberg's retort \u2014 that if she didn't want him eating, she should have done the cooking herself \u2014 is actually a valid comeback, and Fry's 'Snap!' validates it as a genuine burn.",
+      "craft_total": 6.42,
+      "impact_score": 6.17,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good character moment for Bender - even he had hierarchy with Frank at bottom. Escalating memory failure."
+      "is_callback": 0,
+      "explanation": "Zoidberg lands a legitimately good argument disguised as impulsive self-defense. Fry's 'Snap!' is a nice comedic button. The joke works because Zoidberg accidentally wins the exchange, which is character-appropriate irony."
     },
     {
-      "index": 38,
-      "text": "We'll just swing by on the way to the wedding and pick up his corpse.",
+      "index": 12,
+      "text": "Having completed the sacred vows, the groom will now crush the skull of his father-in-law.",
       "characters": [
-        "Professor"
+        "Officiant"
       ],
       "joke_types": [
         "dark_subversive",
-        "deadpan_understatement"
+        "absurdist"
       ],
-      "setup": "Professor suggests checking on abandoned Frank",
-      "punchline": "Assumes he's dead, treats corpse retrieval as casual errand",
-      "craft_total": 7.64,
-      "impact_score": 7.5,
-      "quotability": 8.5,
+      "setup": "A wedding ceremony with traditional structure \u2014 vows, bouquet toss, sacred rituals.",
+      "punchline": "The ceremony matter-of-factly includes skull-crushing of the father-in-law as a sacred rite, delivered in the same formal register as 'you may now kiss the bride.'",
+      "craft_total": 7.71,
+      "impact_score": 8.0,
+      "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliantly dark and casual about death. 'Pick up his corpse' like grocery shopping. Perfect Professor callousness."
+      "explanation": "The formality of the delivery makes this land hard. 'The groom will now crush the skull of his father-in-law' is an extremely well-constructed sentence \u2014 the rhythm mimics actual wedding ceremony language exactly. The joke earns its darkness because it comes from established Omicronian alien culture, not just random shock. Near the top of the episode's jokes."
     },
     {
-      "index": 39,
-      "text": "You came back. I... I thought you'd forgotten about me. Oh, no. We could never forget... Uh... Frank! Of course! Sounds right.",
+      "index": 13,
+      "text": "If it please the Lord? / Yeah, I love that kinda stuff.",
       "characters": [
-        "Frank",
+        "Father-in-Law",
+        "God/Jvvv"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "The father-in-law politely asks divine permission before his skull is crushed.",
+      "punchline": "God casually confirms he's into skull-crushing \u2014 'I love that kinda stuff' \u2014 treating divine endorsement of violence as a matter of personal taste.",
+      "craft_total": 6.91,
+      "impact_score": 6.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Two-line joke with excellent economy. The father-in-law's formal politeness ('If it please the Lord') is the setup, and the deity's casual enthusiasm is the subversion. 'I love that kinda stuff' is a brilliantly colloquial thing for God to say. Strong dark comedy."
+    },
+    {
+      "index": 14,
+      "text": "As best man, I'd like to say a few words about my dear friend Lrrr. / Keep it clean. My father's crushed skull is here. / Intelligent, loyal, brave, a great leader! But enough about me.",
+      "characters": [
+        "Bender",
+        "Lrrr"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Bender delivers a best man speech. Lrrr warns him to keep it clean because the father-in-law's skull is present (darkly, having just been crushed).",
+      "punchline": "Bender lists 'intelligent, loyal, brave, a great leader' and then pivots to 'but enough about me' \u2014 revealing he was describing himself, not Lrrr.",
+      "craft_total": 6.76,
+      "impact_score": 6.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The 'but enough about me' pivot is a classic comedic structure (not highly original) but it is perfectly character-integrated for Bender's narcissism. Also: 'Keep it clean. My father's crushed skull is here' is a darkly funny bonus joke within the setup. The joke earns Bender's egotism without relying on a cheap callback."
+    },
+    {
+      "index": 15,
+      "text": "Nobody invited the help. / Nobody invited me to kick your ass either, yet here we are. Hi-ya!",
+      "characters": [
+        "Omicronian Guest",
         "Leela"
       ],
       "joke_types": [
-        "irony_sarcasm",
-        "callback"
+        "setup_punchline",
+        "character_comedy"
       ],
-      "setup": "Frank emotional about crew's return after 23 years",
-      "punchline": "Crew still can't remember his name, has to be reminded",
-      "craft_total": 7.47,
-      "impact_score": 7.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Perfect callback - even after 23 years and return mission, still forgotten. Emotional/comedic contrast works well."
+      "setup": "An alien dismisses Leela as 'the help' when she tries to catch the bouquet.",
+      "punchline": "Leela's comeback ('nobody invited me to kick your ass either, yet here we are') followed by a karate kick is both a character moment (she's a trained fighter) and a good verbal joke.",
+      "craft_total": 7.17,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Nobody invited me to kick your ass either, yet here we are' is quotable and punchy \u2014 the joke rewards Leela's competence/aggression character trait. The 'Hi-ya!' physical follow-through makes the verbal joke land even harder. Well-constructed comeback."
     },
     {
-      "index": 40,
-      "text": "What did you eat? Books. Book sandwiches, book soup, scrambled books with fly larvae. Ew, books!",
+      "index": 16,
+      "text": "Now, this part I don't like. (Zoidberg, reacting to something happening off-screen at the wedding)",
       "characters": [
-        "Amy",
-        "Frank",
-        "Amy"
+        "Zoidberg"
       ],
       "joke_types": [
-        "escalation",
-        "callback"
+        "reaction_beat",
+        "character_comedy"
       ],
-      "setup": "Question about Frank's survival diet over 23 years",
-      "punchline": "Ate books prepared various ways, Amy more disgusted by books than larvae",
-      "craft_total": 7.4,
+      "setup": "The alien wedding ceremony continues with presumably another violent or disturbing ritual.",
+      "punchline": "Zoidberg, who has cheerfully gone along with everything including skull-crushing, has apparently found something he dislikes \u2014 we don't know what, which makes it funnier.",
+      "craft_total": 6.89,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The joke relies entirely on the unseen visual \u2014 Zoidberg has apparently enjoyed everything up to now including skull-crushing, so whatever this is must be truly awful. Gets bonus points for what it implies rather than what it shows. Rewatch value is in seeing what the animators put on screen."
+    },
+    {
+      "index": 17,
+      "text": "Hey, Fry, you ever wanted to be in a pie? / Anything for you, buddy. Point me to the crust, and I'll be there.",
+      "characters": [
+        "Bender",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Bender, apparently baking after the ceremony, asks Fry if he wants to be inside a pie.",
+      "punchline": "Fry's complete willingness and enthusiasm \u2014 'Point me to the crust, and I'll be there' \u2014 is the joke. His boundless loyalty/dim-bulb trust makes any absurd request plausible.",
+      "craft_total": 7.01,
+      "impact_score": 6.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry/Bender dynamic joke. Bender's casual inquiry about putting someone in a pie is Futurama-normal, and Fry's cheerful compliance perfectly captures his lack of self-preservation instinct. 'Point me to the crust' is a funny, specific phrase."
+    },
+    {
+      "index": 18,
+      "text": "You want me to get started on the floors, Hermes? Or should I scrub down Dr. Zoidberg? / Scrub-a-dub-dub!",
+      "characters": [
+        "Frank",
+        "Hermes",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "The new temp Frank is enthusiastically offering to do menial chores, asking Hermes if he should scrub the floors.",
+      "punchline": "He offers to scrub Zoidberg as an equivalent chore \u2014 treating Zoidberg as an object to be cleaned. Zoidberg's delighted 'Scrub-a-dub-dub!' makes it worse/better.",
+      "craft_total": 6.9,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Two-layer joke: Frank's obliviousness in treating Zoidberg as a surface to clean, and Zoidberg being completely fine with it. Zoidberg's enthusiastic response is character-perfect and elevates the joke."
+    },
+    {
+      "index": 19,
+      "text": "Twenty-three years earlier, the crew was recuperating from a grueling mission to planet Amazonia where Fry had sustained extensive snu-snu-related injuries.",
+      "characters": [
+        "Narrator"
+      ],
+      "joke_types": [
+        "callback",
+        "dark_subversive"
+      ],
+      "setup": "The narrator sets up a flashback with formal exposition language.",
+      "punchline": "'Snu-snu-related injuries' as official medical/narration terminology for being death-by-sex'd by Amazon women \u2014 a callback to the classic Season 2 episode, delivered with bureaucratic neutrality.",
+      "craft_total": 6.68,
+      "impact_score": 6.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The joke is in the clinical dignity of 'snu-snu-related injuries' as narration. It works for casual viewers (the euphemism is obviously about sex) and rewards longtime fans with the full callback. The formality of the narrator's voice is the structural key."
+    },
+    {
+      "index": 20,
+      "text": "What a relief to be back on Earth, where nobody wants to have snu-snu with me. My pelvis and I could really use a vacation.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "dark_subversive"
+      ],
+      "setup": "Fry returns from Amazonia, where he was apparently forced into sex with Amazonian warriors.",
+      "punchline": "He characterizes Earth as a relief specifically because nobody wants him sexually, and his pelvis is personified as a co-sufferer needing rest.",
+      "craft_total": 7.21,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'My pelvis and I' is a good personification gag. The inversion \u2014 Earth is safe because no one wants him \u2014 is funny and character-consistent. The joke works independently but is richer as a callback."
+    },
+    {
+      "index": 21,
+      "text": "I'm not sure. How will we stay in business without our ace delivery boy? / Extremely easily.",
+      "characters": [
+        "Professor Farnsworth",
+        "Hermes"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth feigns concern about losing their delivery boy, setting up the expected 'we need you' response.",
+      "punchline": "Hermes immediately and flatly answers 'Extremely easily' \u2014 no hesitation, no social grace, just accountant-brain honesty.",
+      "craft_total": 7.57,
+      "impact_score": 8.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes. The structure is nearly perfect \u2014 Farnsworth's theatrical concern sets up the conventional 'we'll miss you' beat, and Hermes destroys it with two words delivered with total confidence. Character-specific for Hermes (the efficiency-obsessed bureaucrat). Highly quotable. The speed and flatness of the delivery (implied by the line itself) is the entire joke \u2014 and it works."
+    },
+    {
+      "index": 22,
+      "text": "See you in two weeks! / Enjoy Amazonia! / Come on. Let's get a temp dimwit to replace our permanent one.",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth",
+        "Hermes"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Fry leaves for vacation. The crew sends him off warmly.",
+      "punchline": "Hermes immediately turns to get a 'temp dimwit' to replace the 'permanent one' \u2014 'permanent dimwit' is Fry's actual job description in Hermes's mind.",
+      "craft_total": 6.86,
+      "impact_score": 6.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Hermes's efficient cruelty continues. 'Permanent dimwit' vs. 'temp dimwit' is a good reframe of Fry's job title. Consistent with Hermes's character and efficiently deployed."
+    },
+    {
+      "index": 23,
+      "text": "We've got whatever you need. Secretary, jockey, lion tamer, bowling shoe spray technician.",
+      "characters": [
+        "Temp Agency Manager"
+      ],
+      "joke_types": [
+        "absurdist",
+        "observational"
+      ],
+      "setup": "Hermes visits a temp agency and asks what they have available.",
+      "punchline": "The list of available temps escalates from mundane (secretary) to specific-absurd (bowling shoe spray technician), the last item being a real but ridiculous job delivered with complete seriousness.",
+      "craft_total": 6.49,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic list comedy \u2014 the joke is the escalation to 'bowling shoe spray technician,' which is absurd enough to land but grounded enough to feel real. Functional Futurama absurdism."
+    },
+    {
+      "index": 24,
+      "text": "Well, let's see. It's a thankless job. He'll never be thanked. / Any skills? / Absolutely not! / I'll need to berate him for being incompetent!",
+      "characters": [
+        "Hermes",
+        "Temp Agency Manager"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The temp agency manager asks what qualifications Planet Express is looking for.",
+      "punchline": "Hermes's job requirements are entirely negative: no skills, guaranteed non-thanks, and a need to be berated \u2014 describing the ideal Fry-replacement through negatives.",
+      "craft_total": 7.3,
       "impact_score": 7.0,
       "quotability": 6.5,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good escalation of book preparation methods. Amy's priorities (books worse than larvae) callback to earlier disgust."
+      "is_callback": 0,
+      "explanation": "Good running joke extension on Hermes's bureaucratic cruelty. The job description as anti-CV is well-constructed, and 'I'll need to berate him for being incompetent' is a funny and specific workplace-comedy requirement."
     },
     {
-      "index": 41,
-      "text": "There's plenty of soap and toothpaste in Fry's cubby. He never uses them.",
+      "index": 25,
+      "text": "Frank, you're going to be working at Planet Express for two weeks. / Lucky me. Let's just get it over with. / Perfect! He sounds very berate-able.",
       "characters": [
-        "Leela"
+        "Temp Agency Manager",
+        "Frank",
+        "Hermes"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Frank is introduced as a deeply unenthusiastic temp. His first words are joyless resignation.",
+      "punchline": "Hermes hears Frank's defeated attitude and is delighted \u2014 'He sounds very berate-able' \u2014 treating defeatism as a job qualification.",
+      "craft_total": 7.49,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Very berate-able' is a well-coined word and a great character moment for Hermes. It pays off the setup from joke #24 (needing someone to berate) while introducing Frank efficiently. Economy and character integration are both strong."
+    },
+    {
+      "index": 26,
+      "text": "I have no characteristics and people forget me as soon as I leave the room. / And sometimes before that.",
+      "characters": [
+        "Frank"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "The crew asks Frank to introduce himself and tell them about himself.",
+      "punchline": "Frank's self-description is 'no characteristics' and 'people forget me as soon as I leave the room' \u2014 then escalates to 'sometimes before that,' which is both devastating and the premise engine for the episode.",
+      "craft_total": 8.37,
+      "impact_score": 8.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes and the premise crystallized in two sentences. 'No characteristics' is already funny as a self-descriptor, but 'people forget me as soon as I leave the room \u2014 and sometimes before that' is a brilliant escalation. 'Sometimes before that' takes an already extreme statement and makes it worse, and the flat delivery (implied by the construction) sells it completely. This is the episode's core concept delivered with excellent economy. The joke is also structurally load-bearing \u2014 it explains everything that follows."
+    },
+    {
+      "index": 27,
+      "text": "Frank. Is this my cubicle? / No, that's an empty space between three stacks of boxes. / Well, I guess I'll stand in there.",
+      "characters": [
+        "Frank",
+        "Hermes"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "visual_gag"
+      ],
+      "setup": "Frank asks if a cramped gap between boxes is his cubicle.",
+      "punchline": "Hermes confirms it is NOT his cubicle \u2014 it's nothing \u2014 and Frank cheerfully decides to stand in it anyway. The workplace provides no accommodation; Frank asks for none.",
+      "craft_total": 7.54,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Frank's utter lack of expectations ('I guess I'll stand in there') is a perfect extension of his character. The visual of a man standing in a box-gap as his workspace is Futurama-level world-building comedy. Builds character and gets a solid laugh simultaneously."
+    },
+    {
+      "index": 28,
+      "text": "Why not? There's a tube station that'll take you to Paris for five cents. / I don't have time for that. Temping is a full-time job.",
+      "characters": [
+        "Crew Member",
+        "Frank"
       ],
       "joke_types": [
         "character_comedy",
         "observational"
       ],
-      "setup": "Directing Frank to hygiene supplies for cleanup",
-      "punchline": "Fry's complete lack of personal hygiene maintenance",
-      "craft_total": 6.74,
-      "impact_score": 5.75,
-      "quotability": 5.5,
+      "setup": "Someone points out Frank could travel to Paris for five cents \u2014 a 31st century miracle he's apparently never taken advantage of.",
+      "punchline": "Frank refuses because 'temping is a full-time job' \u2014 he's too busy doing dead-end work to take any of the futuristic luxuries available to him.",
+      "craft_total": 7.35,
+      "impact_score": 6.83,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Standard Fry gross-out humor. In character but not particularly original or clever."
+      "explanation": "Good thematic joke about the temp worker trap \u2014 living in the year 3000 with teleportation to Paris but too busy doing nothing-jobs to use it. Frank's blinkered dedication to temping is simultaneously sad and funny. Strong character work."
     },
     {
-      "index": 42,
-      "text": "It's just as itchy as I dreamed it would be.",
+      "index": 29,
+      "text": "Thanks a lot, I wanna say Dave? / Frank. I'm the temp. I've been here two weeks.",
       "characters": [
+        "Leela",
         "Frank"
       ],
       "joke_types": [
-        "absurdist",
-        "character_comedy"
+        "character_comedy",
+        "running_gag"
       ],
-      "setup": "Frank trying on clean clothes after 23 years",
-      "punchline": "Had specific dreams about clothing texture, they're accurate",
-      "craft_total": 7.25,
-      "impact_score": 6.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Great absurdist line - dreaming about clothing texture during survival. Shows Frank's longing for normal life."
+      "setup": "Frank has clearly been working there for two weeks and Leela still can't remember his name.",
+      "punchline": "He corrects her gently \u2014 'Frank. I'm the temp. I've been here two weeks' \u2014 like a man who has given up being memorable but not yet given up correcting people.",
+      "craft_total": 7.17,
+      "impact_score": 6.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Pays off the premise from joke #26 \u2014 Frank is literally being forgotten in real time. 'I wanna say Dave?' is a funny wrong guess. The joke lands cleanly as premise-confirmation."
     },
     {
-      "index": 43,
-      "text": "Finally, a use for the Bible.",
+      "index": 30,
+      "text": "He likes everyone, even me! It's pathetic.",
       "characters": [
         "Bender"
       ],
       "joke_types": [
-        "dark_subversive",
-        "character_comedy"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Bible being used for some practical purpose",
-      "punchline": "Bender dismisses religious text as only useful for mundane task",
-      "craft_total": 7.21,
-      "impact_score": 6.67,
-      "quotability": 7.0,
+      "setup": "Bender complains about Frank's 'toxic positivity.'",
+      "punchline": "He's offended that Frank likes everyone indiscriminately \u2014 and that includes Bender himself, which he finds degrading. Being liked by Frank is an insult.",
+      "craft_total": 7.94,
+      "impact_score": 7.83,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Bender atheism/pragmatism. Economy is excellent but concept is familiar for his character."
+      "explanation": "One of the episode's best character jokes. Bender's logic \u2014 that Frank's indiscriminate friendliness makes being liked by him worthless \u2014 is perfectly consistent with his narcissism and inverted morality. 'He likes everyone, even me! It's pathetic' is a great comedic inversion: being liked is the insult. Highly quotable, strong character integration, economically perfect."
     },
     {
-      "index": 44,
-      "text": "Why hast thou forsaken me?",
+      "index": 31,
+      "text": "Well, he's no Fry, but at least Fry will be back tomorrow.",
       "characters": [
-        "Bible"
+        "Leela"
       ],
       "joke_types": [
-        "absurdist",
-        "meta_self_referential"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Bible being used inappropriately by Bender",
-      "punchline": "Bible itself quotes Jesus's crucifixion words about abandonment",
-      "craft_total": 7.59,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "setup": "Leela dismisses Frank's two weeks of service with 'he's no Fry.'",
+      "punchline": "The comedy is the implicit insult \u2014 she's saying Fry is the gold standard, but Fry is canonically terrible at his job. Frank is being dismissed in comparison to someone who is himself barely competent.",
+      "craft_total": 6.62,
+      "impact_score": 6.33,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Clever meta joke - Bible commenting on its own mistreatment. Biblical reference fits context of abandonment."
+      "explanation": "Competent joke \u2014 the irony of Fry being the benchmark is understated but real. Doesn't land as hard as surrounding jokes because it requires the viewer to do too much work to get the full irony."
     },
     {
-      "index": 45,
-      "text": "There's a fresh episode of Mandarin Orange is the New Chicken.",
+      "index": 32,
+      "text": "Wow. Fry's not even here and you remember his name? He must be quite a guy.",
       "characters": [
         "Frank"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "absurdist"
+        "character_comedy",
+        "deadpan_understatement"
       ],
-      "setup": "Frank suggesting they watch streaming content together",
-      "punchline": "Parody of 'Orange is the New Black' but about food/dinners",
-      "craft_total": 6.68,
-      "impact_score": 6.25,
-      "quotability": 6.5,
+      "setup": "Leela mentions Fry by name while talking to Frank, who has been forgotten despite two weeks of presence.",
+      "punchline": "Frank's sad observation \u2014 that someone who isn't even there is more memorable than he is \u2014 lands as both a self-deprecating joke and a poignant character moment.",
+      "craft_total": 7.75,
+      "impact_score": 7.67,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Decent parody title but not exceptional. Shows future evolution of streaming content names."
+      "explanation": "Good quiet joke. The observation \u2014 an absent person is more remembered than Frank who is present \u2014 is both funny and thematically resonant. 'He must be quite a guy' is a great deflating closer that treats his own invisibility as an objective data point rather than a wound."
     },
     {
-      "index": 46,
-      "text": "This twice-flushed pork is delicious.",
+      "index": 33,
+      "text": "Sure. / Why not? / Who the hell is he?",
       "characters": [
-        "Leela's father"
+        "Crew Members",
+        "Amy"
       ],
       "joke_types": [
-        "absurdist"
+        "running_gag",
+        "reaction_beat"
       ],
-      "setup": "Family dinner with Leela's parents",
-      "punchline": "Food described in terms suggesting toilet/sewage processing",
-      "craft_total": 6.63,
-      "impact_score": 5.75,
+      "setup": "On Frank's last day, Leela suggests the crew make it a good one and asks if they agree.",
+      "punchline": "Two characters give half-hearted agreement ('Sure,' 'Why not?') and the third \u2014 presumably Amy or another crew member \u2014 has entirely forgotten who Frank is despite knowing it's his last day.",
+      "craft_total": 6.86,
+      "impact_score": 6.67,
       "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Decent gross-out humor for sewer mutants. 'Twice-flushed' is economical but relies on shock value."
-    },
-    {
-      "index": 47,
-      "text": "While during this same period, we're using twice as much soap in the men's room. I have noticed less body odor. Definitely. Way less.",
-      "characters": [
-        "Professor",
-        "Amy",
-        "Leela"
-      ],
-      "joke_types": [
-        "callback",
-        "observational"
-      ],
-      "setup": "Professor noting increased soap usage as evidence of changes",
-      "punchline": "Everyone confirms massive improvement in hygiene standards",
-      "craft_total": 6.87,
-      "impact_score": 6.0,
-      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 1,
-      "explanation": "Functional setup for identity reveal but not particularly funny on its own. Callback works structurally."
+      "explanation": "Perfect economy for a running gag payoff. The escalation from 'Sure / Why not?' to 'Who the hell is he?' in three beats is well-paced. Premise confirmed again efficiently."
     },
     {
-      "index": 48,
-      "text": "He didn't have a name, poor guy. Frank. His name was Frank. Right. Whatever happened to him? Like I care. I don't.",
+      "index": 34,
+      "text": "Hello! Welcome to the liberry.",
       "characters": [
-        "Amy",
+        "Librarian"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "character_comedy"
+      ],
+      "setup": "Frank and crew arrive at what is clearly a library.",
+      "punchline": "The librarian of the future says 'liberry' \u2014 the classic mispronunciation \u2014 suggesting that in 1000 years, the misspelling has become official.",
+      "craft_total": 6.77,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The joke is that 'liberry' has become the correct pronunciation in 3000. Functional but not exceptional. The mispronunciation gag is a well-worn comedic device elevated slightly by the world-building implication."
+    },
+    {
+      "index": 35,
+      "text": "We had a water main break, and it damaged some of the books. And by some, I mean all 2.6 million.",
+      "characters": [
+        "Librarian"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "The librarian explains that a water main break damaged 'some' of the books.",
+      "punchline": "Immediate correction: 'And by some, I mean all 2.6 million' \u2014 the casual devastation of every single book stated with complete bureaucratic calm.",
+      "craft_total": 7.14,
+      "impact_score": 6.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good self-correction joke. 'And by some, I mean all 2.6 million' is a clean subversion of the downplaying setup. The specificity of the number ('2.6 million') adds to the comedy."
+    },
+    {
+      "index": 36,
+      "text": "It was this one. / A novelization of the TikTok video 'Peanut Butter Eating Dog Lip Syncs to Olivia Rodrigo.'",
+      "characters": [
+        "Librarian",
+        "Bender"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "The librarian says nobody's checked out a book since 2029. Frank asks 'which one?'",
+      "punchline": "The last book checked out from a library is a novelization of a TikTok video \u2014 specifically a dog eating peanut butter lip-syncing. The degradation of literary culture reduced to a single data point.",
+      "craft_total": 7.24,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Sharp cultural satire. The joke is both a commentary on the decline of reading AND a specific joke about TikTok culture being novelized. The specificity ('Olivia Rodrigo,' 'lip syncs') makes it funnier than a generic 'last book was dumb' joke. Well-constructed escalation of the library's irrelevance."
+    },
+    {
+      "index": 37,
+      "text": "Ooh! I'd watch that. / It's a book. You'd read it. / No, I wouldn't.",
+      "characters": [
         "Fry",
         "Bender"
       ],
       "joke_types": [
-        "callback",
-        "character_comedy"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Crew trying to remember abandoned temp worker",
-      "punchline": "Bender's obvious overcompensation about not caring",
-      "craft_total": 7.04,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good character moment for Bender - protests too much about not caring. Sets up his later guilt."
-    },
-    {
-      "index": 49,
-      "text": "And no sign of Frank. Let's just go bowling. Oh, thank God you're here. You're just in time to see my beard.",
-      "characters": [
-        "Leela",
-        "Frank"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "escalation"
-      ],
-      "setup": "Crew arrives expecting Frank to be dead",
-      "punchline": "Frank alive and excited to show off 23-year beard growth",
-      "craft_total": 6.97,
-      "impact_score": 6.33,
-      "quotability": 6.0,
+      "setup": "Someone describes the TikTok novelization. Fry says he'd watch it.",
+      "punchline": "Bender corrects him: it's a book, so you'd read it. Fry immediately clarifies: 'No, I wouldn't.' \u2014 he wouldn't read it either, in any format.",
+      "craft_total": 7.9,
+      "impact_score": 7.75,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good subversion of death expectation. Frank's priorities (showing beard) after 23 years of isolation is character-perfect."
+      "explanation": "One of the episode's funniest exchanges. The three-beat structure is perfect: Fry's enthusiasm \u2192 Bender's pedantic correction \u2192 Fry's casual dismissal of the corrected version too. 'No, I wouldn't' lands hard because it's simultaneously admitting illiteracy AND indifference to the TikTok content. Pure Fry. Economy is essentially flawless \u2014 nine words, full character portrait."
     },
     {
-      "index": 50,
-      "text": "You're not Fry. That's Fry. Yes. Fry.",
+      "index": 38,
+      "text": "Where are we gonna dump these disgusting books? The ocean? / Certainly not! It's been illegal to dump hazardous waste in the ocean for over a year now.",
       "characters": [
-        "Leela",
-        "Frank"
+        "Bender",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "dark_subversive"
+      ],
+      "setup": "Bender asks where they're going to dump the books, casually suggesting the ocean.",
+      "punchline": "Farnsworth is shocked by the ocean suggestion \u2014 but only because dumping has been illegal there 'for over a year.' The implication is it was totally fine until very recently.",
+      "craft_total": 7.44,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good environmental satire delivered with perfect Futurama timing. The joke is 'over a year' \u2014 they're shocked about environmental law, but only because the protection is brand new. Sharp, economical, funny as social commentary."
+    },
+    {
+      "index": 39,
+      "text": "Watch out for flying purple paper eaters! / My travel-sized filing cabinet!",
+      "characters": [
+        "Professor Farnsworth",
+        "Hermes"
+      ],
+      "joke_types": [
+        "absurdist",
+        "visual_gag"
+      ],
+      "setup": "The crew approaches a planet described as a book containment facility. Warning is issued.",
+      "punchline": "'Flying purple paper eaters' is a wordplay on 'one-eyed one-horned flying purple people eater,' and Hermes's anguished cry for his 'travel-sized filing cabinet' implies it's been destroyed/taken.",
+      "craft_total": 6.55,
+      "impact_score": 6.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Two-joke sequence: the Purple People Eater reference update (paper eaters in a book world) and Hermes's very specific loss of a travel-sized filing cabinet. The latter is well-characterized for Hermes the bureaucrat. Rewatch bonus for seeing the visual."
+    },
+    {
+      "index": 40,
+      "text": "Ew! I got book on me!",
+      "characters": [
+        "Amy"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Books are being dumped or have exploded/fallen everywhere on the planet.",
+      "punchline": "Amy treats getting 'book on her' like getting splattered with something disgusting, treating books as physical contaminants.",
+      "craft_total": 6.97,
+      "impact_score": 6.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Four words, perfect anti-intellectual satire. 'I got book on me' as a complaint \u2014 like getting mud on yourself \u2014 is the episode's most quotable library/reading joke. Economy is nearly flawless."
+    },
+    {
+      "index": 41,
+      "text": "So weird that reading used to be a thing.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "observational"
+      ],
+      "setup": "Books have been dumped on a waste planet.",
+      "punchline": "Bender casually muses on reading as an extinct cultural practice \u2014 'used to be a thing' \u2014 with the same tone one would use for pet rocks or VHS tapes.",
+      "craft_total": 6.87,
+      "impact_score": 6.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Compact cultural satire. 'Used to be a thing' as a casual dismissal of literacy is sharp. Works as a standalone quip and as thematic commentary on what the episode is doing."
+    },
+    {
+      "index": 42,
+      "text": "Let's get outta here before some dork says trashing books is a travesty.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "irony_sarcasm"
+      ],
+      "setup": "The crew has dumped millions of books and are leaving the planet.",
+      "punchline": "Bender preemptively dismisses any moralizing about book destruction \u2014 calling potential objectors 'dorks' \u2014 while the show itself is making the opposite point.",
+      "craft_total": 7.22,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Slight meta quality: Bender dismisses the very criticism the writers know some audience members are thinking. The joke lets the show have it both ways \u2014 satirize book destruction while also not preaching. Well-calibrated Bender voice."
+    },
+    {
+      "index": 43,
+      "text": "Did I miss anything? / Only a delivery to book hell. / We're just lucky we made it back without reading anything.",
+      "characters": [
+        "Fry",
+        "Hermes",
+        "Crew Member"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "running_gag"
+      ],
+      "setup": "Fry returns from vacation and asks what happened.",
+      "punchline": "'Book hell' as a destination name and 'we made it back without reading anything' as a relief statement continues the literacy-as-threat running gag.",
+      "craft_total": 6.46,
+      "impact_score": 6.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Running gag maintenance. 'Without reading anything' is a funny relief statement but the joke has been milked harder in earlier beats."
+    },
+    {
+      "index": 44,
+      "text": "Five, 6, 7, 8. All eight crew members present and accounted for.",
+      "characters": [
+        "Fry"
       ],
       "joke_types": [
         "irony_sarcasm",
         "visual_gag"
       ],
-      "setup": "Real Fry trying to prove his identity",
-      "punchline": "Frank's simple confirmation while obviously being imposter",
-      "craft_total": 7.14,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect deadpan delivery from Frank. His simple 'Yes. Fry.' while obviously not being Fry is beautifully absurd."
+      "setup": "Someone is trying to confirm the whole crew made it back. Fry counts.",
+      "punchline": "He counts eight \u2014 but Frank is not there (he was left behind). The audience knows there should be nine, or the count is just wrong. This is visual irony that works better on screen but still lands in text.",
+      "craft_total": 7.22,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The joke is that Frank is missing and nobody has noticed, even after counting. Well-structured dramatic irony. Rewatch value is high because on a recount you'd realize Fry got the number wrong."
     },
     {
-      "index": 51,
-      "text": "I do sense a familiar dopiness.",
+      "index": 45,
+      "text": "Ayup. / I can get through this. I'm a temp, dammit.",
       "characters": [
-        "Leela"
+        "Frank"
       ],
       "joke_types": [
         "character_comedy",
-        "observational"
+        "deadpan_understatement"
       ],
-      "setup": "Leela examining the bearded Fry's claims",
-      "punchline": "Recognizes Fry's essential stupidity despite appearance changes",
-      "craft_total": 7.46,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
+      "setup": "Frank has been left alone on the book waste planet with no crew.",
+      "punchline": "His self-motivation speech is 'I'm a temp, dammit' \u2014 not 'I'm a survivor' or 'I'm a fighter' but a professional identity claim rooted in the most disposable form of employment.",
+      "craft_total": 8.15,
+      "impact_score": 8.17,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect character observation - Fry's stupidity as identifying characteristic. 'Familiar dopiness' is economical and accurate."
+      "explanation": "One of the episode's standout jokes. The joke inverts every survival drama clich\u00e9 \u2014 instead of drawing on identity as a hero, warrior, or survivor, Frank draws on being a temp. 'I'm a temp, dammit' played as a heroic declaration is funny because the stakes of temps are definitionally low. The Ayup before it also works as a quiet beat of resignation before the false resolve. Quotable, character-defining, and structurally excellent."
     },
     {
-      "index": 52,
-      "text": "That could be me with anyone stupid. I have a picture with everybody.",
+      "index": 46,
+      "text": "Will you quit slacking off, Fry? I need more whipped frosting! / Sorry. I'm just kinda worn out.",
+      "characters": [
+        "Leela",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Time has jumped 23 years. Leela scolds Fry for slacking while making the wedding cake.",
+      "punchline": "Fry being 'worn out' after 23 years of the same job doing minimal effort is funny \u2014 he's tired from doing essentially nothing.",
+      "craft_total": 5.81,
+      "impact_score": 5.33,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Setup for later plot rather than a strong standalone joke. The humor is mild \u2014 Fry being tired despite low effort is character-consistent but not a strong comedic construction."
+    },
+    {
+      "index": 47,
+      "text": "You have been burning the blunt at both ends, mon.",
+      "characters": [
+        "Hermes"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "character_comedy"
+      ],
+      "setup": "Hermes is giving Fry advice about being worn out.",
+      "punchline": "He misquotes 'burning the candle at both ends' as 'burning the blunt at both ends' \u2014 a Jamaican-accented Hermes slipping marijuana terminology into workplace advice.",
+      "craft_total": 7.46,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good wordplay that pays off Hermes's Jamaican character identity. The substitution of 'blunt' for 'candle' is clean, funny, and character-specific. Well-executed."
+    },
+    {
+      "index": 48,
+      "text": "Even I looked down on him.",
       "characters": [
         "Bender"
       ],
       "joke_types": [
         "character_comedy",
-        "setup_punchline"
+        "deadpan_understatement"
       ],
-      "setup": "Frank shows photo evidence of friendship with Bender",
-      "punchline": "Bender dismisses it, admits to photographing with all stupid people",
-      "craft_total": 7.33,
-      "impact_score": 6.75,
-      "quotability": 7.0,
+      "setup": "The crew is trying to remember the temp they had 23 years ago.",
+      "punchline": "Bender, whose default setting is contempt for all living things, specifies that even he \u2014 the lowest moral bar \u2014 looked down on Frank. The implication is Frank was beneath contempt.",
+      "craft_total": 7.26,
+      "impact_score": 7.25,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good Bender logic - has photos with everyone, so photos prove nothing. Self-aware about his social habits."
+      "is_callback": 1,
+      "explanation": "Extremely well-constructed character joke. Bender saying 'even I looked down on him' works because: (1) Bender looks down on everyone, (2) the fact that he made a specific exception to look DOWN on Frank rather than dismissing him as beneath notice is a precise character beat. Economy is near-perfect. One of Bender's best lines in the episode."
     },
     {
-      "index": 53,
-      "text": "'The Art of Klang Foo.' I must have read this 1,000 times. And The Return of The King? That one, I didn't read. It's the third book of the trilogy, and I've never read the first two. I didn't want to spoil it.",
+      "index": 49,
+      "text": "I'm sure he's fine. / We'll just swing by on the way to the wedding and pick up his corpse.",
       "characters": [
+        "Crew Member",
+        "Hermes"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "deadpan_understatement"
+      ],
+      "setup": "The crew realizes they may have abandoned their temp on a remote planet 23 years ago.",
+      "punchline": "Hermes immediately pivots from 'he's probably fine' to planning to collect his corpse as if these are two equally routine delivery options.",
+      "craft_total": 7.77,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's best dark comedy moments. 'Pick up his corpse' as a logistical item nested between wedding delivery details is perfectly casual. The joke is in the bureaucratic normalization of his possible death \u2014 very Hermes. Strong construction."
+    },
+    {
+      "index": 50,
+      "text": "Yuck! This place is even grosser than I remembered. / I don't see him. Let's just go.",
+      "characters": [
+        "Amy",
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The crew returns to the book waste planet to look for Frank.",
+      "punchline": "Bender immediately suggests leaving before they've even looked \u2014 'Let's just go' as soon as Amy voices discomfort. His indifference to Frank's fate is total and comedically immediate.",
+      "craft_total": 6.33,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Bender character beat but not a strong standalone joke. The humor is in the speed of abandonment \u2014 they try for approximately zero seconds before Bender gives up."
+    },
+    {
+      "index": 51,
+      "text": "No. We could never forget... / Frank! / Of course! / Sounds right. / It was on the tip of my tendrils!",
+      "characters": [
+        "Fry",
+        "Leela",
+        "Crew",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Frank appears and accuses them of forgetting him. Fry starts to insist they never forgot him.",
+      "punchline": "He can't say the name \u2014 he needs Frank to supply it. Then everyone immediately agrees it was 'on the tip of their tendrils,' confirming they had completely forgotten him.",
+      "craft_total": 7.09,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Strong running gag payoff. Fry's 'we could never forget...' beats while he visibly cannot produce the name is the structure working exactly as it should. 'It was on the tip of my tendrils' is a good Zoidberg variation on the idiom. The group agreement makes it funnier."
+    },
+    {
+      "index": 52,
+      "text": "What did you eat? / Books! Book sandwiches, book soup, scrambled books with fly larvae! / Ew, books!",
+      "characters": [
+        "Amy",
         "Frank"
       ],
       "joke_types": [
         "absurdist",
-        "character_comedy"
+        "running_gag"
       ],
-      "setup": "Frank explaining his reading material during 23-year isolation",
-      "punchline": "Wouldn't read Lord of the Rings conclusion to avoid spoilers despite isolation",
-      "craft_total": 7.78,
+      "setup": "Frank has survived 23 years alone on the planet.",
+      "punchline": "He ate books \u2014 specifically 'book sandwiches, book soup, scrambled books with fly larvae' \u2014 an escalating menu of book-based cuisine. Amy's reaction is disgust at the books, not the fly larvae.",
+      "craft_total": 7.58,
       "impact_score": 7.67,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Excellent running gag callback \u2014 Amy's 'Ew, books!' in response to a menu that includes fly larvae is perfectly calibrated. The escalating food list (sandwich \u2192 soup \u2192 scrambled with larvae) is funny, and the Amy button lands the joke cleanly."
+    },
+    {
+      "index": 53,
+      "text": "The shower's through there. There's plenty of soap and toothpaste in Fry's cubby. He never uses them.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Frank needs to clean up after 23 years on a book planet. Leela directs him to hygiene supplies.",
+      "punchline": "The supplies are in Fry's cubby because Fry never uses soap or toothpaste \u2014 a quiet devastating character detail delivered as a helpful practical note.",
+      "craft_total": 7.24,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Brilliant absurdist logic - maintaining spoiler discipline during decades of isolation. Perfect character consistency for Frank's rule-following nature."
+      "explanation": "Good quiet character joke delivered in two clauses. The practical usefulness of the first sentence makes the second land harder. Leela sharing this as logistical info rather than criticism is funnier than if she'd made it a comment about Fry."
     },
     {
       "index": 54,
-      "text": "Because you have such a great life! I've had so many temp jobs. But working at Planet Express was the one time in my life I was truly happy.",
+      "text": "It's just as itchy as I dreamed it would be.",
       "characters": [
         "Frank"
       ],
       "joke_types": [
         "character_comedy",
-        "dark_subversive"
+        "deadpan_understatement"
       ],
-      "setup": "Frank explaining motivation for identity theft",
-      "punchline": "Planet Express job was peak happiness despite being objectively terrible",
-      "craft_total": 7.82,
-      "impact_score": 7.5,
-      "quotability": 7.0,
+      "setup": "Frank has put on clean clothes (presumably Fry's), or is showering, after 23 years of deprivation.",
+      "punchline": "He had dreams about how itchy the clothes would be \u2014 which means during 23 years of isolation, he fantasized specifically about the itchiness of normal clothes.",
+      "craft_total": 8.08,
+      "impact_score": 7.83,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Dark humor about how terrible Frank's life has been. Makes Planet Express job seem good by comparison. Strong character motivation."
+      "explanation": "One of the episode's best jokes. 'Just as itchy as I dreamed it would be' is a beautifully constructed line \u2014 it implies years of castaway isolation where his longing for civilization manifested as specific sensory imagination about clothing texture. The specificity (itchiness, not warmth or comfort) is the key. Extremely quotable, strong originality, perfect economy. Deserves standout status."
     },
     {
       "index": 55,
-      "text": "Whoa. Bleak.",
+      "text": "Fry! There you are! / Let's go already!",
+      "characters": [
+        "Crew",
+        "Amy"
+      ],
+      "joke_types": [
+        "running_gag",
+        "reaction_beat"
+      ],
+      "setup": "Frank has been on the ship freshened up and the crew goes looking for Fry. Frank appears.",
+      "punchline": "The crew immediately addresses Frank as Fry \u2014 the mind-control has begun (foreshadowing) OR they've simply replaced one with the other. Either way, Frank is already being confused with Fry.",
+      "craft_total": 6.87,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good setup for the identity-swap plot. Works as both a running gag (Frank being mistaken) and structural foreshadowing of the Klang Foo plot. Rewatch bonus when you know what's happening."
+    },
+    {
+      "index": 56,
+      "text": "Finally, a use for the Bible.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "dark_subversive"
+      ],
+      "setup": "Bender is using a Bible for some physical purpose (as a doorstop, prop, weapon, etc.) at the Omicronian wedding.",
+      "punchline": "'Finally, a use for the Bible' treats Scripture as something previously useless that has now found a mundane practical application.",
+      "craft_total": 7.48,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Clean irreverent joke \u2014 perfectly in Bender's register. Five words that efficiently communicate Bender's atheism and practicality. The visual context is implied (he's using it as something other than holy text), which adds rewatch value. Highly quotable for Bender fans."
+    },
+    {
+      "index": 57,
+      "text": "Hey, Leela. After work, you wanna binge some Hungry-Man streaming dinners? There's a fresh episode of Mandarin Orange is the New Chicken.",
       "characters": [
         "Fry"
       ],
       "joke_types": [
-        "reaction_beat",
-        "deadpan_understatement"
+        "absurdist",
+        "setup_punchline"
       ],
-      "setup": "Frank's revelation about his sad life circumstances",
-      "punchline": "Fry's understated response to genuinely depressing information",
-      "craft_total": 7.55,
-      "impact_score": 7.0,
+      "setup": "Fry asks Leela to hang out, framing it as watching streaming content.",
+      "punchline": "'Mandarin Orange is the New Chicken' is a parody of 'Orange is the New Black' but applied to microwaved TV dinners \u2014 the show is about a specific Hungry-Man meal.",
+      "craft_total": 6.93,
+      "impact_score": 6.83,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect economy - one word captures the dark reality. Fry's casual delivery makes it funnier."
+      "explanation": "Good title parody \u2014 the specificity of 'Hungry-Man' and 'Mandarin Orange' makes it funnier than a generic streaming parody. The 'binge streaming dinners' construction (treating TV dinners as content to be streamed) adds a second layer."
     },
     {
-      "index": 56,
-      "text": "I should have paid more attention that week I was a temp astronaut!",
+      "index": 58,
+      "text": "I could go for a little Hulu and chill. / You're on!",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "wordplay_pun"
+      ],
+      "setup": "Leela has declined Fry's invitation to watch streaming together.",
+      "punchline": "'Hulu and chill' is a version of 'Netflix and chill' (sex euphemism) \u2014 except using Hulu specifically, which is both the actual streaming platform for Futurama AND a self-referential joke. Leela immediately agrees, meaning she knows exactly what he means.",
+      "craft_total": 7.08,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Meta joke that works on two levels: 'Hulu and chill' as a sex euphemism (confirming Fry and Leela's relationship) AND a self-referential brand mention since this episode literally airs on Hulu. The immediate 'You're on!' from Leela makes it funnier by confirming she parsed it correctly. Strong topical joke for 2024."
+    },
+    {
+      "index": 59,
+      "text": "This twice-flushed pork is delicious.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Fry is eating at Amy's parents' home.",
+      "punchline": "'Twice-flushed pork' as a complimentary food description implies the pork has been processed through some kind of waste system twice \u2014 both disgusting and futuristic.",
+      "craft_total": 7.12,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good worldbuilding gag. 'Twice-flushed' as a culinary descriptor is genuinely funny \u2014 specific and gross. Works well as a quick beat establishing a foreign dinner scene."
+    },
+    {
+      "index": 60,
+      "text": "It's not my relationship with Fry, if that's what you mean. / I didn't say... / Maybe it's Bender. It could be Amy! / Is Fry upset that you've been away? / No, he's fine with it.",
+      "characters": [
+        "Leela",
+        "Amy"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Leela is clearly unsettled about something but won't name it. Amy asks what's going on.",
+      "punchline": "Leela immediately raises Fry without prompting ('It's not my relationship with Fry, if that's what you mean') when Amy hadn't mentioned him \u2014 classic guilty deflection. Then she confirms Fry is 'fine with everything' in a way that sounds like a complaint.",
+      "craft_total": 7.45,
+      "impact_score": 7.25,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good cringe-comedy of romantic denial. Leela's unprompted denial followed by deflection to Bender/Amy is classic comedy of protestation. Rewatch bonus when you know it IS about Fry (under Klang Foo influence, he's become too agreeable)."
+    },
+    {
+      "index": 61,
+      "text": "He's fine with everything. He's so great. I sure love him. / I think I'll stay another week though.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Leela has just confirmed Fry is great and that she loves him.",
+      "punchline": "Immediately after declaring her love, she decides to stay at her parents' another week \u2014 the contrast between the declaration and the action is the joke.",
+      "craft_total": 7.1,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Solid irony \u2014 her stated feelings and her behavior are opposite. The joke is understated, which fits both the scene's tone and Leela's character. On rewatch you understand she's subconsciously aware something is wrong with 'Fry.'"
+    },
+    {
+      "index": 62,
+      "text": "I broke another one.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "running_gag"
+      ],
+      "setup": "Leela's grandmother apparently keeps breaking elbows. The line is delivered after a dialogue beat.",
+      "punchline": "'I broke another one' as a running background gag about the grandmother's fragile multi-elbowed alien body \u2014 the casual frequency ('another one') implies this happens constantly.",
+      "craft_total": 7.06,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good callback to the grandmother's multiple elbows. 'Another one' is the key word \u2014 implies it's routine. Efficient and well-timed as a punctuation beat to the relationship scene."
+    },
+    {
+      "index": 63,
+      "text": "First order of business. Has anybody noticed anything weird around here lately? / Yes! I was just saying to my parents that something seems off! / I'm glad it's not just me. / Hey! I just picked up some four-dimensional pretzels. Have some!",
+      "characters": [
+        "Professor Farnsworth",
+        "Leela",
+        "Fry/Frank"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth calls a meeting to discuss something strange he's noticed. Leela confirms she's noticed too.",
+      "punchline": "Fry/Frank enters with four-dimensional pretzels and derails the meeting \u2014 simultaneously demonstrating the mind-control's effect (he's disturbingly helpful/cheerful) and using absurdist food to kill a serious conversation.",
+      "craft_total": 6.55,
+      "impact_score": 6.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Four-dimensional pretzels' is good Futurama food absurdism, and the comedic timing of derailing the investigation meeting is well-executed. Rewatch bonus because on second viewing you're watching Frank actively misdirect them."
+    },
+    {
+      "index": 64,
+      "text": "While during the same period, we're using twice as much soap in the men's room. / I have noticed less body odor. / Definitely. / Way less.",
+      "characters": [
+        "Professor Farnsworth",
+        "Hermes",
+        "Amy",
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "running_gag"
+      ],
+      "setup": "Farnsworth is presenting evidence of mysterious changes at Planet Express \u2014 increased worker productivity.",
+      "punchline": "The second data point is increased soap usage; three different characters immediately confirm they've noticed Fry smells better. Fry's historical lack of hygiene (set up at 14:00) gets paid off.",
+      "craft_total": 7.45,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Good callback payoff \u2014 Fry never uses soap \u2192 suddenly soap usage doubled \u2192 Frank is being Fry and has basic hygiene. The group confirmation ('Definitely. Way less.') escalates the joke nicely."
+    },
+    {
+      "index": 65,
+      "text": "I don't remember that. / Then, it must not have happened. Good pretzels, right?",
+      "characters": [
+        "Fry/Frank"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "meta_self_referential"
+      ],
+      "setup": "Farnsworth shows evidence of a detour to Dalton-B in the ship's log. Fry says he doesn't remember it.",
+      "punchline": "'Then it must not have happened' is a perfect piece of Frank/Klang Foo logic \u2014 using Fry's unreliability as a cover story \u2014 followed by immediate pretzel deflection.",
+      "craft_total": 7.29,
+      "impact_score": 7.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Smart comedy that works on multiple levels: funny as a non-sequitur, funny as Fry's actual epistemology (he probably does think this way), and funny as Frank's calculated misdirection. 'Then it must not have happened' is a brilliantly bad logical leap delivered with total confidence. Strong rewatch value when you know Frank is the one saying it."
+    },
+    {
+      "index": 66,
+      "text": "Like I care, I don't.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Someone asks what happened to Frank. Bender is about to answer and then corrects himself mid-sentence.",
+      "punchline": "He starts to say 'Like I care' \u2014 which implies he might \u2014 then immediately appends 'I don't' to clarify, undermining the idiom.",
+      "craft_total": 7.23,
+      "impact_score": 6.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Another excellent Bender line. The redundancy is the joke \u2014 'like I care, I don't' is technically saying the same thing twice, but the self-correction implies he caught himself potentially showing care and had to close the loop. Four words, perfectly economical, quintessentially Bender."
+    },
+    {
+      "index": 67,
+      "text": "And no sign of Frank. Let's just go bowling.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "The crew has returned to the book planet to investigate. They're supposedly searching for Frank/answers.",
+      "punchline": "After approximately no effort, Bender declares there's no sign and immediately pivots to bowling \u2014 treating the investigation as a box to check before recreation.",
+      "craft_total": 6.83,
+      "impact_score": 6.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Character-consistent Bender joke. 'Let's just go bowling' as the natural pivot from failed investigation is funny but the structure is well-worn. The joke is carried by Bender's voice rather than the construction."
+    },
+    {
+      "index": 68,
+      "text": "Keep away from us, you dirty hippie! / There are no grooves here!",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Frank appears on the planet, having been there 23 years, wild-bearded and begging for help.",
+      "punchline": "Bender reacts to the castaway as a threat, calling him a 'dirty hippie.' His second line \u2014 'There are no grooves here!' \u2014 is addressed to someone else or is pure non-sequitur panic.",
+      "craft_total": 6.47,
+      "impact_score": 6.33,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Dirty hippie' is a good Bender reaction to a wild-haired castaway. 'There are no grooves here!' is pure robot non-sequitur \u2014 funny in its specificity and irrelevance."
+    },
+    {
+      "index": 69,
+      "text": "Leela, you know who I am, right? / I do sense a familiar dopiness.",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "The real Fry is trying to get Leela to recognize him over Frank-as-Fry.",
+      "punchline": "Leela's answer is 'I do sense a familiar dopiness' \u2014 she can identify Fry not by name or face but by the quality of his stupidity.",
+      "craft_total": 7.96,
+      "impact_score": 8.17,
+      "quotability": 9.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes. 'A familiar dopiness' as the identifying characteristic of the man she loves is both a devastating burn and a perversely romantic observation. The word 'familiar' is key \u2014 it's intimate. She knows his specific dopiness. Highly quotable, strong character integration for both characters, economically perfect."
+    },
+    {
+      "index": 70,
+      "text": "Here's a photo of me and Bender. / That could be me with anyone stupid.",
+      "characters": [
+        "Fry",
+        "Frank/Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Fry tries to prove his identity by showing a photo with Bender.",
+      "punchline": "The response is that Bender is interchangeable with 'anyone stupid' \u2014 meaning the photo proves nothing because Bender looks like any generic stupid person.",
+      "craft_total": 7.63,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'That could be me with anyone stupid' is a great double-insult \u2014 it dismisses both Fry (by implying he's interchangeable) and Bender (by categorizing him as generically stupid). Economy is strong, structure is clean."
+    },
+    {
+      "index": 71,
+      "text": "I have a picture with everybody! / I could never forget this one.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Various photos are being produced as identity evidence.",
+      "punchline": "Bender claims to have a picture with everyone \u2014 implying he's photographically documented his relationships \u2014 and then chooses one he 'could never forget,' played as a sentimental beat from a robot who claims not to care.",
+      "craft_total": 6.71,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Decent Bender gag \u2014 slightly undercut because we don't know what photo he's referencing. Works as a character beat for Bender's unexpected sentimentality."
+    },
+    {
+      "index": 72,
+      "text": "If he's Fry, then who's the guy with the spinny eyeballs?",
+      "characters": [
+        "Amy"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Fry has just convinced everyone of his identity, meaning the guy they thought was Fry is an impostor.",
+      "punchline": "Amy's question \u2014 'the guy with the spinny eyeballs' \u2014 is the first visual reveal that Frank-as-Fry has been exhibiting hypnotic/Klang Foo symptoms visible to everyone but unnoticed. 'Spinny eyeballs' as an alarm-bell visual is funny.",
+      "craft_total": 7.12,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good reveal joke. The humor is that everyone apparently noticed the literal spinning eyes and didn't think to mention it until the identity crisis moment. 'Spinny eyeballs' is a good Amy-voice phrase."
+    },
+    {
+      "index": 73,
+      "text": "And The Return of the King? / That one I didn't read. It's the third book of the trilogy, and I've never read the first two. I didn't wanna spoil it, you know?",
+      "characters": [
+        "Crew Member",
+        "Frank"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Frank reveals the only two books on the planet were 'The Art of Klang Foo' and 'The Return of the King.'",
+      "punchline": "Frank didn't read Return of the King because he hadn't read books 1 and 2, and didn't want to spoil the ending \u2014 despite having 23 years and nothing to do, he still couldn't start a trilogy at book 3.",
+      "craft_total": 8.17,
+      "impact_score": 8.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Excellent joke. The premise is relatable (wanting to start a series from book 1) pushed to absurdity (he's been alone for 23 YEARS with only two books). The 'I didn't wanna spoil it' as justification for not reading his only entertainment is both funny and weirdly understandable. Character-specific for Frank's obsessive, rule-following temperament. Highly quotable and original."
+    },
+    {
+      "index": 74,
+      "text": "What's Klang Foo? / An ancient mind-control technique. / And, did I master it.",
+      "characters": [
+        "Crew member",
+        "Frank"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Frank mentions mastering Klang Foo from a book he read a thousand times.",
+      "punchline": "'And, did I master it.' \u2014 the pause and inverted emphasis ('And, did I') is a deadpan boast structure that implies smug satisfaction.",
+      "craft_total": 7.44,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good delivery joke \u2014 the sentence structure ('And, did I master it') is an unusual inversion that implies understated pride. Works as a setup for the mind-control plot while landing as a small comedy beat."
+    },
+    {
+      "index": 75,
+      "text": "It was especially easy to pass myself off as Fry because nobody can remember who I really am anyway.",
       "characters": [
         "Frank"
       ],
       "joke_types": [
-        "callback",
-        "absurdist"
+        "character_comedy",
+        "callback"
       ],
-      "setup": "Frank struggling to pilot the spacecraft",
-      "punchline": "References his previous temp job as astronaut, admits to not paying attention",
-      "craft_total": 7.36,
-      "impact_score": 6.83,
-      "quotability": 8.0,
+      "setup": "Frank reveals how he used Klang Foo to impersonate Fry.",
+      "punchline": "His backup power was simply being forgettable \u2014 the crew's inability to remember him made the swap trivially easy.",
+      "craft_total": 8.19,
+      "impact_score": 8.33,
+      "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Great callback to temp work variety. 'Temp astronaut' is perfect absurdity - specialized job as temporary work."
+      "explanation": "Thematic payoff of Frank's core character trait \u2014 his forgettability, played as a tragedy throughout, is revealed as an inadvertent superpower for identity theft. Well-structured callback with strong character integration. The episode's central irony lands cleanly here."
     },
     {
-      "index": 57,
-      "text": "Now what? I have an idea, but I have to warn you, it's completely brilliant.",
+      "index": 76,
+      "text": "Because you have such a great life! I've had so, so many temp jobs, but working at Planet Express was the one time in my life I was truly happy. / Whoa. Bleak.",
       "characters": [
+        "Frank",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Fry asks Frank why he wanted to take his place.",
+      "punchline": "Frank's heartfelt declaration that working at Planet Express was the happiest he'd ever been \u2014 calling Fry's objectively mediocre life 'great' \u2014 is the joke, followed by Fry's perfect reaction: 'Whoa. Bleak.'",
+      "craft_total": 7.21,
+      "impact_score": 6.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's best emotional-comedy moments. The joke is Fry's simple 'Whoa. Bleak.' \u2014 it's self-aware enough to acknowledge the sadness of Frank's situation while being funny in its understatement. Frank's desperate declaration is genuinely pathetic and Fry's response is perfectly calibrated. Also a meta joke: Fry knows his own life is mediocre but doesn't need to be told it, just nods at the comparative bleakness."
+    },
+    {
+      "index": 77,
+      "text": "I'm going to abandon you all here the way you abandoned me! / We've got to stop him! / And by we, I mean you. / I'm already in my pajamas. / No, I'm not.",
+      "characters": [
+        "Frank",
         "Leela",
         "Bender"
       ],
@@ -1126,78 +1520,288 @@
         "character_comedy",
         "setup_punchline"
       ],
-      "setup": "Crew trapped, asking for solutions to escape",
-      "punchline": "Bender's characteristic self-aggrandizement about his own ideas",
-      "craft_total": 7.19,
-      "impact_score": 6.25,
+      "setup": "Frank announces his threat. Leela rallies the crew.",
+      "punchline": "Bender immediately opts out ('And by we, I mean you'), then claims to be in his pajamas, then immediately corrects himself ('No, I'm not') \u2014 making the pajamas excuse a lie he abandoned mid-sentence.",
+      "craft_total": 7.34,
+      "impact_score": 7.33,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Bender ego moment. Structure works well with false modesty leading to boasting."
+      "explanation": "Good rapid-fire Bender sequence. 'And by we, I mean you' is a classic Bender construction, and the self-defeating pajama excuse \u2014 immediately retracted \u2014 is funny because he can't even commit to his own lazy excuse. The 'No, I'm not' deflation is a great button."
     },
     {
-      "index": 58,
-      "text": "How much radiation? Oh, not much. Like having an affair with Marie Curie.",
+      "index": 78,
+      "text": "Aah! I should've paid more attention that week I was a temp astronaut!",
       "characters": [
-        "Hermes",
-        "Professor"
+        "Frank"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "dark_subversive"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Question about radiation exposure from escape plan",
-      "punchline": "Compares to affair with famous radiation researcher, implies lethal dose",
-      "craft_total": 7.75,
-      "impact_score": 7.5,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
+      "setup": "Frank tries to fly the ship and is failing badly.",
+      "punchline": "'That week I was a temp astronaut' implies Frank has done every job as a temp for exactly a week \u2014 including astronaut \u2014 and he regrets not taking it more seriously during that one week.",
+      "craft_total": 8.02,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Brilliant historical reference joke. Double meaning of 'affair' (romantic/radiation exposure). Highly quotable and clever."
+      "explanation": "Excellent character joke. 'Temp astronaut' is a brilliantly specific phrase \u2014 it extends the temp worker premise into an absurd professional domain. The regret ('I should have paid more attention') treats a week-long astronaut temp gig as a squandered opportunity. This is the episode's funniest Frank joke and one of the best of the episode overall."
     },
     {
-      "index": 59,
-      "text": "What's that for? I think I was gonna throw it at somebody. Who? I can't remember.",
+      "index": 79,
+      "text": "Time for plan C. / Kill everybody! / That's not a plan! You're just improvising!",
       "characters": [
         "Frank",
+        "Leela"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Frank announces he has a Plan C.",
+      "punchline": "'Kill everybody' as Plan C, immediately called out by Leela as improvisation rather than planning \u2014 the joke is the leap from 'plans' to undirected murder as a fallback.",
+      "craft_total": 7.33,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'That's not a plan! You're just improvising!' is a great comeback \u2014 the distinction between 'planning to kill everyone' and 'just deciding to kill everyone in the moment' is a funny logic puzzle. Leela's exasperation sells it."
+    },
+    {
+      "index": 80,
+      "text": "As you all know, my spice rack is located in the ship's galley, and on that rack is a jar of flaming hot million Scoville chili powder.",
+      "characters": [
         "Bender"
       ],
       "joke_types": [
-        "callback",
-        "absurdist"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Frank holding weapon he prepared, asked about its purpose",
-      "punchline": "Forgets his own plan despite just making the weapon",
-      "craft_total": 7.4,
-      "impact_score": 6.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good callback to memory theme. Frank's confusion about his own actions fits the absurdist resolution."
-    },
-    {
-      "index": 60,
-      "text": "I don't need a vacation. I just had six weeks off. You did? I could have sworn you were here, but I'm happy to dock your pay.",
-      "characters": [
-        "Fry",
-        "Professor"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Fry claims he doesn't need vacation because he had time off",
-      "punchline": "Professor can't remember but will still dock pay for imaginary vacation",
-      "craft_total": 7.21,
-      "impact_score": 6.67,
+      "setup": "The crew needs a plan. Bender announces he has an idea with 'I have to warn you, it's completely brilliant.'",
+      "punchline": "His brilliant plan begins with 'as you all know, my spice rack is located in the ship's galley' \u2014 treating his personal spice rack as universally known critical infrastructure.",
+      "craft_total": 6.85,
+      "impact_score": 6.33,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good Professor character moment - confused but still looking to exploit workers. Ironic resolution to identity swap."
+      "explanation": "'As you all know' applied to personal spice rack location is a good parody of the action-movie tactical briefing genre. Bender's assumption that everyone knows where his spice rack is is a funny character beat."
+    },
+    {
+      "index": 81,
+      "text": "Then, we'll launch it using my party-size soup ladle.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Bender is describing a weapon delivery system.",
+      "punchline": "'Party-size soup ladle' \u2014 the weapon launcher is a kitchen utensil, and specifically the party-size version.",
+      "craft_total": 7.54,
+      "impact_score": 7.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Party-size soup ladle' is a good modifier \u2014 the 'party-size' implies Bender's kitchen is stocked for entertaining, and that scale matters for the weapon. The specificity is the joke."
+    },
+    {
+      "index": 82,
+      "text": "How are we supposed to get into the ship? / What's-his-name is guarding the door.",
+      "characters": [
+        "Crew Member",
+        "Bender"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Someone asks how to get past the enemy guarding the ship.",
+      "punchline": "Bender refers to Frank \u2014 who they've now met, heard his whole story, and whose name is Frank \u2014 as 'What's-his-name.' Another forgetting.",
+      "craft_total": 6.93,
+      "impact_score": 7.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Running gag maintenance. The humor has been established strongly enough that any repeat of 'doesn't remember Frank's name' works, but this is the weakest instance because it comes after a long scene where everyone knew his name."
+    },
+    {
+      "index": 83,
+      "text": "Of course, we'd be exposed to some radiation. / How much radiation? / Not much. / Like having an affair with Marie Curie. / My, yes...",
+      "characters": [
+        "Bender",
+        "Crew Member",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "Bender describes sneaking in through the rear thrusters as exposing everyone to radiation.",
+      "punchline": "'Like having an affair with Marie Curie' \u2014 radiation exposure compared to a romantic tryst with the scientist most famous for dying of radiation poisoning. Farnsworth's 'My, yes...' implies he finds the prospect appealing.",
+      "craft_total": 8.37,
+      "impact_score": 8.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the episode's top jokes. 'Like having an affair with Marie Curie' is a brilliantly constructed simile \u2014 it works because: (1) Marie Curie died from radiation exposure, (2) 'affair' implies intimacy and choice rather than accident, (3) it reframes dangerous radiation as a romantic indulgence. Farnsworth's 'My, yes...' adds a perfect button \u2014 his elderly scientist brain finds the prospect of a Marie Curie affair appealing. Original, punchy, quotable."
+    },
+    {
+      "index": 84,
+      "text": "We made it! / Aha! My million Scoville chili powder! / What's that for? / I... think I was gonna throw it at somebody. / Who? / I can't remember.",
+      "characters": [
+        "Crew",
+        "Bender",
+        "Crew Member"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "The crew has survived the radiation crawl. Bender finds his chili powder.",
+      "punchline": "He can't remember who he was going to throw it at \u2014 his own brilliant plan has already escaped him. His memory is as bad as everyone else's, just for different targets.",
+      "craft_total": 7.59,
+      "impact_score": 7.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good subversion of the climactic plan \u2014 Bender, who pitched the chili powder grenade as 'completely brilliant,' has already forgotten the target. The comedy is in the rapid tactical amnesia. Works as both character joke and absurdist premise deflation."
+    },
+    {
+      "index": 85,
+      "text": "Hey, why is the ship sideways? / Who knows? It just falls over sometimes.",
+      "characters": [
+        "Bender",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "absurdist",
+        "deadpan_understatement"
+      ],
+      "setup": "The characters notice the ship is tilted.",
+      "punchline": "Farnsworth explains this with 'It just falls over sometimes' \u2014 treating structural ship failure as a known quirk with no explanation.",
+      "craft_total": 7.08,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'It just falls over sometimes' is a great Farnsworth line \u2014 complete resignation to catastrophic engineering failure as a personality quirk of the ship. The total absence of concern from the professor who built it is the laugh."
+    },
+    {
+      "index": 86,
+      "text": "Hey, why is the ship sideways? / Who knows? It just falls over sometimes.",
+      "characters": [
+        "Crew Member",
+        "Bender"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "The crew notices the ship is tilted sideways inside.",
+      "punchline": "'It just falls over sometimes' \u2014 a delivery ship that periodically tips over for unexplained reasons, accepted by everyone as normal.",
+      "craft_total": 7.09,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Futurama absurdist worldbuilding joke. The humor is in the total acceptance of a ship that just tips over sometimes. 'Who knows?' as the answer to a ship malfunction is perfectly casual. Economical."
+    },
+    {
+      "index": 87,
+      "text": "Say, Fry, weren't you about to go on vacation? / I don't need a vacation. I just had six weeks off. / You did? I could've sworn you were here, but I'm happy to dock your pay. / That sounds fair.",
+      "characters": [
+        "Professor Farnsworth",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Post-climax, the episode wraps up. Fry has just been mind-controlled for six weeks.",
+      "punchline": "Farnsworth insists Fry was there (because Frank-as-Fry was there) and therefore docks his pay for the vacation period \u2014 Fry accepts this as 'fair.' The logic is completely backward, Fry has no ability to defend himself, and both characters are too dim to resolve it.",
+      "craft_total": 7.62,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good tag joke. Farnsworth's inverted workplace logic and Fry's hapless acceptance ('that sounds fair') is a perfect closing beat for both characters. The joke rewards the episode's plot \u2014 Fry was replaced and is now being punished for it."
+    },
+    {
+      "index": 88,
+      "text": "You know, I was kinda worn out before, but now everything feels... just right.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Fry reflects on how he feels after the adventure.",
+      "punchline": "The irony: he's been replaced for six weeks, had his mind controlled, and been stranded on a waste planet \u2014 yet he feels 'just right.' The joke is that his vacation (by proxy, via Frank) actually worked.",
+      "craft_total": 6.98,
+      "impact_score": 6.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Decent callback that pays off Fry's 'worn out' setup from earlier. The joke works as thematic irony \u2014 being replaced gave him the rest he needed \u2014 but doesn't land as hard as a standalone joke."
+    },
+    {
+      "index": 89,
+      "text": "I think I'll eat at my parents tonight.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Fry has asked Leela to dinner. She has just been freed from Frank's Klang Foo influence and everything is supposedly 'just right.'",
+      "punchline": "Despite all that, she still declines dinner \u2014 'I think I'll eat at my parents tonight' \u2014 suggesting the relationship dynamic (Leela maintaining independence) is exactly the same as before, which is the joke.",
+      "craft_total": 7.52,
+      "impact_score": 7.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good closing joke. The episode ends on exactly the same beat as before \u2014 Leela choosing parents over Fry \u2014 implying the Klang Foo interference was actually making their relationship unnaturally smooth. She prefers the normal, slightly-evasive dynamic. Strong structural echo to close the episode."
+    },
+    {
+      "index": 90,
+      "text": "I think I'll eat at my parents tonight.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "callback"
+      ],
+      "setup": "Leela has just returned to normalcy and seems settled with Fry.",
+      "punchline": "She repeats the same line about going to her parents' \u2014 suggesting she's still experiencing the same vague discontent from the Frank-controlled period, now for different reasons.",
+      "craft_total": 7.53,
+      "impact_score": 7.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Strong closing joke. The repetition of the parents line implies the resolution isn't as complete as the episode suggests \u2014 Leela is still 'off' even without Frank's influence. Could be a deliberate season-arc seed. The circularity is the joke and a good dark button for the episode."
+    }
+  ],
+  "air_date": "2024-08-12",
+  "tmdb_overview": "A mysterious temp worker takes over Fry's job... as well as his entire life.",
+  "still_path": "/6egDa0rWmYGL5HajYAYli5EwwBP.jpg",
+  "director": [
+    "Edmund Fong"
+  ],
+  "writers": [
+    "David A. Goodman"
+  ],
+  "guest_stars": [
+    {
+      "name": "Cara Delevingne",
+      "character": "Owl (voice)",
+      "profile_path": "/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
     }
   ],
   "imdb_rating": 7.2,
-  "imdb_votes": 1173,
-  "tmdb_overview": "A mysterious temp worker takes over Fry's job... as well as his entire life.",
-  "still_path": "/6egDa0rWmYGL5HajYAYli5EwwBP.jpg"
+  "imdb_votes": 1221
 }

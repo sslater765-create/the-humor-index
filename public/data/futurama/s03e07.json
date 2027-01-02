@@ -3,288 +3,355 @@
   "slug": "futurama",
   "season": 3,
   "episode_number": 7,
-  "title": "The Day The Earth Stood Stupid",
-  "humor_index": 69.6,
-  "jpm": 2.36,
-  "avg_craft": 6.63,
-  "avg_impact": 6.22,
-  "total_jokes": 52,
-  "war": 22.1,
-  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"absurdist\"]",
-  "standout_joke_ids": "[21, 10, 47]",
+  "title": "The Day the Earth Stood Stupid",
+  "humor_index": 88.6,
+  "jpm": 3.68,
+  "avg_craft": 7.07,
+  "avg_impact": 7.21,
+  "total_jokes": 81,
+  "war": 92.3,
+  "dominant_joke_types": "[\"character_comedy\", \"absurdist\", \"irony_sarcasm\"]",
+  "standout_joke_ids": "[77, 11, 81]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "Nibbler, roll over and you get a ham. Roll over. Roll over for the ham.",
+      "text": "Leela training Nibbler to roll over for a ham \u2014 the ham is comically oversized relative to a tiny creature, and 'roll over' is repeated with increasing desperation",
       "characters": [
-        "Leela"
+        "Leela",
+        "Nibbler"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "visual_gag"
+      ],
+      "setup": "Leela has been training Nibbler and is confident he'll perform well at the pet show",
+      "punchline": "The training method is 'roll over and you get a ham' \u2014 an absurdly large reward for a tiny alien pet, delivered with total sincerity",
+      "craft_total": 5.63,
+      "impact_score": 5.67,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A solid visual/character gag \u2014 the ham treat is absurdly large for a tiny pet, and Leela's oblivious earnestness is charming. Functional opener, not exceptional."
+    },
+    {
+      "index": 2,
+      "text": "- 'Five hundred dollars, you say?' - 'Dog food, you say?' \u2014 Fry and Bender each respond to the part of the prize announcement that matters to them",
+      "characters": [
+        "Fry",
+        "Bender"
       ],
       "joke_types": [
         "character_comedy",
         "setup_punchline"
       ],
-      "setup": "Pet training with typical commands",
-      "punchline": "Repetitive, desperate pleading for a simple trick",
-      "craft_total": 4.57,
-      "impact_score": 4.17,
-      "quotability": 3.0,
-      "rewatch_bonus": 0,
+      "setup": "The announcer lists two prizes: $500 cash and a year's supply of dog food",
+      "punchline": "Fry and Bender each echo only the prize relevant to their respective appetites/motivations \u2014 Fry wants the money, Bender (who feeds on metal/has a pet) wants the dog food",
+      "craft_total": 7.6,
+      "impact_score": 7.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Simple pet owner desperation, functional but not particularly clever"
+      "explanation": "A beautifully economical two-line joke that reveals character perfectly. The parallelism is crisp, and the joke works because Bender valuing dog food over cash is a sharply specific character beat. Strong craft."
     },
     {
-      "index": 2,
-      "text": "- Five hundred dollars, you say? - Dog food, you say?",
+      "index": 3,
+      "text": "A dog counting sheep \u2014 'One sheep, two sheep, three sheep' \u2014 as its competition-winning trick",
+      "characters": [
+        "Announcer"
+      ],
+      "joke_types": [
+        "absurdist",
+        "visual_gag"
+      ],
+      "setup": "We're at a pet show; the competition dog is being admired for its impressive trick",
+      "punchline": "The trick turns out to be counting sheep \u2014 a mundane, almost soporific activity performed as if it's impressive",
+      "craft_total": 4.97,
+      "impact_score": 5.0,
+      "quotability": 2.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A mild absurdist gag. The trick is underwhelming by design, but the setup for the Hypno-Toad reveal is the real payoff. This is transitional humor, not a standalone joke."
+    },
+    {
+      "index": 4,
+      "text": "'But our real competition is the Hypno-Toad' \u2014 cut to a giant toad staring blankly with glowing eyes, hypnotizing everyone in the audience",
+      "characters": [
+        "Fry",
+        "Hypno-Toad"
+      ],
+      "joke_types": [
+        "absurdist",
+        "visual_gag"
+      ],
+      "setup": "Fry casually mentions 'the Hypno-Toad' as if it's a familiar competition fixture",
+      "punchline": "Cut to: a massive, bulging-eyed toad sitting motionlessly while the entire audience sits slack-jawed and entranced. The toad does nothing \u2014 it IS the joke.",
+      "craft_total": 8.35,
+      "impact_score": 8.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the great recurring characters in animated comedy. The Hypno-Toad's first appearance is a masterclass in absurdist economy \u2014 the setup is a single casual reference, and the payoff is purely visual. The joke is that the show acknowledges its own absurdity without winking at it. The toad simply IS, and that's enough. Exceptional originality and earned weirdness."
+    },
+    {
+      "index": 5,
+      "text": "'I have a late entry. My hard-shelled whooping terrier, Mr. Zoidberg.' \u2014 Bender enters Zoidberg as a dog in the pet show",
       "characters": [
         "Bender",
         "Zoidberg"
       ],
       "joke_types": [
         "character_comedy",
-        "wordplay_pun"
+        "absurdist"
       ],
-      "setup": "Contest prizes announced",
-      "punchline": "Each character focuses on what matters to them most - money vs food",
-      "craft_total": 6.92,
-      "impact_score": 6.0,
+      "setup": "It's a pet show. Bender shows up late with an entry.",
+      "punchline": "His 'pet' is Dr. Zoidberg \u2014 a lobster-alien colleague \u2014 whom Bender has apparently entered as a 'hard-shelled whooping terrier'",
+      "craft_total": 7.38,
+      "impact_score": 7.67,
       "quotability": 5.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect character beats - Bender's greed and Zoidberg's hunger. Economical parallel structure works well."
+      "explanation": "Strong character comedy \u2014 Bender's casual exploitation of Zoidberg's low self-worth is a series signature, and 'hard-shelled whooping terrier' is a funny, specific fake breed name. The joke respects both characters' established dynamics."
     },
     {
-      "index": 3,
-      "text": "I have a late entry. My hard-shelled whooping terrier, Mr. Zoidberg.",
+      "index": 6,
+      "text": "'Suck in that gut! You wanna be spayed?' \u2014 Bender coaching Zoidberg like a competitive dog handler",
       "characters": [
-        "Bender"
+        "Bender",
+        "Zoidberg"
       ],
       "joke_types": [
-        "absurdist",
-        "character_comedy"
+        "character_comedy",
+        "cringe_discomfort"
       ],
-      "setup": "Dog show with typical pet breeds",
-      "punchline": "Passing off an alien lobster creature as a dog breed",
-      "craft_total": 6.98,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Absurd fake dog breed name combined with treating Zoidberg as a pet. Creative and character-appropriate for Bender's schemes."
-    },
-    {
-      "index": 4,
-      "text": "Suck in that gut! You wanna be spayed?",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "character_comedy"
-      ],
-      "setup": "Training a pet for competition",
-      "punchline": "Threatening neutering as motivation",
-      "craft_total": 6.47,
-      "impact_score": 6.17,
-      "quotability": 4.0,
+      "setup": "Bender is Zoidberg's 'handler' at the pet show; Zoidberg is being paraded as a dog",
+      "punchline": "Bender's coaching is genuinely harsh and humiliating \u2014 'You wanna be spayed?' is a real threat that treats Zoidberg as a disposable animal",
+      "craft_total": 6.95,
+      "impact_score": 7.0,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Dark threat fits Bender's cruel personality perfectly. The spaying threat is unexpectedly harsh for pet training."
+      "explanation": "Bender's casual cruelty toward Zoidberg is a series mainstay, and 'You wanna be spayed?' is a sharp escalation that finds the darkest possible place for the joke. Works well."
     },
     {
-      "index": 5,
-      "text": "I should be weeping! I'm not weeping!",
+      "index": 7,
+      "text": "'Silence, you cur! Puff out that brisket!'",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Bender continues coaching Zoidberg at the dog show",
+      "punchline": "'Puff out that brisket' is an oddly specific and archaic command \u2014 'brisket' is a cut of meat, applied to Zoidberg's chest with imperious formality",
+      "craft_total": 6.5,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A continuation of joke #6 with a slightly funnier word choice \u2014 'brisket' applied to a crustacean is a fun specific absurdity. Part of an escalating cringe sequence."
+    },
+    {
+      "index": 8,
+      "text": "'I should be weeping! I'm not weeping!' \u2014 Zoidberg, apparently in distress but oddly proud of his lack of tears",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
-        "cringe_discomfort",
-        "character_comedy"
+        "character_comedy",
+        "absurdist"
       ],
-      "setup": "Pet performing in show",
-      "punchline": "Zoidberg announcing his own emotional state while being treated as a pet",
-      "craft_total": 5.67,
-      "impact_score": 5.33,
-      "quotability": 4.0,
+      "setup": "Zoidberg is being humiliated and degraded at the pet show",
+      "punchline": "His reaction is a confused, self-narrated observation about his own emotional state \u2014 he knows he should cry but seems almost confused that he isn't, delivered with Zoidberg's unique fractured syntax",
+      "craft_total": 6.77,
+      "impact_score": 6.83,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Zoidberg's self-awareness of his degrading situation creates cringe comedy"
+      "explanation": "A great Zoidberg line \u2014 his self-narration of his own dissociated suffering is both funny and weirdly poignant. The fractured logic ('I should be weeping! I'm not weeping!') is pure Zoidberg character comedy."
     },
     {
-      "index": 6,
-      "text": "...Dave Spiegel and his owner, Fluffers.",
-      "characters": [
-        "Announcer"
-      ],
-      "joke_types": [
-        "misdirection"
-      ],
-      "setup": "Pet show award announcement format",
-      "punchline": "Reversing who owns whom - the pet owns the human",
-      "craft_total": 6.62,
-      "impact_score": 6.25,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Clean misdirection joke with perfect economy"
-    },
-    {
-      "index": 7,
-      "text": "Second prize, this lovely afghan, made from an Afghan, goes to...",
-      "characters": [
-        "Announcer"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "wordplay_pun"
-      ],
-      "setup": "Typical prize announcement at dog show",
-      "punchline": "Afghan blanket literally made from a person from Afghanistan",
-      "craft_total": 6.33,
-      "impact_score": 6.33,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Clever dark wordplay on afghan/Afghan. Economical and memorable, though morally questionable which fits Futurama's dark humor."
-    },
-    {
-      "index": 8,
-      "text": "Second place? That's a fancy word for losing! You didn't stick your landing!",
+      "index": 9,
+      "text": "'Second place? That's a fancy word for losing! You didn't stick your landing!'",
       "characters": [
         "Bender"
       ],
       "joke_types": [
         "character_comedy",
-        "irony_sarcasm"
+        "deadpan_understatement"
       ],
-      "setup": "Bender wins second place",
-      "punchline": "Bender's sore loser attitude and blaming Zoidberg",
-      "craft_total": 6.12,
-      "impact_score": 5.83,
-      "quotability": 6.0,
+      "setup": "Bender and Zoidberg win second place at the pet show",
+      "punchline": "Bender immediately berates Zoidberg for not winning, redefining 'second place' as 'a fancy word for losing' \u2014 then adds the hyper-specific critique 'you didn't stick your landing'",
+      "craft_total": 6.9,
+      "impact_score": 7.0,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Bender - ungrateful and abusive to his 'pet'. The gymnastics reference is oddly specific for a dog show."
+      "explanation": "Bender's sociopathic competitiveness is well-characterized here. 'Second place is a fancy word for losing' is a quotable, cynical line. The gymnastic specificity of 'stick your landing' applied to a dog show is a nice absurdist touch."
     },
     {
-      "index": 9,
-      "text": "That's the eloquence you'd expect from the owner of...the Dumbest Pet in Show!",
+      "index": 10,
+      "text": "'Dumbest Pet in Show!' \u2014 Leela receives a special award at the pet show for Nibbler",
       "characters": [
+        "Leela",
+        "Nibbler",
         "Announcer"
       ],
       "joke_types": [
         "setup_punchline",
-        "cringe_discomfort"
+        "misdirection"
       ],
-      "setup": "Leela's confused, inarticulate response",
-      "punchline": "Backhanded award for dumbest pet",
-      "craft_total": 6.23,
-      "impact_score": 6.17,
+      "setup": "Leela is called up for a 'special award' and reacts with surprised excitement ('Me? Award? Him? Me? Good?')",
+      "punchline": "The award is 'Dumbest Pet in Show' \u2014 the entire warmup to the announcement was misdirection suggesting a genuine honor",
+      "craft_total": 6.81,
+      "impact_score": 7.5,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good structure building to the embarrassing reveal. Cringe humor at Leela's expense."
-    },
-    {
-      "index": 10,
-      "text": "All glory to the Hypno-Toad!",
-      "characters": [
-        "Everyone"
-      ],
-      "joke_types": [
-        "running_gag",
-        "absurdist"
-      ],
-      "setup": "Hypno-Toad wins contest",
-      "punchline": "Everyone mindlessly chanting praise",
-      "craft_total": 6.9,
-      "impact_score": 8.0,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Iconic Futurama running gag. Became a cultural meme. Perfect absurdist concept of hypnotic amphibian overlord."
+      "explanation": "A solid misdirection \u2014 Leela's fragmentary, excited reaction ('Him? Me? Good?') builds false hope beautifully, and the actual award is a good deflation. The real irony being that Nibbler is secretly the most intelligent character in the scene."
     },
     {
       "index": 11,
-      "text": "Don't listen to them. People said I was dumb, but I proved them.",
+      "text": "'All glory to the Hypno-Toad!' \u2014 The Hypno-Toad wins the entire pet show",
       "characters": [
-        "Fry"
+        "Announcer",
+        "Hypno-Toad"
       ],
       "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
+        "callback",
+        "absurdist",
+        "running_gag"
       ],
-      "setup": "Fry trying to be encouraging",
-      "punchline": "Trails off mid-sentence, proving he's actually dumb",
-      "craft_total": 7.62,
-      "impact_score": 7.17,
-      "quotability": 7.0,
+      "setup": "The Hypno-Toad was established as entrancing the crowd at the beginning; the grand prize is being announced",
+      "punchline": "Of course the Hypno-Toad wins \u2014 it has clearly hypnotized everyone. 'All glory to the Hypno-Toad' is delivered with cult-like reverence by the announcer.",
+      "craft_total": 8.4,
+      "impact_score": 9.0,
+      "quotability": 10.0,
       "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Fry moment - accidentally proving the opposite of his point. Great structure and character integration."
+      "is_callback": 1,
+      "explanation": "'All glory to the Hypno-Toad' became one of Futurama's most iconic lines and spawned its own cultural meme. The joke perfectly pays off the earlier setup: the crowd was clearly hypnotized, so of course the toad wins. The announcer's reverent delivery of the phrase is the episode's first legitimately great comedic moment. Near-perfect economy and structure. This is a 9+ quotability line."
     },
     {
       "index": 12,
-      "text": "- Why is that good news? - They paid in advance.",
+      "text": "'Don't listen to them. People said I was dumb, but I proved them.' \u2014 Fry consoles Leela about Nibbler",
       "characters": [
-        "Leela",
-        "Professor"
+        "Fry"
       ],
       "joke_types": [
-        "dark_subversive",
-        "character_comedy"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Planet destroyed, Professor calls it good news",
-      "punchline": "Only cares about getting paid despite planetary genocide",
-      "craft_total": 7.05,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Leela is sad that Nibbler received 'Dumbest Pet in Show.' Fry tries to console her by saying others were wrong about him too.",
+      "punchline": "Fry's sentence trails off before completion \u2014 'I proved them'... what? That he IS dumb? The missing conclusion is the punchline, confirming the self-own.",
+      "craft_total": 8.12,
+      "impact_score": 8.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Dark capitalism humor. Professor's amoral business sense trumps basic human decency."
+      "explanation": "A beautifully constructed Fry joke. The incompleteness IS the joke \u2014 Fry has accidentally admitted he never disproved his critics, only 'proved them' right, but is too dim to realize it. Exceptional character integration: this could only come from Fry. The economy is perfect \u2014 not a single unnecessary word. One of the episode's best pure jokes."
     },
     {
       "index": 13,
-      "text": "- The planet we live on? - I'd hate to be those guys.",
+      "text": "'But it's been completely destroyed.' / '- Why is that good news? - They paid in advance.'",
       "characters": [
-        "Leela",
+        "Professor Farnsworth",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Farnsworth announces 'good news' about a delivery \u2014 the planet has been completely destroyed",
+      "punchline": "The 'good news' is that they paid in advance, making planetary annihilation a purely administrative positive",
+      "craft_total": 6.95,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A classic Farnsworth 'good news' beat \u2014 the joke is that his moral framework is entirely transactional. Planetary destruction is fine as long as the paperwork is settled. The 'Why is that good news?' setup line is the straight-man beat that makes the punchline land harder."
+    },
+    {
+      "index": 14,
+      "text": "Planet names: 'Space Rome,' 'Don Martin 3' (which 'went caflooie')",
+      "characters": [
+        "Hermes"
+      ],
+      "joke_types": [
+        "absurdist",
+        "wordplay_pun"
+      ],
+      "setup": "Hermes lists destroyed civilizations",
+      "punchline": "'Don Martin 3' as a planet name is a MAD Magazine reference; 'went caflooie' is an onomatopoeic MAD-style word for destruction",
+      "craft_total": 6.19,
+      "impact_score": 6.25,
+      "quotability": 4.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Don Martin was a legendary MAD Magazine cartoonist famous for onomatopoeia like 'caflooie.' Naming a planet after him and having it 'go caflooie' is a layered nerd reference that rewards knowledgeable viewers. Rewatch bonus for those who catch it."
+    },
+    {
+      "index": 15,
+      "text": "'- This planet is next. - That's Earth.' / '- The planet we live on? - I'd hate to be those guys.'",
+      "characters": [
+        "Professor Farnsworth",
         "Fry"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Discussion of Earth being next to be destroyed",
-      "punchline": "Fry doesn't realize they ARE 'those guys'",
-      "craft_total": 6.62,
-      "impact_score": 6.17,
+      "setup": "A map shows Earth is the next planet to be destroyed",
+      "punchline": "Fry sympathizes with 'those guys' living on Earth without processing that he IS one of those guys \u2014 then a second beat where he presumably realizes it",
+      "craft_total": 6.69,
+      "impact_score": 6.83,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Fry obliviousness. Good structure of setup/punchline revealing his lack of awareness."
+      "explanation": "A reliable Fry-stupidity gag. The two-step ('that's Earth' / 'the planet we live on?') gives the audience two beats to process Fry's slow comprehension. 'I'd hate to be those guys' is the kicker that shows he still hasn't fully connected the dots. Good character work."
     },
     {
-      "index": 14,
-      "text": "What's got into him? He's twitching like Zoidberg when you say 'food.'",
+      "index": 16,
+      "text": "Fry: 'The planet we live on? I'd hate to be those guys.'",
       "characters": [
-        "Leela"
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "It's been established that Earth is next to be destroyed",
+      "punchline": "Fry refers to himself and everyone on Earth as 'those guys' \u2014 complete dissociation from his own mortal peril",
+      "craft_total": 7.18,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Beautiful Fry line \u2014 the obliviousness is so complete it loops back to being funny. The joke is that Fry has failed to process the information that was literally just given to him. Very character-specific."
+    },
+    {
+      "index": 17,
+      "text": "'What's got into him? He's twitching like Zoidberg when you say food.' \u2014 Said while Zoidberg is presumably present",
+      "characters": [
+        "Fry",
+        "Zoidberg"
       ],
       "joke_types": [
         "character_comedy",
         "observational"
       ],
-      "setup": "Nibbler acting strange",
-      "punchline": "Comparison to Zoidberg's food obsession",
-      "craft_total": 5.95,
-      "impact_score": 5.0,
+      "setup": "Nibbler is behaving strangely; Fry reaches for a comparison",
+      "punchline": "He compares Nibbler to Zoidberg, implying Zoidberg's food-twitching is so well-known it's become a unit of measurement \u2014 then Zoidberg demonstrates immediately",
+      "craft_total": 7.09,
+      "impact_score": 7.0,
       "quotability": 4.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "References established Zoidberg trait. Decent character-based comparison."
+      "explanation": "A two-beat joke \u2014 the comparison and then the immediate demonstration ('What, now?') from Zoidberg. Competent character comedy that uses Zoidberg's established hunger gag efficiently."
     },
     {
-      "index": 15,
-      "text": "What, now?",
+      "index": 18,
+      "text": "'What, now?' \u2014 Zoidberg reacts to being mentioned",
       "characters": [
         "Zoidberg"
       ],
@@ -292,95 +359,174 @@
         "reaction_beat",
         "character_comedy"
       ],
-      "setup": "Mention of Zoidberg's food reaction",
-      "punchline": "Zoidberg immediately demonstrates the behavior",
-      "craft_total": 6.93,
-      "impact_score": 6.5,
-      "quotability": 3.0,
+      "setup": "Fry has just said Nibbler is twitching 'like Zoidberg when you say food'",
+      "punchline": "Zoidberg's immediate 'What, now?' reveals he did indeed twitch/perk up at the word \u2014 confirming the comparison and demonstrating his Pavlovian food response",
+      "craft_total": 7.07,
+      "impact_score": 7.17,
+      "quotability": 4.0,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Perfect callback timing. Zoidberg proves Leela's point instantly. Economical and character-perfect."
+      "is_callback": 0,
+      "explanation": "A tight two-word reaction beat that perfectly pays off joke #16. Zoidberg's conditioned response is demonstrated, not told. The economy is excellent."
     },
     {
-      "index": 16,
-      "text": "Am I going crazy? Have my years of hedonism caught up with me?",
+      "index": 19,
+      "text": "'Too bad Nibbler's not around. I'll have to eat this raw ham myself.' \u2014 Leela, apparently not concerned at all about Nibbler's disappearance",
       "characters": [
         "Leela"
       ],
       "joke_types": [
+        "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Leela seeing Nibbler do impossible things",
-      "punchline": "Blames her own supposed wild lifestyle",
-      "craft_total": 6.53,
-      "impact_score": 5.83,
-      "quotability": 6.0,
+      "setup": "Nibbler has mysteriously vanished; Leela is searching for him",
+      "punchline": "Leela's first thought when Nibbler is gone is not concern, but that she now gets the ham \u2014 delivered completely deadpan",
+      "craft_total": 6.06,
+      "impact_score": 5.67,
+      "quotability": 3.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Ironic since Leela is relatively responsible. Good character moment of self-doubt."
+      "explanation": "A callback to the ham from the opening, used to suggest Leela's pet anxiety is somewhat muted. Functional but not a standout."
     },
     {
-      "index": 17,
-      "text": "- Help me! My heart stopped! - You don't have one. You're a robot.",
+      "index": 20,
+      "text": "Leela: 'Am I going crazy? Have my years of hedonism caught up with me?'",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela has followed Nibbler into a strange situation and is questioning her sanity",
+      "punchline": "Leela \u2014 one of the most disciplined characters on the show \u2014 describing herself as having 'years of hedonism' is pure ironic self-assessment",
+      "craft_total": 6.89,
+      "impact_score": 6.75,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The joke lands on the disconnect between Leela's straitlaced personality and her self-diagnosis of hedonism. Moderate character integration."
+    },
+    {
+      "index": 21,
+      "text": "'Nibbler? Could you scooch the seat up, just a little bit?' \u2014 Leela is in Nibbler's tiny spacecraft and asks him to adjust the seat",
+      "characters": [
+        "Leela",
+        "Nibbler"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "absurdist"
+      ],
+      "setup": "Leela has discovered Nibbler is piloting a tiny spacecraft \u2014 an enormous reveal about his true nature",
+      "punchline": "Her first practical concern after this world-shattering revelation is the physical discomfort of the cramped seat \u2014 mundane domesticity against cosmic revelation",
+      "craft_total": 7.35,
+      "impact_score": 7.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A nicely understated gag. The joke plays on the contrast between the enormity of the revelation (Nibbler is an intelligent alien pilot) and Leela's very practical, physical discomfort. The word 'scooch' is doing a lot of comedic work here."
+    },
+    {
+      "index": 22,
+      "text": "'Help me! My heart stopped!' / '- You don't have one. You're a robot. - Sure. Right. Robot.'",
       "characters": [
         "Bender",
         "Fry"
       ],
       "joke_types": [
         "character_comedy",
-        "irony_sarcasm"
+        "setup_punchline"
       ],
-      "setup": "Bender claiming medical emergency",
-      "punchline": "Fry points out logical impossibility",
-      "craft_total": 6.22,
-      "impact_score": 5.5,
-      "quotability": 4.0,
+      "setup": "Everyone on Earth is becoming stupid from the flying brains' attack; Bender panics about his 'heart'",
+      "punchline": "Fry reminds Bender he's a robot; Bender's 'Sure. Right. Robot.' suggests he had genuinely forgotten this basic fact about himself \u2014 the stupefaction affects robots too",
+      "craft_total": 7.04,
+      "impact_score": 7.17,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Basic robot logic humor. Fry being the voice of reason is mildly amusing."
+      "explanation": "A good beat in the stupefaction sequence. The joke is that even robots' 'brain waves' are suppressed \u2014 Bender has become so stupid he forgot he's a robot. The three-word recovery ('Sure. Right. Robot.') is well-paced and funny."
     },
     {
-      "index": 18,
-      "text": "- Well, yeah. Robots are made of metal. - Am I a robot?",
+      "index": 23,
+      "text": "'Oh, Fry! My skin's all dry and clanky.' / '- Well, yeah. Robots are made of metal. - Am I a robot?'",
       "characters": [
-        "Fry",
-        "Bender"
+        "Bender",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Bender had just remembered he's a robot (joke #20); the stupidity continues to regress",
+      "punchline": "Within seconds, Bender has forgotten again and is asking 'Am I a robot?' \u2014 escalating the stupidity even further",
+      "craft_total": 6.48,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "A quick escalation of the previous joke \u2014 Bender's regression is so fast he forgot his robotness again within moments. The callback structure tightens the comedic impact."
+    },
+    {
+      "index": 24,
+      "text": "'I don't get this scam. You already have my power of attorney.' \u2014 Professor Farnsworth, apparently in the middle of being defrauded",
+      "characters": [
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "character_comedy",
         "absurdist"
       ],
-      "setup": "Discussion of robot physiology",
-      "punchline": "Bender has existential crisis about his own nature",
-      "craft_total": 5.97,
-      "impact_score": 6.0,
-      "quotability": 4.0,
+      "setup": "Everyone is becoming stupid; we cut to Farnsworth mid-situation",
+      "punchline": "Farnsworth's stupefied confusion reveals he's apparently being conned and has already given away his power of attorney \u2014 but he's confused about why they need more from him. His senility merges with the induced stupidity.",
+      "craft_total": 6.87,
+      "impact_score": 6.5,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Absurd that Bender would question his own robot nature. Shows the brain effects starting."
+      "explanation": "A compact bit that merges Farnsworth's established senility with the stupefaction plot. The comedy comes from the in-media-res drop into an ongoing scam \u2014 we don't see it start, we just arrive as Farnsworth is already confused. Nice character specificity."
     },
     {
-      "index": 19,
-      "text": "Zoidbee want balloon! Want balloon now! Zoidbee want go outside!",
+      "index": 25,
+      "text": "Fry, after being hit with stupidity: 'Fry! / My skin! / I'm a genius!'",
       "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Everyone is becoming stupid; Fry appears to be going through the same thing",
+      "punchline": "Fry declares himself a genius \u2014 the one revelation that's actually true from a narrative standpoint (his brain is immune) but sounds like delusion given the context",
+      "craft_total": 6.71,
+      "impact_score": 6.75,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Works on two levels: immediately it seems like Fry has gone stupid and delusional, but it's actually true \u2014 his unusual brain makes him immune. On rewatch, this moment is richer. The 'I'm a genius!' declaration from Fry is inherently funny as braggadocio, and becomes poignant/ironic later."
+    },
+    {
+      "index": 26,
+      "text": "'Why is everyone acting so weird?' / 'Zoidbee want balloon! Want balloon now!' / 'Zoidbee want go outside!' / 'Oh, I just let you back in!'",
+      "characters": [
+        "Fry",
         "Zoidberg"
       ],
       "joke_types": [
         "character_comedy",
-        "cringe_discomfort"
+        "irony_sarcasm"
       ],
-      "setup": "Zoidberg affected by brain stupification",
-      "punchline": "Reverts to childlike baby talk",
-      "craft_total": 5.9,
-      "impact_score": 5.5,
-      "quotability": 6.0,
+      "setup": "Fry, immune to the stupefaction, surveys the chaos around him",
+      "punchline": "Zoidberg has regressed to toddler behavior, demanding a balloon and wanting to go outside after just being let back in \u2014 Fry's exasperated response ('I just let you back in!') is a perfect domestic straight-man reaction",
+      "craft_total": 6.61,
+      "impact_score": 6.83,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Baby talk is cringeworthy and shows brain effects. 'Zoidbee' nickname is endearing."
+      "explanation": "'Zoidbee' as a self-applied baby nickname is a solid gag, and Fry's domesticated 'I just let you back in!' treats the alien colleague like a troublesome pet. Good escalation in the stupefaction montage."
     },
     {
-      "index": 20,
-      "text": "Unbelievable! I thought you were a furry little moron. But here you are flying an adorable spaceship!",
+      "index": 27,
+      "text": "'Unbelievable! I thought you were a furry little moron. But here you are flying an adorable spaceship!'",
       "characters": [
         "Leela"
       ],
@@ -388,37 +534,346 @@
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Leela discovers Nibbler's intelligence",
-      "punchline": "Still calls his spaceship 'adorable' despite the revelation",
-      "craft_total": 6.1,
-      "impact_score": 5.17,
+      "setup": "Leela has just discovered Nibbler is piloting a sophisticated spacecraft and is far more intelligent than she thought",
+      "punchline": "Her summary of the situation calls it 'an adorable spaceship' \u2014 trivializing the cosmic revelation with the same infantilizing language she used when he was her pet",
+      "craft_total": 6.54,
+      "impact_score": 6.25,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The comedy is in the mismatch between the enormity of the reveal and Leela's reaction \u2014 calling an alien spacecraft 'adorable' deflates the drama. Functional but not exceptional."
+    },
+    {
+      "index": 28,
+      "text": "'So, how did the universe begin?' \u2014 Leela immediately pivots from cosmic revelations to the biggest question in existence",
+      "characters": [
+        "Leela",
+        "Nibbler"
+      ],
+      "joke_types": [
+        "absurdist",
+        "escalation"
+      ],
+      "setup": "Nibbler has just finished explaining his ancient race's 17-billion-year history in a few sentences",
+      "punchline": "Rather than reacting to the enormity of what she's heard, Leela immediately asks the next biggest question \u2014 treating 'how did the universe begin?' as a natural follow-up in casual conversation",
+      "craft_total": 6.4,
+      "impact_score": 6.25,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A mild escalation joke \u2014 Leela's casual cosmic curiosity is funny but the joke is somewhat predictable. The visual/audio payoff of Nibbler apparently answering and Leela's reaction ('Then the meaning of existence...?') is the better beat."
+    },
+    {
+      "index": 29,
+      "text": "'Then the meaning of existence...?' / 'So every religion is wrong.' \u2014 Leela processes Nibbler's answer",
+      "characters": [
+        "Leela",
+        "Nibbler"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "deadpan_understatement"
+      ],
+      "setup": "Nibbler has apparently answered the question of the universe's origin, and Leela follows up on meaning",
+      "punchline": "Nibbler's answer apparently resolves both the meaning of existence AND definitively proves all religions wrong \u2014 Leela receives this world-ending theological information as a casual conversational update",
+      "craft_total": 7.33,
+      "impact_score": 7.75,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A genuinely sharp subversive joke \u2014 delivering the complete theological falsification of all religion as a throwaway conversational aside ('So every religion is wrong') is wonderfully Futurama. The deadpan delivery of such an enormous conclusion elevates this above the preceding question beats."
+    },
+    {
+      "index": 30,
+      "text": "News segment showing a train crash, with the anchor reporting: 'You fell! Hi!' and 'One bad thing was a train got crashed. Wanna see?' \u2014 stupefied news coverage",
+      "characters": [
+        "News Anchor"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The news is covering events on Earth as the stupefaction spreads",
+      "punchline": "The newscaster's language has regressed to toddler-speak \u2014 'a train got crashed' is a child's grammatical construction, 'Wanna see?' is infantile, and 'You fell! Hi!' is a non-sequitur greeting",
+      "craft_total": 6.46,
+      "impact_score": 6.75,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Part of the larger stupefaction montage. 'A train got crashed' is a funny grammatical regression; 'Wanna see?' effectively suggests the anchor is now treating news like show-and-tell. Competent montage comedy."
+    },
+    {
+      "index": 31,
+      "text": "'I'm sending in more trains' \u2014 the governor's response to a train crash is to send in more trains",
+      "characters": [
+        "Governor"
+      ],
+      "joke_types": [
+        "absurdist",
+        "dark_subversive"
+      ],
+      "setup": "A train has crashed; the stupefied governor is announcing his response",
+      "punchline": "His solution to a train crash is 'more trains' \u2014 an idiotic escalation that could cause more crashes, presented with gubernatorial authority",
+      "craft_total": 5.8,
+      "impact_score": 6.0,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Leela's maternal instincts override the shock of discovery. The 'adorable spaceship' is a nice touch."
+      "explanation": "A compact absurdist political satire joke. The solution-equals-the-problem structure is a classic comedic pattern, and it works economically. The political satire angle (stupid politicians) gives it mild extra punch."
     },
     {
-      "index": 21,
-      "text": "Oh, stupider.",
+      "index": 32,
+      "text": "'Morbo can't understand his Teleprompter. How do you say the letter that looks like a man with a hat?'",
+      "characters": [
+        "Morbo"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "visual_gag"
+      ],
+      "setup": "Morbo, the alien news co-anchor known for his pompous gravity, is stupefied",
+      "punchline": "He can't read the Teleprompter and describes the letter 'T' as 'a man with a hat' \u2014 an adorably childlike description from a character known for threatening humanity",
+      "craft_total": 7.44,
+      "impact_score": 7.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the better stupefaction montage beats. Morbo describing 'T' as 'a man with a hat' is both visually apt (if you squint) and completely charming coming from a pompous alien destroyer. The character contrast (terrifying war alien reduced to letter confusion) is strong."
+    },
+    {
+      "index": 33,
+      "text": "'Hello, little man. I will destroy you!' \u2014 Linda teaches Morbo how to pronounce 'T'",
+      "characters": [
+        "Linda",
+        "Morbo"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "callback"
+      ],
+      "setup": "Linda is helping Morbo learn to say 'T'",
+      "punchline": "The example word she helps him with results in 'Hello, little man. I will destroy you!' \u2014 which is Morbo's usual on-air personality returning briefly through the stupefaction, triggered by language learning",
+      "craft_total": 7.64,
+      "impact_score": 7.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The joke is that even stupefied, Morbo naturally gravitates toward threatening humanity \u2014 it's instinctual. The contrast between the childlike letter-learning context and 'I will destroy you' is a strong character callback."
+    },
+    {
+      "index": 34,
+      "text": "'I know! Let's play the lottery!' / 'Let's buy Internet stock!' / 'On margin! Zoidbee wanna buy on margin!'",
+      "characters": [
+        "Fry",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "observational"
+      ],
+      "setup": "Fry, seeing everyone become stupid, is trying to figure out what to do",
+      "punchline": "The 'stupid people' ideas are: playing the lottery, buying Internet stock, and buying on margin \u2014 all real-world examples of financial behavior associated with poor decision-making, presented as the natural result of mass stupefaction",
+      "craft_total": 6.72,
+      "impact_score": 7.0,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A sharp satirical beat \u2014 equating 'being stupid' with real financial behaviors (lottery, dot-com stock, margin buying) is pointed social commentary. The escalation from 'lottery' to 'on margin' is well-paced. Zoidberg's 'Zoidbee wanna buy on margin' is the funniest specific beat."
+    },
+    {
+      "index": 35,
+      "text": "'Look at me! I'm invisible!' \u2014 Someone in the stupefied crowd",
+      "characters": [
+        "Background Character"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Various stupefied people are doing stupid things in the montage",
+      "punchline": "Someone declares themselves invisible \u2014 a classic childlike/stupid claim delivered with apparent total sincerity",
+      "craft_total": 4.42,
+      "impact_score": 4.67,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A filler background gag in the stupefaction montage. 'I'm invisible' is a fairly predictable 'stupid person' joke without much character specificity or originality. Gets the job done but is the weakest beat in the sequence."
+    },
+    {
+      "index": 36,
+      "text": "'- Hey! Let's all join the Reform Party! - Oh, yeah!'",
+      "characters": [
+        "Background Characters"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "observational"
+      ],
+      "setup": "Stupefied crowd members are suggesting stupid activities",
+      "punchline": "Joining the Reform Party (Ross Perot's political party, known for its fringe support) is presented as equivalent to other dumb ideas \u2014 a topical political joke about political naivety",
+      "craft_total": 5.31,
+      "impact_score": 5.5,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A topical political joke that may have aged somewhat \u2014 the Reform Party joke was timely in 2001 (Perot era) but loses some impact now. Still functional as satire: voting for fringe parties as a form of mass stupidity is pointed enough."
+    },
+    {
+      "index": 37,
+      "text": "'Welcome back, ambassador to Earth, homeworld of the pizza bagel.'",
+      "characters": [
+        "Nibblonian"
+      ],
+      "joke_types": [
+        "absurdist",
+        "deadpan_understatement"
+      ],
+      "setup": "Leela arrives at the Nibblonian home planet and is formally welcomed",
+      "punchline": "The formal diplomatic greeting includes 'homeworld of the pizza bagel' as Earth's primary cultural descriptor \u2014 out of all human civilization, this is what the ancient alien race has noted about Earth",
+      "craft_total": 7.28,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A genuinely sharp alien-perspective joke. Framing Earth's greatest cultural contribution as 'the pizza bagel' is a perfect comedic choice \u2014 it's specific enough to be funny (not just 'pizza' or 'bagels'), it's a real food that exists, and it's delivered with complete diplomatic formality. The specificity of 'pizza bagel' elevates this above generic 'aliens think earthlings are dumb' jokes."
+    },
+    {
+      "index": 38,
+      "text": "'I bear many receipts for reimbursement.' \u2014 Nibbler apparently submitted expense reports for his time on Earth",
       "characters": [
         "Nibbler"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Nibbler has returned to his home planet after years undercover as a 'dumb pet' on Earth",
+      "punchline": "The first thing he does is present expense receipts \u2014 a deeply bureaucratic, mundane detail about an ancient alien intelligence who has spent centuries watching over humanity",
+      "craft_total": 6.8,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The comedy is the collision of the cosmic and the mundane \u2014 an ancient alien civilization with millennia of history still has to deal with expense reports. It's a very Office-humor sensibility applied to an epic space opera scenario. Well-executed."
+    },
+    {
+      "index": 39,
+      "text": "'By the time you pronounce one letter of my name, a trillion cosmoses would sink into eternal night.'",
+      "characters": [
+        "Nibblonian"
+      ],
+      "joke_types": [
+        "absurdist",
+        "deadpan_understatement"
+      ],
+      "setup": "Leela asks if 'Lord Nibbler' is the alien's real name",
+      "punchline": "His real name is so long/complex that pronouncing even one letter would cause universal heat death \u2014 presented as a matter-of-fact explanation rather than a boast",
+      "craft_total": 7.24,
+      "impact_score": 7.33,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A nicely crafted cosmic absurdism joke. The scale escalation ('one letter' \u2192 'trillion cosmoses... eternal night') is well-structured. The matter-of-fact delivery is key. Not quite exceptional but solidly above average."
+    },
+    {
+      "index": 40,
+      "text": "'Oh, you're all so cute.' \u2014 Leela's response to being told the Nibblonians are an ancient, powerful race",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "The Nibblonians assert they are 'an ancient, powerful race'",
+      "punchline": "Leela responds with the exact same cooing, infantilizing language she used for Nibbler as a pet \u2014 she can't un-see their adorableness regardless of their power",
+      "craft_total": 6.76,
+      "impact_score": 6.75,
+      "quotability": 4.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A good character beat \u2014 Leela's inability to take the cute aliens seriously despite their power is a running tension in this scene. The joke lands on her inability to switch cognitive frames."
+    },
+    {
+      "index": 41,
+      "text": "'When the universe was forged in the big bang, our mighty race was already 17 years old.'",
+      "characters": [
+        "Nibblonian"
+      ],
+      "joke_types": [
+        "absurdist",
+        "deadpan_understatement"
+      ],
+      "setup": "The Nibblonians are explaining how ancient and powerful they are",
+      "punchline": "They were '17 years old' when the universe began \u2014 a very specific and oddly human-relatable age (the awkward teen years) applied to a pre-universal race",
+      "craft_total": 7.7,
+      "impact_score": 8.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A wonderfully specific number joke. '17' is funny because it's such a human, specific age \u2014 not 'a billion' or 'ancient beyond measure' but a teenager's age. The implication that an entire civilization spent its cosmic adolescence before the universe even existed is a delightfully absurd image. Strong originality."
+    },
+    {
+      "index": 42,
+      "text": "'For the first millisecond, things were okay.' \u2014 The Nibblonians' entire positive history lasted one millisecond",
+      "characters": [
+        "Nibblonian"
       ],
       "joke_types": [
         "deadpan_understatement",
         "dark_subversive"
       ],
-      "setup": "Nibbler explains brains make everyone stupid",
-      "punchline": "Casual correction that they make people stupider, implying humans were already dumb",
-      "craft_total": 7.7,
-      "impact_score": 7.5,
+      "setup": "The Nibblonian is narrating their cosmic history: they predate the universe and are mighty",
+      "punchline": "'For the first millisecond, things were okay' \u2014 their entire golden age was one millisecond before enemies arrived",
+      "craft_total": 7.92,
+      "impact_score": 8.25,
       "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect deadpan delivery and devastating implication. Economical and brutally effective insult to humanity."
+      "explanation": "A genuinely excellent deadpan understatement. The comedy is in the absurd compression \u2014 an entire civilization's happy history reduced to 'the first millisecond.' The casual, matter-of-fact delivery of this tragedy is what makes it funny. Strong economy and originality. The joke rewards attention."
     },
     {
-      "index": 22,
-      "text": "So every religion is wrong.",
+      "index": 43,
+      "text": "'Lunch is ready.' / 'Then let the feast of 1,000 hams begin!' \u2014 The Nibblonians interrupt their cosmic war briefing for lunch",
+      "characters": [
+        "Nibblonian",
+        "Nibbler"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "callback"
+      ],
+      "setup": "The Nibblonian elder is in the middle of explaining their eternal war against the Brain Spawn",
+      "punchline": "The briefing is interrupted for lunch \u2014 and the lunch is '1,000 hams,' calling back to Nibbler's ham obsession throughout the episode",
+      "craft_total": 7.37,
+      "impact_score": 7.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "A satisfying callback \u2014 the ham motif that seemed like a simple pet gag is now revealed as a species-wide trait of this ancient race. 'Feast of 1,000 hams' is a good specific escalation. The interruption of cosmic briefing for lunch is a nice comedy of the mundane."
+    },
+    {
+      "index": 44,
+      "text": "'They hate all consciousness. Thoughts screech at them like the forced laughs of movie patrons.'",
+      "characters": [
+        "Nibblonian"
+      ],
+      "joke_types": [
+        "observational",
+        "dark_subversive"
+      ],
+      "setup": "Explaining why the Brain Spawn attack all thinking creatures",
+      "punchline": "The analogy comparing thoughts to 'forced laughs of movie patrons' is a very specific, contemporary human experience applied to cosmic horror \u2014 the Brain Spawn are annoyed by consciousness the way you're annoyed by laugh-track audiences",
+      "craft_total": 7.36,
+      "impact_score": 7.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A surprisingly sharp analogy. 'Forced laughs of movie patrons' is a specific, evocative, slightly subversive reference (possibly a meta-joke about laugh tracks and sitcom conventions). The collision of cosmic horror with a very mundane cinematic irritation is original and funny."
+    },
+    {
+      "index": 45,
+      "text": "'Wipe out thought? My God! They're flying televisions!'",
       "characters": [
         "Leela"
       ],
@@ -426,249 +881,216 @@
         "dark_subversive",
         "observational"
       ],
-      "setup": "Nibbler explains the beginning of the universe",
-      "punchline": "Leela's matter-of-fact conclusion about religion",
-      "craft_total": 6.53,
-      "impact_score": 6.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Bold religious commentary delivered casually. Economical and provocative."
-    },
-    {
-      "index": 23,
-      "text": "I'm sending in more trains.",
-      "characters": [
-        "Governor"
-      ],
-      "joke_types": [
-        "absurdist",
-        "irony_sarcasm"
-      ],
-      "setup": "Train crash reported on news",
-      "punchline": "Governor's solution is just more trains",
-      "craft_total": 6.23,
-      "impact_score": 6.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Absurd government logic under stupification. Illogical but confident solution."
-    },
-    {
-      "index": 24,
-      "text": "How do you say the letter that looks like a man with a hat?",
-      "characters": [
-        "Morbo"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "News anchor struggling with teleprompter",
-      "punchline": "Describes the letter 'T' in the most roundabout way possible",
-      "craft_total": 6.8,
-      "impact_score": 6.33,
+      "setup": "The Nibblonian explains that the Brain Spawn travel the universe making everyone stupid to wipe out all thought",
+      "punchline": "Leela's immediate analogy is 'flying televisions' \u2014 equating the mind-destroying alien brains to television, a medium often accused of making people dumb",
+      "craft_total": 7.52,
+      "impact_score": 8.0,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Creative visual description of a letter. Shows alien perspective combined with stupification effects."
+      "explanation": "One of the episode's sharpest meta-jokes \u2014 Futurama (a TV show) has its character compare mind-destroying aliens to televisions. The media criticism embedded here is pointed and self-aware without being heavy-handed. The specificity of 'flying televisions' as the immediate association is a great character/cultural commentary moment. High quotability."
     },
     {
-      "index": 25,
-      "text": "Let's buy Internet stock! On margin! Zoidbee wanna buy on margin!",
+      "index": 46,
+      "text": "'The fate of your world, perhaps all worlds, rests in his special mind.' / 'Now, when you say special...' \u2014 Leela immediately questions the characterization",
       "characters": [
-        "Amy",
-        "Zoidberg"
+        "Nibblonian",
+        "Leela"
       ],
       "joke_types": [
-        "observational",
-        "character_comedy"
+        "setup_punchline",
+        "misdirection"
       ],
-      "setup": "Characters acting stupid and making bad decisions",
-      "punchline": "References to dot-com bubble and risky investment strategies",
-      "craft_total": 6.22,
-      "impact_score": 6.17,
+      "setup": "The Nibblonian gravely pronounces that the hope of the universe rests in 'his special mind'",
+      "punchline": "Leela's 'Now, when you say special...' implies she's already aware that Fry's 'special' might mean something other than 'gifted' \u2014 her understated skepticism undercuts the dramatic buildup",
+      "craft_total": 7.42,
+      "impact_score": 7.75,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good satire of financial bubble mentality. Shows how stupification manifests as bad decisions."
+      "explanation": "A solid deadpan beat \u2014 Leela's 'Now, when you say special...' is a perfect comedic interruption of dramatic buildup. The implication that she knows Fry well enough to question even cosmic pronouncements about him is good character work."
     },
     {
-      "index": 26,
-      "text": "Hey! Let's all join the Reform Party!",
+      "index": 47,
+      "text": "'Fleet holding at perimeter of Moron Zone, formerly known as Earth.'",
       "characters": [
-        "Hermes"
+        "Military Officer"
       ],
       "joke_types": [
-        "observational",
-        "dark_subversive"
+        "irony_sarcasm",
+        "deadpan_understatement"
       ],
-      "setup": "Characters making increasingly stupid decisions",
-      "punchline": "Political party joke implying Reform Party membership indicates stupidity",
-      "craft_total": 5.02,
-      "impact_score": 4.67,
+      "setup": "Military forces are monitoring the situation around Earth",
+      "punchline": "'Moron Zone, formerly known as Earth' \u2014 Earth has been officially redesignated in military parlance as the 'Moron Zone,' with 'formerly known as Earth' delivered as a bureaucratic clarification",
+      "craft_total": 6.81,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The bureaucratic formality of 'formerly known as Earth' makes this work \u2014 it's been officially renamed in military records. The naming joke ('Moron Zone') is simple but the procedural delivery elevates it."
+    },
+    {
+      "index": 48,
+      "text": "'Why would Fry be immune? Because he doesn't shower?'",
+      "characters": [
+        "Kif"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Zapp Brannigan is trying to understand why Fry is immune to the stupefaction field",
+      "punchline": "Kif's suggested explanation is 'because he doesn't shower' \u2014 a personal hygiene insult deployed as a scientific hypothesis",
+      "craft_total": 6.1,
+      "impact_score": 6.0,
       "quotability": 4.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Dated political reference. Moderately effective as example of stupid decision-making."
+      "explanation": "A mild character gag. Kif's barely-concealed contempt for humans is well-characterized, and framing a hygiene insult as a genuine scientific conjecture is a funny structure. Not exceptional."
     },
     {
-      "index": 27,
-      "text": "By the time you pronounce one letter of my name...a trillion cosmoses would sink into eternal night.",
+      "index": 49,
+      "text": "'- Like a carpet-remnant prom dress. - Like your prom dress.'",
       "characters": [
-        "Nibbler"
+        "Nibblonian",
+        "Leela"
       ],
       "joke_types": [
-        "absurdist",
+        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Nibbler's real name is complex",
-      "punchline": "Cosmic-scale exaggeration of how long his name is",
-      "craft_total": 7.13,
-      "impact_score": 6.67,
+      "setup": "The Nibblonian uses a simile to explain how Fry's brain has 'cobbled random brain waves into a working mind'",
+      "punchline": "The Nibblonian uses 'like a carpet-remnant prom dress' as the metaphor; Leela immediately fires back 'Like your prom dress' \u2014 turning a cosmic brain science metaphor into a cutting personal insult that also reveals something about Leela's past",
+      "craft_total": 7.83,
+      "impact_score": 8.0,
       "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent cosmic-scale absurdity. Creative way to avoid having to create an alien name."
+      "explanation": "A genuinely funny two-beat joke. The Nibblonian's simile is already funny ('carpet-remnant prom dress' is a very specific, sad image for a cosmic brain metaphor), and Leela's instantaneous comeback turns it personal AND reveals her own working-class background. The joke fires on multiple levels simultaneously: cosmic science, character backstory, and rapid-fire insult comedy. High craft."
     },
     {
-      "index": 28,
-      "text": "When the universe was forged in the big bang...our mighty race was already 17 years old.",
+      "index": 50,
+      "text": "'We also prepared a bag lunch and mittens.'",
       "characters": [
-        "Nibbler"
-      ],
-      "joke_types": [
-        "absurdist",
-        "misdirection"
-      ],
-      "setup": "Ancient race present at universe's beginning",
-      "punchline": "Only 17 years old, which is hardly ancient",
-      "craft_total": 7.43,
-      "impact_score": 7.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect misdirection joke. Sets up expectation of eons, delivers mundane teenage years."
-    },
-    {
-      "index": 29,
-      "text": "Thoughts screech at them like the forced laughs of movie patrons.",
-      "characters": [
-        "Nibbler"
-      ],
-      "joke_types": [
-        "observational",
-        "meta_self_referential"
-      ],
-      "setup": "Explaining why Brain Spawn hate consciousness",
-      "punchline": "Comparison to fake laughter in bad movies",
-      "craft_total": 7.12,
-      "impact_score": 6.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Sophisticated simile connecting cosmic horror to mundane social experience. Meta-commentary on entertainment."
-    },
-    {
-      "index": 30,
-      "text": "Wipe out thought? My God! They're flying televisions!",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "observational",
-        "irony_sarcasm"
-      ],
-      "setup": "Brain Spawn want to eliminate thought",
-      "punchline": "Comparison to television's mind-numbing effects",
-      "craft_total": 7.1,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Sharp social commentary. Economical connection between alien threat and media criticism."
-    },
-    {
-      "index": 31,
-      "text": "Like a carpet-remnant prom dress. - Like your prom dress.",
-      "characters": [
-        "Nibbler",
-        "Leela"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "Nibbler explaining Fry's mind with elaborate metaphor",
-      "punchline": "Leela taking it as personal insult about her prom dress",
-      "craft_total": 5.65,
-      "impact_score": 5.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character moment showing Leela's insecurity despite cosmic stakes"
-    },
-    {
-      "index": 32,
-      "text": "- Like a carpet-remnant prom dress. - Like your prom dress.",
-      "characters": [
-        "Nibbler",
-        "Leela"
+        "Nibblonian"
       ],
       "joke_types": [
         "character_comedy",
-        "irony_sarcasm"
+        "deadpan_understatement"
       ],
-      "setup": "Nibbler explains Fry's cobbled-together mind",
-      "punchline": "Leela takes it personally as an insult to her own prom dress",
-      "craft_total": 6.93,
-      "impact_score": 6.33,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
+      "setup": "The Nibblonians give Leela a written note to give Fry so he knows the mission (since she'll be too stupid to remember)",
+      "punchline": "In addition to the cosmic mission briefing note, they've also packed him a bag lunch and mittens \u2014 treating the savior of the universe like a child going on a school trip",
+      "craft_total": 7.62,
+      "impact_score": 8.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good character moment showing Leela's insecurity. Nice back-and-forth structure."
+      "explanation": "One of the episode's best understated gags. The specificity of 'mittens' alongside 'bag lunch' reduces the universal hero to a small child. The ancient alien civilization's tender, parental care for humanity's champion is both funny and oddly touching. The economy is excellent \u2014 'bag lunch and mittens' does everything it needs to in four words."
     },
     {
-      "index": 33,
-      "text": "- A pickle jar? - Thomas Jefferson?",
+      "index": 51,
+      "text": "'- Who was our first president? - A pickle jar? - Thomas Jefferson?'",
       "characters": [
         "Fry",
+        "Bender",
         "Leela"
       ],
       "joke_types": [
         "character_comedy",
-        "absurdist"
+        "escalation"
       ],
-      "setup": "Question about first president George Washington",
-      "punchline": "Two equally wrong but different types of wrong answers",
-      "craft_total": 6.22,
-      "impact_score": 5.67,
+      "setup": "Fry asks the stupefied crew who the first president was, after showing them a portrait of George Washington",
+      "punchline": "Bender guesses 'a pickle jar' and Leela guesses 'Thomas Jefferson' \u2014 both wrong, with Bender's being a physical object and Leela's being the closest-to-right answer (wrong founding father but right era)",
+      "craft_total": 5.88,
+      "impact_score": 6.0,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Shows different types of stupification - random (pickle jar) vs historically confused (wrong president)."
+      "explanation": "A two-answer joke that works because the answers are calibrated to character: Bender's is random/object-based, Leela's is a reasonable guess (Thomas Jefferson is prominent). 'A pickle jar' is the standout funny answer \u2014 completely decontextualized from the image."
     },
     {
-      "index": 34,
-      "text": "Oh, Chester A. Arthur fall down.",
+      "index": 52,
+      "text": "Leela's fragmented speech: 'I... have to tell... must... important... something...' / 'You're going a mile a minute.'",
       "characters": [
-        "Professor"
+        "Leela",
+        "Fry"
       ],
       "joke_types": [
-        "character_comedy",
-        "observational"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Professor affected by stupification",
-      "punchline": "References obscure president in baby talk",
-      "craft_total": 6.13,
-      "impact_score": 5.5,
+      "setup": "Leela has been stupefied and is trying to communicate the mission to Fry",
+      "punchline": "Fry tells her she's 'going a mile a minute' \u2014 meaning her almost completely incoherent fragments of speech still seem fast to him, confirming Fry's baseline cognitive pace",
+      "craft_total": 7.69,
+      "impact_score": 7.75,
       "quotability": 6.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Clever that Professor's stupified state still retains obscure historical knowledge, just expressed childishly."
+      "explanation": "A sharp Fry joke \u2014 his response to Leela's barely-coherent muttering as 'going a mile a minute' is a devastating comment on Fry's own intellectual pace. The joke works because it's the straight-man reacting as if the absurd is normal. Strong character integration."
     },
     {
-      "index": 35,
-      "text": "A giant brain is basically a giant nerd. And where would a giant nerd be? The library!",
+      "index": 53,
+      "text": "'Fire hot!' / 'The professie will help.' / 'Fire indeed hot.'",
+      "characters": [
+        "Bender",
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Bender, stupefied, puts his hand near a fire and reports 'Fire hot!' as a discovery",
+      "punchline": "Fry reassures him 'the professie will help' and Farnsworth confirms with 'Fire indeed hot' \u2014 a scientifically credentialed validation of the most basic possible observation",
+      "craft_total": 6.46,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A three-beat joke that works because of the scientific credential \u2014 Farnsworth's 'Fire indeed hot' as expert confirmation is funny. Also the word 'professie' from Fry is an endearing regression detail. The joke builds well across three speakers."
+    },
+    {
+      "index": 54,
+      "text": "'Oh, Chester A. Arthur fall down.' \u2014 Stupefied character referring to someone falling",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Someone has apparently fallen in the background",
+      "punchline": "The fallen person is randomly identified as Chester A. Arthur \u2014 a historically obscure U.S. president \u2014 reported in cave-person grammar",
+      "craft_total": 6.19,
+      "impact_score": 6.25,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Chester A. Arthur is a funny president to name-drop \u2014 obscure enough to be unexpected. The cave-speech grammar ('fall down') combined with the formal name is a mild comedic mismatch. Background filler gag."
+    },
+    {
+      "index": 55,
+      "text": "'Brain. Brain make people dumb.' / 'No, Leela. Brain make people smart.'",
+      "characters": [
+        "Leela",
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Leela, stupefied, tries to explain the Brain Spawn threat to Fry",
+      "punchline": "She says 'Brain make people dumb' \u2014 which is actually accurate information, but delivered in such a stupefied way that Fry, the canonical dumb one, corrects her with 'No, brain make people smart' \u2014 completely wrong but delivered with confidence",
+      "craft_total": 8.01,
+      "impact_score": 8.25,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A structurally elegant joke \u2014 Leela accidentally has the right answer but sounds wrong, and Fry confidently gives the obvious-but-wrong response. The irony is layered: the right answer was said by the wrong person (now dumb), and the correction was given by the person who was always dumb. Strong character integration."
+    },
+    {
+      "index": 56,
+      "text": "'A giant brain is basically a giant nerd. And where would a giant nerd be?' / 'The library!'",
       "characters": [
         "Fry"
       ],
@@ -676,341 +1098,506 @@
         "character_comedy",
         "setup_punchline"
       ],
-      "setup": "Need to find the giant brain",
-      "punchline": "Fry's surprisingly logical deduction based on nerd stereotypes",
-      "craft_total": 7.15,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Fry needs to find the Big Brain to defeat it",
+      "punchline": "His deductive reasoning: giant brain = giant nerd = library. The logic is actually correct, which makes Fry's dim-bulb reasoning accidentally effective",
+      "craft_total": 7.68,
+      "impact_score": 8.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Great character moment - Fry being accidentally brilliant through simple logic. Good structure building to the reveal."
+      "explanation": "A wonderfully Fry-specific joke: his reasoning is anti-intellectual, reductive, and... completely correct. 'Giant brain is basically a giant nerd' reduces cosmic horror to social taxonomy in a way only Fry could do. The logic chain works as both comedy and plot, which is efficient writing."
     },
     {
-      "index": 36,
-      "text": "Dewey, you fool, your decimal system has played right into my hands.",
+      "index": 57,
+      "text": "'Dewey, you fool, your decimal system has played right into my hands.'",
       "characters": [
         "Big Brain"
       ],
       "joke_types": [
-        "observational",
-        "absurdist"
-      ],
-      "setup": "Brain in library absorbing knowledge",
-      "punchline": "Blames library organization system for making absorption easier",
-      "craft_total": 7.38,
-      "impact_score": 7.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant observation about library science. Makes Dewey Decimal System sound like evil plot. Original and clever."
-    },
-    {
-      "index": 37,
-      "text": "We have long since evolved beyond the need for asses.",
-      "characters": [
-        "Big Brain"
-      ],
-      "joke_types": [
-        "wordplay_pun",
+        "absurdist",
         "character_comedy"
       ],
-      "setup": "Fry threatens to kick his ass",
-      "punchline": "Brain takes it literally about anatomical evolution",
-      "craft_total": 6.47,
-      "impact_score": 6.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Decent wordplay on ass-kicking idiom. Brain's literal interpretation fits character."
-    },
-    {
-      "index": 38,
-      "text": "That's right! You'll find a little knowledge is a dangerous thing!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Fry unaffected by stupefaction field",
-      "punchline": "Misquotes famous saying, proving he has little knowledge",
-      "craft_total": 7.5,
-      "impact_score": 6.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Fry moment - confidently misquoting while proving the point. Excellent irony and character integration."
-    },
-    {
-      "index": 39,
-      "text": "Hardy Boys? Too easy. Nancy Drew? Too hard. Perfect! Bonfire of the Vanities!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "escalation"
-      ],
-      "setup": "Fry trying to think of books to hurt the brain",
-      "punchline": "Choosing notoriously difficult Tom Wolfe novel as 'just right'",
-      "craft_total": 7.15,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Great escalation with literary knowledge - Bonfire as 'perfect' difficulty is funny"
-    },
-    {
-      "index": 40,
-      "text": "- Sometimes I fear we are cute. - Oh, niggle-snooch.",
-      "characters": [
-        "Nibblonian Commander",
-        "Nibblonian"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Trying to be fearsome warrior race",
-      "punchline": "Worried about being too adorable, confirmed by cute nonsense word",
-      "craft_total": 7.58,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent contrast between their serious mission and inherent adorability. 'Niggle-snooch' is perfect cute alien word."
-    },
-    {
-      "index": 41,
-      "text": "- Big whale over there. - I saw it first.",
-      "characters": [
-        "Fry",
-        "Leela"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "In Moby Dick world, crew spots the white whale",
-      "punchline": "Treating whale hunting like a game with childish competition",
-      "craft_total": 6.03,
-      "impact_score": 5.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Mild character humor deflating serious literary moment"
-    },
-    {
-      "index": 42,
-      "text": "Wait! That no white whale! It gray thinkie whale!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Inside Moby Dick, looking for white whale",
-      "punchline": "Bender's stupid description of brain as 'gray thinkie whale'",
-      "craft_total": 6.75,
-      "impact_score": 6.33,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "'Thinkie whale' is delightfully childish description. Shows Bender's stupified state while advancing plot."
-    },
-    {
-      "index": 43,
-      "text": "Tom Sawyer, you tricked me. This is less fun than previously indicated.",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "observational"
-      ],
-      "setup": "Bender doing fence painting in Tom Sawyer",
-      "punchline": "Realizes he's been conned like the original story",
-      "craft_total": 6.57,
-      "impact_score": 5.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good reference to classic literature trick. Bender's formal phrasing while stupid is amusing."
-    },
-    {
-      "index": 44,
-      "text": "A bachelor at your age. - I'm an oddity? Wait till...",
-      "characters": [
-        "Jane Austen character",
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "In Pride and Prejudice world, commenting on Fry being unmarried",
-      "punchline": "Fry about to reveal something even stranger about himself",
-      "craft_total": 6.47,
-      "impact_score": 5.83,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Setup for larger joke about Fry's oddity in literary context"
-    },
-    {
-      "index": 45,
-      "text": "I'm a gigantic brain!",
-      "characters": [
-        "Big Brain"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Big Brain trying to blend in at Pride and Prejudice ball",
-      "punchline": "States the obvious about his appearance",
-      "craft_total": 6.13,
-      "impact_score": 5.83,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Simple absurd honesty. Brain's inability to blend in despite literary setting."
-    },
-    {
-      "index": 46,
-      "text": "I'm a gigantic brain! / I say! Most ungentlemanlike.",
-      "characters": [
-        "Big Brain",
-        "Character"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "Brain reveals himself in Jane Austen setting",
-      "punchline": "Treated as merely a breach of etiquette",
-      "craft_total": 6.97,
-      "impact_score": 6.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good juxtaposition humor - cosmic horror treated as social impropriety"
-    },
-    {
-      "index": 47,
-      "text": "The Big Brain am winning again! I am the 'greetest'!",
-      "characters": [
-        "Big Brain"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Big Brain thinks he's won",
-      "punchline": "Poor grammar and made-up superlative show he's been affected by his own trap",
-      "craft_total": 7.47,
-      "impact_score": 7.33,
+      "setup": "The Big Brain has taken over the New New York Public Library and is absorbing all knowledge",
+      "punchline": "It's monologuing at Melvil Dewey (creator of the Dewey Decimal System) \u2014 blaming the organizational system for enabling its knowledge absorption, as if Dewey's library cataloguing was a centuries-long trap",
+      "craft_total": 7.88,
+      "impact_score": 8.0,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent ironic reversal - the brain meant to make others stupid has become stupid himself. 'Greetest' is memorably wrong."
+      "explanation": "One of the episode's genuine highlights. The specificity of Dewey Decimal System as the villain's grievance is delightfully absurd and extremely nerdy \u2014 a joke that requires knowing what the Dewey Decimal System is to fully appreciate. The villain-monologue structure applied to a librarian's cataloguing system is a perfect subversion. High originality and strong earned comedy."
     },
     {
-      "index": 48,
-      "text": "Now I am leaving Earth for no 'raisin'!",
+      "index": 58,
+      "text": "'I'm here to kick your ass!' / 'Wishful thinking. We have long since evolved beyond the need for asses.'",
       "characters": [
+        "Fry",
         "Big Brain"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
+        "setup_punchline",
+        "wordplay_pun"
       ],
-      "setup": "Big Brain explaining his departure",
-      "punchline": "Mispronounces 'reason' as 'raisin'",
-      "craft_total": 7.28,
-      "impact_score": 7.17,
+      "setup": "Fry confronts the Big Brain with a tough-guy declaration",
+      "punchline": "The Big Brain takes 'kick your ass' literally and responds that they've evolved beyond possessing asses \u2014 a literalist deflation of a tough-guy clich\u00e9 combined with a 'higher beings don't have bodies' joke",
+      "craft_total": 7.62,
+      "impact_score": 8.0,
       "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Simple but effective malapropism showing brain's stupified state. Quotable mispronunciation."
+      "explanation": "A sharp, economical exchange. The Big Brain's literal interpretation of 'kick your ass' deflates Fry's bravado while also being conceptually accurate \u2014 as a giant brain, it literally does not have an ass. The evolution claim adds a second comedic layer. Well-structured."
     },
     {
-      "index": 49,
-      "text": "And so, life returned to normal. Or as normal as it gets on this dirtball inhabited by psychotic apes.",
+      "index": 59,
+      "text": "'You'll find a little knowledge is a dangerous thing!' \u2014 Fry's battle cry as he tries to think at the Big Brain",
       "characters": [
-        "Nibbler"
+        "Fry"
       ],
       "joke_types": [
-        "dark_subversive",
-        "observational"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Narrator describing return to normalcy",
-      "punchline": "Describes Earth and humans in brutally honest terms",
-      "craft_total": 6.78,
-      "impact_score": 6.5,
-      "quotability": 7.0,
+      "setup": "The Big Brain's stupefaction field is having no effect on Fry; Fry realizes thinking hurts the brain",
+      "punchline": "Fry uses the classic aphorism 'a little knowledge is a dangerous thing' \u2014 normally used to warn against half-knowledge, here weaponized as Fry's battle cry, which is ironic because 'a little knowledge' is exactly what Fry has",
+      "craft_total": 7.35,
+      "impact_score": 7.17,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Dark but accurate assessment of humanity from alien perspective. Economical insult delivery."
+      "explanation": "An irony-rich moment \u2014 the aphorism about 'a little knowledge' is both Fry's battle cry and an accidentally accurate description of his own intellectual situation. The self-referential irony elevates what could be a throwaway action line."
     },
     {
-      "index": 50,
-      "text": "Except Fry. And no one believed him or cared what he had to say.",
+      "index": 60,
+      "text": "'Oh! Stop that!' / 'Thinking hurts him! Maybe I can think of a way to use that.'",
       "characters": [
-        "Nibbler"
+        "Fry",
+        "Big Brain"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Fry discovers that when he thinks, it physically hurts the Big Brain",
+      "punchline": "His plan: 'Maybe I can think of a way to use that' \u2014 an unnecessary meta-commentary that also lands as a mild self-aware joke about thinking being Fry's proposed tool",
+      "craft_total": 6.79,
+      "impact_score": 6.67,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A transitional joke \u2014 the comedy is mild and mostly derives from Fry's slow verbal processing as he talks himself through an obvious plan. Functional."
+    },
+    {
+      "index": 61,
+      "text": "'Prepare to be thought at!' \u2014 Fry's attack command",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Fry is about to use the power of thought as a weapon against the Big Brain",
+      "punchline": "'Prepare to be thought at' is a grammatically odd, uniquely Fry-esque battle cry \u2014 'thought at' as a transitive weapon is pure absurdist construction",
+      "craft_total": 6.63,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A compact absurdist line. 'Thought at' as a threat is funny in its odd grammatical construction and implies violence through purely mental means. Fry-appropriate and economical."
+    },
+    {
+      "index": 62,
+      "text": "'Hardy Boys? Too easy. Nancy Drew? Too hard. Perfect! Bonfire of the Vanities!'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "observational",
+        "character_comedy"
+      ],
+      "setup": "Fry needs to find a sufficiently difficult book to think about \u2014 one that will maximally hurt the Big Brain",
+      "punchline": "He Goldilocks his way through options \u2014 Hardy Boys too easy, Nancy Drew too hard \u2014 settling on Bonfire of the Vanities as the perfect difficulty level, which is both a literary joke and a comment on what Fry considers 'hard'",
+      "craft_total": 8.01,
+      "impact_score": 8.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A brilliant joke that rewards literary knowledge. The Goldilocks structure is perfect, but what makes it excellent is the calibration: Hardy Boys (easy) \u2192 Nancy Drew (apparently hard for Fry) \u2192 Bonfire of the Vanities (the just-right). This implies Fry finds Nancy Drew too hard, which is devastatingly funny. Bonfire of the Vanities as 'just right for Fry' adds a second layer \u2014 it's actually a notoriously dense, long novel. The joke works on multiple simultaneous levels. High craft."
+    },
+    {
+      "index": 63,
+      "text": "'Sometimes I fear we are cute.' / 'Oh, niggle-snooch.' \u2014 Nibblonian self-awareness about their adorableness",
+      "characters": [
+        "Nibblonian 1",
+        "Nibblonian 2"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Fry remembers everything that happened",
-      "punchline": "Nobody believes the hero who saved the world",
-      "craft_total": 7.15,
-      "impact_score": 6.75,
+      "setup": "The Nibblonians are preparing their military forces for deployment",
+      "punchline": "One Nibblonian expresses existential anxiety about their species' cuteness undermining their ferocity; the other dismisses this with 'niggle-snooch' \u2014 a made-up cute word that immediately proves the first's point",
+      "craft_total": 7.62,
+      "impact_score": 7.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A structurally elegant meta-joke \u2014 one Nibblonian worries they're too cute to be taken seriously, and the dismissal ('niggle-snooch') immediately confirms the worry by being adorable. The joke is self-proving: the species' cuteness prevents them from even arguing about their cuteness without being cute. Excellent craft."
+    },
+    {
+      "index": 64,
+      "text": "'Take that! This one I don't understand. But take this one!'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Fry is hurling books at the Big Brain as weapons/thoughts",
+      "punchline": "He narrates his own battle, admitting mid-throw that he doesn't understand one of the books he's using as a weapon \u2014 but throws it anyway",
+      "craft_total": 7.25,
+      "impact_score": 7.25,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Sad irony perfect for Fry's character - saves world but gets no credit. Classic unsung hero trope."
+      "explanation": "A genuine Fry character moment \u2014 his intellectual honesty about not understanding the book while using it as a weapon is both funny and characteristically guileless. Good character integration."
     },
     {
-      "index": 51,
-      "text": "And when that day comes, God help us. God help us all.",
+      "index": 65,
+      "text": "'A gold doubloon to the man who first spies the white whale.' \u2014 They're inside Moby Dick",
       "characters": [
-        "Nibbler"
+        "Captain Ahab"
       ],
       "joke_types": [
-        "dark_subversive",
-        "deadpan_understatement"
+        "absurdist",
+        "visual_gag"
       ],
-      "setup": "Nibbler warning of future threats",
-      "punchline": "Appeals to God despite being more advanced than any religion",
-      "craft_total": 6.6,
-      "impact_score": 6.25,
-      "quotability": 6.0,
+      "setup": "The Big Brain has sucked Fry into a book dimension, transporting them inside a literary world",
+      "punchline": "They land inside Moby Dick, with the real Captain Ahab immediately offering a gold doubloon for the whale \u2014 the classic Moby Dick scene begins around them as if they're just visitors",
+      "craft_total": 6.49,
+      "impact_score": 6.75,
+      "quotability": 3.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Ironic given earlier establishment that all religions are wrong. Dark ending appropriate for alien perspective."
+      "explanation": "Setup for the book-jumping sequence; the actual punchlines come later. The Moby Dick drop-in is visually funny but functions more as world-establishment than comedy."
     },
     {
-      "index": 52,
-      "text": "Time for a diapie change.",
+      "index": 66,
+      "text": "'Wait! That no white whale! It gray thinkie whale!' \u2014 Stupefied Leela's description of the Big Brain",
       "characters": [
         "Leela"
       ],
       "joke_types": [
         "character_comedy",
-        "irony_sarcasm"
+        "setup_punchline"
       ],
-      "setup": "Serious alien warning about future threats",
-      "punchline": "Cut to Leela treating Nibbler like a baby again",
-      "craft_total": 7.22,
-      "impact_score": 6.25,
-      "quotability": 4.0,
+      "setup": "The Big Brain has disguised itself or appears as the whale in the Moby Dick literary world",
+      "punchline": "Leela's stupefied description: 'gray thinkie whale' \u2014 identifying a giant brain by its thinking function in toddler vocabulary",
+      "craft_total": 7.14,
+      "impact_score": 7.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Thinkie whale' is a solid stupid-person descriptor \u2014 childlike vocabulary applied to a specific situation. The combination of primitive grammar and the surprisingly apt descriptor 'thinkie' is charming."
+    },
+    {
+      "index": 67,
+      "text": "'Have you seen a giant brain?' / 'Yep. I let him help with the fence.'",
+      "characters": [
+        "Fry",
+        "Tom Sawyer"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "They've jumped into Tom Sawyer's world; Fry asks Tom Sawyer if he's seen the Big Brain",
+      "punchline": "Tom Sawyer has seen the Big Brain and \u2014 in character \u2014 tricked it into helping with the whitewash fence, implying the Big Brain was fooled by Tom Sawyer's classic con",
+      "craft_total": 8.25,
+      "impact_score": 8.75,
+      "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect ending irony - return to status quo where cosmic being is treated as pet. Great structural contrast."
+      "explanation": "A wonderfully specific literary joke \u2014 the Big Brain (the most intelligent being in existence) was outsmarted by Tom Sawyer's fence-painting con. The joke works because Tom Sawyer's trick is the archetypal 'con by making work seem fun' \u2014 and the idea that even a superintelligence fell for it is a perfect subversion. The specificity of 'I let him help with the fence' is the exact right level of detail. High craft."
+    },
+    {
+      "index": 68,
+      "text": "'Tom Sawyer, you tricked me. This is less fun than previously indicated.'",
+      "characters": [
+        "Big Brain"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "The Big Brain has been painting the fence and has realized it was tricked",
+      "punchline": "'This is less fun than previously indicated' is a supremely understated complaint \u2014 not 'I've been deceived!' but a dry assessment that the fun level did not meet expectations",
+      "craft_total": 7.68,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best lines. 'Less fun than previously indicated' is a perfect comedic construction \u2014 overly formal and bureaucratic language applied to the petulant disappointment of being tricked by a child's fence con. The Big Brain's register (vast intelligence) colliding with a complaint about insufficient fun is a brilliant comedic mismatch. High economy and originality."
+    },
+    {
+      "index": 69,
+      "text": "'Mr. Fry? Mama says you're quite the oddity. A bachelor at your age.'",
+      "characters": [
+        "Jane Bennet/Austen Character"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "They've jumped into a Jane Austen-style novel world (Hartfordshire suggests Pride and Prejudice territory)",
+      "punchline": "The Austen-world character immediately fixates on Fry's marital status \u2014 the social obsession of Austen's novels applied to the alien time traveler",
+      "craft_total": 7.12,
+      "impact_score": 7.33,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A mild literary parody \u2014 the Austen world's social preoccupations immediately engage with Fry's status. Functions as scene-setting humor rather than a standout joke."
+    },
+    {
+      "index": 70,
+      "text": "'The most eligible landowner in all Hartfordshire, Mr. Brainley.' \u2014 The Big Brain is introduced as a Jane Austen romantic hero",
+      "characters": [
+        "Austen Character"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "In the Austen-world, the Big Brain has apparently been integrated into society as a romantic eligible",
+      "punchline": "'Mr. Brainley' \u2014 the Big Brain has been given an Austen-appropriate surname ('Brainley' echoing 'Mr. Bingley' from Pride and Prejudice), cast as an eligible bachelor",
+      "craft_total": 7.72,
+      "impact_score": 8.25,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Mr. Brainley' as the Bingley analog is a specific literary joke that rewards Austen readers. The idea of the Big Brain as a Regency-era eligible gentleman is a delightful absurdist image. Rewards literary knowledge."
+    },
+    {
+      "index": 71,
+      "text": "'I'm a gigantic brain!' / '- I say! - Most ungentlemanlike.'",
+      "characters": [
+        "Big Brain",
+        "Austen Characters"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The Big Brain, cast as the eligible 'Mr. Brainley,' attempts to reveal its true nature",
+      "punchline": "The Austen-world characters react to the outburst with 'I say!' and 'Most ungentlemanlike' \u2014 treating the existential horror revelation as a social faux pas",
+      "craft_total": 7.29,
+      "impact_score": 7.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The joke is in the Austen characters' priorities \u2014 a gigantic brain announcing its nature is less concerning to them than the rudeness of the announcement. 'Most ungentlemanlike' applied to cosmic horror is a good period-appropriate dismissal."
+    },
+    {
+      "index": 72,
+      "text": "'What news have you of the London season?' \u2014 An Austen character ignoring the giant brain to ask about society news",
+      "characters": [
+        "Austen Character"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "absurdist"
+      ],
+      "setup": "The Big Brain has just announced it's a gigantic brain; social chaos should follow",
+      "punchline": "Complete social indifference \u2014 an Austen character pivots to asking about 'the London season,' their society news",
+      "craft_total": 6.12,
+      "impact_score": 6.17,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A continuation of joke #72, slightly weaker. The Austen characters' obliviousness is the running gag here but it doesn't escalate much beyond the previous beat."
+    },
+    {
+      "index": 73,
+      "text": "'Hey, think fast!' \u2014 Fry shouts to distract the Big Brain, which responds 'I always think fast'",
+      "characters": [
+        "Fry",
+        "Big Brain"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "wordplay_pun"
+      ],
+      "setup": "Fry shouts 'Hey, think fast!' as a distraction",
+      "punchline": "The Big Brain literally responds 'I always think fast' \u2014 taking the idiom literally, which is both a literalist joke and a brag, and also causes it to overheat/suffer",
+      "craft_total": 6.67,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A compact wordplay/literalism joke. The Big Brain's literal interpretation of an idiom is in character (hyper-logical) and turns a common expression into a boast. Efficient."
+    },
+    {
+      "index": 74,
+      "text": "'Is there a Mrs. Queequeg?' \u2014 Fry asks the cannibalistic sailor Queequeg about his marital status",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Fry is left with Queequeg (the cannibalistic harpooner from Moby Dick) while Leela pursues the Big Brain",
+      "punchline": "Fry's response to being left alone with a tattooed cannibal warrior is to make polite small talk about his relationship status \u2014 completely incongruous social niceties in a dangerous literary situation",
+      "craft_total": 6.78,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A sharp Fry character moment \u2014 his response to potential danger is not panic but awkward social pleasantry. 'Is there a Mrs. Queequeg?' is a funny specific question that reveals his cluelessness and also mirrors the Austen world's social preoccupation with marriage status (a nice subtle echo)."
+    },
+    {
+      "index": 75,
+      "text": "'Leela cried as Fry lay dead under the heavy bookcase. The Big Brain laughed in triumph. Then, for no reason, he left Earth forever. The End.'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "absurdist"
+      ],
+      "setup": "Fry has written himself and the Big Brain into a story to trap it",
+      "punchline": "The story he writes is transparently bad \u2014 it kills him in the third sentence, has the villain triumph, and then resolves with 'Then, for no reason, he left Earth forever' \u2014 plot convenience made explicit as narrative text",
+      "craft_total": 8.17,
+      "impact_score": 8.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes and a candidate for the episode's MVP. The text Fry writes is a masterpiece of bad storytelling \u2014 killing himself off immediately, having the villain win, then resolving the plot with 'for no reason, he left Earth forever. The End.' The explicit acknowledgment of plot convenience as a narrative device ('for no reason') is a brilliant meta-joke. The joke works on the character level (Fry writes badly), the meta level (lampshading lazy plotting), and the plot level (it actually works as a trap). Exceptional craft."
+    },
+    {
+      "index": 76,
+      "text": "'Now he's trapped in my book, full of plot holes and spelling errors.'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "character_comedy"
+      ],
+      "setup": "Fry explains how he defeated the Big Brain",
+      "punchline": "The trap was a badly written book \u2014 'full of plot holes and spelling errors' \u2014 which is both Fry acknowledging his bad writing and explaining the mechanism of the trap",
+      "craft_total": 7.5,
+      "impact_score": 7.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "A good follow-through on the previous joke. 'Plot holes and spelling errors' as the prison mechanism is funny in its implication: even the most intelligent being is trapped by bad writing. Character-appropriate for Fry."
+    },
+    {
+      "index": 77,
+      "text": "'The Big Brain am winning again! I am the greetest! Now I am leaving Earth for no raisin!'",
+      "characters": [
+        "Big Brain"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "character_comedy"
+      ],
+      "setup": "The Big Brain, trapped in Fry's badly written story, is now speaking in the grammatically incorrect style of the story",
+      "punchline": "The superintelligent Big Brain is now using bad grammar ('am winning,' 'greetest') and Fry's spelling errors ('raisin' for 'reason') \u2014 the trap works by infecting the brain with bad writing",
+      "craft_total": 9.05,
+      "impact_score": 9.5,
+      "quotability": 10.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The episode's single best joke, and among the great comedic moments in animated television. 'I am the greetest!' and 'for no raisin' are the payoffs that make all the setup worth it. The superintelligent villain has been reduced to Fry's own grammatical and spelling level by being trapped in his story. 'Greetest' and 'raisin' are specific, inspired spelling-error choices that feel genuinely like something a slow writer would type. The irony is perfect: the being that travels the universe destroying intelligence has been defeated by bad writing \u2014 the ultimate anti-intelligence. Quotability is a 10 \u2014 'I am the greetest!' became a genuine pop culture reference."
+    },
+    {
+      "index": 78,
+      "text": "'I did it! And it's all thanks to the books at my local library.' \u2014 Fry's PSA-style conclusion",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "irony_sarcasm"
+      ],
+      "setup": "Fry has defeated the Big Brain using books and literature",
+      "punchline": "He delivers what sounds like a public service announcement about libraries \u2014 'thanks to the books at my local library' is the exact phrase from a school reading program ad, delivered sincerely by the person who just used a badly-written book to win",
+      "craft_total": 7.05,
+      "impact_score": 7.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A good ironic PSA-style button \u2014 the message 'reading is good' delivered by a character who just weaponized bad writing. The sincerity makes it work; Fry genuinely doesn't see the irony."
+    },
+    {
+      "index": 79,
+      "text": "'And so, life returned to normal. Or as normal as it gets on this dirtball inhabited by psychotic apes.'",
+      "characters": [
+        "Nibbler"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Nibbler provides the closing narration of the episode's resolution",
+      "punchline": "'Dirtball inhabited by psychotic apes' is Nibbler's actual assessment of Earth and humanity \u2014 delivered as a casual aside after 'normal'",
+      "craft_total": 7.14,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A solid closer from Nibbler's newly-revealed perspective. 'Psychotic apes' as the descriptor for humanity is both misanthropic and accurate in context \u2014 and hearing it from the character we knew as a cute pet gives it extra punch."
+    },
+    {
+      "index": 80,
+      "text": "'The people of Earth had no memory of what had transpired. Except Fry. And no one believed him or cared what he had to say.'",
+      "characters": [
+        "Nibbler"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Nibbler narrates the aftermath: everyone forgot the alien brain invasion",
+      "punchline": "The exception is Fry \u2014 he remembers \u2014 but 'no one believed him or cared what he had to say.' Even when Fry is the only person who knows the truth, he's still dismissed and ignored.",
+      "craft_total": 7.17,
+      "impact_score": 7.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A bittersweet, well-landed closer. The joke is quietly funny and a little sad: Fry saves the world and can't even get credit because no one cares. The 'or cared what he had to say' addition is the kicker \u2014 it's not that they disbelieve him, they simply don't care. Efficient character pathos."
+    },
+    {
+      "index": 81,
+      "text": "'Time for a diapie change. End transmission.' \u2014 Nibbler's closing line after his solemn narration",
+      "characters": [
+        "Nibbler"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Nibbler has been delivering a solemn, serious closing narration about cosmic stakes and eternal vigilance",
+      "punchline": "'Time for a diapie change. End transmission.' \u2014 the ancient, wise, powerful alien immediately pivots to needing a diaper change, cutting the gravity with his physical needs",
+      "craft_total": 8.52,
+      "impact_score": 8.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "A perfect episode button. The juxtaposition of Nibbler's solemn, self-important narration ('God help us all') immediately undercut by 'Time for a diapie change' is structurally brilliant \u2014 the cosmic stakes and the utterly mundane needs of his disguised form collide in the final three seconds. 'End transmission' as a bureaucratic sign-off after 'diapie change' adds a second comedic beat. The episode ends on exactly the right note. High craft for a closing gag."
     }
   ],
-  "imdb_rating": 8.5,
-  "imdb_votes": 3108,
+  "air_date": "2001-02-18",
   "tmdb_overview": "Earth is invaded by super-intelligent flying brains, who sap the Earth's populace of their intelligence. Leela is taken to Nibbler's home planet Eternia, where the Nibblonians explain that only one human is immune to the brains' powers - Fry.",
-  "still_path": "/d2jlCAzegweOByXwssslxGnMO6B.jpg"
+  "still_path": "/d2jlCAzegweOByXwssslxGnMO6B.jpg",
+  "director": [
+    "Mark Ervin"
+  ],
+  "writers": [
+    "Jeff Westbrook"
+  ],
+  "imdb_rating": 8.5,
+  "imdb_votes": 3176
 }

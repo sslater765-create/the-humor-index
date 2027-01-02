@@ -336,7 +336,7 @@ export default async function ShowPage({ params }: { params: { slug: string } })
             ) : (
               <>
                 {show.name} scores {formatIndex(show.humor_index)} from an AI analysis of {show.total_jokes_analyzed.toLocaleString()} jokes, on our earlier scoring model, so it is left unranked.
-                {pendingRescore ? ` Shows moved to the current model gained 8 to 14 points, which would put ${show.name} at roughly ${estimateText(show.humor_index)}: an estimate, not a score. We are not rescoring older shows for now; new shows come first.` : ''}
+                {pendingRescore ? ` Shows moved to the current model gained 7 to 17 points, which would put ${show.name} at roughly ${estimateText(show.humor_index)}: an estimate, not a score. We are not rescoring older shows for now; new shows come first.` : ''}
               </>
             )}
             {' '}It averages {show.avg_jpm.toFixed(1)} jokes per minute, with a craft score of {show.avg_craft.toFixed(1)} and an impact score of {show.avg_impact.toFixed(1)}.

@@ -130,7 +130,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
         )}
         {!pending && sortKey === 'humor_index' && <Whisker show={show} lo={lo} hi={hi} />}
         {show.adjusted && (
-          <span className="mt-1 block font-mono text-[11px] text-brand-text-muted" title={`Scored ${formatIndex(show.adjusted.from)} on the earlier model; shows moved to the current model gained 8 to 14 points.`}>
+          <span className="mt-1 block font-mono text-[11px] text-brand-text-muted" title={`Scored ${formatIndex(show.adjusted.from)} on the earlier model; shows moved to the current model gained 7 to 17 points.`}>
             adjusted · {show.adjusted.low.toFixed(1)}–{show.adjusted.high.toFixed(1)}
           </span>
         )}
@@ -340,7 +340,7 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
 
       {sortKey === 'humor_index' && !isMovies && adjusted.length > 0 && (
         <p className="mt-2 text-xs text-brand-text-muted leading-relaxed">
-          Rows marked ≈ ({adjusted.map(s => s.name.replace(/^The /, '')).join(', ')}) were scored on our earlier model. Their number is the old score plus the average gain of the three shows we moved to the current model (8 to 14 points), with that range shown underneath. They sit where the estimate puts them but take no rank and no tier.{' '}
+          Rows marked ≈ ({adjusted.map(s => s.name.replace(/^The /, '')).join(', ')}) were scored on our earlier model. Their number is the old score plus the average gain of the five shows we moved to the current model (7 to 17 points), with that range shown underneath. They sit where the estimate puts them but take no rank and no tier.{' '}
           <Link href="/methodology#house-effect" className="text-brand-gold hover:underline">The adjustment →</Link>
         </p>
       )}
@@ -359,9 +359,9 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
             </span>
           </summary>
           <p className="text-sm text-brand-text-secondary leading-relaxed max-w-2xl mt-3 mb-3">
-            Yes, The Simpsons, Futurama, Taxi and The Fresh Prince are missing from the ranking on purpose. These shows were fully scored, but on
+            Yes, The Simpsons, Taxi and The Fresh Prince are missing from the ranking on purpose. These shows were fully scored, but on
             our earlier model, so their numbers aren’t comparable with the list above and they stay unranked until
-            they are rescored. Friends, Sunny, Community and Curb gained 7 to 14 points when they moved to the
+            they are rescored. Friends, Sunny, Community, Curb and Futurama gained 7 to 17 points when they moved to the
             current model; applied here, that puts {sortedPending.map(s => `${s.name.replace(/^The /, '')} at ${estimateText(s.humor_index)}`).join(', ')}.
             Estimates, not scores.
           </p>

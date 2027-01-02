@@ -4,192 +4,312 @@
   "season": 2,
   "episode_number": 2,
   "title": "Mars University",
-  "humor_index": 76.1,
-  "jpm": 2.64,
-  "avg_craft": 6.95,
-  "avg_impact": 6.58,
-  "total_jokes": 58,
-  "war": 44.4,
-  "dominant_joke_types": "[\"character_comedy\", \"setup_punchline\", \"absurdist\"]",
-  "standout_joke_ids": "[8, 13, 47]",
+  "humor_index": 92.1,
+  "jpm": 3.73,
+  "avg_craft": 7.42,
+  "avg_impact": 7.23,
+  "total_jokes": 82,
+  "war": 108.7,
+  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"setup_punchline\"]",
+  "standout_joke_ids": "[61, 82, 12]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "- What field? - I don't care. The pay's the same.",
+      "text": "Who's it for? \u2014 Me. Another job well done.",
       "characters": [
-        "Professor",
-        "Fry"
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Fry asks who the special delivery is for, implying a customer",
+      "punchline": "The Professor says 'Me,' and Fry celebrates as if completing a job \u2014 having done nothing yet",
+      "craft_total": 7.81,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect economy \u2014 three words do all the work. Fry's enthusiasm for minimal effort is core character comedy, and 'another job well done' is a great deadpan punchline that only works because of his established laziness."
+    },
+    {
+      "index": 2,
+      "text": "What field? \u2014 I don't care. The pay's the same.",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Professor mentions Nobel Prize experiment, Fry asks what field",
-      "punchline": "Fry's indifference to academic achievement, only caring about pay",
-      "craft_total": 7.04,
-      "impact_score": 6.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect character moment - Fry's blue-collar indifference to prestige is both funny and character-defining"
-    },
-    {
-      "index": 2,
-      "text": "Much like Utah. But unlike Utah, it was eventually made livable...",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "observational",
-        "setup_punchline"
-      ],
-      "setup": "Mars described as dreary, uninhabitable wasteland",
-      "punchline": "Comparing it to Utah, then saying Mars improved but implying Utah didn't",
-      "craft_total": 6.91,
-      "impact_score": 6.67,
-      "quotability": 8.0,
+      "setup": "Fry asks what field the Nobel Prize experiment is in, implying curiosity about the science",
+      "punchline": "The Professor reveals total indifference \u2014 it's purely mercenary, not intellectual",
+      "craft_total": 8.01,
+      "impact_score": 7.67,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Futurama geographic burn with perfect structure - setup Utah comparison, then twist the knife"
+      "explanation": "Sharp and deeply character-specific \u2014 the Professor's disinterest in the actual science while chasing prestige/money is a great satirical jab at academia. Economy is excellent; the punchline lands in five words. Justifies the 8+ craft score because it's both funny and characterful in a way that couldn't belong to any other character."
     },
     {
       "index": 3,
-      "text": "They planted traditional college foliage: ivy, trees, hemp.",
+      "text": "In those days, Mars was just a dreary, uninhabitable wasteland. Much like Utah.",
       "characters": [
-        "Professor"
+        "Professor Farnsworth"
       ],
       "joke_types": [
-        "setup_punchline",
-        "observational"
+        "observational",
+        "deadpan_understatement"
       ],
-      "setup": "Traditional college foliage being planted",
-      "punchline": "Hemp casually included as 'traditional' college plant",
-      "craft_total": 5.96,
-      "impact_score": 5.83,
-      "quotability": 6.5,
+      "setup": "Farnsworth gives a straight historical lecture about Mars being uninhabitable",
+      "punchline": "He casually equates Mars to Utah as if the comparison is factual and obvious",
+      "craft_total": 6.78,
+      "impact_score": 6.67,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good list joke with hemp as the unexpected third item, though fairly predictable"
+      "explanation": "Classic Futurama joke structure: straight expository delivery undercut by an absurd geographic insult. The Utah joke is a well-worn target but the deadpan delivery in a sci-fi context elevates it. Good economy and structure."
     },
     {
       "index": 4,
-      "text": "- What was your minor? - Robo-American Studies.",
+      "text": "They planted traditional college foliage: ivy, trees, hemp.",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Farnsworth lists traditional college plants in a formal tone \u2014 ivy, trees...",
+      "punchline": "...hemp, delivered as equally mundane and expected",
+      "craft_total": 6.83,
+      "impact_score": 6.5,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Rule-of-three joke with a good kicker. The deadpan listing structure is well-executed, and including hemp as a 'traditional' planting normalizes it in a way that gets the laugh without being obvious. Economical and clean."
+    },
+    {
+      "index": 5,
+      "text": "There's a chapter of my old robot fraternity, Epsilon Rho Rho. You went to college? Of course. I went to bending college. Majored in Bending.",
+      "characters": [
+        "Bender",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Bender spots his old fraternity and reveals he went to college",
+      "punchline": "He went to 'Bending College' and majored in 'Bending' \u2014 a perfectly circular, single-minded curriculum",
+      "craft_total": 7.66,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect character integration \u2014 of course Bender's entire academic career was about bending. The reveal that the entire educational system mirrors the specificity of his function is funny and world-building. The minor in Robo-American Studies is the cherry on top."
+    },
+    {
+      "index": 6,
+      "text": "What was your minor? \u2014 Robo-American Studies.",
       "characters": [
         "Fry",
         "Bender"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "absurdist"
+        "setup_punchline",
+        "character_comedy"
       ],
-      "setup": "Bender majored in Bending at college",
-      "punchline": "His minor was 'Robo-American Studies' - a play on ethnic studies programs",
-      "craft_total": 7.63,
+      "setup": "Fry asks about Bender's academic minor, expecting something equally absurd",
+      "punchline": "Robo-American Studies \u2014 a parody of ethnic studies programs applied to robots, delivered matter-of-factly",
+      "craft_total": 7.7,
       "impact_score": 7.17,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Brilliant worldbuilding joke - takes real academic concept and makes it robot-specific with perfect economy"
+      "explanation": "Sharp satirical jab at academic identity politics translated into robot culture. Three words do serious comedic work. The specificity of the parody (Robo-AMERICAN Studies) is clever and original."
     },
     {
-      "index": 5,
-      "text": "- Close enough. Come on in. - Thanks! Here's your finger back.",
+      "index": 7,
+      "text": "Are you the moose-head fumigator? No. Actually, I'm an Epsilon from way back.",
+      "characters": [
+        "Bender",
+        "Frat Robot"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "absurdist"
+      ],
+      "setup": "Bender knocks on the frat door and is asked an absurd, specific question",
+      "punchline": "The frat house apparently needs a moose-head fumigator regularly enough to expect one at the door",
+      "craft_total": 6.58,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good absurdist detail \u2014 implies a whole world of gross frat-house chaos from one specific question. Slight on character integration but functions as world-building comedy."
+    },
+    {
+      "index": 8,
+      "text": "Thanks! Here's your finger back.",
+      "characters": [
+        "Bender",
+        "Frat Robot"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "physical_slapstick"
+      ],
+      "setup": "Bender is let into the frat; a handshake apparently took place off-screen",
+      "punchline": "He casually returns a severed robot finger, implying the handshake tore it off",
+      "craft_total": 7.4,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Classic Futurama throwaway: a dark physical gag delivered with zero acknowledgment. The casualness is the whole joke. Rewatch bonus because the visual of actually handing back a finger is funnier than the line alone."
+    },
+    {
+      "index": 9,
+      "text": "Mate in 143 moves. Oh, pooh! You win again! Uh-oh! Nerds!",
+      "characters": [
+        "Oily",
+        "Fat-Bot",
+        "Bender"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Bender enters what should be the coolest frat and finds robots playing hyper-advanced chess",
+      "punchline": "Bender's immediate lame-nerd assessment ('Uh-oh! Nerds!') despite the extreme chess being their version of cool",
+      "craft_total": 7.07,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Mate in 143 moves' is a great absurdist detail \u2014 chess so advanced it's their version of partying. Bender's reflexive social-status panic is true to character. The pacing from advanced-chess enthusiasm to 'Uh-oh! Nerds!' is tight."
+    },
+    {
+      "index": 10,
+      "text": "I'm Gearshift, chapter president. This is Oily, and this here is Fat-Bot. \u2014 You're losers.",
       "characters": [
         "Gearshift",
         "Bender"
       ],
       "joke_types": [
-        "absurdist",
-        "visual_gag"
-      ],
-      "setup": "Bender being mistaken for moose-head fumigator",
-      "punchline": "Casually returning someone's finger like it's normal",
-      "craft_total": 6.77,
-      "impact_score": 6.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Great throwaway gag - implies Bender did something terrible off-screen but treats it casually"
-    },
-    {
-      "index": 6,
-      "text": "Uh-oh! Nerds!",
-      "characters": [
-        "Gearshift"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
+        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Robot fraternity playing chess",
-      "punchline": "Robots calling each other nerds despite being the nerdiest possible activity",
-      "craft_total": 6.71,
-      "impact_score": 6.17,
-      "quotability": 5.0,
+      "setup": "Gearshift introduces the fraternity members formally",
+      "punchline": "Bender's immediate, brutal social dismissal with zero social grace",
+      "craft_total": 7.07,
+      "impact_score": 6.67,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Nice irony of nerdy robots being embarrassed by their nerdiness, though predictable"
+      "explanation": "Very Bender \u2014 his complete inability to perform social niceties is core character comedy. The brutality is the punchline, and 'You're losers' is delivered with the same neutral affect as returning a finger."
     },
     {
-      "index": 7,
-      "text": "...and crammed 58 humans into a phone booth.",
+      "index": 11,
+      "text": "One night you drank a keg, streaked across campus, and crammed 58 humans into a phone booth.",
       "characters": [
         "Gearshift"
       ],
       "joke_types": [
-        "absurdist",
-        "escalation"
+        "escalation",
+        "absurdist"
       ],
-      "setup": "Recounting Bender's legendary college antics",
-      "punchline": "Absurdly high number of humans crammed in phone booth",
-      "craft_total": 7.26,
-      "impact_score": 6.75,
-      "quotability": 6.0,
+      "setup": "Gearshift reveals Bender is a legend at the fraternity",
+      "punchline": "His legendary deeds escalate from normal frat behavior to the absurd specificity of '58 humans in a phone booth'",
+      "craft_total": 7.44,
+      "impact_score": 7.17,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation of college pranks with robot-level absurdity"
+      "explanation": "Good escalation \u2014 keg, streak, then the genuinely specific '58 humans in a phone booth' as a callback to the classic college stunt inflated to absurd scale. The specificity of 58 is key."
     },
     {
-      "index": 8,
+      "index": 12,
       "text": "Yeah, well, a lot of them were children.",
       "characters": [
         "Bender"
       ],
       "joke_types": [
         "dark_subversive",
-        "character_comedy"
+        "deadpan_understatement"
       ],
-      "setup": "58 humans in phone booth sounds impossible",
-      "punchline": "Bender's casual justification that children are smaller",
-      "craft_total": 8.2,
-      "impact_score": 8.0,
-      "quotability": 8.5,
+      "setup": "Gearshift praises the phone booth stunt as legendary",
+      "punchline": "Bender deflects the praise by clarifying it was easier because many were children \u2014 a dark non-sequitur that makes it worse",
+      "craft_total": 8.66,
+      "impact_score": 8.67,
+      "quotability": 9.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Bender moment - casually dark justification delivered with complete nonchalance. Peak character writing."
+      "explanation": "One of the best jokes in the episode. The structure is perfect: Bender accepts the praise, then immediately undermines it in a way that makes the original act MORE disturbing while he thinks he's being humble. 'A lot of them were children' as a breezy clarification is both dark and deeply character-specific. Five words. This is exactly what 8+ looks like \u2014 it couldn't come from any other character, it's perfectly economical, and the dark subversion is earned by the setup."
     },
     {
-      "index": 9,
+      "index": 13,
       "text": "Even Hillel has better parties.",
       "characters": [
         "Gearshift"
       ],
       "joke_types": [
         "observational",
-        "setup_punchline"
+        "irony_sarcasm"
       ],
-      "setup": "Robot fraternity being the lamest on campus",
-      "punchline": "Being outdone by Jewish student organization known for being quiet/studious",
-      "craft_total": 6.37,
-      "impact_score": 6.0,
-      "quotability": 6.0,
+      "setup": "Gearshift explains the frat is the lamest on campus",
+      "punchline": "The reference point for 'even lamer' is Hillel \u2014 the Jewish student organization, known more for intellectual events than parties",
+      "craft_total": 6.7,
+      "impact_score": 6.67,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good college reference joke playing on Hillel's reputation for being academic rather than party-focused"
+      "explanation": "Smart in-joke that works because it's self-deprecating toward a recognizable campus institution without being mean-spirited. Good economy, plays to a specific audience, and the specificity elevates it above generic nerd-frat jokes."
     },
     {
-      "index": 10,
+      "index": 14,
+      "text": "Okay, but I'll need ten kegs of beer, a continuous 'Louie, Louie' tape, and a regulation two-story panty-raid ladder.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Bender agrees to teach them to be cool",
+      "punchline": "His list of requirements escalates from generic frat needs to the hyper-specific 'regulation two-story panty-raid ladder' \u2014 implying this is an official piece of equipment with standards",
+      "craft_total": 7.32,
+      "impact_score": 6.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The rule-of-three structure works well, with the third item being the standout. 'Regulation two-story' implies institutional standards for panty-raiding, which is the kind of absurdist world-building Futurama excels at."
+    },
+    {
+      "index": 15,
+      "text": "Step right up! Who wants to learn physics? Keep your hands inside the car at all times.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "absurdist"
+      ],
+      "setup": "Flashback to Fry's college days, implying a traditional academic lecture",
+      "punchline": "The physics class is apparently a roller coaster ride \u2014 'keep your hands inside the car' is a safety instruction, not an academic one",
+      "craft_total": 7.27,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good visual-gag setup inferred from text \u2014 Coney Island College as a literal amusement park college is a fun absurdist world detail. The juxtaposition of academic language with theme park instructions is well-executed."
+    },
+    {
+      "index": 16,
       "text": "Good old Coney Island College. Go Whitefish!",
       "characters": [
         "Fry"
@@ -198,628 +318,770 @@
         "absurdist",
         "character_comedy"
       ],
-      "setup": "Fry reminiscing about college",
-      "punchline": "Nonsensical college name and mascot",
-      "craft_total": 6.42,
-      "impact_score": 5.67,
-      "quotability": 6.0,
+      "setup": "Fry reminisces about his college \u2014 the audience expects a normal university",
+      "punchline": "It's Coney Island College, with a school mascot of 'Whitefish' \u2014 a fish sold at Coney Island delis",
+      "craft_total": 7.31,
+      "impact_score": 6.75,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Random absurdity that fits Fry's character but lacks strong comedic structure"
+      "explanation": "Perfect character moment \u2014 of course Fry went to the most low-prestige 'college' imaginable. The mascot 'Whitefish' is a specific, earned choice that rewards anyone familiar with Coney Island food culture. Very economical."
     },
     {
-      "index": 11,
+      "index": 17,
+      "text": "Read it and weep. I'm a certified college dropout.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth implies Fry isn't educated; Fry pushes back confidently",
+      "punchline": "His proof of education is his dropout status, which he presents as a credential",
+      "craft_total": 7.46,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry character joke \u2014 his obliviousness to the irony of presenting 'college dropout' as a credential is perfectly in character. 'Read it and weep' confidence against a flimsy claim is the right comedic energy."
+    },
+    {
+      "index": 18,
       "text": "Everyone knows 20th-century colleges were really expensive daycare centers.",
       "characters": [
-        "Amy"
+        "Fry"
       ],
       "joke_types": [
         "observational",
-        "setup_punchline"
+        "irony_sarcasm"
       ],
-      "setup": "Fry showing off his college dropout certificate",
-      "punchline": "Dismissing 20th century higher education as just expensive daycare",
-      "craft_total": 7.03,
-      "impact_score": 7.0,
-      "quotability": 7.5,
+      "setup": "Fry defends 20th-century education",
+      "punchline": "He inadvertently makes the opposing argument by calling his own colleges 'expensive daycare centers'",
+      "craft_total": 7.25,
+      "impact_score": 7.17,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Sharp satirical observation about higher education that feels contemporary and biting"
+      "explanation": "Fry accidentally endorses the criticism while trying to rebut it \u2014 a classic Fry move. The 'expensive daycare' line is also a sharp satire of real criticism of modern universities that lands even harder because Fry thinks it's a defense."
     },
     {
-      "index": 12,
+      "index": 19,
+      "text": "True. By current academic standards, you're a mere high-school dropout.",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "irony_sarcasm"
+      ],
+      "setup": "Farnsworth agrees with Fry's self-deprecating admission about 20th-century education",
+      "punchline": "He agrees entirely and delivers the kicker \u2014 Fry's 'college dropout' credential is actually worse than a high school dropout",
+      "craft_total": 7.44,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good payoff to Fry's setup. The escalation of Fry's humiliation \u2014 from 'college dropout' to 'worse than high school dropout' \u2014 is structurally clean and uses Farnsworth's clinical detachment well."
+    },
+    {
+      "index": 20,
+      "text": "By God, I'll enroll at Mars University and drop out all over again!",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Fry is offended by the implication he's not credentialed",
+      "punchline": "His solution is to re-earn the dropout status \u2014 his goal is to drop out, not graduate",
+      "craft_total": 8.33,
+      "impact_score": 8.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the best jokes in the episode. The absurdist logic is airtight \u2014 by the rules of the world established in the previous three jokes, Fry's decision to drop out 'all over again' is completely logical from his perspective. It's also the episode's premise-setter in one line. Highly quotable, perfectly economical, and deeply character-specific. The phrase 'all over again' is the precision word choice that makes it sing."
+    },
+    {
+      "index": 21,
+      "text": "You won't last two weeks. \u2014 Thanks for believing in me.",
+      "characters": [
+        "Professor Farnsworth",
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Farnsworth predicts Fry will fail",
+      "punchline": "Fry interprets the insult as encouragement \u2014 his obliviousness is played completely straight",
+      "craft_total": 7.24,
+      "impact_score": 6.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Fry obliviousness \u2014 the joke is his complete misreading of social cues. Well-worn structure (misinterpreted insult) but executed efficiently and with character specificity."
+    },
+    {
+      "index": 22,
+      "text": "Classmate! What you taking? \u2014 I don't know. What are you teaching?",
+      "characters": [
+        "Fry",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Fry approaches a classmate to register for courses",
+      "punchline": "The 'classmate' is Farnsworth, and their mutual uncertainty (Fry doesn't know what to take, Farnsworth doesn't know what he teaches) creates a perfect mirror absurdity",
+      "craft_total": 7.47,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Elegant joke structure \u2014 Fry and Farnsworth mirror each other perfectly in their cluelessness. The student doesn't know what to take, the professor doesn't know what he teaches. Tight and economical."
+    },
+    {
+      "index": 23,
+      "text": "Same thing I teach every semester: math of quantum neutrino fields. I made it up so no student would dare take it.",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Farnsworth reveals his regular course offering",
+      "punchline": "He invented a deliberately impenetrable subject specifically to avoid having to teach",
+      "craft_total": 8.25,
+      "impact_score": 8.25,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Genuinely excellent academia satire that's also perfect Farnsworth character work. The idea that a professor would invent a fake subject to avoid teaching is both a sharp institutional critique and totally believable for this character. The reveal structure is clean, and 'I made it up so no student would dare take it' is a highly quotable, airtight line. Earns its 8."
+    },
+    {
+      "index": 24,
       "text": "Math of wonton burrito meals. I'll be there!",
       "characters": [
         "Fry"
       ],
       "joke_types": [
-        "wordplay_pun",
+        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Professor says 'quantum neutrino fields'",
-      "punchline": "Fry hears it as 'wonton burrito meals'",
-      "craft_total": 6.97,
-      "impact_score": 6.5,
-      "quotability": 7.0,
+      "setup": "Farnsworth says the course name 'math of quantum neutrino fields' hoping Fry won't sign up",
+      "punchline": "Fry mishears it as a food-related course and immediately signs up \u2014 his obliviousness defeats the Professor's scheme",
+      "craft_total": 8.16,
+      "impact_score": 8.17,
+      "quotability": 8.0,
       "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Classic Fry mishearing that's both character-appropriate and actually sounds plausible"
+      "is_callback": 1,
+      "explanation": "Perfect payoff to the previous joke. Fry's mishearing of the course name as food ('wonton burrito meals') is both a great sound-alike joke and completely in character. The irony that the Professor's scheme to avoid students is undone by the one student too dumb to understand what he's signing up for is structurally elegant. Earns its 8."
     },
     {
-      "index": 13,
+      "index": 25,
       "text": "Please, I don't know how to teach. I'm a professor.",
       "characters": [
-        "Professor"
+        "Professor Farnsworth"
       ],
       "joke_types": [
-        "observational",
-        "irony_sarcasm"
+        "irony_sarcasm",
+        "observational"
       ],
-      "setup": "Fry eager to take the professor's class",
-      "punchline": "Professor admitting professors don't actually know how to teach",
-      "craft_total": 8.08,
-      "impact_score": 8.0,
-      "quotability": 8.5,
+      "setup": "Fry insists on taking the class",
+      "punchline": "Farnsworth's protest is that he can't teach \u2014 and frames being a professor as the REASON he can't, not despite it",
+      "craft_total": 8.36,
+      "impact_score": 8.5,
+      "quotability": 9.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliant academic satire with perfect economy - captures the reality of research vs teaching in higher ed"
+      "explanation": "One of the sharpest one-liners in the episode. Nine words, devastating institutional satire. The logic inversion \u2014 'I'm a professor' as the reason for incompetence rather than competence \u2014 is perfectly constructed and deeply quotable. This kind of compressed irony is what Futurama writing does at its best. Earns the high craft score."
     },
     {
-      "index": 14,
-      "text": "Bingo! - Oh, mama!",
+      "index": 26,
+      "text": "Bingo! \u2014 Oh, mama! / Someone's been a bad computer.",
       "characters": [
-        "Bender",
-        "Fat-Bot"
+        "Bender"
       ],
       "joke_types": [
         "visual_gag",
-        "absurdist"
+        "character_comedy"
       ],
-      "setup": "Robots presumably looking at something exciting",
-      "punchline": "Robots getting excited about something mundane (implied to be bingo)",
-      "craft_total": 5.97,
-      "impact_score": 5.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
+      "setup": "Robot House frat party \u2014 Bender finds something on a computer screen",
+      "punchline": "The dialogue implies Bender is leering at computer pornography at the frat party, delivered with his signature sleazy enthusiasm",
+      "craft_total": 5.99,
+      "impact_score": 5.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Weak visual gag that's hard to parse from transcript alone"
+      "explanation": "Functional visual/innuendo gag that works better on screen than in transcript. Bender's reaction is in character but the joke relies heavily on the visual. Mid-tier execution."
     },
     {
-      "index": 15,
-      "text": "Oh, yeah. Someone's been a bad computer.",
+      "index": 27,
+      "text": "I say! You've damaged our servants' quarters. And our servants!",
       "characters": [
-        "Bender"
+        "Chet"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Robot House has apparently crashed something into a rival frat's property",
+      "punchline": "The posh rival's complaint escalates from property damage to also casually mentioning servants were hurt \u2014 servants being an afterthought",
+      "craft_total": 7.33,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good class-satire joke \u2014 the casual inclusion of 'and our servants' as an afterthought reveals how Chet's class sees people as property. The escalation structure (servants' quarters... and servants!) is clean."
+    },
+    {
+      "index": 28,
+      "text": "This time, Robot House has gone too far!",
+      "characters": [
+        "Dean"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "The Dean reacts to Robot House's latest misdeed",
+      "punchline": "The 'gone too far' formula implies this is a running pattern \u2014 establishing the Dean as the perpetual authority foil",
+      "craft_total": 6.16,
+      "impact_score": 5.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Setup for the Dean as a running-gag character. Functional rather than inspired \u2014 it's a recognizable Animal House archetype being installed."
+    },
+    {
+      "index": 29,
+      "text": "Come on in, roomie! \u2014 [Guenter the monkey crashes through the wall / ceiling] \u2014 What the-? \u2014 I call top bunk!",
+      "characters": [
+        "Fry",
+        "Guenter"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "physical_slapstick"
+      ],
+      "setup": "Fry eagerly invites his new roommate in",
+      "punchline": "His roommate is a monkey who crashes in dramatically and immediately claims top bunk \u2014 the monkey's first priority is bunk real estate",
+      "craft_total": 7.63,
+      "impact_score": 7.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The monkey-roommate reveal is well-executed: the slapstick entrance followed immediately by the mundane bunk dispute. 'I call top bunk' as a talking monkey's first priority is a funny subversion of what you'd expect."
+    },
+    {
+      "index": 30,
+      "text": "Look to your left, then to your right, then in nine other directions. One of the 12 of you won't pass this class.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Classic 'look left, look right' college speech implying high failure rate",
+      "punchline": "'Then in nine other directions' \u2014 a 3D/alien classroom joke implying beings who can look in more than two directions; the 1-in-12 failure rate also updates the math",
+      "craft_total": 7.56,
+      "impact_score": 7.25,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Genuinely clever Futurama joke \u2014 the 'look left and right' clich\u00e9 is updated for a future classroom where beings can look in multiple spatial dimensions. The '1 in 12' fail rate follows naturally. This is the show operating at its best: taking a familiar format and extrapolating it into the future with internal logic."
+    },
+    {
+      "index": 31,
+      "text": "Boring. Let's hear about Walter Mondale already.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Fry is in a 20th-century history class \u2014 the subject he actually knows",
+      "punchline": "He heckles the professor to skip to Walter Mondale \u2014 an obscure, non-exciting historical figure whose name choice implies this is the peak of Fry's historical interest",
+      "craft_total": 7.08,
+      "impact_score": 6.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Walter Mondale is a funny choice \u2014 not a glamorous historical figure by any measure. The joke is that Fry's historical knowledge peaks at a one-term Democratic presidential candidate from 1984. Good character specificity."
+    },
+    {
+      "index": 32,
+      "text": "Hey, dean, nice-looking model. \u2014 You keep away from it!",
+      "characters": [
+        "Bender",
+        "Dean"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Bender spots the Dean's prized model ship in his office",
+      "punchline": "The Dean's immediate panicked protectiveness signals both his attachment to it and his well-founded fear of Bender \u2014 the model will obviously be destroyed later",
+      "craft_total": 7.22,
+      "impact_score": 7.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Classic Chekhov's gun comedy setup \u2014 the audience knows the model will be destroyed before the episode ends. The Dean's foreshadowing panic earns rewatch bonus because you can see the punchline being loaded."
+    },
+    {
+      "index": 33,
+      "text": "Hey, dean, nice-looking model. \u2014 You keep away from it!",
+      "characters": [
+        "Bender",
+        "Dean Vernon"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Bender, upon seeing the dean's model ship, compliments it",
+      "punchline": "The dean's panicked 'You keep away from it!' reveals he already fears Bender specifically will destroy it \u2014 foreshadowing its eventual fate",
+      "craft_total": 7.16,
+      "impact_score": 6.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good foreshadowing beat that works on rewatch. The dean's specific fear of Bender near the model is a compact character-driven joke."
+    },
+    {
+      "index": 34,
+      "text": "Whenever a fire alarm is pulled, it's Robot House. When the campus liquor store's looted, Robot House. When a human corpse is desecrated\u2014",
+      "characters": [
+        "Dean"
+      ],
+      "joke_types": [
+        "escalation",
+        "dark_subversive"
+      ],
+      "setup": "The Dean lists Robot House's infractions in escalating order",
+      "punchline": "The escalation from fire alarms to liquor store looting to human corpse desecration \u2014 the third item is a sharp jump in darkness that gets cut off before it can even be explained",
+      "craft_total": 7.99,
+      "impact_score": 8.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Excellent escalation structure. The list goes from mundane mischief to something much darker, and the interruption before the corpse incident is explained is perfectly timed \u2014 the audience's imagination fills in something worse than anything stated. 'I can explain that' makes it funnier."
+    },
+    {
+      "index": 35,
+      "text": "From this day forth, Robot House is on dodecatupple-secret probation!",
+      "characters": [
+        "Dean"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "absurdist"
+      ],
+      "setup": "Animal House reference \u2014 'double-secret probation' is a famous line from the movie",
+      "punchline": "The Dean inflates 'double' to 'dodecatupple' (twelve times) \u2014 a portmanteau of 'dodeca' (twelve) and the Animal House phrase, escalating the absurdity while parodying the original",
+      "craft_total": 7.03,
+      "impact_score": 6.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Smart parody that earns its wordplay \u2014 'dodecatupple' is an actual mathematical construction (not a random made-up word), making it funnier for viewers who catch it. Rewards nerd viewers while still working as a simple Animal House reference escalation for everyone else."
+    },
+    {
+      "index": 36,
+      "text": "No fair! \u2014 My mom is gonna kill me!",
+      "characters": [
+        "Gearshift",
+        "Oily"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Robot House receives severe punishment",
+      "punchline": "Their reactions are childlike \u2014 'No fair!' and 'My mom is gonna kill me!' \u2014 contrasting with the severity of their actual offenses (corpse desecration)",
+      "craft_total": 7.2,
+      "impact_score": 7.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good juxtaposition \u2014 the contrast between their actually dark offenses and their childish/mundane reactions is funny. 'My mom is gonna kill me' after corpse desecration is a solid dark juxtaposition joke."
+    },
+    {
+      "index": 37,
+      "text": "No fair! \u2014 My mom is gonna kill me!",
+      "characters": [
+        "Robot House members"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Robot House receives their probation sentence",
+      "punchline": "One robot is upset about their mom finding out \u2014 robots having moms who will punish them for bad behavior",
+      "craft_total": 6.25,
+      "impact_score": 5.75,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Mild joke \u2014 robots as college students behaving like actual college students is the premise the episode is running on. The 'my mom' line is functional but not especially sharp."
+    },
+    {
+      "index": 38,
+      "text": "Fat-Bot eats the Dean's model ship while saying 'When I get nervous, I get hungry.'",
+      "characters": [
+        "Fat-Bot",
+        "Dean"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "character_comedy"
+      ],
+      "setup": "The Dean retreats to his model ship for sanity; Robot House's exit is interrupted",
+      "punchline": "Fat-Bot eats the model ship \u2014 the Chekhov's gun is fired \u2014 and excuses it with 'When I get nervous, I get hungry'",
+      "craft_total": 7.38,
+      "impact_score": 7.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Satisfying payoff to the model ship setup. Fat-Bot's one-character trait (eating) is used cleverly here. The Dean's horror is the real laugh, though the transcript undersells it. Rewatch bonus because you see the setup clearly on first watch."
+    },
+    {
+      "index": 39,
+      "text": "Chrissy, we seem to be hitting it off. If you're free, might I escort you to a kegger? \u2014 Not even if you were the last man on Mars.",
+      "characters": [
+        "Fry",
+        "Chrissy"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "irony_sarcasm"
+      ],
+      "setup": "Fry hits on a human student named Chrissy using an awkwardly formal pickup line",
+      "punchline": "She delivers the classic 'last man on earth' rejection \u2014 but upgrades it to 'last man on Mars' for the setting",
+      "craft_total": 7.11,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Simple but well-placed joke. The 'last man on Mars' update of the clich\u00e9 is a small but smart world-building joke \u2014 the show consistently does this kind of thing. Fry's formal, awkward pickup line ('might I escort you') is good character work."
+    },
+    {
+      "index": 40,
+      "text": "Hey! You like bananas? ... I got her number! How do you like them bananas?",
+      "characters": [
+        "Guenter"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Guenter (the intelligent monkey) flirts with Chrissy immediately after Fry's rejection",
+      "punchline": "The monkey succeeds where Fry failed by offering a banana \u2014 and his celebration ('how do you like them bananas?') is a perfect double-meaning idiom",
+      "craft_total": 7.7,
+      "impact_score": 7.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the best jokes in the episode. The layering is exceptional: (1) the monkey succeeds where the human failed, (2) he succeeds using monkey behavior (bananas), (3) his triumphant catchphrase 'how do you like them bananas?' is a perfect idiom that works both literally (he used bananas) and figuratively (a victory boast). Character-specific, structurally elegant, and highly quotable. Earns the 8+ comfortably."
+    },
+    {
+      "index": 41,
+      "text": "Therefore, by process of elimination, the electron must taste like grapeade.",
+      "characters": [
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "absurdist",
         "character_comedy"
       ],
-      "setup": "Context unclear from transcript",
-      "punchline": "Bender talking dirty to a computer",
-      "craft_total": 6.33,
-      "impact_score": 6.25,
-      "quotability": 5.0,
+      "setup": "Farnsworth attempts to teach the class of one (Fry, who is absent/late)",
+      "punchline": "His scientific conclusion \u2014 that electrons taste like grapeade \u2014 delivered with academic gravitas as a lecture conclusion",
+      "craft_total": 7.81,
+      "impact_score": 7.5,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Character-appropriate but relies on sexual innuendo without clear setup"
+      "explanation": "Classic Futurama absurdism \u2014 a rigorous-sounding logical conclusion ('process of elimination') delivering a completely nonsensical result ('taste like grapeade'). The specificity of 'grapeade' over just 'grape' is a nice comic detail."
     },
     {
-      "index": 16,
-      "text": "I say! You've damaged our servants' quarters. And our servants!",
+      "index": 42,
+      "text": "Sorry. I overslept. \u2014 Until 5 p.m.? \u2014 That monkey kept me up all night with his constant thinking.",
       "characters": [
-        "Snooty fraternity member"
+        "Fry",
+        "Professor Farnsworth"
       ],
       "joke_types": [
-        "escalation",
-        "character_comedy"
+        "character_comedy",
+        "absurdist"
       ],
-      "setup": "Complaining about property damage",
-      "punchline": "Treating servant injury as an afterthought to property damage",
-      "craft_total": 7.02,
-      "impact_score": 6.25,
-      "quotability": 6.0,
+      "setup": "Fry arrives extremely late to class",
+      "punchline": "He blames the monkey's 'constant thinking' for keeping him awake \u2014 an absurd complaint that inverts normal noise complaints",
+      "craft_total": 7.68,
+      "impact_score": 7.67,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character moment showing upper-class callousness through priority ordering"
+      "explanation": "Very good joke. The escalation from 'I overslept' to '5 p.m.' to 'constant thinking kept me up' subverts the standard noise-complaint structure perfectly. The image of thinking being audibly disturbing is a strong absurdist concept that also characterizes Fry's anti-intellectualism."
     },
     {
-      "index": 17,
-      "text": "This time, Robot House has gone too far!",
-      "characters": [
-        "Dean Vernon"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "escalation"
-      ],
-      "setup": "Damage to servants' quarters",
-      "punchline": "Dean's dramatic declaration about Robot House",
-      "craft_total": 6.21,
-      "impact_score": 5.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Standard authority figure reaction, sets up Animal House parody"
-    },
-    {
-      "index": 18,
-      "text": "Cheese it!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Getting caught by authority",
-      "punchline": "Bender's signature 'run away' phrase",
-      "craft_total": 6.53,
-      "impact_score": 5.75,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Character consistency callback that works in context"
-    },
-    {
-      "index": 19,
-      "text": "Brilliant deduction! You're a credit to your species.",
-      "characters": [
-        "Guenter"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Fry stating the obvious that his roommate is a monkey",
-      "punchline": "Monkey sarcastically praising Fry's intelligence",
-      "craft_total": 7.0,
-      "impact_score": 6.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character introduction - establishes Guenter's intelligence and condescension"
-    },
-    {
-      "index": 20,
-      "text": "Oh, please, that's preposterous science-fiction mumbo-jumbo.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "meta_self_referential"
-      ],
-      "setup": "Being asked if monkey is genetically engineered",
-      "punchline": "Dismissing genetic engineering as sci-fi nonsense in a sci-fi show",
-      "craft_total": 7.47,
-      "impact_score": 7.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Meta joke about the show's own genre while setting up even more ridiculous explanation"
-    },
-    {
-      "index": 21,
-      "text": "You're wasting your breath. He didn't understand a word.",
-      "characters": [
-        "Guenter"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Professor explaining complex science",
-      "punchline": "Monkey insulting Fry's intelligence",
-      "craft_total": 6.86,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Continues establishing Guenter's superiority complex over Fry"
-    },
-    {
-      "index": 22,
-      "text": "I understood the word \"hat.\"",
+      "index": 43,
+      "text": "Thinking and thinking, trying to make me look idiotic.",
       "characters": [
         "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Fry complains about Guenter's disruptive thinking",
+      "punchline": "He accuses the monkey of 'trying to make him look idiotic' \u2014 when in fact Fry is doing that himself",
+      "craft_total": 7.23,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good extension of the previous joke. Fry's paranoia about being outshined by a monkey \u2014 presented as a conspiracy rather than his own deficiency \u2014 is perfect character work."
+    },
+    {
+      "index": 44,
+      "text": "Don't be jealous. Without his hat, he might be no more intelligent than you.",
+      "characters": [
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Guenter saying Fry understood nothing",
-      "punchline": "Fry's pathetic defense of understanding one simple word",
-      "craft_total": 7.12,
-      "impact_score": 7.0,
-      "quotability": 6.5,
+      "setup": "Fry complains about Guenter's intelligence",
+      "punchline": "Farnsworth's 'consolation' \u2014 without the hat, the monkey might be as dumb as Fry \u2014 is a devastating backhanded insult delivered with no malice",
+      "craft_total": 7.7,
+      "impact_score": 7.5,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Fry moment - simultaneously defending himself while confirming his stupidity"
+      "explanation": "Farnsworth's oblivious delivery of a profound insult is classic. The 'consolation' that Guenter might be 'no more intelligent than you' equates Fry's intelligence with a bare monkey, without even noticing the insult. Good character work."
     },
     {
-      "index": 23,
-      "text": "I prefer banana-flavored energy bars made from tofu.",
+      "index": 45,
+      "text": "If you don't stop fighting, I'll have you both neutered.",
       "characters": [
-        "Guenter"
+        "Professor Farnsworth"
       ],
       "joke_types": [
-        "character_comedy",
-        "absurdist"
+        "dark_subversive",
+        "character_comedy"
       ],
-      "setup": "Fry offering banana to monkey",
-      "punchline": "Pretentious alternative that defeats the purpose of a banana",
-      "craft_total": 7.23,
-      "impact_score": 6.67,
-      "quotability": 6.0,
+      "setup": "Farnsworth tries to settle the conflict between Fry and Guenter",
+      "punchline": "He threatens to neuter BOTH of them \u2014 treating Fry as equivalent to the monkey in terms of requiring animal control",
+      "craft_total": 7.93,
+      "impact_score": 7.83,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character work showing Guenter rejecting his nature for artificial sophistication"
+      "explanation": "Sharp, dark, and deeply character-specific. Farnsworth equating Fry to the monkey as equally in need of neutering is both a great insult and reveals his complete clinical detachment from humanity. Economical and highly quotable."
     },
     {
-      "index": 24,
-      "text": "Look to your left, then to your right, then in nine other directions.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "absurdist",
-        "setup_punchline"
-      ],
-      "setup": "Traditional 'look left and right' college warning",
-      "punchline": "Adding impossible 'nine other directions'",
-      "craft_total": 7.2,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation of familiar college trope with sci-fi twist"
-    },
-    {
-      "index": 25,
-      "text": "Boring. Let's hear about Walter Mondale already.",
-      "characters": [
-        "Student"
-      ],
-      "joke_types": [
-        "observational",
-        "absurdist"
-      ],
-      "setup": "20th century history class introduction",
-      "punchline": "Student eager to learn about famously boring politician",
-      "craft_total": 6.56,
-      "impact_score": 6.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good reference joke about Mondale's reputation for being dull"
-    },
-    {
-      "index": 26,
-      "text": "What do you call it? Lite Brite!",
+      "index": 46,
+      "text": "That'll show him. [Fry's reaction to neutering threat]",
       "characters": [
         "Fry"
       ],
       "joke_types": [
-        "character_comedy",
-        "misdirection"
+        "reaction_beat",
+        "character_comedy"
       ],
-      "setup": "Asked about 20th century broadcasting device",
-      "punchline": "Fry confidently wrong with toy name instead of television",
-      "craft_total": 7.07,
-      "impact_score": 6.83,
-      "quotability": 6.0,
+      "setup": "Farnsworth threatens to neuter both Fry and Guenter",
+      "punchline": "Fry's response implies he thinks the neutering threat only applies to Guenter \u2014 completely missing that he is included",
+      "craft_total": 7.5,
+      "impact_score": 7.25,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Fry wrong answer that sounds plausible in his mind"
+      "is_callback": 1,
+      "explanation": "Perfect tag to the neutering joke. Fry's obliviousness is so complete he celebrates a threat directed partly at him. 'That'll show him' as a reaction is three words that do maximum work."
     },
     {
-      "index": 27,
-      "text": "What I love about being dean... is the peace and quiet and the respect I receive.",
+      "index": 47,
+      "text": "I'm so glad we could admit Amy in exchange for your generous contribution.",
       "characters": [
-        "Dean Vernon"
+        "Dean",
+        "Amy's Parents"
       ],
       "joke_types": [
         "irony_sarcasm",
-        "setup_punchline"
+        "observational"
       ],
-      "setup": "Dean expressing satisfaction with his job",
-      "punchline": "Immediately interrupted by chaos, proving him wrong",
-      "craft_total": 6.53,
-      "impact_score": 6.0,
-      "quotability": 5.0,
+      "setup": "The Dean greets Amy's wealthy parents during Parents' Weekend",
+      "punchline": "He casually admits Amy bought her way in \u2014 the corruption is stated plainly to the parents' faces as if it's normal",
+      "craft_total": 7.08,
+      "impact_score": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Standard dramatic irony setup for immediate contradiction"
+      "explanation": "Good institutional satire about college admissions corruption, stated baldly rather than implied. The Dean's completely unashamed confession to the parents is funny in its directness."
     },
     {
-      "index": 28,
-      "text": "- When a human corpse is desecrated- - I can explain that.",
+      "index": 48,
+      "text": "Mom! Dad! What are you doing here? \u2014 This is so humiliating!",
       "characters": [
-        "Dean Vernon",
+        "Guenter"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "The Professor reveals a 'special surprise' for Parents' Weekend",
+      "punchline": "The surprise is Guenter's monkey parents arriving \u2014 Guenter is humiliated by his primitive family, a perfect inversion of human college embarrassment",
+      "craft_total": 7.7,
+      "impact_score": 7.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Strong visual/character moment \u2014 Guenter being humiliated by his monkey parents mirrors the universal human experience of parental embarrassment, but through the specific lens of his identity crisis. 'This is so humiliating!' from an intelligent monkey whose parents are swinging on chandeliers is both universal and totally unique to this character."
+    },
+    {
+      "index": 49,
+      "text": "Now these monkeys I like!",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Guenter is mortified by his monkey parents; Bender has been dismissive of Guenter",
+      "punchline": "Bender immediately prefers the primitive monkey parents over the intelligent Guenter \u2014 his social calculus values chaos over intelligence",
+      "craft_total": 7.45,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good quick joke. Bender's preference for the wild monkey parents over the intellectual Guenter is consistent with his character and delivers a sharp irony about what Bender values."
+    },
+    {
+      "index": 50,
+      "text": "What's that they're flinging at us? \u2014 Dear Lord! All over the dean!",
+      "characters": [
+        "Chet",
+        "Unnamed Character"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "dark_subversive"
+      ],
+      "setup": "Guenter's monkey parents are on the chandelier at Parents' Weekend",
+      "punchline": "The monkeys fling feces at the Dean \u2014 the transcript's 'dear Lord, all over the dean' implies the full visual gag",
+      "craft_total": 5.73,
+      "impact_score": 6.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Classic slapstick visual gag \u2014 the monkey feces moment is funnier as a visual than as dialogue. Impact is higher than craft because animated physical comedy rewards viewing. The setup is fairly telegraphed but executed well."
+    },
+    {
+      "index": 51,
+      "text": "Why don't you join your parents on the chandelier? I'll take a picture!",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Guenter is mortified by his parents' behavior",
+      "punchline": "Bender encourages Guenter to join his primitive parents and even offers documentation \u2014 his cruelty as enthusiasm",
+      "craft_total": 7.03,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Bender moment \u2014 his cruelty is delivered as genuine enthusiasm. Offering to take a picture is a great specific detail that shows Bender would enjoy documenting Guenter's humiliation."
+    },
+    {
+      "index": 52,
+      "text": "Let's take a road trip to Tijuana and get Fat-Bot some action!",
+      "characters": [
         "Bender"
       ],
       "joke_types": [
         "dark_subversive",
         "character_comedy"
       ],
-      "setup": "List of Robot House infractions escalating",
-      "punchline": "Bender casually claiming he can explain corpse desecration",
-      "craft_total": 7.62,
-      "impact_score": 7.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Bender moment - matter-of-fact about horrific acts, very character-specific"
-    },
-    {
-      "index": 29,
-      "text": "Robot House is on dodecatupple-secret probation!",
-      "characters": [
-        "Dean Vernon"
-      ],
-      "joke_types": [
-        "escalation",
-        "wordplay_pun"
-      ],
-      "setup": "Animal House reference to double-secret probation",
-      "punchline": "Escalating to mathematically absurd 'dodecatupple'",
-      "craft_total": 6.69,
-      "impact_score": 6.33,
-      "quotability": 7.0,
+      "setup": "The party is winding down at Robot House",
+      "punchline": "Bender suggests Tijuana for 'action' for Fat-Bot \u2014 implying robot prostitution tourism, delivered as an exciting road trip idea",
+      "craft_total": 6.94,
+      "impact_score": 6.83,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation of famous Animal House reference with sci-fi math terminology"
+      "explanation": "Good dark joke that also sets up the Fat-Bot epilogue card. Bender as enthusiastic corruptor of the nerd robots is consistent character work. Tijuana as the destination for robot debauchery is a funny specific choice."
     },
     {
-      "index": 30,
-      "text": "My mom is gonna kill me!",
+      "index": 53,
+      "text": "It's my first time. I'm really nervous.",
       "characters": [
         "Fat-Bot"
       ],
       "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Robots in trouble with authority",
-      "punchline": "Robot worried about disappointing his mother",
-      "craft_total": 6.47,
-      "impact_score": 6.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Humanizing robots with parental anxiety is mildly amusing"
-    },
-    {
-      "index": 31,
-      "text": "Fat-Bot! No!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "visual_gag",
+        "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Dean treasuring his model ship",
-      "punchline": "Fat-Bot presumably eating/destroying it",
-      "craft_total": 6.55,
-      "impact_score": 6.17,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Visual gag that's hard to evaluate from transcript, relies on character's eating habit"
-    },
-    {
-      "index": 32,
-      "text": "Not even if you were the last man on Mars.",
-      "characters": [
-        "Chrissy"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "wordplay_pun"
-      ],
-      "setup": "Guenter asking female student to kegger",
-      "punchline": "Classic rejection line modified for Mars setting",
-      "craft_total": 5.91,
-      "impact_score": 5.5,
+      "setup": "Bender proposes the Tijuana trip for Fat-Bot",
+      "punchline": "Fat-Bot's earnest, nervous response to robot sex tourism plays as innocent vulnerability against an obviously seedy context",
+      "craft_total": 7.23,
+      "impact_score": 6.83,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Standard phrase with location substitution, predictable but functional"
+      "explanation": "Good juxtaposition \u2014 Fat-Bot's naive nervousness against the implied debauchery. The innocence sells the dark joke. Pairs well with the later epilogue callback."
     },
     {
-      "index": 33,
-      "text": "I got her number! How do you like them bananas?",
+      "index": 54,
+      "text": "It may sound like an after-school special, but we learned who the real animal was today. \u2014 Peer pressure?",
       "characters": [
-        "Guenter"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Guenter celebrating getting a girl's number",
-      "punchline": "Using banana idiom while being an actual monkey",
-      "craft_total": 6.91,
-      "impact_score": 6.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character-specific pun - monkey using banana idiom with double meaning"
-    },
-    {
-      "index": 34,
-      "text": "I got her number! How do you like them bananas?",
-      "characters": [
-        "Guenter"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Guenter being rejected by girl",
-      "punchline": "Misinterpreting rejection as success, with banana pun",
-      "craft_total": 6.77,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character moment showing Guenter's social cluelessness despite intelligence"
-    },
-    {
-      "index": 35,
-      "text": "Therefore, by process of elimination... the electron must taste like grapeade.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "absurdist",
-        "setup_punchline"
-      ],
-      "setup": "Scientific reasoning process",
-      "punchline": "Completely nonsensical conclusion about electron flavor",
-      "craft_total": 7.16,
-      "impact_score": 6.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good Professor Farnsworth moment - scientific method leading to absurd conclusion"
-    },
-    {
-      "index": 36,
-      "text": "That monkey kept me up all night with his constant thinking.",
-      "characters": [
+        "Leela",
         "Fry"
       ],
       "joke_types": [
-        "absurdist",
-        "character_comedy"
+        "meta_self_referential",
+        "irony_sarcasm"
       ],
-      "setup": "Fry being late to class",
-      "punchline": "Complaining about roommate thinking too loudly",
-      "craft_total": 7.47,
-      "impact_score": 7.25,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant absurdist complaint that perfectly captures Fry's anti-intellectual nature"
-    },
-    {
-      "index": 37,
-      "text": "If you don't stop fighting, I'll have you both neutered.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "character_comedy"
-      ],
-      "setup": "Professor trying to stop Fry and Guenter's conflict",
-      "punchline": "Threatening to neuter them like pets",
-      "craft_total": 7.32,
-      "impact_score": 7.0,
+      "setup": "Leela delivers a sincere-sounding moral lesson about the Guenter situation",
+      "punchline": "Fry responds with 'Peer pressure?' \u2014 the most generic after-school-special lesson he can think of, missing the point entirely",
+      "craft_total": 7.23,
+      "impact_score": 6.67,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Dark but character-appropriate threat from mad scientist treating humans like lab animals"
+      "explanation": "Meta-joke that works on two levels: it acknowledges the show knows it's doing an after-school-special plot AND Fry's 'peer pressure?' response is a perfect deflation of the entire genre. Good economy."
     },
     {
-      "index": 38,
-      "text": "That'll show him.",
+      "index": 55,
+      "text": "Look out! He's got a gun!",
       "characters": [
         "Fry"
       ],
       "joke_types": [
-        "character_comedy",
-        "deadpan_understatement"
+        "misdirection",
+        "absurdist"
       ],
-      "setup": "Professor threatening to neuter both of them",
-      "punchline": "Fry thinking this will somehow hurt Guenter more",
-      "craft_total": 6.88,
-      "impact_score": 6.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Fry logic - missing that he'd also be neutered"
-    },
-    {
-      "index": 39,
-      "text": "- How much more for Phi Beta Kappa? - How much you got?",
-      "characters": [
-        "Leo",
-        "Dean Vernon"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "observational"
-      ],
-      "setup": "Parents asking about academic honors",
-      "punchline": "Dean's mercenary response about buying honors",
-      "craft_total": 6.8,
+      "setup": "An emotional scene about Guenter's identity crisis is building",
+      "punchline": "Fry randomly shouts 'Look out! He's got a gun!' \u2014 apparently trying to change the subject or escape the emotional conversation",
+      "craft_total": 6.76,
       "impact_score": 6.5,
-      "quotability": 6.0,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good satire of academic corruption and wealthy parents buying achievement"
+      "explanation": "Absurdist non-sequitur that works as Fry trying to escape an emotional conversation. Pure chaos energy \u2014 'He's got a gun!' out of nowhere is a Futurama-style comedic interruption. Economical and memorable."
     },
     {
-      "index": 40,
-      "text": "This is so humiliating!",
-      "characters": [
-        "Guenter"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Guenter's parents acting like wild monkeys",
-      "punchline": "His embarrassment at his family's behavior",
-      "craft_total": 6.71,
-      "impact_score": 6.0,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Relatable family embarrassment but not particularly clever"
-    },
-    {
-      "index": 41,
-      "text": "Now these monkeys I like!",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Professor dealing with intelligent vs wild monkeys",
-      "punchline": "Preferring the wild ones to the sophisticated one",
-      "craft_total": 6.57,
-      "impact_score": 6.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Professor's contrarian nature but not particularly strong"
-    },
-    {
-      "index": 42,
-      "text": "It may sound like an after-school special... but we learned who the real animal was today.",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "observational",
-        "meta_self_referential"
-      ],
-      "setup": "Moral lesson about Robot House behavior",
-      "punchline": "Self-aware reference to after-school special moralizing",
-      "craft_total": 7.01,
-      "impact_score": 6.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Meta-commentary on the show's own moralizing, moderately clever"
-    },
-    {
-      "index": 43,
+      "index": 56,
       "text": "Look at me. My folks were honest, hardworking people.",
       "characters": [
         "Fry"
@@ -828,304 +1090,526 @@
         "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Fry trying to comfort Guenter about family",
-      "punchline": "Fry implying he turned out badly despite good parents",
-      "craft_total": 6.62,
-      "impact_score": 6.0,
-      "quotability": 6.0,
+      "setup": "Fry tries to comfort Guenter by saying not everyone turns out like their parents",
+      "punchline": "His example of 'turning out differently from parents' is that his parents were honest and hardworking \u2014 implying he is neither",
+      "craft_total": 7.51,
+      "impact_score": 7.0,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character moment showing Fry's self-awareness about disappointing his parents"
+      "explanation": "Smart self-deprecating irony. Fry uses himself as an example of someone who didn't follow his parents' virtues \u2014 which works as reassurance to Guenter while simultaneously being a great character-defining moment. The implication (Fry is neither honest nor hardworking) is delivered without spelling it out."
     },
     {
-      "index": 44,
-      "text": "They can't. It's all the hat!",
+      "index": 57,
+      "text": "That's so sad. I didn't even know monkeys could cry. \u2014 They can't. It's all the hat!",
       "characters": [
+        "Fry",
         "Guenter"
       ],
       "joke_types": [
         "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Fry noting monkeys can't cry",
-      "punchline": "Guenter explaining his tears are artificial intelligence",
-      "craft_total": 6.23,
-      "impact_score": 6.33,
-      "quotability": 6.5,
+      "setup": "Fry thinks Guenter is emotionally crying",
+      "punchline": "The crying is just a function of the hat \u2014 the monkey's tears are literally technological, not emotional",
+      "craft_total": 7.69,
+      "impact_score": 7.33,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Clever explanation that adds depth to the character's existential crisis"
+      "explanation": "Excellent structure \u2014 the emotional moment is immediately deflated by the reveal that the crying is mechanical. 'It's all the hat!' as the kicker is both funny and deepens the theme of Guenter's artificial intelligence vs. his natural self. The setup/payoff timing is perfect."
     },
     {
-      "index": 45,
-      "text": "He's not your father. That guy in the punch bowl was your father.",
+      "index": 58,
+      "text": "He's like a father. \u2014 He's not your father. That guy in the punch bowl was your father.",
       "characters": [
+        "Guenter",
         "Fry"
       ],
       "joke_types": [
-        "dark_subversive",
-        "setup_punchline"
+        "setup_punchline",
+        "dark_subversive"
       ],
-      "setup": "Guenter calling Professor father-like",
-      "punchline": "Brutally pointing out his real father acting wild at the party",
-      "craft_total": 7.28,
-      "impact_score": 7.0,
+      "setup": "Guenter calls the Professor a father figure",
+      "punchline": "Fry corrects him \u2014 his actual father was the monkey in the punch bowl at the party",
+      "craft_total": 7.6,
+      "impact_score": 7.5,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Harsh but effective reality check that drives the character's decision"
+      "explanation": "Good callback to the Parents' Weekend chaos. The specificity of 'that guy in the punch bowl' is funny \u2014 Fry knows exactly which monkey because his father was the one who fell in the punch bowl during the incident."
     },
     {
-      "index": 46,
-      "text": "Why didn't I break his legs?",
+      "index": 59,
+      "text": "Look at him. I'm so proud. \u2014 Thanks, professor. \u2014 Not you.",
       "characters": [
-        "Professor"
+        "Professor Farnsworth",
+        "Fry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Farnsworth watches Guenter run away and expresses pride",
+      "punchline": "Fry assumes the pride is directed at him and thanks Farnsworth; Farnsworth clarifies instantly and coldly: 'Not you'",
+      "craft_total": 7.71,
+      "impact_score": 7.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the strongest jokes in the episode. Perfect economy \u2014 'Not you' is two words that do devastating work. The structure is tight: pride expressed, Fry misappropriates it, instant deflation. Farnsworth's total dismissal of Fry is deeply character-specific. The gap between Fry's gratitude and Farnsworth's cold correction is perfectly timed. Near-quotable as a standalone line."
+    },
+    {
+      "index": 60,
+      "text": "Why? Why? Why didn't I break his legs?",
+      "characters": [
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "dark_subversive",
         "character_comedy"
       ],
-      "setup": "Professor lamenting Guenter running away",
-      "punchline": "Wishing he'd physically disabled him to prevent escape",
-      "craft_total": 7.17,
-      "impact_score": 6.75,
-      "quotability": 7.0,
+      "setup": "Farnsworth is distressed that Guenter ran away mid-exam",
+      "punchline": "His anguished 'why, why, why' builds to the punchline: his regret is not that he was too harsh, but that he wasn't violent enough \u2014 he should have broken the monkey's legs",
+      "craft_total": 7.96,
+      "impact_score": 7.83,
+      "quotability": 8.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Professor moment - treating intelligent being like lab equipment"
+      "explanation": "Excellent Farnsworth joke. The 'why, why, why' emotional build mimics tragic regret, then the punchline inverts the expected remorse \u2014 his regret is a failure of violence, not compassion. 'Why didn't I break his legs?' is a highly quotable, character-perfect dark punchline that only works from the Professor. Earns the 8."
     },
     {
-      "index": 47,
+      "index": 61,
       "text": "All he handed in was a paper smeared with feces. He tied with Fry.",
       "characters": [
-        "Professor"
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Describing Guenter's degraded academic performance",
-      "punchline": "Revealing this still matched Fry's performance",
-      "craft_total": 7.82,
-      "impact_score": 8.0,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brutal but perfect punchline that perfectly captures Fry's academic abilities"
-    },
-    {
-      "index": 48,
-      "text": "He belongs in the wild, or the circus on a tiny tricycle. - Now that's entertainment.",
-      "characters": [
-        "Fry",
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "dark_subversive"
-      ],
-      "setup": "Fry suggesting monkey belongs in natural or circus environment",
-      "punchline": "Bender enthusiastically supporting the exploitative option",
-      "craft_total": 6.91,
-      "impact_score": 6.25,
-      "quotability": 6.5,
+      "setup": "The Professor reports that Guenter ran away mid-exam",
+      "punchline": "The feces-smeared paper tied with Fry's work \u2014 implying Fry's academic output is equivalent to a monkey's literal feces",
+      "craft_total": 8.55,
+      "impact_score": 8.83,
+      "quotability": 9.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Bender moment - choosing the cruel entertainment option enthusiastically"
+      "explanation": "One of the best jokes in the episode. The structure is perfect \u2014 the information about the feces paper is delivered first, and 'He tied with Fry' is a devastating kicker. The reveal is timed beautifully: you need a beat to process what 'tied' means in this context. Perfectly economical, highly quotable, and deeply character-specific for Fry. This is calibrated correctly as 8+ \u2014 the structure and timing make it exceptional."
     },
     {
-      "index": 49,
+      "index": 62,
+      "text": "You tried to force Guenter to be a human, but he's an animal. He belongs in the wild, or the circus on a tiny tricycle.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Fry makes a sincere argument about Guenter's nature",
+      "punchline": "He undermines his own philosophical point by offering 'the circus on a tiny tricycle' as an equally valid alternative to the wild",
+      "craft_total": 7.6,
+      "impact_score": 7.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Excellent Fry character joke. He builds to a sincere animal-rights argument, then completely undercuts it with 'or the circus on a tiny tricycle' \u2014 delivered with equal seriousness. The specific detail of 'tiny tricycle' is precisely the kind of absurdist image that makes this quotable. Earns the 8 because it's both a character-perfect reveal of Fry's real worldview and a structurally clean setup/subversion."
+    },
+    {
+      "index": 63,
+      "text": "Now that's entertainment.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "deadpan_understatement"
+      ],
+      "setup": "Fry mentions the circus/tiny tricycle option for Guenter",
+      "punchline": "He adds 'Now that's entertainment' as a sincere editorial \u2014 he genuinely thinks monkey circus acts are quality entertainment",
+      "craft_total": 7.51,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good tag line. 'Now that's entertainment' as a sincere endorsement of monkey circus acts is consistent Fry character work, and the brevity is right. Functions as a coda to the previous joke."
+    },
+    {
+      "index": 64,
       "text": "I'm staying out of this. Now here's my opinion.",
       "characters": [
         "Leela"
       ],
       "joke_types": [
         "irony_sarcasm",
-        "setup_punchline"
+        "character_comedy"
       ],
-      "setup": "Leela claiming she won't get involved",
-      "punchline": "Immediately contradicting herself",
-      "craft_total": 6.85,
-      "impact_score": 6.33,
+      "setup": "Asked to settle the debate about Guenter's fate, Leela announces she's staying out of it",
+      "punchline": "She immediately proceeds to give her opinion anyway \u2014 the classic self-aware contradiction",
+      "craft_total": 7.02,
+      "impact_score": 6.67,
       "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect contradiction with economy - immediately undermines her stated position"
+      "explanation": "Classic sitcom irony \u2014 the self-contradiction is well-worn but executed with perfect economy. Leela's self-awareness about giving opinions while claiming not to is a small but clean character beat. The quotability comes from the tight rhythm of the two sentences."
     },
     {
-      "index": 50,
-      "text": "Your watercraft's as ill-designed as you yourselves.",
+      "index": 65,
+      "text": "Should that house currently be on any type of multiple secret probation, it'll be lifted. And I'll be forced to serve as Grand Marshal of a parade honoring them.",
+      "characters": [
+        "Dean"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "The Dean announces the Greek race rules, with one house on dodecatupple-secret probation",
+      "punchline": "The rules specifically accommodate the possibility of the disgraced Robot House winning \u2014 meaning the Dean wrote rules that could force him to honor his nemesis",
+      "craft_total": 7.02,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good institutional satire \u2014 the Dean must follow his own absurd rules even when they humiliate him. Sets up the eventual payoff when Robot House presumably wins."
+    },
+    {
+      "index": 66,
+      "text": "I say, Robot House. Your watercraft's as ill-designed as you yourselves.",
       "characters": [
         "Chet"
       ],
       "joke_types": [
-        "setup_punchline",
-        "character_comedy"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Preppy fraternity member insulting Robot House",
-      "punchline": "Overly formal insult about their boat and existence",
-      "craft_total": 6.46,
-      "impact_score": 5.67,
+      "setup": "The rival posh frat taunts Robot House at the starting line",
+      "punchline": "Chet's formal insult is both a taunt and a callback to the ongoing Robot House vs. posh frat rivalry",
+      "craft_total": 6.13,
+      "impact_score": 5.5,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Character-appropriate stuffy insult but not particularly clever"
+      "explanation": "Functional rivalry joke. The formal register of 'I say' against the crude content of an insult works as class-character comedy, but it's fairly generic in execution."
     },
     {
-      "index": 51,
-      "text": "Eureka! The hat goes on the head! It's all so obvious now!",
+      "index": 67,
+      "text": "Good one, Chet.",
       "characters": [
-        "Guenter"
+        "Unnamed Character"
       ],
       "joke_types": [
-        "absurdist",
-        "character_comedy"
+        "irony_sarcasm",
+        "deadpan_understatement"
       ],
-      "setup": "Guenter struggling to put on intelligence hat during crisis",
-      "punchline": "Treating basic hat placement as brilliant discovery",
-      "craft_total": 7.62,
-      "impact_score": 7.17,
+      "setup": "Chet delivers his formal insult",
+      "punchline": "Someone responds with 'Good one, Chet' \u2014 either sincere (which makes it funnier given how weak the insult was) or sarcastic",
+      "craft_total": 6.17,
+      "impact_score": 5.75,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Quick tag. 'Good one, Chet' works as either sincere praise (making the sycophantic frat culture funny) or dry sarcasm about a weak insult. Ambiguity is a small virtue here."
+    },
+    {
+      "index": 68,
+      "text": "The jungles on Mars look like the jungles on earth. \u2014 Jungles on earth?",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "observational",
+        "dark_subversive"
+      ],
+      "setup": "The crew arrives on the Martian jungle",
+      "punchline": "Leela's confused response implies Earth no longer has jungles in 3000 \u2014 a grim environmental throwaway",
+      "craft_total": 7.61,
+      "impact_score": 7.25,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good moment showing the transition from stupid to smart monkey"
+      "explanation": "Smart environmental commentary embedded in a throwaway exchange. 'Jungles on earth?' implies Earth has been completely deforested by 3000 \u2014 dark worldbuilding done efficiently in two words."
     },
     {
-      "index": 52,
-      "text": "Eureka! The hat goes on the head! It's all so obvious now!",
+      "index": 69,
+      "text": "You sure this is a shortcut? \u2014 Not as sure as I was an hour ago.",
       "characters": [
-        "Guenter"
+        "Leela",
+        "Fry"
       ],
       "joke_types": [
-        "absurdist",
+        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Guenter putting on the intelligence hat in crisis",
-      "punchline": "Treating basic hat placement as brilliant discovery",
-      "craft_total": 6.89,
-      "impact_score": 6.75,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
+      "setup": "The Planet Express crew is lost in the Martian jungle trying to find Guenter",
+      "punchline": "Fry's confidence in the shortcut has been declining in real time \u2014 'not as sure as I was an hour ago' is a precise, funny measurement of eroding confidence",
+      "craft_total": 7.36,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great absurdist moment treating obvious as revelation"
+      "explanation": "Good deadpan line. The specificity of 'an hour ago' makes the declining confidence funny \u2014 it implies Fry was already 50% unsure an hour earlier and it's gotten worse. The understatement of 'not as sure' rather than 'completely lost' is good economy."
     },
     {
-      "index": 53,
-      "text": "As a monkey, I was so dumb I tried to wear a hat on my butt.",
+      "index": 70,
+      "text": "And the winner is... Robot House?!",
+      "characters": [
+        "Dean"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "running_gag"
+      ],
+      "setup": "The Greek Council race results are announced; the Dean clearly hoped Robot House would lose",
+      "punchline": "Robot House won \u2014 now the Dean must honor them despite hating them",
+      "craft_total": 6.47,
+      "impact_score": 6.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Expected but satisfying payoff. The Dean's horror at the result pays off the earlier setup. Standard sitcom comeuppance structure \u2014 the authority figure is hoisted by his own petard."
+    },
+    {
+      "index": 71,
+      "text": "Eureka! The hat goes on the head! It's all so obvious now!",
       "characters": [
         "Guenter"
       ],
       "joke_types": [
         "character_comedy",
-        "visual_gag"
+        "absurdist"
       ],
-      "setup": "Guenter explaining his dissatisfaction with both states",
-      "punchline": "Admitting to comically wrong hat placement",
-      "craft_total": 6.74,
-      "impact_score": 6.33,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good visual comedy and character insight into his confusion when unintelligent"
+      "setup": "Guenter puts on the hat and his intelligence is restored",
+      "punchline": "His first insight upon regaining superintelligence is figuring out that hats go on heads \u2014 the most basic clothing insight",
+      "craft_total": 8.19,
+      "impact_score": 8.17,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect callback to the earlier 'I understood the word hat' joke. The transition from bare-monkey-level understanding (hat = interesting object) to super-intellect's first insight (hat goes on head, obviously) is a beautiful piece of circular comedy. Rewatch value is high because the callback lands harder each time."
     },
     {
-      "index": 54,
-      "text": "So I'm transferring to business school!",
+      "index": 72,
+      "text": "Why bother? I've got nothing to live for. I was miserable as a genius. As a monkey, I was so dumb I tried to wear a hat on my butt.",
       "characters": [
         "Guenter"
       ],
       "joke_types": [
         "setup_punchline",
-        "observational"
+        "escalation"
       ],
-      "setup": "Guenter finding happiness as moderately intelligent",
-      "punchline": "Choosing business school as the perfect fit for moderate intelligence",
+      "setup": "Guenter contemplates whether to save himself from the waterfall",
+      "punchline": "His existential crisis \u2014 neither intelligent nor animal life works for him \u2014 is punctuated by the specific detail that as a dumb monkey, he 'tried to wear a hat on his butt'",
+      "craft_total": 7.31,
+      "impact_score": 7.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Very good joke. The existential crisis structure is well-built, and 'tried to wear a hat on my butt' is a perfect, specific, visual absurdist image that earns the laugh. It's also logically coherent in context (a monkey confusing hat placement), making it funnier than a random absurd detail. Good economy in the delivery."
+    },
+    {
+      "index": 73,
+      "text": "Oh, that poor, sweet monkey. Let's go gather him up. No sense letting him go to waste.",
+      "characters": [
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Everyone believes Guenter has gone over the waterfall to his death",
+      "punchline": "Farnsworth's response to Guenter's apparent death is immediate pragmatic cannibalism-adjacent thinking: 'no sense letting him go to waste'",
+      "craft_total": 8.15,
+      "impact_score": 8.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Excellent Farnsworth joke. The structure is perfect \u2014 'that poor, sweet monkey' gives you a moment of genuine tenderness before the dark pivot. 'No sense letting him go to waste' is an extraordinary non sequitur that reveals Farnsworth's scientific pragmatism extends even to eating his dead experiment. Only the Professor could deliver this line. Earns the 8+ convincingly."
+    },
+    {
+      "index": 74,
+      "text": "I guess the hat broke my fall.",
+      "characters": [
+        "Guenter"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "absurdist"
+      ],
+      "setup": "Guenter has miraculously survived the fall",
+      "punchline": "His explanation: the hat (a small electronium device) cushioned his fall \u2014 presented as a practical engineering observation",
+      "craft_total": 7.69,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The hat saves the day \u2014 first through intelligence, then literally through physical impact absorption. The calm delivery of 'I guess the hat broke my fall' is a good deadpan survival-reveal beat."
+    },
+    {
+      "index": 75,
+      "text": "So I'm transferring to business school! \u2014 No!",
+      "characters": [
+        "Guenter",
+        "Professor Farnsworth"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "Guenter announces his happy compromise: moderate intelligence",
+      "punchline": "He announces he's going to business school \u2014 and Farnsworth's horror at this is greater than any other crisis in the episode",
+      "craft_total": 8.14,
+      "impact_score": 8.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One of the best jokes in the episode. The structure is elegant: Guenter's happy resolution (moderate intelligence) is immediately followed by his life choice \u2014 business school \u2014 which horrifies the scientist more than the monkey's near-death. Farnsworth's single-word 'No!' as the punchline is devastatingly economical. The implication that business school is a worse fate than going over a waterfall is a sharp anti-MBA joke. Earns the 8+."
+    },
+    {
+      "index": 76,
+      "text": "FRY DROPPED OUT SUCCESSFULLY AND RETURNED TO HIS DEAD-END DELIVERY JOB",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "meta_self_referential"
+      ],
+      "setup": "Episode-ending epilogue cards (Animal House parody) deliver character fates",
+      "punchline": "Fry's fate is 'dropped out successfully' \u2014 completing his stated goal \u2014 but this amounts to nothing more than returning to his starting point",
+      "craft_total": 8.13,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect episode callback and structural joke. 'Dropped out successfully' is both literally true (he achieved his stated goal) and a devastating irony (success means returning to failure). The 'dead-end delivery job' characterization is the kicker. This pays off the episode's central Fry premise efficiently."
+    },
+    {
+      "index": 77,
+      "text": "GUENTER GOT HIS MBA AND BECAME PRESIDENT OF THE FOX NETWORK",
+      "characters": [
+        "Guenter"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "dark_subversive"
+      ],
+      "setup": "Epilogue reveals Guenter transferred to business school",
+      "punchline": "He became President of the Fox Network \u2014 the show (a Fox production) makes a self-referential jab that the network is run by someone with a monkey's intelligence",
       "craft_total": 7.33,
+      "impact_score": 7.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the best jokes in the episode and arguably Futurama's finest 'biting the hand that feeds' gags. The joke works on multiple layers: (1) it pays off Guenter's business school transfer, (2) it's a savage self-referential shot at Fox, (3) the MBA-to-network-president pipeline satirizes media industry nepotism/incompetence, and (4) it's delivered as a matter-of-fact epilogue card. The specificity of 'Fox Network' rather than a generic 'network' is what makes it extraordinary. Earns the high score \u2014 this is exactly the kind of meta-satirical joke that became culturally memorable."
+    },
+    {
+      "index": 78,
+      "text": "FAT-BOT CAUGHT A COMPUTER VIRUS IN TIJUANA AND HAD TO BE REBOOTED",
+      "characters": [
+        "Fat-Bot"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "wordplay_pun"
+      ],
+      "setup": "Epilogue delivers Fat-Bot's fate following the Tijuana trip",
+      "punchline": "He caught an STI equivalent ('computer virus') from a robot sex tourist encounter and needed the robot equivalent of treatment ('rebooted') \u2014 a perfect technical/biological pun",
+      "craft_total": 7.98,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Excellent callback payoff. 'Computer virus' as an STI and 'rebooted' as treatment is a perfectly constructed double-meaning joke that pays off the Tijuana setup from earlier. The technical/biological pun is airtight, and it's maximally economical. The setup (Fat-Bot's nervous first time) makes this land harder on rewatch."
+    },
+    {
+      "index": 79,
+      "text": "FAT-BOT CAUGHT A COMPUTER VIRUS IN TIJUANA AND HAD TO BE REBOOTED",
+      "characters": [
+        "Fat-Bot"
+      ],
+      "joke_types": [
+        "callback",
+        "dark_subversive"
+      ],
+      "setup": "Fat-Bot's Tijuana trip was set up earlier",
+      "punchline": "The 'computer virus' in Tijuana is the robot-equivalent STI from the implied robot brothel visit \u2014 'rebooted' as the treatment",
+      "craft_total": 8.22,
+      "impact_score": 8.25,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Perfect callback payoff. 'Computer virus in Tijuana' works as both a literal computer problem and an STI metaphor; 'rebooted' as the treatment is exactly the right term. Very economical and the double-meaning is airtight. Strong entry in the closing cards sequence."
+    },
+    {
+      "index": 80,
+      "text": "LEELA WENT ON ONE DATE WITH DEAN VERNON, BUT HE NEVER CALLED AGAIN",
+      "characters": [
+        "Leela",
+        "Dean"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela's epilogue reveals an unexpected romantic development with the Dean",
+      "punchline": "He never called again \u2014 reversing the usual gendered dynamic (a man ghosting a woman) and making the stuffy authoritarian Dean the one who got away",
+      "craft_total": 7.53,
       "impact_score": 7.17,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Sharp satire of business education as requiring only moderate intelligence"
+      "explanation": "Good surprise epilogue \u2014 Leela and the Dean was completely unprepared by any earlier scene, making it funnier as an out-of-nowhere revelation. 'He never called again' is funnier because the Dean is the one with more power; the standard rejection dynamic is quietly subverted."
     },
     {
-      "index": 55,
-      "text": "No!",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "reaction_beat",
-        "character_comedy"
-      ],
-      "setup": "Guenter choosing business school over science",
-      "punchline": "Professor's horror at this career choice",
-      "craft_total": 7.39,
-      "impact_score": 7.33,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character reaction showing academic's horror at business school"
-    },
-    {
-      "index": 56,
-      "text": "GUENTER GOT HIS MBA AND BECAME PRESIDENT OF THE FOX NETWORK",
-      "characters": [
-        "Narrator"
-      ],
-      "joke_types": [
-        "observational",
-        "meta_self_referential"
-      ],
-      "setup": "Epilogue text about Guenter's future",
-      "punchline": "Becoming head of Fox Network (the show's own network) with just moderate intelligence",
-      "craft_total": 7.74,
-      "impact_score": 7.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant meta-joke insulting their own network while maintaining the business school satire"
-    },
-    {
-      "index": 57,
-      "text": "GUENTER GOT HIS MBA AND BECAME PRESIDENT OF THE FOX NETWORK",
-      "characters": [
-        "Narrator"
-      ],
-      "joke_types": [
-        "meta_self_referential",
-        "dark_subversive"
-      ],
-      "setup": "End credits revealing characters' fates",
-      "punchline": "Self-referential joke about Fox network and MBA mediocrity",
-      "craft_total": 7.48,
-      "impact_score": 7.25,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant meta-joke about the show's own network and MBA culture"
-    },
-    {
-      "index": 58,
+      "index": 81,
       "text": "HIS JOB DONE, BENDER STOLE EVERYTHING OF VALUE FROM ROBOT HOUSE AND RAN OFF",
       "characters": [
-        "Narrator"
+        "Bender"
       ],
       "joke_types": [
         "character_comedy",
-        "setup_punchline"
+        "irony_sarcasm"
       ],
-      "setup": "Epilogue about Bender's fate",
-      "punchline": "Perfect character consistency - helping then immediately stealing from them",
-      "craft_total": 7.19,
-      "impact_score": 6.67,
-      "quotability": 6.5,
+      "setup": "Bender's epilogue reveals his fate after mentoring the Robot House fraternity",
+      "punchline": "His entire motivation for staying was the opportunity to eventually steal from them \u2014 'his job done' implies the theft was always the endgame",
+      "craft_total": 8.27,
+      "impact_score": 8.67,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Bender ending - helps people then immediately betrays them, very character-specific"
+      "explanation": "Perfect Bender character punchline. 'His job done' reframes the entire mentorship arc as a long con \u2014 Bender taught them to be cool only to eventually rob them. The phrasing implies a professional satisfaction in the theft. Deeply character-specific, economical, and earns the high rewatch value because you can re-read all of Bender's mentoring scenes through this lens."
+    },
+    {
+      "index": 82,
+      "text": "HIS JOB DONE, BENDER STOLE EVERYTHING OF VALUE FROM ROBOT HOUSE AND RAN OFF",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "callback"
+      ],
+      "setup": "Bender spent the episode teaching Robot House to be cool",
+      "punchline": "He steals everything from them the moment his self-appointed job is done \u2014 not a reformer, not a mentor, just a thief with a teaching detour",
+      "craft_total": 8.62,
+      "impact_score": 8.75,
+      "quotability": 8.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect character closing. The entire Robot House subplot was building to Bender's betrayal \u2014 the 'teaching coolness' arc resolves not with the robots improved but with Bender robbing them blind the moment they served his purposes. 'His job done' is the perfect framing \u2014 he considers the theft his actual accomplished mission. Superb character integration."
     }
   ],
-  "imdb_rating": 7.7,
-  "imdb_votes": 3602,
+  "air_date": "1999-10-03",
   "tmdb_overview": "Fry, Leela, Bender and Farnsworth have to go to Mars University where Fry has to share a room with a talking monkey, Farnsworth's last invention. The monkey becomes a real headache when he starts beating Fry in all areas. Meanwhile, Bender is hanging out with nerd robots.",
-  "still_path": "/uqIVJR1fmkiwpcIsIcV0vxiyY4z.jpg"
+  "still_path": "/uqIVJR1fmkiwpcIsIcV0vxiyY4z.jpg",
+  "director": [
+    "Bret Haaland"
+  ],
+  "writers": [
+    "J. Stewart Burns"
+  ],
+  "imdb_rating": 7.7,
+  "imdb_votes": 3681
 }

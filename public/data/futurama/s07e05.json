@@ -4,37 +4,56 @@
   "season": 7,
   "episode_number": 5,
   "title": "Zapp Dingbat",
-  "humor_index": 77.8,
-  "jpm": 2.27,
-  "avg_craft": 7.05,
-  "avg_impact": 6.82,
-  "total_jokes": 50,
-  "war": 46.8,
-  "dominant_joke_types": "[\"character_comedy\", \"absurdist\", \"cringe_discomfort\"]",
-  "standout_joke_ids": "[50, 16, 45]",
+  "humor_index": 95.8,
+  "jpm": 3.82,
+  "avg_craft": 7.46,
+  "avg_impact": 7.49,
+  "total_jokes": 84,
+  "war": 123.9,
+  "dominant_joke_types": "[\"character_comedy\", \"setup_punchline\", \"irony_sarcasm\"]",
+  "standout_joke_ids": "[79, 51, 56]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "It's great to see so many happy smiles, most of them on mouth mutant.",
+      "text": "Hey, guys. Welcome to my parents' 40th anniversary party. I'm bored. Let's drink.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Leela welcomes guests warmly to her parents' milestone anniversary party \u2014 a moment of familial warmth is expected",
+      "punchline": "Fry immediately undercuts the sentiment with 'I'm bored. Let's drink.' \u2014 pure id, zero decorum",
+      "craft_total": 6.33,
+      "impact_score": 5.83,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Fry move: total emotional obliviousness delivered with confidence. Well-paced and perfectly in character, but not a novel joke concept."
+    },
+    {
+      "index": 2,
+      "text": "It's great to see so many happy smiles, most of them on Mouth Mutant.",
       "characters": [
         "Morris"
       ],
       "joke_types": [
-        "observational",
-        "character_comedy"
+        "character_comedy",
+        "observational"
       ],
-      "setup": "Typical wedding speech setup about happy guests",
-      "punchline": "Subverted by the mutant context - literal mouth mutants have multiple smiles",
-      "craft_total": 6.74,
-      "impact_score": 6.33,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
+      "setup": "Morris gives a warm toast about seeing happy faces at the party",
+      "punchline": "He singles out 'Mouth Mutant' \u2014 a guest whose mutation gives them an absurd number of mouths \u2014 as having the most smiles, literalizing the compliment grotesquely",
+      "craft_total": 7.23,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Solid world-building humor that plays on the show's mutant characters. Good economy and character-specific context."
+      "explanation": "Smart use of the mutant setting \u2014 takes a warm platitude and literalizes it with a grotesque sci-fi twist. Efficient, world-specific, and earns its laugh by building on the show's established mythology."
     },
     {
-      "index": 2,
+      "index": 3,
       "text": "Even that year my side mutated into some kind of venomous radish.",
       "characters": [
         "Morris"
@@ -43,94 +62,154 @@
         "absurdist",
         "character_comedy"
       ],
-      "setup": "Sweet marriage speech about being by someone's side",
-      "punchline": "Absurdly specific mutation detail",
-      "craft_total": 7.33,
-      "impact_score": 7.0,
+      "setup": "Morris gives a heartfelt toast about Munda being by his side for 40 years",
+      "punchline": "He casually mentions the year his side mutated into a venomous radish \u2014 a completely specific and absurd detail treated as mundane",
+      "craft_total": 7.8,
+      "impact_score": 8.0,
       "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent absurdist specificity. 'Venomous radish' is wonderfully random and memorable. Perfect economy."
+      "explanation": "The specificity is what makes this exceptional \u2014 not just 'mutated' but 'some kind of venomous radish.' The casual delivery of a wildly specific absurdist detail is peak Futurama comedy writing. Strong originality score because the comedic premise is genuinely novel and the economy is superb."
     },
     {
-      "index": 3,
+      "index": 4,
+      "text": "And those things never mutated.",
+      "characters": [
+        "Munda"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "irony_sarcasm"
+      ],
+      "setup": "Munda praises Morris for his honesty and humility during her toast",
+      "punchline": "She adds 'And those things never mutated' \u2014 implying everything else about him did, delivered with warmth that doubles as a mild burn",
+      "craft_total": 6.74,
+      "impact_score": 6.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A tight, well-structured callback to the mutation theme. The joke works on the implication alone \u2014 she's essentially saying everything else about him is a mess \u2014 but it's gentle enough to land as sweet rather than cutting."
+    },
+    {
+      "index": 5,
+      "text": "Now, if you'll direct your attention to this moldy shower curtain, I've prepared a video tribute.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "deadpan_understatement"
+      ],
+      "setup": "Leela announces she has prepared a video tribute for her parents' anniversary",
+      "punchline": "The 'screen' she's presenting on is a moldy shower curtain \u2014 sewer poverty given as a matter-of-fact detail",
+      "craft_total": 6.43,
+      "impact_score": 6.0,
+      "quotability": 4.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good environmental gag that reinforces the sewer-dweller world-building. The humor comes from the contrast between the formal occasion and the pathetic screen. Works better visually than it reads."
+    },
+    {
+      "index": 6,
       "text": "Well, not that much, actually, since mutants weren't allowed to leave the sewers until last year.",
       "characters": [
         "Leela"
       ],
       "joke_types": [
-        "misdirection",
+        "dark_subversive",
         "observational"
       ],
-      "setup": "Standard 'been through so much' anniversary sentiment",
-      "punchline": "Undercuts the drama with practical limitation",
-      "craft_total": 6.79,
+      "setup": "Leela narrates that her parents have been through so much together in 40 years",
+      "punchline": "She immediately corrects herself \u2014 they couldn't go anywhere due to discriminatory law, so their shared experiences were extremely limited",
+      "craft_total": 6.88,
       "impact_score": 6.5,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good misdirection that deflates typical anniversary speech rhetoric with worldbuilding reality."
-    },
-    {
-      "index": 4,
-      "text": "Like anyone wants to leave the sewer. Am I right?",
-      "characters": [
-        "Crowd member"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Leela mentions mutants couldn't leave sewers",
-      "punchline": "Defensive rationalization from crowd",
-      "craft_total": 6.39,
-      "impact_score": 6.0,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Solid character moment showing defensive mutant pride, good integration with the social dynamics."
-    },
-    {
-      "index": 5,
-      "text": "I still have no idea.",
-      "characters": [
-        "Morris"
-      ],
-      "joke_types": [
-        "callback",
-        "character_comedy"
-      ],
-      "setup": "Video mentions Morris didn't know meaning of exolinguistics",
-      "punchline": "He still doesn't know after 40 years",
-      "craft_total": 6.8,
-      "impact_score": 6.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Perfect character consistency and economy. Shows Morris's lovable obliviousness spanning decades."
-    },
-    {
-      "index": 6,
-      "text": "Oh, sugar lump, I hear you when you actually say something important.",
-      "characters": [
-        "Morris"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "irony_sarcasm"
-      ],
-      "setup": "Munda frustrated he won't listen",
-      "punchline": "Dismissive response that makes it worse",
-      "craft_total": 6.74,
-      "impact_score": 6.17,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good cringe moment that reveals relationship tension through casual dismissiveness."
+      "explanation": "Smart self-correction joke that also does double duty as dark social commentary about mutant apartheid. Works on two levels: comic deflation and genuine pathos."
     },
     {
       "index": 7,
-      "text": "the lucrative pot-roast-making field. / Pot-roast-burning.",
+      "text": "Like anyone wants to leave the sewer. Am I right? (Shush, Morris.)",
+      "characters": [
+        "Morris",
+        "Munda"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela narrates about mutants being forbidden from leaving the sewers",
+      "punchline": "Morris interjects with defensive sewer pride, gets immediately shushed by Munda \u2014 establishing their dynamic and his denial",
+      "craft_total": 6.73,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Efficient characterization joke \u2014 sets up Morris as a man in denial and Munda as the one who reins him in. Also foreshadows their central conflict. The quick 'Shush, Morris' is the punchline and it lands."
+    },
+    {
+      "index": 8,
+      "text": "She, a brilliant exolinguistics major, he, a laid-back sewer surfer who didn't even know the meaning of 'exolinguistics.' I still have no idea.",
+      "characters": [
+        "Leela",
+        "Morris"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Leela narrates the origin story of her parents' romance \u2014 opposites attracting",
+      "punchline": "Morris interjects from the crowd to confirm he STILL doesn't know what exolinguistics means after 40 years \u2014 puncturing the romantic narration",
+      "craft_total": 7.14,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The joke works because it's layered: Leela is narrating a tribute, Morris interrupts it to undercut it, and the interruption itself reveals something true about their marriage dynamic. Structure is strong \u2014 setup in narration, punchline via live interjection."
+    },
+    {
+      "index": 9,
+      "text": "I've been telling you for 40 years, it's the study of alien languages. Why can't you listen? / Oh, sugar lump, I hear you when you actually say something important.",
+      "characters": [
+        "Munda",
+        "Morris"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "cringe_discomfort"
+      ],
+      "setup": "Morris admits he still doesn't know what exolinguistics means; Munda corrects him again",
+      "punchline": "Morris says he hears her 'when you actually say something important' \u2014 implying her passion of 40 years is not important \u2014 at their anniversary party, in public",
+      "craft_total": 7.08,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "This line does serious work: it's funny as a bickering couple joke but also the seed of the episode's central conflict. Morris dismissing Munda's academic passion as unimportant is a genuinely ugly moment delivered as comedy. Strong character integration."
+    },
+    {
+      "index": 10,
+      "text": "Like the fairy tale of face mutant and butt mutant, the love of Munda and Morris has grown stronger every day.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "absurdist",
+        "dark_subversive"
+      ],
+      "setup": "Leela narrates romantically about her parents' love story, comparing it to a fairy tale",
+      "punchline": "The fairy tale she references is 'face mutant and butt mutant' \u2014 a completely absurdist mutant folk tale treated as a cultural touchstone",
+      "craft_total": 6.66,
+      "impact_score": 6.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The joke works by treating a gross absurdist premise ('face mutant and butt mutant') as romantic folklore \u2014 the straightness of the delivery vs. the ridiculousness of the content is the engine. Good Futurama-specific world-building."
+    },
+    {
+      "index": 11,
+      "text": "Until I gave it up to go into the lucrative pot-roast-making field. / Pot-roast-burning.",
       "characters": [
         "Munda",
         "Morris"
@@ -139,490 +218,599 @@
         "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Munda sarcastically mentions lucrative pot-roast career",
-      "punchline": "Morris's blunt correction about her cooking skills",
-      "craft_total": 7.0,
-      "impact_score": 6.67,
+      "setup": "Munda explains she gave up exolinguistics to enter the 'lucrative pot-roast-making field'",
+      "punchline": "Morris immediately corrects her: 'Pot-roast-burning' \u2014 she's bad at the thing she sacrificed her dream for",
+      "craft_total": 7.35,
+      "impact_score": 7.33,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Excellent quick exchange that reveals both characters. Morris's oblivious honesty undercuts Munda's sarcasm perfectly."
-    },
-    {
-      "index": 8,
-      "text": "I was going to surf the world's sewers, but I happily gave it up for you. Happily!",
-      "characters": [
-        "Morris"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Morris trying to show his sacrifice",
-      "punchline": "The repeated 'Happily!' reveals his obvious resentment",
-      "craft_total": 7.29,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect character moment. The emphatic repetition perfectly reveals his suppressed resentment despite claiming happiness."
-    },
-    {
-      "index": 9,
-      "text": "Divorce is final.",
-      "characters": [
-        "Morris"
-      ],
-      "joke_types": [
-        "misdirection",
-        "deadpan_understatement"
-      ],
-      "setup": "Leela trying to mediate the quarrel",
-      "punchline": "Abrupt announcement delivered matter-of-factly",
-      "craft_total": 7.61,
-      "impact_score": 8.0,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent misdirection and economy. Perfect deadpan delivery that completely deflates Leela's mediation attempt."
-    },
-    {
-      "index": 10,
-      "text": "You know, the rents are a lot more reasonable in Peru.",
-      "characters": [
-        "Morris"
-      ],
-      "joke_types": [
-        "absurdist"
-      ],
-      "setup": "Just announced divorce",
-      "punchline": "Casual real estate observation",
-      "craft_total": 6.84,
-      "impact_score": 6.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Wonderfully random non-sequitur that shows Morris's practical mindset even in emotional crisis."
-    },
-    {
-      "index": 11,
-      "text": "I don't really have any use for these, but you can't have them back.",
-      "characters": [
-        "Unknown gambler"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Won cards in poker game",
-      "punchline": "Spiteful logic of keeping useless winnings",
-      "craft_total": 6.58,
-      "impact_score": 6.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Decent character beat showing petty gambling psychology, though not particularly memorable."
+      "explanation": "A masterclass in economy \u2014 one word correction that recontextualizes everything. Munda calls it 'pot-roast-making,' Morris says 'burning.' The single-word punchline does enormous work: she gave up her dream for a field she's not even good at, and her husband knows it and says it casually. Near-perfect structure."
     },
     {
       "index": 12,
-      "text": "meeting a man made entirely of detergent.",
+      "text": "You bet I'm afraid. You want to go? Go! Get your head knocked off by a meteorite.",
+      "characters": [
+        "Morris"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "dark_subversive"
+      ],
+      "setup": "Munda accuses Morris of being afraid of space; he's supposed to defend himself",
+      "punchline": "He confirms the fear defiantly and adds an absurd specific fear: getting your head knocked off by a meteorite \u2014 simultaneously petty and weirdly endearing",
+      "craft_total": 6.96,
+      "impact_score": 6.83,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character moment \u2014 Morris owning his fear while still being petty. The meteorite specificity helps. Sets up his arc nicely."
+    },
+    {
+      "index": 13,
+      "text": "Divorce is final. (Gavel bangs, judge rules instantly)",
+      "characters": [
+        "Judge"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Leela tries to de-escalate the argument, saying it's just a lovers' quarrel that will work out",
+      "punchline": "A gavel bangs and a voice declares 'Divorce is final' \u2014 the legal process happened off-screen at absurd speed while Leela was mid-sentence",
+      "craft_total": 7.78,
+      "impact_score": 8.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional comedic timing and structure. The joke works entirely on compression \u2014 an entire divorce proceeding happens in the background while Leela delivers a platitude about lovers' quarrels. The gavel and announcement are the punchline to her setup. Perfect economy, strong impact. The contrast between her optimism and the instant finality is sharp satire."
+    },
+    {
+      "index": 14,
+      "text": "Don't worry. I'm only going to stay with you until a vacancy opens up on this floor. You know, the rents are a lot more reasonable in Peru.",
+      "characters": [
+        "Morris"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Post-divorce, Morris has to figure out living arrangements",
+      "punchline": "He announces he'll stay with Leela temporarily, then casually mentions Peru as an alternative \u2014 treating international relocation as a casual apartment search option",
+      "craft_total": 6.22,
+      "impact_score": 5.67,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The Peru gag is mildly funny as a non-sequitur, but it's not well-developed enough to land big. Works as background character color for Morris."
+    },
+    {
+      "index": 15,
+      "text": "Dance, slave, dance.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Zapp Brannigan is at a nightclub; visual context implies someone is performing for him",
+      "punchline": "Zapp's command \u2014 'Dance, slave, dance' \u2014 delivered with imperious nonchalance, revealing his entire personality in three words",
+      "craft_total": 7.31,
+      "impact_score": 7.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Maximum character in minimum words. 'Dance, slave, dance' is quintessential Zapp \u2014 casual cruelty delivered as aristocratic entitlement. High quotability because it's so efficient and so him. Character integration score is among the episode's highest."
+    },
+    {
+      "index": 16,
+      "text": "Well, I lost two straight hands to the Borax Kid.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Scene transition to a different activity; Zapp is apparently gambling",
+      "punchline": "He lost to someone called 'the Borax Kid' \u2014 a name that implies a cleaning-product-themed outlaw, played completely straight",
+      "craft_total": 6.65,
+      "impact_score": 5.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The 'Borax Kid' is a solid throwaway absurdist gag \u2014 a cleaning product as a Wild West figure. Slight but charming. Works as world-building for the future's bizarre culture."
+    },
+    {
+      "index": 17,
+      "text": "I don't really have any use for these, but you can't have them back. Ladies.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Zapp apparently won something from women at the gambling table, then lost",
+      "punchline": "He refuses to return whatever he won from the ladies despite having no use for it \u2014 pure petty possessiveness as a flex",
+      "craft_total": 6.74,
+      "impact_score": 6.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Another efficient Zapp character joke \u2014 his refusal to give something back despite having no use for it is perfectly in character. High character integration because this specific kind of petty entitlement is uniquely Zapp."
+    },
+    {
+      "index": 18,
+      "text": "Imagine. Me, a girl from the sewer, meeting a man made entirely of detergent.",
       "characters": [
         "Munda"
       ],
       "joke_types": [
         "absurdist",
-        "visual_gag"
-      ],
-      "setup": "Munda marveling at space bar diversity",
-      "punchline": "Casual mention of impossible alien physiology",
-      "craft_total": 6.93,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good world-building humor showing the casual absurdity of Futurama's universe through Munda's wonder."
-    },
-    {
-      "index": 13,
-      "text": "Hey, I have an idea. Let's look in a different direction at something else.",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Munda notices Zapp Brannigan",
-      "punchline": "Leela's desperate attempt to avoid him",
-      "craft_total": 6.53,
-      "impact_score": 6.33,
+      "setup": "Munda is at the club having a good time, seeing all these new things in the world she's newly allowed to explore",
+      "punchline": "She marvels at meeting a man made entirely of detergent \u2014 a Cinderella-esque romantic monologue applied to a completely alien sci-fi concept",
+      "craft_total": 7.36,
+      "impact_score": 7.17,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Leela moment - her awkward directness when trying to avoid Zapp. Good character integration."
+      "explanation": "Lovely joke \u2014 the romantic wonder of a woman seeing the world for the first time, applied to a completely absurdist premise (a detergent man). Works on the contrast between the sincere emotional register and the ridiculous specificity."
     },
     {
-      "index": 14,
-      "text": "That's a napkin dispenser, sir.",
+      "index": 19,
+      "text": "And look over there! It's Zapp Brannigan! / Hey, I have an idea. Let's look in a different direction at something else.",
       "characters": [
+        "Munda",
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "reaction_beat"
+      ],
+      "setup": "Munda excitedly spots Zapp Brannigan and is starstruck",
+      "punchline": "Leela \u2014 who has a complicated romantic history with Zapp \u2014 immediately tries to redirect attention anywhere else, revealing her discomfort without stating it",
+      "craft_total": 7.05,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Let's look in a different direction at something else' is a beautifully phrased avoidance \u2014 stilted and desperate in a funny way. Perfect Leela reaction to Zapp, and it rewards viewers who know her history with him."
+    },
+    {
+      "index": 20,
+      "text": "Now, regarding this peace treaty, Admiral Chu. / That's a napkin dispenser, sir. / This is the universal translator. / Whatever.",
+      "characters": [
+        "Zapp Brannigan",
+        "Kif"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Zapp is conducting diplomatic negotiations and addresses a piece of equipment as 'Admiral Chu'",
+      "punchline": "Kif informs him it's a napkin dispenser. Zapp's response: 'Whatever.' \u2014 complete indifference to his error",
+      "craft_total": 7.52,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes. The setup is Zapp being grandiosely wrong, the punchline is his 'Whatever' \u2014 not embarrassment, not correction, just total indifference. This is textbook Zapp: incompetent and completely unbothered by it. The 'Whatever' is the character perfectly distilled. High character integration, tight structure, earns its score."
+    },
+    {
+      "index": 21,
+      "text": "In exchange for your promise not to attack us, we will grant you exclusive fishing rights in Supernova Scotia.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "absurdist"
+      ],
+      "setup": "Zapp is conducting interplanetary diplomatic negotiations",
+      "punchline": "'Supernova Scotia' \u2014 a portmanteau of 'supernova' and 'Nova Scotia,' Canada \u2014 making the cosmic sound like regional Canadian bureaucracy",
+      "craft_total": 7.38,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Futurama-style pun \u2014 takes a real place name and gives it a cosmic prefix, making space sound bureaucratically mundane. The joke is in the casual specificity."
+    },
+    {
+      "index": 22,
+      "text": "Now, watch, Kif, as I score a diplomatic coupe by congratulating the Admiral in his native tongue. / Last time you tried that, the Mexican restaurant declared war on us.",
+      "characters": [
+        "Zapp Brannigan",
         "Kif"
       ],
       "joke_types": [
         "setup_punchline",
-        "character_comedy"
+        "callback"
       ],
-      "setup": "Zapp addressing what he thinks is Admiral Chu",
-      "punchline": "Kif's correction revealing Zapp's incompetence",
-      "craft_total": 7.06,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Zapp announces he'll impress the alien Admiral by speaking his native language",
+      "punchline": "Kif reminds him that the last time he tried this, 'the Mexican restaurant declared war on us' \u2014 implying a prior diplomatic catastrophe at a Tex-Mex establishment",
+      "craft_total": 7.99,
+      "impact_score": 8.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Classic Zapp/Kif dynamic. Perfect character work showing Zapp's incompetence and Kif's weary corrections."
+      "explanation": "Exceptional. The joke implies an entire off-screen incident where Zapp's language blundering caused a Mexican restaurant to declare war \u2014 which is both absurd and completely believable for this character. It rewards imagination (what exactly did he say?) and the specificity of 'Mexican restaurant' vs. a generic enemy makes it funnier. Strong quotability."
     },
     {
-      "index": 15,
-      "text": "Last time you tried that, the Mexican restaurant declared war on us.",
+      "index": 23,
+      "text": "TRANSLATOR: I'd like to spank your sister with a slice of bologna.",
+      "characters": [
+        "Zapp Brannigan",
+        "Translator"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Zapp confidently speaks in the alien's native tongue to congratulate him",
+      "punchline": "The translator reveals what he actually said: 'I'd like to spank your sister with a slice of bologna'",
+      "craft_total": 8.04,
+      "impact_score": 8.83,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's standout jokes. The key is the specificity \u2014 not just a vulgar mistranslation but 'spank your sister with a slice of bologna.' Bologna is the perfect comic word: mundane, slightly silly-sounding, specific enough to be unexpected. The joke works on multiple levels: Zapp's arrogance, the consequences, and the sheer absurdity of the exact phrase. Among the most quotable lines in the episode."
+    },
+    {
+      "index": 24,
+      "text": "It's the Battle of Paco's Tacos all over again.",
       "characters": [
         "Kif"
       ],
       "joke_types": [
         "callback",
-        "escalation"
-      ],
-      "setup": "Zapp wants to speak alien language without translator",
-      "punchline": "Reference to previous diplomatic disaster",
-      "craft_total": 7.35,
-      "impact_score": 7.5,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent world-building joke that suggests Zapp's incompetence extends to Earth diplomacy. Very quotable."
-    },
-    {
-      "index": 16,
-      "text": "I'd like to spank your sister with a slice of bologna.",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "absurdist",
-        "cringe_discomfort"
-      ],
-      "setup": "Zapp attempting to congratulate aliens in their language",
-      "punchline": "Absurdly inappropriate mistranslation",
-      "craft_total": 7.72,
-      "impact_score": 8.33,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Hilariously specific and inappropriate. Perfect Zapp moment - the absurd specificity of 'bologna' makes it memorable and quotable."
-    },
-    {
-      "index": 17,
-      "text": "It's the battle of Paco's tacos all over again.",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "callback",
-        "escalation"
-      ],
-      "setup": "Aliens drawing weapons after mistranslation",
-      "punchline": "Reference to previous food-related diplomatic disaster",
-      "craft_total": 7.17,
-      "impact_score": 7.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Nice callback that reinforces the pattern of Zapp's food-related diplomatic failures. Good world-building consistency."
-    },
-    {
-      "index": 18,
-      "text": "just that Captain Brannigan confused the word for 'congratulations' with the word for 'spank your sister with bologna.'",
-      "characters": [
-        "Munda"
-      ],
-      "joke_types": [
-        "callback",
-        "deadpan_understatement"
-      ],
-      "setup": "Leela asks what Munda said to calm the aliens",
-      "punchline": "Matter-of-fact explanation of the absurd mistranslation",
-      "craft_total": 6.81,
-      "impact_score": 6.67,
-      "quotability": 8.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good callback that gets a second laugh from the absurd phrase while showing Munda's competence."
-    },
-    {
-      "index": 19,
-      "text": "So, uh, yesterday, huh? That business happened, right? Somebody?",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
         "character_comedy"
       ],
-      "setup": "Zapp trying to justify business expense for drinks",
-      "punchline": "Desperately vague attempt to create business context",
-      "craft_total": 6.97,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good Zapp characterization - shows his incompetent attempts at seeming professional and in control."
+      "setup": "The alien is enraged by Zapp's mistranslation; chaos erupts",
+      "punchline": "Kif mutters 'It's the Battle of Paco's Tacos all over again' \u2014 confirming that this exact scenario has happened before at another Tex-Mex establishment",
+      "craft_total": 8.2,
+      "impact_score": 8.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect callback that escalates the earlier joke. The Mexican restaurant joke said 'a Mexican restaurant declared war'; this reveals the specific name: Paco's Tacos. The 'all over again' implies a pattern of Zapp causing Tex-Mex diplomatic incidents. Kif's weary resignation makes it even better. High quotability \u2014 'the Battle of Paco's Tacos' is an instant classic name."
     },
     {
-      "index": 20,
+      "index": 25,
+      "text": "Nicely squawked, madam.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Munda has just saved the diplomatic situation through her alien language skills.",
+      "punchline": "Zapp compliments her with 'Nicely squawked, madam' \u2014 treating her achievement as a parlor trick and using 'squawked' as if she were a trained animal.",
+      "craft_total": 7.4,
+      "impact_score": 6.75,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Squawked' is the entire joke \u2014 Zapp's condescension so thick he uses animal-noise vocabulary for her skilled linguistic work. Pure character writing. The formality of 'madam' paired with 'squawked' is a perfect word-choice gag."
+    },
+    {
+      "index": 26,
+      "text": "Good barium shots. Expensive, though. / We can put it on the corporate card, as long as we discuss business. / So, yesterday, huh? / That business happened, right? / Somebody? / I'll just pay for it.",
+      "characters": [
+        "Fry",
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "The group has drinks; someone suggests putting it on the corporate card if they discuss business",
+      "punchline": "Fry (or Bender) tries to manufacture a 'business discussion' with increasingly desperate prompts \u2014 'So, yesterday, huh?', 'That business happened, right?', 'Somebody?' \u2014 before giving up",
+      "craft_total": 7.35,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Excellent escalating sequence. The joke builds through increasingly pathetic attempts to justify business expense \u2014 'So, yesterday, huh?' is a perfect non-sentence that sounds like it's going somewhere before collapsing. The resigned 'I'll just pay for it' is the ideal button."
+    },
+    {
+      "index": 27,
       "text": "I don't know where most of her is, but her tongue's in Zapp's mouth.",
       "characters": [
         "Fry"
       ],
       "joke_types": [
         "setup_punchline",
-        "visual_gag"
+        "dark_subversive"
       ],
-      "setup": "Leela asking where her mom went",
-      "punchline": "Gross specificity about their make-out session",
-      "craft_total": 6.94,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "setup": "Leela asks if anyone has seen where her mom went",
+      "punchline": "Fry reports that he doesn't know where 'most of her is' (Munda is a tentacled mutant \u2014 her body is spread out) but her tongue is in Zapp's mouth \u2014 she's making out with Zapp",
+      "craft_total": 7.71,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good gross-out humor with efficient structure. The 'most of her' setup makes the punchline more effective."
+      "explanation": "Smart joke that uses Munda's mutant anatomy for comedic payoff. 'I don't know where most of her is' is the setup that exploits her non-standard body, 'but her tongue's in Zapp's mouth' is the punchline \u2014 both the location reveal AND the disgusting news that she's making out with Zapp. Works on multiple levels and is genuinely quotable."
     },
     {
-      "index": 21,
+      "index": 28,
       "text": "Show me where he touched you on this dried-apple doll.",
       "characters": [
         "Leela"
       ],
       "joke_types": [
+        "dark_subversive",
         "absurdist"
       ],
-      "setup": "Leela concerned about Zapp taking advantage",
-      "punchline": "Absurd therapy/police interview parody with inappropriate prop",
-      "craft_total": 7.28,
-      "impact_score": 7.33,
-      "quotability": 8.0,
+      "setup": "Leela rushes to check on her mother after she spent the night with Zapp, worried he took advantage",
+      "punchline": "She produces a 'dried-apple doll' \u2014 a future version of the therapy prop used with abuse victims \u2014 treating her adult mother like a child witness",
+      "craft_total": 7.96,
+      "impact_score": 8.33,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent absurdist parody. The dried-apple doll is a perfect random substitution for the expected anatomical doll."
+      "explanation": "Dark and clever. The joke takes a real trauma-informed therapy technique (showing children anatomical dolls) and applies it absurdly to an adult woman, done by her adult daughter who is herself panicking. The 'dried-apple' specification is a future-world detail that makes it funnier. High originality and quotability."
     },
     {
-      "index": 22,
-      "text": "Did you know he wears a velour man-skirt?",
+      "index": 29,
+      "text": "Don't be silly. Zapp's a perfect gentleman. And so handsome. Did you know he wears a velour man-skirt?",
       "characters": [
         "Munda"
       ],
       "joke_types": [
         "character_comedy",
-        "visual_gag"
+        "irony_sarcasm"
       ],
-      "setup": "Munda praising Zapp's handsomeness",
-      "punchline": "Oddly specific clothing detail presented as attractive",
-      "craft_total": 6.64,
-      "impact_score": 6.33,
-      "quotability": 7.0,
+      "setup": "Leela worried Zapp took advantage of Munda; Munda defends him",
+      "punchline": "Munda's evidence that Zapp is a perfect gentleman culminates in the detail that he wears a velour man-skirt \u2014 presenting this as a selling point",
+      "craft_total": 7.05,
+      "impact_score": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character detail that shows Munda's inexperience with dating and what she finds impressive about Zapp."
+      "explanation": "Good use of established Zapp lore (his velour uniform is a running gag in the series). Munda presenting the velour man-skirt as a positive attribute is simultaneously endearing and absurd. Works for fans who know Zapp's wardrobe."
     },
     {
-      "index": 23,
-      "text": "He showed me the commemorative painting.",
+      "index": 30,
+      "text": "The truth is, I once slept with him. A few times. / I know. He showed me the commemorative painting.",
       "characters": [
+        "Leela",
         "Munda"
       ],
       "joke_types": [
-        "absurdist",
-        "cringe_discomfort"
+        "setup_punchline",
+        "dark_subversive"
       ],
-      "setup": "Leela reveals she slept with Zapp",
-      "punchline": "Zapp has artwork documenting his conquests",
-      "craft_total": 7.84,
-      "impact_score": 8.0,
-      "quotability": 8.5,
+      "setup": "Leela confesses she once slept with Zapp, expecting this to be shocking news for her mother",
+      "punchline": "Munda already knows because 'he showed me the commemorative painting' \u2014 Zapp had a painting commissioned to commemorate the encounter",
+      "craft_total": 7.77,
+      "impact_score": 8.17,
+      "quotability": 9.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent Zapp characterization. The 'commemorative painting' is perfectly absurd and egotistical for his character."
+      "explanation": "One of the episode's best jokes and among the best of the episode by every metric. Leela's confession is designed to be a bombshell; the punchline obliterates it in the most specific and characterful way possible. That Zapp had a COMMEMORATIVE PAINTING made of his sexual encounter with Leela tells you everything about him \u2014 his narcissism, his lack of shame, his bizarre grandiosity. The specificity of 'commemorative painting' elevates this beyond a simple one-liner into genuine character revelation. Near-perfect structure: the setup is Leela trying to shock her mother, the subversion is that Munda is completely unshocked and for the most specific possible reason."
     },
     {
-      "index": 24,
-      "text": "Although he did say I'm a better kisser.",
+      "index": 31,
+      "text": "Look, sweetie, I get it. You're jealous because Zapp likes me now and not you. But don't worry, this isn't a competition. Although he did say I'm a better kisser.",
       "characters": [
         "Munda"
       ],
       "joke_types": [
-        "cringe_discomfort",
-        "escalation"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Munda claiming this isn't a competition with Leela",
-      "punchline": "Immediately makes it competitive with comparison",
-      "craft_total": 6.97,
-      "impact_score": 7.17,
+      "setup": "Munda reassures Leela that there's no competition between them for Zapp's affection",
+      "punchline": "Immediately undercuts the reassurance by noting Zapp told her she's a better kisser \u2014 making it a competition after all",
+      "craft_total": 7.44,
+      "impact_score": 7.67,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good contradiction joke that shows how Munda is being manipulated by Zapp and creating awkwardness with Leela."
+      "explanation": "Classic 'I'm not competing but let me tell you why I'm winning' structure. Works because Munda delivers it with total sincerity \u2014 she genuinely doesn't realize she's being competitive. Good mother-daughter cringe comedy."
     },
     {
-      "index": 25,
-      "text": "You know, without your mother, the sewer's a dank and dismal place.",
+      "index": 32,
+      "text": "Also... Yuck!",
       "characters": [
-        "Morris"
+        "Leela"
       ],
       "joke_types": [
-        "irony_sarcasm",
+        "reaction_beat",
         "deadpan_understatement"
       ],
-      "setup": "Morris expressing how much he misses Munda",
-      "punchline": "Describes sewer as if it was pleasant before she left",
-      "craft_total": 6.96,
+      "setup": "Leela has just processed the full implication of her mother kissing Zapp and competing with her",
+      "punchline": "After a dignified 'I am not jealous,' she adds 'Also... Yuck!' \u2014 the delayed disgust reaction landing separately",
+      "craft_total": 6.79,
       "impact_score": 6.67,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Nice irony showing Morris's emotional state through the implication that the sewer was somehow not dank and dismal before."
+      "explanation": "The comedy is in the pause and the word choice \u2014 'Also' implies she had to compose herself to say the first thing, and the digression of disgust is a separate, more honest reaction. 'Yuck' is a funny word here because it's childlike. Economy score is high because one word carries a lot."
     },
     {
-      "index": 26,
-      "text": "I ought to punch him right in his big mouth. And then in all his smaller mouths!",
+      "index": 33,
+      "text": "Guess what, honey. Zapp hired me as his personal translator. I'll be with him all the time. In space.",
+      "characters": [
+        "Munda"
+      ],
+      "joke_types": [
+        "escalation",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela tells the crew that Munda won't see Zapp much since he's in space all the time",
+      "punchline": "Immediately the phone rings and Munda announces Zapp hired her \u2014 she'll be with him constantly, in space \u2014 the exact opposite of what Leela just said",
+      "craft_total": 7.03,
+      "impact_score": 7.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good sitcom structure \u2014 the instant phone call that contradicts Leela's reassurance is a textbook reversal. Works because of the timing and the cruel specificity ('In space' as its own sentence, savoring it)."
+    },
+    {
+      "index": 34,
+      "text": "Who is it, Mouth Mutant? I ought to punch him right in his big mouth. And then in all his smaller mouths!",
       "characters": [
         "Morris"
       ],
       "joke_types": [
-        "escalation",
-        "absurdist"
+        "character_comedy",
+        "callback"
       ],
-      "setup": "Morris angry about the other man",
-      "punchline": "Escalates to absurd mutant-specific violence",
-      "craft_total": 7.4,
-      "impact_score": 7.17,
-      "quotability": 8.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Excellent escalation that works on multiple levels - shows Morris's anger while playing into the mutant physiology of his rival."
+      "setup": "Leela tells her grieving father that Munda is seeing someone else",
+      "punchline": "Morris assumes it's Mouth Mutant from the party, and vows to punch him 'in his big mouth, and then in all his smaller mouths' \u2014 assuming the worst about a peripheral character AND revealing that Mouth Mutant has multiple mouths of varying size",
+      "craft_total": 7.55,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Strong callback that expands the Mouth Mutant gag \u2014 the earlier joke only implied multiple smiles; this one explicitly references multiple mouths of varying size. Morris's protective instinct combined with the absurd target (Mouth Mutant) and the literal-minded escalation ('all his smaller mouths') makes this land well."
     },
     {
-      "index": 27,
-      "text": "You can teach them how to surf, and they can make sure you don't... (cork pop, gulping, blubbering, gunshot)",
+      "index": 35,
+      "text": "Hey, what about your lifelong dream? Didn't you always want to surf the world's greatest sewers? / Yeah, and Fry and Bender can go with you. You can teach them how to surf, and they can make sure you don't... (MIMICS CORK POPPING) / (GURGLING) / (GIBBERING) / (MIMICS GUNSHOT)",
       "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "physical_slapstick"
-      ],
-      "setup": "Suggesting Fry and Bender accompany Morris",
-      "punchline": "Sound effects implying Morris might kill himself",
-      "craft_total": 7.02,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark humor done well. The sound effects create the joke while avoiding explicit statement, showing concern for Morris's mental state."
-    },
-    {
-      "index": 28,
-      "text": "I have to keep an eye on mom to make sure she and Zapp don't... (air raid siren, train chugging)",
-      "characters": [
-        "Leela"
+        "Leela",
+        "Fry",
+        "Bender"
       ],
       "joke_types": [
         "physical_slapstick",
-        "absurdist"
+        "dark_subversive"
       ],
-      "setup": "Leela explaining why she can't go",
-      "punchline": "Absurd sound effects to avoid saying 'have sex'",
-      "craft_total": 6.67,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Leela suggests Morris pursue his dream of sewer surfing with Fry and Bender as companions",
+      "punchline": "She mimes several different ways he might die \u2014 a cork popping, gurgling, gibbering, a gunshot \u2014 each one its own separate slapstick death impression, growing more absurd",
+      "craft_total": 6.84,
+      "impact_score": 6.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good callback to the sound effects gag, showing Leela's discomfort with thinking about her mom's sex life."
+      "explanation": "Primarily a visual/physical gag \u2014 the comedy is in Leela's mime performance of escalating death scenarios. Works better on screen than it reads. The escalation of mime deaths is the joke, and each one being different (cork, gurgling, gibbering, gunshot) adds to the absurdity."
     },
     {
-      "index": 29,
+      "index": 36,
+      "text": "Where have you been? What? It's 2:00 in the afternoon. / Several days later.",
+      "characters": [
+        "Leela",
+        "Munda"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela confronts Munda about her absence; Munda defends herself saying it's only 2pm",
+      "punchline": "Leela clarifies 'Several days later' \u2014 Munda has been gone for days, not just the afternoon",
+      "craft_total": 6.73,
+      "impact_score": 6.67,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Solid joke \u2014 Munda's oblivious '2:00 in the afternoon' combined with 'several days later' implies a weeks-long romantic bender. Not flashy but well-constructed."
+    },
+    {
+      "index": 37,
+      "text": "After all these years, I'm going places I've never been, and having sex there.",
+      "characters": [
+        "Munda"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Munda explains why she can't give up her new life \u2014 she's experiencing the world for the first time",
+      "punchline": "She lists 'going places' and 'having sex there' as equivalent items in her new experiences \u2014 sex as tourist activity",
+      "craft_total": 7.57,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The comedy is in how 'having sex there' is appended to 'going places I've never been' as a natural continuation \u2014 it's both character-true (Munda discovering life and Zapp) and structurally tight. The rhythm of the line makes 'and having sex there' land as a perfect button."
+    },
+    {
+      "index": 38,
       "text": "You're too old to be happy.",
       "characters": [
         "Leela"
       ],
       "joke_types": [
-        "cringe_discomfort",
-        "dark_subversive"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Munda asking why Leela can't let her be happy",
-      "punchline": "Brutally direct ageist response",
-      "craft_total": 7.37,
-      "impact_score": 7.5,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
+      "setup": "Munda asks why Leela can't let her be happy",
+      "punchline": "Leela blurts 'You're too old to be happy' \u2014 an absurd, ageist non-argument that she immediately seems to regret",
+      "craft_total": 7.75,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Shockingly direct and brutal. Perfect economy and character moment showing Leela's desperation to break them up."
+      "explanation": "Four words that say everything about how flustered Leela is. It's a completely indefensible position delivered as if it's logical. The joke works because it's so clearly wrong but said with conviction \u2014 Leela is so desperate to win this argument she's grasping at nonsense."
     },
     {
-      "index": 30,
-      "text": "Sex with Zapp! Ew! Sex with Zapp! Aah! Sex with Zapp! No, no!",
+      "index": 39,
+      "text": "I'm not too old to enjoy hot sex with Zapp. / Ugh! Sex with Zapp! / (GROANING) Sex with Zapp! Sex with Zapp! / No, no!",
       "characters": [
+        "Munda",
         "Leela"
       ],
       "joke_types": [
         "escalation",
         "cringe_discomfort"
       ],
-      "setup": "Munda mentions hot sex with Zapp",
-      "punchline": "Leela's breakdown repeating the horrible concept",
-      "craft_total": 6.55,
-      "impact_score": 7.0,
+      "setup": "Munda rebuts Leela's ageism by invoking her sex life with Zapp",
+      "punchline": "Leela's revulsion escalates through several stages \u2014 'Ugh!', then 'Sex with Zapp! Sex with Zapp!' (apparently she can't stop saying it), then 'No, no!' \u2014 an escalating breakdown at the mental image",
+      "craft_total": 7.39,
+      "impact_score": 8.0,
       "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good escalation showing Leela's psychological breakdown. The repetition effectively conveys her horror."
+      "explanation": "The joke is Leela's escalating inability to handle the phrase 'sex with Zapp' \u2014 she keeps repeating it as if she can't get it out of her head. The repetition ('Sex with Zapp! Sex with Zapp!') is the engine and it works because it's a genuine reaction, not just a gag. Strong character integration."
     },
     {
-      "index": 31,
-      "text": "This one is for the E. Coli... And this one's for the leprechaunorrhea.",
+      "index": 40,
+      "text": "This one is for the E. coli. Ow! And this one's for the leprechaunorrhea. Hiddly-dee!",
       "characters": [
         "Fry"
       ],
       "joke_types": [
-        "wordplay_pun",
+        "dark_subversive",
         "absurdist"
       ],
-      "setup": "Fry apparently getting treated for diseases",
-      "punchline": "Made-up disease combining leprechaun and gonorrhea",
-      "craft_total": 7.02,
-      "impact_score": 7.17,
-      "quotability": 8.0,
+      "setup": "Fry is getting vaccinations (implied by context) from sewer surfing",
+      "punchline": "The vaccinations are for 'E. coli' (real) and 'leprechaunorrhea' (invented \u2014 a disease that sounds like 'leprechaun' + '-rrhea') with the Irish exclamation 'Hiddly-dee!' after it",
+      "craft_total": 7.87,
+      "impact_score": 8.17,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Creative portmanteau that's both disgusting and imaginative. Good Futurama-style absurd medical condition."
+      "explanation": "Brilliant wordplay. 'Leprechaunorrhea' is a genuinely creative portmanteau and the 'Hiddly-dee!' after it as if it's a cheerful Irish ailment is a great button. The joke commits fully to its absurd premise. High originality score because inventing a leprechaun STD/GI disease is genuinely novel."
     },
     {
-      "index": 32,
-      "text": "I don't want to put a rat in your face-cage, or whatever you kids say nowadays",
+      "index": 41,
+      "text": "I don't care how many diseases Fry has. It was worth it. / Right on, brah! I feel free as a bum.",
       "characters": [
+        "Bender",
         "Morris"
       ],
       "joke_types": [
-        "absurdist"
+        "character_comedy",
+        "deadpan_understatement"
       ],
-      "setup": "Morris trying to use modern slang",
-      "punchline": "Completely made-up phrase that makes no sense",
-      "craft_total": 6.91,
-      "impact_score": 6.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
+      "setup": "Fry apparently acquired multiple diseases from sewer surfing",
+      "punchline": "Bender declares it was worth it regardless of the number of diseases. Morris, in full surf-bro mode, says he feels 'free as a bum' \u2014 a deflated version of 'free as a bird'",
+      "craft_total": 6.58,
+      "impact_score": 6.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Excellent absurd phrase that perfectly captures an out-of-touch parent trying to use youth slang. Very quotable."
+      "explanation": "'Free as a bum' is a good deflation of a clich\u00e9 \u2014 'bird' swapped for 'bum' drops the aspiration. Bender's indifference to Fry's medical situation is character-consistent. Both work but neither is exceptional."
     },
     {
-      "index": 33,
-      "text": "Right on, brah! I feel free as a bum.",
+      "index": 42,
+      "text": "When you're down there riding the waves, the wind ripening in your face, everything just makes sense, dude.",
       "characters": [
         "Morris"
       ],
@@ -630,339 +818,840 @@
         "character_comedy",
         "wordplay_pun"
       ],
-      "setup": "Morris has embraced sewer surfing culture",
-      "punchline": "His attempt at surfer slang results in 'free as a bum' instead of 'free as a bird'",
-      "craft_total": 6.92,
-      "impact_score": 6.25,
-      "quotability": 6.0,
+      "setup": "Morris, now in full surfer-zen mode, waxes poetic about sewer surfing",
+      "punchline": "'The wind ripening in your face' \u2014 presumably he means 'rippling' but 'ripening' implies the wind is somehow maturing or fermenting against his face, which in a sewer context makes accidental sense",
+      "craft_total": 7.48,
+      "impact_score": 7.17,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character transformation showing Morris's new laid-back attitude with appropriate malapropism"
+      "explanation": "The malapropism 'ripening' (for 'rippling') is probably intentional \u2014 in a sewer, wind 'ripening' in your face takes on a gross double meaning. Character-specific to Morris's surfer-who-doesn't-quite-have-the-words persona."
     },
     {
-      "index": 34,
-      "text": "Leela, does your mother know you're using her pole?",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "cringe_discomfort"
-      ],
-      "setup": "Leela attempting pole-based seduction",
-      "punchline": "Zapp's oblivious literal interpretation",
-      "craft_total": 6.74,
-      "impact_score": 6.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character moment showing Zapp's obliviousness to Leela's seduction attempt, treating it as property concern."
-    },
-    {
-      "index": 35,
-      "text": "She is one juicy calamari.",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "absurdist",
-        "cringe_discomfort"
-      ],
-      "setup": "Zapp describing his love for Munda",
-      "punchline": "Food metaphor for describing a tentacled woman",
-      "craft_total": 6.86,
-      "impact_score": 6.67,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good Zapp moment that's both gross and character-appropriate. The food metaphor fits his crude personality."
-    },
-    {
-      "index": 36,
-      "text": "Will I marry you?",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "misdirection",
-        "character_comedy"
-      ],
-      "setup": "Standard proposal setup",
-      "punchline": "Backwards proposal asking if he'll marry her",
-      "craft_total": 7.27,
-      "impact_score": 6.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Zapp moment showing his narcissism even in romantic gestures. Good misdirection and economy."
-    },
-    {
-      "index": 37,
-      "text": "Just call me... 'Daddy.'",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "cringe_discomfort",
-        "escalation"
-      ],
-      "setup": "Leela calling Zapp names",
-      "punchline": "Zapp's inappropriate step-father power play",
-      "craft_total": 6.88,
-      "impact_score": 7.67,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Peak cringe Zapp moment that perfectly captures his ability to make any situation more uncomfortable. Good escalation."
-    },
-    {
-      "index": 38,
-      "text": "Probably, it'll be a filthy nurse.",
+      "index": 43,
+      "text": "I don't want to put a rat in your face-cage, or whatever you kids say nowadays.",
       "characters": [
         "Leela"
       ],
       "joke_types": [
-        "dark_subversive",
-        "escalation"
+        "absurdist",
+        "character_comedy"
       ],
-      "setup": "Threatening to put Munda in nursing home",
-      "punchline": "Casual cruel detail about what will hit her there",
-      "craft_total": 7.19,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Leela is about to deliver bad news to Morris about Zapp and her mom",
+      "punchline": "She uses 'put a rat in your face-cage' as if it's a common idiom (a dark future-version of 'burst your bubble'), then undermines it with 'or whatever you kids say nowadays'",
+      "craft_total": 8.27,
+      "impact_score": 8.67,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Dark humor showing Leela's desperation escalating to cruel threats. The casual delivery makes it funnier."
+      "explanation": "Exceptional joke. 'Put a rat in your face-cage' is a brilliant invented idiom \u2014 specific enough to seem like a real cultural artifact of the year 3000, horrifying enough to be funny, and the self-undermining 'or whatever you kids say nowadays' adds a layer of Leela uncertainty that makes it even better. High originality because the invented idiom is genuinely creative and the self-doubt undercuts it perfectly. Among the episode's most quotable lines."
     },
     {
-      "index": 39,
-      "text": "He seems like a nice kahuna.",
+      "index": 44,
+      "text": "Kif, I'm bored. What say you go out on the wing and pretend you're a gremlin?",
       "characters": [
-        "Morris"
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "dark_subversive"
+      ],
+      "setup": "We cut to Zapp on his ship; he's apparently at leisure",
+      "punchline": "He suggests Kif go stand on the wing and 'pretend to be a gremlin' \u2014 a reference to the classic Twilight Zone episode, but framed as something to amuse Zapp, not Kif",
+      "craft_total": 7.67,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Great Zapp joke \u2014 the casual cruelty, the boredom, the cultural reference (Twilight Zone gremlin on the wing), and Kif's implied suffering all in one line. The joke works because Zapp treats endangering Kif as mild entertainment. Strong character integration."
+    },
+    {
+      "index": 45,
+      "text": "Well, if it isn't my second favorite Turanga girl.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela calls Zapp; he answers",
+      "punchline": "He immediately establishes that Leela is his 'second favorite Turanga girl' \u2014 meaning Munda has already usurped her place, which he knows will sting",
+      "craft_total": 7.56,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Efficient and cutting \u2014 seven words that establish the entire dynamic shift and poke Leela where it hurts. Zapp knows exactly what he's doing, and that awareness makes it worse. High economy score."
+    },
+    {
+      "index": 46,
+      "text": "And don't forget my genuine love for Parmezian cheese. Shall we say about 7:58? Precisely?",
+      "characters": [
+        "Zapp Brannigan"
       ],
       "joke_types": [
         "character_comedy",
         "absurdist"
       ],
-      "setup": "Morris commenting on Zapp",
-      "punchline": "Inappropriate surfer slang for describing a space captain",
-      "craft_total": 6.98,
-      "impact_score": 6.17,
-      "quotability": 6.5,
+      "setup": "Leela invites Zapp to dinner to celebrate his 'genuine love' for her mother",
+      "punchline": "Zapp adds 'Parmezian cheese' to his list of genuine loves, then suggests a time of '7:58. Precisely.' \u2014 a bizarrely specific non-round number delivered with pomposity",
+      "craft_total": 7.36,
+      "impact_score": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character consistency showing Morris's new surfer personality affecting his vocabulary even in serious situations."
+      "explanation": "'7:58. Precisely.' is a perfectly odd detail \u2014 not 8:00, but 7:58, and insisted upon with formality. The Parmezian cheese is slightly random but fits Zapp's absurd self-regard. The time joke is the better of the two."
     },
     {
-      "index": 40,
-      "text": "There'll be 'chicken or fish, circle one.'",
+      "index": 47,
+      "text": "Well, nice to see a surprising amount of you, too, Leela.",
       "characters": [
-        "Amy"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Trying to convince Leela to attend wedding",
-      "punchline": "Unappetizing description of typical wedding food choice",
-      "craft_total": 6.24,
-      "impact_score": 5.5,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Mild observational humor about standard wedding reception food. Functional but not particularly memorable."
-    },
-    {
-      "index": 41,
-      "text": "I was riding the el torito dinner backwash, and I thought I'd pop in.",
-      "characters": [
-        "Morris"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Morris explains how he happened to visit the bar",
-      "punchline": "The absurd specificity of surfing restaurant backwash with a Spanish name",
-      "craft_total": 6.87,
-      "impact_score": 6.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Wonderfully specific and absurd world-building that shows Morris's new lifestyle"
-    },
-    {
-      "index": 42,
-      "text": "So I will now join myself in holy macaroni.",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Zapp conducting his own wedding ceremony",
-      "punchline": "Food-based mispronunciation of 'matrimony'",
-      "craft_total": 6.71,
-      "impact_score": 6.17,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Decent wordplay showing Zapp's incompetence at formal procedures. The food reference fits his character."
-    },
-    {
-      "index": 43,
-      "text": "Zapp, you magnificent bastard, do you take Munda to be your lawful...",
-      "characters": [
-        "Zapp"
+        "Zapp Brannigan"
       ],
       "joke_types": [
         "character_comedy",
-        "meta_self_referential"
+        "irony_sarcasm"
       ],
-      "setup": "Wedding ceremony format",
-      "punchline": "Zapp complimenting himself during his own ceremony",
-      "craft_total": 7.32,
-      "impact_score": 7.25,
-      "quotability": 6.5,
+      "setup": "Leela has dressed provocatively to try to seduce Zapp away from her mother; Zapp greets her",
+      "punchline": "He notes he's seeing 'a surprising amount of' Leela \u2014 a lechy compliment that acknowledges she's dressed revealingly without being explicit",
+      "craft_total": 6.95,
+      "impact_score": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Zapp narcissism moment. Can't even conduct a ceremony without praising himself. Good character integration."
+      "explanation": "Decent Zapp lech joke. 'A surprising amount of you' is a more elegant formulation than it needed to be. Works as character comedy but isn't exceptional."
     },
     {
-      "index": 44,
-      "text": "Oh, Mr. Agnew? (Monster-like grunting)",
+      "index": 48,
+      "text": "We both know you're just using her to get to me. So let's do it right here by the front door at 7:59.",
       "characters": [
-        "Nixon",
-        "Agnew"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "character_comedy"
-      ],
-      "setup": "Nixon trying to do comedy routine with Agnew",
-      "punchline": "Agnew just grunts like a monster",
-      "craft_total": 6.59,
-      "impact_score": 6.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good sight gag playing on Futurama's weird version of historical figures. Shows Agnew as literally monstrous."
-    },
-    {
-      "index": 45,
-      "text": "I come from the sewer, but that is low.",
-      "characters": [
-        "Munda"
+        "Leela"
       ],
       "joke_types": [
         "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Zapp's deceptive war plan revealed",
-      "punchline": "Sewer dweller calling something else low",
-      "craft_total": 8.08,
+      "setup": "Leela confronts Zapp about using her mother and proposes they settle it directly",
+      "punchline": "She proposes sex 'right here by the front door at 7:59' \u2014 precisely one minute after his 7:58 dinner time, implying she has this timed out, and the location (front door) is aggressively unromantic",
+      "craft_total": 7.1,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Works as a callback to the 7:58 time \u2014 she's scheduled herself for 7:59, one minute after. The front door location adds to the comedic unromance. The callback structure is the best part."
+    },
+    {
+      "index": 49,
+      "text": "Leela, does your mother know you're using her pole?",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela is apparently dancing on a pole (visual gag inferred from context) trying to seduce Zapp",
+      "punchline": "Zapp's concern is not the dancing or seduction attempt, but whether she has permission to use Munda's pole \u2014 treating his girlfriend's furniture as the central issue",
+      "craft_total": 7.85,
+      "impact_score": 8.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good reversal \u2014 Leela is doing something dramatic and seductive; Zapp's response is entirely domestic and responsible ('does your mother know?'). The pole double entendre is intentional but not the main joke \u2014 the joke is Zapp's unexpected gallantry toward Munda's property. Character integration is strong because this specific kind of sidewise loyalty is surprising for Zapp."
+    },
+    {
+      "index": 50,
+      "text": "Come on, I'm all yours! Have your way with me for the next 30 seconds. That would be more than enough time, but I can't. I love Munda.",
+      "characters": [
+        "Leela",
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Leela invites Zapp to have his way with her; he acknowledges '30 seconds would be more than enough time'",
+      "punchline": "He then refuses \u2014 not because 30 seconds is embarrassingly short (which he doesn't notice), but because 'I love Munda' \u2014 both a self-own on his stamina and an unexpected declaration of genuine feeling",
+      "craft_total": 8.09,
+      "impact_score": 8.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Multi-layered excellence. Layer 1: Zapp agrees 30 seconds is 'more than enough time' without realizing this is a self-own about his sexual stamina. Layer 2: he refuses anyway because he loves Munda \u2014 which is simultaneously sweet and completely undercuts Leela's plan. Layer 3: the audience is surprised because Zapp doing something genuinely romantic is completely unexpected. The joke works on every level. High character integration because only Zapp could make a premature ejaculation joke while simultaneously being the episode's most faithful character."
+    },
+    {
+      "index": 51,
+      "text": "That would be more than enough time, but I can't. I love Munda.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Leela offers Zapp 30 seconds to prove he's just using her mother.",
+      "punchline": "Zapp confirms the 30-second estimate ('more than enough time') before declining on the grounds that he loves Munda. The confirmation of his, uh, brevity is the laugh, followed immediately by genuine romantic sincerity.",
+      "craft_total": 8.59,
+      "impact_score": 8.75,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The best Zapp/Leela exchange in the episode and one of the series' great Zapp moments. The structure is perfect: Zapp's casual confirmation ('more than enough time') lands the sex joke; the immediate pivot to genuine romantic sincerity ('but I can't. I love Munda.') subverts our expectation. In one sentence, Zapp is simultaneously characterized as sexually pathetic AND shown to have genuine feelings \u2014 a remarkable character beat delivered entirely through comedy. The juxtaposition of the confession and the pivot is structurally exceptional."
+    },
+    {
+      "index": 52,
+      "text": "I love everything about her, her laugh, her maturity, the cold, lifeless touch of her tentacle on my body. She is one juicy calamari.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "dark_subversive"
+      ],
+      "setup": "Zapp declares his love for Munda",
+      "punchline": "His list of romantic qualities includes 'the cold, lifeless touch of her tentacle on my body' and 'she is one juicy calamari' \u2014 casting his romantic devotion in disturbing, food-adjacent terms",
+      "craft_total": 7.97,
+      "impact_score": 8.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Cold, lifeless touch of her tentacle' as a romantic positive is a great Futurama alien-relationship joke. 'One juicy calamari' as a term of endearment is both hilarious and vaguely cannibalistic, which makes it dark and funny simultaneously. Zapp describing someone he loves in terms that make her sound appetizing is peak Zapp."
+    },
+    {
+      "index": 53,
+      "text": "Oh, squiddums! I've been thinking about this for a while, and, well, here in front of your half-naked daughter seems like the perfect time. Darling, will I marry you?",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Zapp is about to propose to Munda; she has arrived",
+      "punchline": "He notes 'here in front of your half-naked daughter seems like the perfect time' \u2014 completely unbothered by Leela's presence and recent attempted seduction. Also: 'will I marry you?' instead of 'will you marry me?' \u2014 Zapp has even got the grammar of proposals backwards",
+      "craft_total": 7.51,
       "impact_score": 7.83,
       "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent irony with perfect character integration. Munda using her literal low position to judge moral low behavior. Great economy and structure."
+      "explanation": "Two excellent jokes packed together. First, acknowledging Leela as 'half-naked' and treating it as fine rather than awkward. Second, 'will I marry you?' \u2014 an inversion that reveals Zapp's narcissism even in his most romantic moment (the question is about HIM marrying, not about HER accepting). The grammar inversion is a subtle but brilliant character detail that rewards careful listening."
     },
     {
-      "index": 46,
-      "text": "Zapp... lying sack of...",
+      "index": 54,
+      "text": "I think a motel room might be in order.",
+      "characters": [
+        "Kif"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "deadpan_understatement"
+      ],
+      "setup": "Zapp and Munda begin enthusiastically kissing at the proposal.",
+      "punchline": "Kif, in his characteristic weary deadpan, suggests a motel room \u2014 implying the kissing is escalating toward something that shouldn't happen in public, while maintaining complete emotional exhaustion.",
+      "craft_total": 7.33,
+      "impact_score": 7.33,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Kif understatement. The joke is in his resigned practicality \u2014 not embarrassed outrage, just a quiet logistical suggestion delivered from a place of total emotional depletion. Character-perfect Kif."
+    },
+    {
+      "index": 55,
+      "text": "Leela, here's $40.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Following the proposal, Zapp acknowledges Leela who was attempting to seduce him",
+      "punchline": "He hands her $40 with no explanation \u2014 implying this is payment for the attempted seduction, or a tip, or general dismissal. The specificity of $40 is the joke.",
+      "craft_total": 8.11,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Masterful economy \u2014 two words and a number do enormous work. The $40 implies a transactional dismissal of Leela's seduction attempt without stating it. The specificity ($40, not $50 or $100) is perfectly calibrated to be insulting. Pure Zapp character comedy in minimal words."
+    },
+    {
+      "index": 56,
+      "text": "Mom, don't do this. Zapp is a selfish, womanizing idiot. / There's no need to call me names, Leela. Just call me, 'Daddy.' / (SCREAMS)",
+      "characters": [
+        "Leela",
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Leela insults Zapp to her mother to dissuade the marriage",
+      "punchline": "Zapp corrects her not by defending himself but by suggesting the correct form of address: 'Daddy.' Leela screams.",
+      "craft_total": 8.26,
+      "impact_score": 9.0,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's top jokes. Zapp doesn't defend against 'selfish, womanizing idiot' at all \u2014 he simply reframes the conversation to what Leela should call him. 'Just call me Daddy' is the perfect Zapp response: narcissistic, tone-deaf, and delivered with total sincerity. Leela's scream is the correct reaction and the button. Near-perfect structure, character integration, and economy. Extremely quotable."
+    },
+    {
+      "index": 57,
+      "text": "Mom, if you try to marry Zapp, I will shove you into a filthy nursing home so fast you won't know what hit you. Probably, it'll be a filthy nurse.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "Leela threatens her mother with a nursing home as leverage against the marriage",
+      "punchline": "She adds 'Probably, it'll be a filthy nurse' \u2014 a callback to the threat itself, specifying what exactly will hit her",
+      "craft_total": 7.65,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good self-callback within a single speech \u2014 the 'filthy nurse' specification of 'you won't know what hit you' is a nice structural detail. Leela threatening her elderly mother is dark territory played well."
+    },
+    {
+      "index": 58,
+      "text": "Is this a bad time? I was riding the El Torito dinner backwash, and I thought I'd pop in.",
+      "characters": [
+        "Morris"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Tension is at its peak between Leela, Munda, and Zapp",
+      "punchline": "Morris arrives having surfed 'the El Torito dinner backwash' \u2014 implying he surfed the sewage runoff from a specific restaurant chain \u2014 and treats this chaotic family moment as a casual pop-in",
+      "craft_total": 7.49,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'El Torito dinner backwash' is a specifically disgusting and funny concept \u2014 a Mexican restaurant chain's sewage as a surfing spot. Morris arriving mid-crisis with total casual energy after his sewer-surfing zen arc is perfect character work."
+    },
+    {
+      "index": 59,
+      "text": "Dad, stop being so mellow. / Leela, honey, chill out. You got to take the good with the gnarly. Speaking of which, time for me to shoot the IHOP dessert curl.",
+      "characters": [
+        "Leela",
+        "Morris"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Leela needs Morris to engage with the crisis; he's in full surf-zen mode",
+      "punchline": "Morris deflects with surfer philosophy and announces he's leaving to surf 'the IHOP dessert curl' \u2014 implying IHOP's dessert sewage is a surfable wave",
+      "craft_total": 7.46,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Consistent with Morris's new surfer persona. 'Take the good with the gnarly' is a solid idiom twist. 'IHOP dessert curl' continues the running gag of restaurant sewage as surf spots, each more specific and disgusting than the last."
+    },
+    {
+      "index": 60,
+      "text": "What if Zapp really does make Munda happy? What if they're meant to be together? / Fry, that's just so... I can't even believe... You are so totally... / Right. You're right. / I am? Huh! Maybe Zapp isn't the only one who's marriage material.",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Fry makes a genuinely good point about Munda's happiness; Leela starts to build up for a dismissal",
+      "punchline": "She has to admit Fry is right, which shocks him into wondering aloud if he himself is 'marriage material'",
+      "craft_total": 7.44,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry/Leela dynamic joke. Fry's surprise at being right and his leap to 'marriage material' is endearing and character-true. Leela's building dismissal that collapses is well-structured."
+    },
+    {
+      "index": 61,
+      "text": "Really? I'm not showing too much sucker for a lady my age?",
       "characters": [
         "Munda"
       ],
       "joke_types": [
         "character_comedy",
-        "visual_gag"
+        "observational"
       ],
-      "setup": "Munda speaks to the aliens in their language to tell the truth",
-      "punchline": "The translation shows her calling Zapp a 'lying sack of' something",
-      "craft_total": 6.91,
-      "impact_score": 6.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
+      "setup": "Leela tells her mother she looks beautiful in her wedding dress",
+      "punchline": "Munda's concern is 'too much sucker' \u2014 her tentacle suckers \u2014 as if this is equivalent to showing too much cleavage. 'For a lady my age' adds the generational self-consciousness",
+      "craft_total": 8.28,
+      "impact_score": 8.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Functional but not exceptional - shows Munda's anger through translation device"
+      "explanation": "One of the episode's best. The joke perfectly transplants real-world feminine self-consciousness ('am I showing too much?') onto Munda's alien anatomy. 'Too much sucker for a lady my age' treats tentacle suckers as if they're cleavage \u2014 which implies a whole alien beauty culture. The specificity, character integration, and economy are all exceptional. Highly quotable and one of the jokes that rewards the show's alien-world-building."
     },
     {
-      "index": 47,
-      "text": "and you can't return ice cream cakes!",
+      "index": 62,
+      "text": "Honored guests and Kif...",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Zapp begins his wedding ceremony address",
+      "punchline": "He addresses 'honored guests and Kif' \u2014 listing Kif separately from the honored guests, implying Kif is not honored or even quite a guest",
+      "craft_total": 7.3,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect economy \u2014 three words ('and Kif') carry an entire relationship dynamic. Kif is not among the honored; he is merely present. This is one of the show's best running Zapp/Kif dynamic jokes, and it works in two syllables."
+    },
+    {
+      "index": 63,
+      "text": "One of a captain's many superpowers is the ability to conduct marriage. So I will now join myself in holy macaroni.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "wordplay_pun"
+      ],
+      "setup": "Zapp explains he has the legal authority to perform marriage",
+      "punchline": "First: 'many superpowers' \u2014 Zapp listing marriage officiation among his 'superpowers' implies an inflated sense of importance. Second: 'holy macaroni' instead of 'holy matrimony' \u2014 either a deliberate error or Zapp's genuine ignorance",
+      "craft_total": 7.38,
+      "impact_score": 7.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Holy macaroni' is a great verbal gag \u2014 close enough to 'holy matrimony' to work as a Zapp slip, absurd enough to be distinctly funny. Whether it's a Zapp malapropism or intentional pomposity is deliberately ambiguous, which makes it richer. 'Many superpowers' is also strong \u2014 Zapp's self-mythology is always funny."
+    },
+    {
+      "index": 64,
+      "text": "One of a captain's many superpowers is the ability to conduct marriage. So I will now join myself in holy macaroni.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "wordplay_pun"
+      ],
+      "setup": "Zapp explains that he can conduct the wedding ceremony himself.",
+      "punchline": "'Holy macaroni' instead of 'holy matrimony' \u2014 a malapropism that may be intentional on Zapp's part or just his usual obliviousness. Also 'join myself' implies he's the only person in this ceremony that matters.",
+      "craft_total": 7.95,
+      "impact_score": 8.25,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Holy macaroni' is the right level of absurd \u2014 close enough to 'matrimony' to be a malapropism but also genuinely delightful as a standalone exclamation. 'Join myself' is a subtler joke: Zapp centers himself in his own wedding announcement. Both elements working together make this a well-constructed moment."
+    },
+    {
+      "index": 65,
+      "text": "Zapp, you magnificent bastard, do you take Munda to be your lawful... (ALARM BLARING)",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "meta_self_referential"
+      ],
+      "setup": "Zapp is conducting his own wedding ceremony, asking himself the vows",
+      "punchline": "He addresses his mirror image as 'you magnificent bastard' \u2014 Zapp performing his own vows to his reflection and complimenting himself mid-ceremony before being interrupted by an alarm",
+      "craft_total": 7.59,
+      "impact_score": 7.67,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional. Zapp marrying himself to Munda while looking in a mirror and addressing his own reflection as 'you magnificent bastard' is the most Zapp thing imaginable. The ceremony becomes simultaneously about Munda and about Zapp's love of himself. Character integration is about as high as it gets \u2014 this could not work with any other character. 'Kif, raise the ceremonial mirror' sets it up perfectly. Extremely quotable."
+    },
+    {
+      "index": 66,
+      "text": "In the meantime, enjoy the comic stylings of Nixon and Agnew.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Zapp needs to step away from the wedding to deal with the alien crisis",
+      "punchline": "He announces that Nixon and Agnew (clearly the futurized heads of the actual presidents) will provide entertainment \u2014 'comic stylings' \u2014 during the interruption",
+      "craft_total": 6.92,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good Futurama political satire \u2014 Nixon and Agnew preserved as heads is a show running gag, and presenting them as lounge entertainment is a funny use. The joke rewards show familiarity."
+    },
+    {
+      "index": 67,
+      "text": "Oh, Mr. Agnew? (Agnew grunting as he plays piano)",
+      "characters": [
+        "Nixon",
+        "Agnew"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "visual_gag"
+      ],
+      "setup": "Nixon introduces their performance, turning to Agnew for the piano intro.",
+      "punchline": "Agnew grunts \u2014 his only mode of communication, apparently, even when performing. The visual of Agnew grunting at a piano while Nixon's head-in-jar presides over a wedding is inherently absurd.",
+      "craft_total": 6.72,
+      "impact_score": 6.25,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Primarily a visual gag \u2014 Agnew grunting as musical performance. Works in the context of Futurama's established Agnew characterization. The setup/punchline is mostly in the image rather than the line."
+    },
+    {
+      "index": 68,
+      "text": "Brilliant, isn't I? The moment they sign, we destroy their fleet in one glorious burst of quote-unquote self-defense.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Munda discovers the document being signed is not a peace treaty but a war declaration",
+      "punchline": "'Brilliant, isn't I?' \u2014 grammatically incorrect self-congratulation, plus the plan to commit war crimes under 'quote-unquote self-defense'",
+      "craft_total": 7.55,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Isn't I?' is a perfect Zapp grammatical failure \u2014 pompous but wrong. 'Quote-unquote self-defense' shows he knows it's illegal but doesn't care, which is both funny and characterful. The casual war crimes framing as a diplomatic 'score' is peak Zapp."
+    },
+    {
+      "index": 69,
+      "text": "Up high, Mrs. Brannigan. Don't leave me hanging, Mrs. Brannigan.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "cringe_discomfort"
+      ],
+      "setup": "Zapp wants Munda to celebrate his deceptive scheme with a high five",
+      "punchline": "He calls her 'Mrs. Brannigan' \u2014 they're not yet married \u2014 and insists on the high five despite her non-participation, saying 'Don't leave me hanging'",
+      "craft_total": 7.32,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Zapp obliviousness joke \u2014 he's asking his fianc\u00e9e to celebrate his war crime scheme. Pre-calling her 'Mrs. Brannigan' is presumptuous and funny. The 'don't leave me hanging' implies the high five is hanging there, which is an image of cringe."
+    },
+    {
+      "index": 70,
+      "text": "I come from the sewer, but that is low.",
+      "characters": [
+        "Munda"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "wordplay_pun"
+      ],
+      "setup": "Munda refuses to participate in Zapp's deceptive scheme",
+      "punchline": "'I come from the sewer, but that is low' \u2014 using 'low' both literally (she literally lives underground) and morally (his scheme is beneath even her standards)",
+      "craft_total": 8.07,
+      "impact_score": 8.0,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes and a candidate for best-constructed line. The double meaning of 'low' \u2014 literal (sewer is underground, she literally comes from a low place) and moral (his behavior is beneath her standards) \u2014 is executed with perfect economy. Five words. The joke sets up and pays off in a single sentence, rewards the character's background, and has genuine wit. Near-perfect across all dimensions. Comparable to the 8.0 anchor in quality; this is tighter and more specific to character."
+    },
+    {
+      "index": 71,
+      "text": "Careful! That's glass!",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Munda is throwing back Zapp's engagement ring as she ends the relationship",
+      "punchline": "Zapp's reaction to having his heart broken is concern about the ring being glass \u2014 revealing it's fake or cheap, and also that his material concern overrides his emotional one",
+      "craft_total": 7.85,
+      "impact_score": 7.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Superb economy and character joke. Three words that reveal: (1) the ring is glass, not diamond \u2014 Zapp is cheap; (2) his immediate concern is the ring, not Munda's feelings; (3) the warning 'Careful!' directed at his angry ex is completely tone-deaf. Near-maximum economy score. Among the episode's standout moments."
+    },
+    {
+      "index": 72,
+      "text": "Leela was right. You're a lousy man and a lousy captain.",
+      "characters": [
+        "Munda"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Munda breaks off with Zapp after his deception.",
+      "punchline": "She calls him a lousy man AND a lousy captain \u2014 giving equal billing to romantic and professional failure, as if being a bad captain is the co-equal insult to being a bad person.",
+      "craft_total": 7.21,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Decent functional dismissal. The pairing of personal and professional failure ('lousy man and a lousy captain') is a nice construction, though not exceptional. Works as a payoff beat more than a standalone joke."
+    },
+    {
+      "index": 73,
+      "text": "Well, this is awkward. Our Carcaron friends declared war. / Then, once again, my lies have been proven true.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The Carcarons have declared actual war after Munda told them the truth about Zapp's fake peace treaty",
+      "punchline": "'Once again, my lies have been proven true' \u2014 an inversion that makes no logical sense but which Zapp delivers with total confidence, treating the war as validation",
+      "craft_total": 8.21,
+      "impact_score": 8.17,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional Zapp line. 'Once again, my lies have been proven true' is an oxymoron delivered with absolute conviction \u2014 it makes no sense (lies can't be 'proven true') but it's exactly what Zapp would conclude. The 'once again' implies this interpretation has happened before, which makes it even funnier. High originality because it's a genuinely novel logical inversion. Very quotable."
+    },
+    {
+      "index": 74,
+      "text": "We're under attack and the wedding's off. Kif, return fire and the cake.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "The ship is under attack; Zapp needs to issue orders",
+      "punchline": "'Return fire and the cake' \u2014 the cake gets returned along with the military response, treating 'returning' the wedding cake as an equivalent operational concern to combat",
+      "craft_total": 8.08,
+      "impact_score": 8.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Great military/domestic comedy fusion. 'Return fire and the cake' puts weapons response and wedding catering on the same plane of importance \u2014 pure Zapp priorities. The economy is excellent; the joke lands on 'cake' as the final word."
+    },
+    {
+      "index": 75,
+      "text": "Our weapons are disabled, and you can't return ice cream cakes!",
       "characters": [
         "Kif"
       ],
       "joke_types": [
-        "escalation",
-        "absurdist"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Zapp ordering return fire and the cake",
-      "punchline": "Kif's practical objection to returning dessert",
-      "craft_total": 7.28,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good Kif moment showing his literal interpretation of Zapp's commands even in crisis situations."
+      "setup": "Zapp ordered Kif to return fire and the cake",
+      "punchline": "Kif addresses both orders simultaneously: weapons are disabled (military problem), and also 'you can't return ice cream cakes!' (the more urgent consumer complaint)",
+      "craft_total": 8.01,
+      "impact_score": 8.25,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect callback and escalation. Kif's priorities are slightly inverted from what they should be \u2014 he delivers the military problem flatly, but argues the cake return with genuine emotion. 'You can't return ice cream cakes!' is a hilariously specific consumer complaint in the middle of combat."
     },
     {
-      "index": 48,
-      "text": "But then I conquered my inner peace.",
+      "index": 76,
+      "text": "I was at first. But then I conquered my inner peace. / If you care about something, you've got to take action. Harsh, violent action!",
       "characters": [
         "Morris"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Morris explaining his change from zen attitude",
-      "punchline": "Contradiction of zen philosophy presented as achievement",
-      "craft_total": 7.7,
-      "impact_score": 7.5,
-      "quotability": 8.0,
+      "setup": "Leela is surprised Morris is fighting for Munda \u2014 she thought he was zen about it",
+      "punchline": "'I conquered my inner peace' \u2014 the opposite of achieving inner peace \u2014 then the callback to the surf-zen philosophy inverted into 'harsh, violent action'",
+      "craft_total": 7.97,
+      "impact_score": 8.0,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'I conquered my inner peace' is a superb inversion \u2014 not 'found' or 'achieved' but 'conquered,' as if inner peace was an enemy. Then the escalation to 'harsh, violent action' as the conclusion of his zen philosophy is a perfect comedic turn. Highly quotable and well-earned by the episode's character arc. Strong callback to all the surfer-zen material."
+    },
+    {
+      "index": 77,
+      "text": "I was at first. But then I conquered my inner peace.",
+      "characters": [
+        "Morris"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Leela is surprised Morris is fighting for Munda \u2014 she thought he was at peace with the situation.",
+      "punchline": "'I conquered my inner peace' \u2014 he achieved serenity and then defeated it. The reversal of the usual 'conquered my inner demons' trope, treating peace as an obstacle to overcome rather than a goal.",
+      "craft_total": 7.96,
+      "impact_score": 8.25,
+      "quotability": 9.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent philosophical contradiction showing Morris choosing action over acceptance. Perfect character arc moment."
+      "explanation": "One of the episode's genuinely exceptional lines. 'I conquered my inner peace' is an elegant inversion \u2014 treating serenity as an enemy to be defeated rather than a state to be achieved. It's original, structurally tight, character-specific to Morris (who has been surfing his way to chill), and completely quotable. Could stand alone as a bon mot. Earns a top-tier craft score \u2014 comparable to the episode's best."
     },
     {
-      "index": 49,
-      "text": "Hold on to your coconuts. We're going for the ride of a lifetime!",
+      "index": 78,
+      "text": "It's time to hang 20!",
       "characters": [
         "Morris"
       ],
       "joke_types": [
-        "character_comedy"
+        "character_comedy",
+        "wordplay_pun"
       ],
-      "setup": "Morris about to surf the spaceship hull",
-      "punchline": "Surfer slang in deadly space situation",
-      "craft_total": 7.27,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character consistency showing Morris applying surfer mentality to space heroics. 'Coconuts' is absurd but character-appropriate."
+      "setup": "Morris announces he's going to surf the ship's hull in space to save the day",
+      "punchline": "'Hang 20' instead of 'hang 10' \u2014 double the toes, because there are 20 separate control keys to work, merging the surf term with the task",
+      "craft_total": 7.9,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Smart double-meaning \u2014 'hang 20' works both as a surf call (escalation of 'hang 10') and as a literal reference to the 20 keys Morris needs to operate. The two meanings reinforce each other perfectly. Good economy and strong character integration."
     },
     {
-      "index": 50,
+      "index": 79,
       "text": "If heaven's above us, then the whole universe is just God's glorious sewer.",
       "characters": [
         "Morris"
       ],
       "joke_types": [
+        "absurdist",
         "character_comedy"
       ],
-      "setup": "Morris explaining how he overcame fear of space",
-      "punchline": "Reframing the universe through sewer-dweller perspective",
-      "craft_total": 8.45,
-      "impact_score": 8.0,
-      "quotability": 9.0,
+      "setup": "Morris explains how he overcame his fear of space",
+      "punchline": "He reframes the universe as 'God's glorious sewer' \u2014 a complete philosophical recontextualization that makes space familiar through his sewer-dweller lens",
+      "craft_total": 8.8,
+      "impact_score": 8.83,
+      "quotability": 9.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliant philosophical reframing that's both touching and funny. Perfect character integration showing Morris finding cosmic perspective through his sewer origins. Highly quotable."
+      "explanation": "One of the episode's best jokes and among the best-written lines in the episode. The logic is elegant and characterful: if heaven is above us, then everything above sewer level is upward, so the universe must be another sewer \u2014 God's. The reframe takes Morris's limited worldview and makes it cosmic, which is both funny and surprisingly touching. Near-perfect character integration (only a sewer-dweller could think this way), high originality, and extremely quotable. Comparable to the 8.0 anchor; this surpasses it in originality and character specificity."
+    },
+    {
+      "index": 80,
+      "text": "What do we do? Who do we blame? / We don't blame anyone. We make peace. One word can end this. / Then say it. / No, you say it.",
+      "characters": [
+        "Zapp Brannigan",
+        "Munda"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "In the midst of battle, Zapp and Munda need to broker peace with the Carcarons",
+      "punchline": "First, Zapp's priority is finding someone to blame rather than solving the problem. Then when told one word can end it, they argue about who has to say it \u2014 like two people refusing to apologize first",
+      "craft_total": 7.27,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Who do we blame?' as the immediate instinct is pure Zapp. The 'No, you say it' standoff in a combat situation is a good reduction of diplomacy to petty stubbornness. Works well."
+    },
+    {
+      "index": 81,
+      "text": "Agnew, give it your stamp of approval. / (GRUNTING)",
+      "characters": [
+        "Nixon",
+        "Agnew"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "visual_gag"
+      ],
+      "setup": "The peace treaty needs to be officially ratified",
+      "punchline": "Nixon asks Agnew to 'give it his stamp of approval' \u2014 Agnew presumably literally stamps the document with his head/body, grunting in the process",
+      "craft_total": 6.9,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Stamp of approval' as a literal action by Agnew (who can't speak) is a good visual pun. Works better on screen."
+    },
+    {
+      "index": 82,
+      "text": "Uh... Half a cake. / (BELCHES)",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Morris and Munda reconcile and look forward to their wedding celebration \u2014 'we still have a cake'",
+      "punchline": "Bender reveals it's only half a cake now, then belches \u2014 he ate half of it during the chaos",
+      "craft_total": 8.17,
+      "impact_score": 8.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The belch completes the joke. Bender eating the wedding cake during the battle is completely in character and the callback to the earlier ice cream cake gag rewards attentive viewers. Strong economy \u2014 'half a cake' plus a belch says everything."
+    },
+    {
+      "index": 83,
+      "text": "Well, I am still in my wedding dress. And we still have a cake. / Uh... Half a cake. / (Bender belches)",
+      "characters": [
+        "Munda",
+        "Unknown",
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Munda considers reuniting with Morris, noting the wedding resources are still available.",
+      "punchline": "The cake is only half a cake \u2014 Bender ate the other half, confirmed by his immediate belch. The wedding's romanticism is punctured by Bender's gluttony.",
+      "craft_total": 6.98,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good tag joke. The belch as confirmation of who ate the cake is efficient physical comedy. Bender's gluttony puncturing an emotional wedding moment is character-appropriate and well-timed."
+    },
+    {
+      "index": 84,
+      "text": "Very well. Morris, Munda, I now pronounce you man and wife. May I kiss the bride? / (GROANS) / Congratulations.",
+      "characters": [
+        "Zapp Brannigan",
+        "Kif"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Zapp officiate the wedding and pronounces them married",
+      "punchline": "He immediately asks if HE can kiss the bride \u2014 Kif groans \u2014 then delivers a flat 'Congratulations' as a complete non-sequitur resolution",
+      "craft_total": 7.67,
+      "impact_score": 7.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good closing Zapp joke \u2014 asking to kiss the bride at someone else's wedding is peak Zapp obliviousness. Kif's groan is the button. The flat 'Congratulations' after being rejected is perfect deadpan."
+    }
+  ],
+  "air_date": "2012-07-11",
+  "tmdb_overview": "Zapp Brannigan loses interest in Leela and instead turns his attentions towards her mother, Turanga Munda.",
+  "still_path": "/YJmkCI0tLtvotVUA73TzAamiyY.jpg",
+  "director": [
+    "Frank Marino"
+  ],
+  "writers": [
+    "Eric Rogers"
+  ],
+  "guest_stars": [
+    {
+      "name": "George Takei",
+      "character": "George Takei's Head (voice)",
+      "profile_path": "/kfpkgfcuxcOrw2OCoAyQpPamQVv.jpg"
     }
   ],
   "imdb_rating": 7.0,
-  "imdb_votes": 1906,
-  "tmdb_overview": "Zapp Brannigan loses interest in Leela and instead turns his attentions towards her mother, Turanga Munda.",
-  "still_path": "/YJmkCI0tLtvotVUA73TzAamiyY.jpg"
+  "imdb_votes": 1943
 }

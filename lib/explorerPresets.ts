@@ -33,19 +33,17 @@ export interface ExplorerConfig {
 }
 
 export const EXPLORER_CONFIG: Record<string, ExplorerConfig> = {
-  // Futurama is the cartoon famous for making grown adults cry. The "tearjerker"
-  // cut gathers the canonical gut-punch episodes (Jurassic Bark, etc.) — and the
-  // finding is that they score BELOW the series average: funniest != most beloved.
-  // The revival/original cuts tie to the launch story (the Hulu run held up).
-  // Season numbers here follow the 2026-08-19 renumbering: the Hulu revival moved
-  // from S11–S13 to S8–S10 when the duplicate ingest was removed.
+  // The "tearjerker" cut gathers the canonical gut-punch episodes (Jurassic Bark,
+  // etc.). Checked against the January 2027 rescore: they average 91.5 against 91.7
+  // for the whole show. Season numbers follow TMDB, 11 seasons: the 2010-13 Comedy
+  // Central run is S6-S7 and the Hulu run is S8-S11, so Meanwhile is S7E26.
   futurama: {
-    eras: { 8: 'Hulu revival', 9: 'Hulu revival', 10: 'Hulu revival' },
+    eras: { 1: 'Fox', 2: 'Fox', 3: 'Fox', 4: 'Fox', 5: 'Fox', 6: 'Comedy Central', 7: 'Comedy Central', 8: 'Hulu', 9: 'Hulu', 10: 'Hulu', 11: 'Hulu' },
     signature: 'tearjerkers',
     storyPresets: [
-      { id: 'tearjerkers', label: 'Bring tissues (the tearjerkers)', blurb: 'Jurassic Bark, Luck of the Fryrish, The Sting, Meanwhile — Futurama’s famous gut-punches. They score below the series average, because funniest isn’t the same as most beloved.', pick: ep => ['3-10', '5-2', '5-9', '5-16', '6-6', '6-7', '7-16'].includes(`${ep.season}-${ep.episode_number}`) },
-      { id: 'revival', label: 'The Hulu revival (S8–S10)', blurb: 'The 2023–2025 return — per joke it is almost the same show, though it gives up about three points at the episode level', pick: ep => ep.season >= 8 },
-      { id: 'original', label: 'The original run (S1–S7)', blurb: 'Fox, the four movies, and the Comedy Central era (1999–2013)', pick: ep => ep.season <= 7 },
+      { id: 'tearjerkers', label: 'Bring tissues (the tearjerkers)', blurb: 'Jurassic Bark, Luck of the Fryrish, The Sting, Meanwhile and three more. The episodes people cry at score about the same as the rest of the show.', pick: ep => ['3-10', '5-2', '5-9', '5-16', '6-6', '6-7', '7-26'].includes(`${ep.season}-${ep.episode_number}`) },
+      { id: 'revival', label: 'The Hulu revival (S8–S11)', blurb: 'The 2023–2026 return averages about a point below the earlier run. Its first season is the best of all eleven.', pick: ep => ep.season >= 8 },
+      { id: 'original', label: 'Before Hulu (S1–S7)', blurb: 'The Fox run and the Comedy Central run (1999–2013)', pick: ep => ep.season <= 7 },
     ],
   },
   // Dan Harmon ran S1–3, was fired before S4 ("the gas-leak year"),

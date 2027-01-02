@@ -4,76 +4,173 @@
   "season": 5,
   "episode_number": 11,
   "title": "Three Hundred Big Boys",
-  "humor_index": 76.4,
-  "jpm": 2.64,
-  "avg_craft": 6.96,
-  "avg_impact": 6.65,
-  "total_jokes": 58,
-  "war": 46.7,
-  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"setup_punchline\"]",
-  "standout_joke_ids": "[35, 39, 7]",
+  "humor_index": 96.4,
+  "jpm": 4.82,
+  "avg_craft": 7.57,
+  "avg_impact": 7.29,
+  "total_jokes": 106,
+  "war": 151.6,
+  "dominant_joke_types": "[\"character_comedy\", \"setup_punchline\", \"absurdist\"]",
+  "standout_joke_ids": "[98, 102, 31]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "I'm slightly richer! What to do, what to do? One $300 hooker-Bot or 300 $1 hooker-Bots?",
+      "text": "Gen. Maj. Webelo Zapp Brannigan \u2014 the absurdly over-inflated military title",
       "characters": [
-        "Bender"
+        "Narrator",
+        "Zapp Brannigan"
       ],
       "joke_types": [
-        "setup_punchline",
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "News broadcast introduces the commanding general of Earth's forces with an official military title",
+      "punchline": "'Gen. Maj. Webelo' \u2014 a nonsensical mashup of ranks (General, Major) plus a Cub Scout rank (Webelo), establishing Zapp as a fraud dressed in comical authority",
+      "craft_total": 8.12,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Deeply Zapp-specific: the joke works on two levels \u2014 'Webelo' is a Cub Scout rank, perfectly undercutting his inflated military ego, and the redundant Gen./Maj. compound signals bureaucratic absurdity. Strong character integration makes this more than a throwaway title gag."
+    },
+    {
+      "index": 2,
+      "text": "'And to the victor belong the spoils. One trillion dollars in silken treasure.' \u2014 Earth conquers the spider homeworld and the prize is silk",
+      "characters": [
+        "Narrator"
+      ],
+      "joke_types": [
+        "absurdist",
+        "dark_subversive"
+      ],
+      "setup": "Heroic military victory over the 'spider homeworld' framed in epic news-broadcast language",
+      "punchline": "The grand spoils of interplanetary war turn out to be silk \u2014 a comically mundane textile product",
+      "craft_total": 6.77,
+      "impact_score": 6.33,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Clever sci-fi logic: spiders make silk, so of course the spider planet's treasure is silk. The mundanity vs. epic framing is the joke's engine. Solid premise-building for the episode."
+    },
+    {
+      "index": 3,
+      "text": "Nixon says 'top voodoo economists' instead of 'voodoo economists'",
+      "characters": [
+        "Nixon"
+      ],
+      "joke_types": [
+        "wordplay_pun",
         "character_comedy"
       ],
-      "setup": "Bender contemplates what to do with his tax refund money",
-      "punchline": "The absurd mathematical breakdown of robot prostitute economics",
-      "craft_total": 7.36,
+      "setup": "Nixon addresses the nation in political speech style, referencing economic advisors",
+      "punchline": "'Voodoo economics' is already a real political pejorative (Bush on Reagan), but Nixon adds 'top' \u2014 sincerely \u2014 making it funnier by treating voodoo economics as a legitimate prestigious field",
+      "craft_total": 7.7,
+      "impact_score": 6.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "One-word addition ('top') transforms a well-known political phrase into something funnier. Nixon-as-president-head playing it completely straight is great character integration. Economy is nearly perfect."
+    },
+    {
+      "index": 4,
+      "text": "'I've sent you each 300 buckaroos in the form of a Tricky Dick Fun Bill. Knock yourselves out!'",
+      "characters": [
+        "Nixon"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Nixon announces the tax rebate to citizens",
+      "punchline": "'Tricky Dick Fun Bill' \u2014 Nixon calling a currency after his own famous nickname 'Tricky Dick' with delusional self-awareness, plus the cheerful 'Knock yourselves out!' from the historically corrupt president",
+      "craft_total": 7.84,
       "impact_score": 7.33,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Bender character comedy - his hedonistic priorities and robot-specific concerns create a mathematically absurd but perfectly in-character dilemma"
+      "explanation": "Only Nixon's head could call his own novelty currency a 'Tricky Dick Fun Bill' with zero self-awareness. The writing trusts the audience to know the nickname's historical baggage. 'Knock yourselves out' as Nixon's sign-off is pitch-perfect character voice. High quotability."
     },
     {
-      "index": 2,
-      "text": "I'm gonna swim with a whale. They're the gentle giants of the deep. I'm well aware of that.",
+      "index": 5,
+      "text": "'I'm slightly richer!' \u2014 citizen's reaction to receiving $300",
       "characters": [
-        "Fry"
+        "Background Citizen"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "observational"
+      ],
+      "setup": "Crowd cheers wildly at the announcement of $300 tax rebates",
+      "punchline": "One citizen's reaction is technically accurate but comically deflating: 'I'm slightly richer!'",
+      "craft_total": 7.26,
+      "impact_score": 6.75,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect deadpan understatement. The joke is the gap between the crowd's euphoria and the literal truth of the situation. Three words do all the work."
+    },
+    {
+      "index": 6,
+      "text": "Bender: 'One $300 hooker-bot or 300 $1 hooker-bots?'",
+      "characters": [
+        "Bender"
       ],
       "joke_types": [
         "character_comedy",
-        "observational"
+        "absurdist"
       ],
-      "setup": "Fry announces his whale swimming plan",
-      "punchline": "The unnecessary defensive clarification about whale gentleness",
-      "craft_total": 6.09,
-      "impact_score": 5.33,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
+      "setup": "Characters react to getting their $300 refunds; Bender contemplates what to do with his",
+      "punchline": "Bender frames his decision as a genuine economic calculation between one high-end or 300 budget 'hooker-bots' \u2014 treating vice with the logic of a cost-benefit analysis",
+      "craft_total": 8.3,
+      "impact_score": 8.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Mild character moment showing Fry's defensiveness about his simple plan, but not particularly sharp"
+      "explanation": "Pure Bender: amoral, economically minded, and treating prostitution as a unit-pricing problem. The structure is a classic 'vs.' comedy setup but the character specificity elevates it. Highly quotable and the structure (one vs. 300) mirrors the episode's title cleverly. Only Bender would frame debauchery as a math problem."
     },
     {
-      "index": 3,
-      "text": "Scruffy's gonna get himself one of them $300 haircuts. This one's lost its pizzazz.",
+      "index": 7,
+      "text": "Fry: 'I'm gonna swim with a whale. They're the gentle giants of the deep.' Leela: 'I'm well aware of that.'",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Fry excitedly announces his plan to swim with a whale, adding a nature-documentary explanation",
+      "punchline": "Leela's flat 'I'm well aware of that' \u2014 she doesn't need Fry explaining whale facts to her, the joke is his condescension being utterly unearned",
+      "craft_total": 6.73,
+      "impact_score": 6.0,
+      "quotability": 4.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Clean straight-man/dummy dynamic. Leela's dismissal of Fry's mansplaining is character-true and economical. Not exceptional but functional."
+    },
+    {
+      "index": 8,
+      "text": "Scruffy: 'Scruffy's gonna get himself one of them $300 haircuts. This one's lost its pizzazz.'",
       "characters": [
         "Scruffy"
       ],
       "joke_types": [
         "character_comedy",
-        "deadpan_understatement"
+        "visual_gag"
       ],
-      "setup": "Scruffy considers how to spend his refund",
-      "punchline": "Treating a $300 haircut as reasonable while describing his current hair as lacking 'pizzazz'",
-      "craft_total": 6.92,
-      "impact_score": 6.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Characters announce their plans for the rebate; Scruffy the janitor takes his turn",
+      "punchline": "Scruffy plans a luxury haircut and describes his current hair as having 'lost its pizzazz' \u2014 a comically self-serious observation from the perpetually scruffy janitor whose appearance is deliberately unkempt",
+      "craft_total": 7.92,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good Scruffy character work - his oddly formal way of speaking about mundane things with unexpected vanity"
+      "explanation": "Brilliant character joke: Scruffy's name IS his joke, so him lamenting that his hair has 'lost its pizzazz' is maximally ironic. Third-person self-reference ('Scruffy's gonna') is his signature speech pattern used perfectly here. Only works because of deep character knowledge."
     },
     {
-      "index": 4,
-      "text": "A fortune, it is. At last, Zoidberg will live like a rich man!",
+      "index": 9,
+      "text": "Zoidberg: 'At last, Zoidberg will live like a rich man!' \u2014 said about $300",
       "characters": [
         "Zoidberg"
       ],
@@ -81,409 +178,391 @@
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Zoidberg celebrates getting the tax refund",
-      "punchline": "Considering $300 a fortune that will make him rich",
-      "craft_total": 5.96,
-      "impact_score": 5.75,
-      "quotability": 5.0,
+      "setup": "Everyone announces their big plans; Zoidberg's turn",
+      "punchline": "Zoidberg's baseline is so low that $300 constitutes 'living like a rich man' to him \u2014 his poverty is so extreme that a trivial rebate reads as opulence",
+      "craft_total": 6.86,
+      "impact_score": 6.67,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic Zoidberg poverty humor - his completely skewed perspective on money fits character perfectly"
+      "explanation": "Classic Zoidberg running gag \u2014 his destitution is a reliable engine. Third-person construction ('Zoidberg will live') mirrors Scruffy's tic, which is itself a running gag in the show. Works through character specificity."
     },
     {
-      "index": 5,
-      "text": "It's just 300 bucks. What is that, like 100 cups of coffee? That's it! I'm getting 100 cups of coffee, starting now.",
+      "index": 10,
+      "text": "Fry dismisses $300 as '100 cups of coffee' and then immediately decides to get 100 cups of coffee",
       "characters": [
         "Fry"
       ],
       "joke_types": [
         "setup_punchline",
-        "escalation"
+        "character_comedy"
       ],
-      "setup": "Fry tries to put $300 in perspective through coffee math",
-      "punchline": "Immediately committing to the absurd literal interpretation",
-      "craft_total": 7.17,
-      "impact_score": 6.67,
-      "quotability": 7.0,
+      "setup": "Fry shrugs off $300: 'It's just 300 bucks. What is that, like 100 cups of coffee?'",
+      "punchline": "'That's it! I'm getting 100 cups of coffee, starting now.' \u2014 Fry accidentally gives himself the idea he was dismissing",
+      "craft_total": 8.27,
+      "impact_score": 8.0,
+      "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent Fry logic - his mathematical approach leading to impulsive commitment shows perfect character understanding and sets up his subplot"
+      "explanation": "Beautiful comedic structure: the dismissal becomes the inspiration in the same breath. Fry's impulsiveness and lack of self-awareness are perfectly captured. The joke also plants the entire coffee subplot economically. The reversal is clean, fast, and completely in character \u2014 this is excellent sitcom writing."
     },
     {
-      "index": 6,
-      "text": "Show them my medal, Kif. He rented it with his tax refund.",
+      "index": 11,
+      "text": "Leela: 'Leela, are you there?' / 'No.' \u2014 Leela answering her comm and immediately denying being there to Zapp",
       "characters": [
-        "Zapp",
-        "Kif"
+        "Leela",
+        "Zapp Brannigan"
       ],
       "joke_types": [
         "character_comedy",
         "deadpan_understatement"
       ],
-      "setup": "Zapp proudly asks Kif to show his medal",
-      "punchline": "Kif's deadpan revelation that it's rented, not earned",
-      "craft_total": 7.64,
-      "impact_score": 7.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Zapp/Kif dynamic - Zapp's fraudulent grandstanding immediately deflated by Kif's matter-of-fact honesty"
-    },
-    {
-      "index": 7,
-      "text": "Very good, sir. Shall I pre-warm sir's crack pipe?",
-      "characters": [
-        "Elzar",
-        "Bender"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "character_comedy"
-      ],
-      "setup": "Bender declares no more cheap crack houses",
-      "punchline": "Elzar treating crack pipe warming as a normal upscale service",
-      "craft_total": 7.46,
-      "impact_score": 7.67,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant dark comedy - the juxtaposition of high-class service language with crack addiction creates perfect absurd contrast"
-    },
-    {
-      "index": 8,
-      "text": "I almost feel kind of shallow for blowing my rebate on this cool talking tattoo. Hey, Gordon Gekko. I cost as much as this whole crummy date!",
-      "characters": [
-        "Amy",
-        "Tattoo"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "meta_self_referential"
-      ],
-      "setup": "Amy expresses guilt about her frivolous purchase",
-      "punchline": "The tattoo immediately proving her point by insulting her date",
-      "craft_total": 6.83,
-      "impact_score": 6.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Smart meta-humor - Amy's self-awareness about shallow spending immediately validated by the tattoo's rude behavior"
-    },
-    {
-      "index": 9,
-      "text": "Well, yes. In the same way an infant may fight Muhammad Ali, but-- One pound of stem cells, please!",
-      "characters": [
-        "Professor",
-        "Amy"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "escalation"
-      ],
-      "setup": "Professor tries to explain stem cells with a discouraging analogy",
-      "punchline": "Amy completely ignoring the warning and ordering by weight",
-      "craft_total": 7.31,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation comedy - the Professor's careful scientific explanation completely ignored for impulsive bulk purchasing"
-    },
-    {
-      "index": 10,
-      "text": "It was hand-rolled by Queen Elizabeth during her wild years... And was buried with George Burns until grave-robbing space mushrooms-- Well, you know the rest.",
-      "characters": [
-        "Cigar Salesman",
-        "Bender"
-      ],
-      "joke_types": [
-        "absurdist",
-        "escalation"
-      ],
-      "setup": "Salesman explains the cigar's prestigious provenance",
-      "punchline": "The explanation becoming so ridiculous he assumes everyone knows about grave-robbing space mushrooms",
-      "craft_total": 7.39,
-      "impact_score": 7.5,
+      "setup": "Zapp calls Leela on her communicator",
+      "punchline": "Leela answers and immediately says 'No' \u2014 she picked up, which proves she's there, but she refuses to acknowledge it",
+      "craft_total": 7.54,
+      "impact_score": 7.17,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent absurdist escalation - the increasingly bizarre backstory culminating in the casual assumption that grave-robbing space mushrooms are common knowledge"
-    },
-    {
-      "index": 11,
-      "text": "Give you 300 bucks for it. No can do. Oh, all right. I'll just take these $300 burglar's tools, then. Very good, sir. So, what time you close tonight?",
-      "characters": [
-        "Bender",
-        "Cigar Salesman"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Bender can't afford the cigar so buys burglar's tools instead",
-      "punchline": "Immediately asking closing time to plan his robbery",
-      "craft_total": 6.92,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Bender criminal logic - the transition from legitimate purchase to obvious robbery planning shows his consistent character"
+      "explanation": "Two words, maximum impact. The joke is the logical absurdity of answering to deny being there, perfectly characterizing Leela's exasperated relationship with Zapp. The economy is nearly flawless \u2014 couldn't be funnier with more words."
     },
     {
       "index": 12,
-      "text": "Oh, all right. I'll just take these $300 burglar's tools, then. / Very good, sir. / So, what time you close tonight?",
+      "text": "Zapp: 'Show them my medal, Kif.' Kif: 'He rented it with his tax refund.'",
       "characters": [
-        "Bender",
-        "Shop owner"
-      ],
-      "joke_types": [
-        "setup_punchline",
-        "character_comedy"
-      ],
-      "setup": "Bender can't afford the cigar so buys burglar tools instead",
-      "punchline": "Immediately asks closing time, revealing his obvious criminal intent to the helpful shopkeeper",
-      "craft_total": 7.25,
-      "impact_score": 7.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Bender logic and criminal incompetence. The shopkeeper's polite response despite obvious criminal intent makes it even funnier."
-    },
-    {
-      "index": 13,
-      "text": "With a warning label this big, you know they gotta be fun.",
-      "characters": [
-        "Professor"
-      ],
-      "joke_types": [
-        "observational",
-        "irony_sarcasm"
-      ],
-      "setup": "Professor points out the large warning label on the boots",
-      "punchline": "Using danger warnings as a selling point for fun",
-      "craft_total": 7.02,
-      "impact_score": 6.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Solid observational humor about consumer psychology - warning labels as inadvertent advertisements"
-    },
-    {
-      "index": 14,
-      "text": "But, Pops, I don't want to have fun. I want to be like you, boring but prudently invested.",
-      "characters": [
-        "Dwight"
+        "Zapp Brannigan",
+        "Kif"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Son expresses what he wants to be like his father",
-      "punchline": "Describing his father as 'boring but prudently invested' as a positive goal",
-      "craft_total": 6.8,
-      "impact_score": 6.5,
+      "setup": "Zapp wants to show off his war medal, projecting military heroism",
+      "punchline": "Kif flatly reveals Zapp rented the medal with his $300 \u2014 it's not even his",
+      "craft_total": 8.26,
+      "impact_score": 8.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The Zapp/Kif dynamic at its best: Zapp's fraudulent heroism instantly deflated by Kif's weary, matter-of-fact correction. Renting a war medal as a flex is a brilliantly specific absurdity. The joke also ties neatly into the episode's $300 premise."
+    },
+    {
+      "index": 13,
+      "text": "Zapp: 'So, Leela, will you have the pleasure?' Leela: 'What little there is to be had.'",
+      "characters": [
+        "Zapp Brannigan",
+        "Leela"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Zapp gallantly invites Leela to a reception",
+      "punchline": "Leela's RSVP is a pre-emptive dismissal of any potential pleasure the event could offer",
+      "craft_total": 6.72,
+      "impact_score": 6.0,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character reversal - the son wanting to emulate his father's boring financial responsibility instead of fun"
+      "explanation": "Solid Leela snark. The formality of Zapp's language makes her deflation funnier. Not exceptional but clean and well-delivered in context."
     },
     {
-      "index": 15,
-      "text": "No! I wish I had two mommies!",
-      "characters": [
-        "Dwight"
-      ],
-      "joke_types": [
-        "escalation",
-        "absurdist"
-      ],
-      "setup": "Dwight is forced to watch his father have fun in the boots",
-      "punchline": "His oddly specific wish for alternative family structure",
-      "craft_total": 6.76,
-      "impact_score": 6.67,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Unexpected escalation - instead of wishing for normal things, he wants a specific alternative family structure to avoid this situation"
-    },
-    {
-      "index": 16,
-      "text": "I ask for rich-guy stuff, and you give me shiny pebbles? I bid you adieu.",
+      "index": 14,
+      "text": "Zoidberg exits a crack house and declares 'No cheap crack houses for me no more!'",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
         "character_comedy",
-        "irony_sarcasm"
+        "dark_subversive"
       ],
-      "setup": "Zoidberg is disappointed with jewelry offerings",
-      "punchline": "Calling expensive jewelry 'shiny pebbles' and using formal departure language",
-      "craft_total": 6.78,
-      "impact_score": 6.33,
-      "quotability": 6.5,
+      "setup": "Zoidberg, newly 'rich' with $300, makes his declaration of upward mobility",
+      "punchline": "He's apparently been frequenting cheap crack houses \u2014 this is his baseline, which he's now upgrading from",
+      "craft_total": 7.48,
+      "impact_score": 7.33,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Typical Zoidberg - his complete lack of understanding of luxury goods combined with pretentious language"
+      "explanation": "The joke is the implied backstory: Zoidberg has apparently been a regular at crack houses, and this is his vision of upward mobility. The visual of him stepping out of the crack house adds layers. Strong character integration \u2014 Zoidberg's degraded circumstances are always mined effectively."
     },
     {
-      "index": 17,
-      "text": "Well, you asked the right guy. I'm the whale biologist. Though, personally, I hate whales. Especially Mushu.",
+      "index": 15,
+      "text": "Butler at the fancy hotel: 'Very good, sir. Shall I pre-warm sir's crack pipe?'",
       "characters": [
-        "Whale Biologist"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Introduces himself as the whale biologist",
-      "punchline": "Immediately admits to hating whales, especially the one he works with",
-      "craft_total": 7.38,
-      "impact_score": 7.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Great character introduction - the professional contradiction creates an immediately memorable and funny character"
-    },
-    {
-      "index": 18,
-      "text": "Then why'd you become a whale biologist? I don't know you well enough to get into that.",
-      "characters": [
-        "Fry",
-        "Whale Biologist"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "misdirection"
-      ],
-      "setup": "Fry asks the logical follow-up question",
-      "punchline": "The biologist treating it as too personal despite just volunteering his hatred",
-      "craft_total": 7.38,
-      "impact_score": 7.0,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character consistency - the whale biologist's arbitrary boundaries about what's too personal to share"
-    },
-    {
-      "index": 19,
-      "text": "Yeah. I'll have a coffee. / Guppy, trout, mermaid or--? / Whale, please.",
-      "characters": [
-        "Fry",
-        "Waitress"
+        "Butler",
+        "Zoidberg"
       ],
       "joke_types": [
         "setup_punchline",
-        "absurdist"
+        "dark_subversive"
       ],
-      "setup": "Fry orders coffee, waitress lists fish-themed sizes",
-      "punchline": "Fry's choice of 'whale' size coffee, continuing his whale obsession and revealing the enormous serving",
-      "craft_total": 6.39,
-      "impact_score": 5.75,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Nice callback to Fry's whale theme. The fish-sized coffee portions are a good worldbuilding gag."
+      "setup": "Zoidberg checks into what appears to be an upscale establishment with a properly formal butler",
+      "punchline": "The butler offers to pre-warm Zoidberg's crack pipe with impeccable British formality \u2014 the upscale hotel is actually a fancy crack house",
+      "craft_total": 8.26,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The joke is the collision of formal butler-speak ('pre-warm sir's crack pipe') with drug paraphernalia. The misdirection is excellent: we expect a hotel upgrade, we get a luxury crack house. The juxtaposition of upper-class service language with crack is genuinely original and well-executed. High quotability."
     },
     {
-      "index": 20,
-      "text": "Oh! Somebody won big at Skee-Ball! You shut up!",
+      "index": 16,
+      "text": "Kif sighs/gasps as Amy gushes about the paddle plane being 'romantic' while Kif spends his entire rebate on it",
       "characters": [
-        "Tattoo",
+        "Kif",
         "Amy"
       ],
       "joke_types": [
         "character_comedy",
         "cringe_discomfort"
       ],
-      "setup": "Tattoo sees Kif's romantic gift",
-      "punchline": "Mocking it as a cheap arcade prize, causing Amy embarrassment",
-      "craft_total": 6.42,
-      "impact_score": 6.17,
-      "quotability": 6.0,
+      "setup": "Amy rapturously describes the paddle plane date as romantic, comparing them to 'dandelion seeds wafting on the breeze'",
+      "punchline": "Kif's defeated 'Yes. Seeds. Wafting.' \u2014 his entire rebate gone on a date that Amy describes with oblivious poetry while he quietly suffers",
+      "craft_total": 7.8,
+      "impact_score": 7.17,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Effective cringe comedy - the tattoo's cruel accuracy about the cheap-looking gift creates social awkwardness"
+      "explanation": "Kif's suffering is a reliable comic engine. The minimalist echo \u2014 'Yes. Seeds. Wafting.' \u2014 is perfect deadpan, implying a whole world of resignation. Character integration is strong for both Kif and Amy."
     },
     {
-      "index": 21,
-      "text": "Oh! I can't wait till the tattoos on Amy's butt hear about this!",
+      "index": 17,
+      "text": "Amy's tattoo says 'Hey, Gordon Gekko. I cost as much as this whole crummy date!'",
       "characters": [
-        "Tattoo"
+        "Amy",
+        "Amy's Tattoo"
       ],
       "joke_types": [
         "absurdist",
         "character_comedy"
       ],
-      "setup": "Tattoo is excited about spreading gossip",
-      "punchline": "Plans to tell other tattoos on Amy's body",
-      "craft_total": 7.23,
-      "impact_score": 7.17,
-      "quotability": 8.0,
+      "setup": "Kif mentions he also spent some of his rebate on a 'cool talking tattoo' for himself or Amy",
+      "punchline": "The tattoo speaks up autonomously to mock the value of the date \u2014 it's self-aware, rude, and financially literate",
+      "craft_total": 7.8,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Gordon Gekko' is a sharp cultural reference (Wall Street's greed icon), perfectly deployed. A sentient, snarky tattoo that resents being compared in value to a date is a genuinely original absurdist premise. The tattoo's personality is instantly established."
+    },
+    {
+      "index": 18,
+      "text": "Kif tells the tattoo to 'Shut up!' and the tattoo physically hurts him somehow \u2014 'Ow!'",
+      "characters": [
+        "Kif",
+        "Amy's Tattoo"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "absurdist"
+      ],
+      "setup": "The talking tattoo insults the date's value",
+      "punchline": "Kif tells it to shut up, it somehow retaliates physically, causing him pain \u2014 a tattoo winning a fight",
+      "craft_total": 6.89,
+      "impact_score": 6.5,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Creative absurdist concept - tattoos as a gossip network on one person's body is wonderfully ridiculous"
+      "explanation": "Quick escalation from the previous joke. The tattoo physically winning against Kif extends the absurdist premise and reinforces Kif's perpetual victim status. Competent escalation."
+    },
+    {
+      "index": 19,
+      "text": "Old woman to pharmacist: 'Is it true that stem cells may fight the aging process?' Pharmacist: 'Well, yes. In the same way an infant may fight Muhammad Ali, but\u2014'",
+      "characters": [
+        "Old Woman",
+        "Pharmacist"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "An elderly woman asks a pharmacist whether stem cells can fight aging",
+      "punchline": "The pharmacist's analogy \u2014 a baby fighting Muhammad Ali \u2014 is both scientifically apt and darkly funny, visualizing the hopelessness with brutal clarity before being cut off",
+      "craft_total": 7.92,
+      "impact_score": 8.17,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional joke construction. The analogy of 'an infant fighting Muhammad Ali' to describe stem cells vs. aging is original, devastating, and scientifically grounded. The comedy is the completeness of the image \u2014 it's not random, it's perfectly calibrated. Being cut off before finishing makes it funnier by implying the rest of the sentence can only get worse. Compares favorably to the 8.0 anchor."
+    },
+    {
+      "index": 20,
+      "text": "Old woman immediately cuts the pharmacist off to order 'One pound of stem cells, please!'",
+      "characters": [
+        "Old Woman"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Pharmacist gives a devastating analogy showing stem cells can't really fight aging",
+      "punchline": "The old woman doesn't process the metaphor at all and orders stem cells by the pound \u2014 treating them like deli meat",
+      "craft_total": 7.47,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Perfect structural escalation from joke 19 \u2014 the gag builds and the punchline is how completely the pharmacist's warning fails to land. 'One pound' as a unit of stem cells is absurdly funny. The joke also sets up the physical transformation payoff coming shortly."
+    },
+    {
+      "index": 21,
+      "text": "Old woman de-ages dramatically and then presumably over-de-ages into something horrifying (screaming at 03:35)",
+      "characters": [
+        "Old Woman"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "escalation"
+      ],
+      "setup": "Pharmacist warns: 'Of course, any age-reversing effects will be purely temporary.'",
+      "punchline": "The woman's screaming \u2014 presumably she reversed too far, becoming an infant or something worse \u2014 is the visual payoff of the stem cell bit",
+      "craft_total": 6.63,
+      "impact_score": 7.0,
+      "quotability": 3.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The visual payoff is strong as animation \u2014 the stem cell transformation gag pays off the setup and the pharmacist's warning. Works better on screen than in transcript; the screaming alone signals something gloriously wrong happened."
     },
     {
       "index": 22,
-      "text": "Say, this reminds me of that time I ate that other watch Kif gave you.",
+      "text": "Bender examines the Grand Cigar: wrapper is a piece of the U.S. Constitution, hand-rolled by Queen Elizabeth 'during her wild years,' buried with George Burns until 'grave-robbing space mushrooms'",
       "characters": [
-        "Bender"
+        "Bender",
+        "Cigar Shop Owner"
       ],
       "joke_types": [
-        "callback",
-        "character_comedy"
+        "absurdist",
+        "escalation"
       ],
-      "setup": "The current situation with the watch in the whale",
-      "punchline": "Casual reference to Bender eating a previous romantic gift",
-      "craft_total": 6.76,
-      "impact_score": 6.33,
-      "quotability": 5.5,
+      "setup": "Bender asks why the Grand Cigar is so expensive; the shop owner explains its provenance",
+      "punchline": "Each element of the cigar's history is more absurd than the last \u2014 Constitution wrapper, Queen Elizabeth's wild years, George Burns's grave, space mushrooms \u2014 an escalating list that ends with 'well, you know the rest'",
+      "craft_total": 8.25,
+      "impact_score": 8.67,
+      "quotability": 8.0,
       "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Good character callback showing Bender's consistent destructive behavior toward Kif's romantic gestures"
+      "is_callback": 0,
+      "explanation": "A masterclass in comedic list-building. Each item in the provenance list escalates absurdity while somehow remaining internally coherent (George Burns being buried with a cigar is historically plausible). 'Well, you know the rest' as a sign-off for 'grave-robbing space mushrooms' implies the audience already knows about this event in the future, which is a perfect piece of worldbuilding comedy. One of the episode's strongest jokes."
     },
     {
       "index": 23,
-      "text": "The key is to grab life by the ho-joes. Live every day like it might be your last.",
+      "text": "Bender, failing to buy the cigar, immediately pivots to buying '$300 burglar's tools' and casually asking what time the shop closes",
       "characters": [
-        "Old Man"
+        "Bender",
+        "Shop Owner"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Old man giving life advice after stem cell treatment",
-      "punchline": "Mangling the phrase 'grab life by the horns' into nonsense",
-      "craft_total": 6.97,
-      "impact_score": 6.67,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Shop owner won't sell Bender the Grand Cigar for $300",
+      "punchline": "Bender transparently announces he'll steal it by buying burglar's tools in the same shop, then asking closing time \u2014 making his plan completely obvious while maintaining plausible deniability",
+      "craft_total": 8.4,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Mild wordplay humor - the malapropism works but isn't particularly clever or memorable"
+      "explanation": "Bender's amorality rendered with perfect structural logic: he doesn't even bother pretending. Buying burglar's tools from the victim is beautiful. 'So, what time you close tonight?' is a killer button. Strong character integration \u2014 Bender's brazen criminality is always funniest when done this openly."
     },
     {
       "index": 24,
-      "text": "Goose liver? Fish eggs? Where's the goose? Where's the fish? Hey, that's what rich people eat. The garbage parts of the food.",
+      "text": "Hermes has spent the $300 on 'Bamboo Boogie Boots' with a warning label 'this big'",
       "characters": [
-        "Zoidberg",
-        "Waiter"
+        "Hermes",
+        "Dwight"
       ],
       "joke_types": [
-        "observational",
+        "setup_punchline",
         "character_comedy"
       ],
-      "setup": "Zoidberg questions the expensive food offerings",
-      "punchline": "Accurate observation that luxury foods are often animal waste products",
-      "craft_total": 7.15,
+      "setup": "Dwight asks if the tax rebate came in; Hermes reveals he already spent it",
+      "punchline": "He bought novelty dancing boots called 'Bamboo Boogie Boots' \u2014 a comically irresponsible purchase from a bureaucrat who values fiscal prudence above all else",
+      "craft_total": 7.57,
       "impact_score": 7.0,
-      "quotability": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Sharp observational humor - Zoidberg's outsider perspective reveals the absurdity of expensive delicacies"
+      "explanation": "The joke works because Hermes is the show's champion of bureaucratic responsibility \u2014 for him to blow his rebate on 'Bamboo Boogie Boots' is character-transgressive in a funny way. 'With a warning label this big, you know they gotta be fun' is a great line."
     },
     {
       "index": 25,
-      "text": "I ate garbage yesterday, and it didn't cost me $300!",
+      "text": "Dwight: 'But, Pops, I don't want to have fun. I want to be like you, boring but prudently invested.'",
+      "characters": [
+        "Dwight"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Hermes insists Dwight put on the Boogie Boots and have fun",
+      "punchline": "Dwight's life aspiration is to be 'boring but prudently invested' \u2014 a 10-year-old's dream being fiscal responsibility, not fun",
+      "craft_total": 8.01,
+      "impact_score": 7.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Boring but prudently invested' as a childhood aspiration is a beautifully specific joke \u2014 Dwight idolizes his father's fiscal conservatism so completely that he rejects fun in favor of responsible investment. The specificity of 'prudently invested' is what makes it excellent. Very quotable."
+    },
+    {
+      "index": 26,
+      "text": "Hermes puts on the Boogie Boots himself and is immediately dragged away screaming \u2014 Hermes and Dwight screaming in unison on the boots",
+      "characters": [
+        "Hermes",
+        "Dwight"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "escalation"
+      ],
+      "setup": "Hermes puts on the warning-labeled Boogie Boots to demonstrate fun for Dwight",
+      "punchline": "The boots immediately take control and drag him away screaming \u2014 the warning label was serious",
+      "craft_total": 7.36,
+      "impact_score": 7.5,
+      "quotability": 4.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good physical escalation \u2014 the warning label pays off immediately. The boots working TOO well and dragging their wearer is a classic Futurama-style consequence joke. Works better as animation."
+    },
+    {
+      "index": 27,
+      "text": "The Boogie Boots turn on a disco beat; Hermes: 'Hey! Turn that damn music\u2014' then the boots spin him around and he finishes: 'Up.'",
+      "characters": [
+        "Hermes"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "setup_punchline"
+      ],
+      "setup": "Hermes tries to protest the boots' music",
+      "punchline": "The boots physically spin him mid-sentence so he finishes '\u2014Up' instead of completing his intended complaint",
+      "craft_total": 7.99,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Elegant physical comedy that works in both medium and script form. The sentence split by the physical action \u2014 turning 'Turn that damn music down' into 'Turn that damn music Up' \u2014 is a tight piece of writing. The joke is in the precision of the interruption point."
+    },
+    {
+      "index": 28,
+      "text": "Dwight: 'No! I wish I had two mommies!'",
+      "characters": [
+        "Dwight"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Hermes asks if Dwight is having fun while being dragged by the boots",
+      "punchline": "Dwight's distress call is not for his mother but for TWO mothers \u2014 an absurdist, specific, and unexpected cry for help",
+      "craft_total": 7.25,
+      "impact_score": 7.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Why two mommies specifically? The joke doesn't explain, which is exactly right. The specificity of 'two mommies' rather than just 'mommy' makes it funnier \u2014 it implies he needs twice the help. Unexpected and quotable."
+    },
+    {
+      "index": 29,
+      "text": "Zoidberg rejects jewels as 'rich-guy stuff': 'I ask for rich-guy stuff, and you give me shiny pebbles?'",
       "characters": [
         "Zoidberg"
       ],
@@ -491,56 +570,544 @@
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Zoidberg compares expensive food to garbage",
-      "punchline": "Reveals he literally ate garbage for free, making it economically superior",
+      "setup": "Zoidberg tries to spend his $300 on luxury items; a jeweler offers him something",
+      "punchline": "He dismisses actual jewels as 'shiny pebbles' \u2014 either he genuinely doesn't recognize their value or he expected something more explicitly status-signaling",
       "craft_total": 7.22,
-      "impact_score": 7.0,
-      "quotability": 7.5,
+      "impact_score": 6.5,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Excellent Zoidberg logic - his poverty lifestyle actually makes him more economically rational than rich people"
+      "explanation": "Zoidberg's alien/crustacean perspective renders jewelry meaningless. 'Shiny pebbles' is a good reframe. The joke works as character-specific cultural blindness."
     },
     {
-      "index": 26,
-      "text": "You see that? Grand-theft tobacco. Time to get off our fat cop asses and ride.",
+      "index": 30,
+      "text": "Zoidberg exits the store doing a Three Stooges impression",
       "characters": [
-        "Police"
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "character_comedy"
+      ],
+      "setup": "Zoidberg dismisses the jeweler and bids him adieu",
+      "punchline": "He exits doing a Nyuk-nyuk Three Stooges bit \u2014 an unexpected and very specific cultural reference for an alien crustacean",
+      "craft_total": 5.93,
+      "impact_score": 5.83,
+      "quotability": 3.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Running gag established here and repeated later. The Three Stooges impression as Zoidberg's rich-person aspiration is an odd but funny choice. Moderate execution \u2014 funny but not outstanding."
+    },
+    {
+      "index": 31,
+      "text": "Whale biologist: 'Though, personally, I hate whales. Especially Mushu. / Then why'd you become a whale biologist? / I don't know you well enough to get into that.'",
+      "characters": [
+        "Whale Biologist",
+        "Fry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Fry asks to swim with the whale and the biologist identifies himself as the expert",
+      "punchline": "He hates whales and especially Mushu, but when asked why he became a whale biologist, he refuses to explain \u2014 implying dark backstory he's not ready to share with a stranger",
+      "craft_total": 8.47,
+      "impact_score": 8.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's standout jokes. The structure is impeccable: professional identity contradicts personal hatred, setup for an explanation, then complete refusal to explain with a boundary-setting non-answer. 'I don't know you well enough to get into that' implies tragic depth that's funnier for never being revealed. Strong character creation in two lines. Compares favorably to the 8.0 anchor \u2014 this is excellent, professional-grade comedic writing."
+    },
+    {
+      "index": 32,
+      "text": "'Noon tomorrow. If you're late, you tread water in the scallop tank.'",
+      "characters": [
+        "Whale Biologist"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "dark_subversive"
+      ],
+      "setup": "Whale biologist gives Fry the terms for the whale-swimming session",
+      "punchline": "The penalty for lateness is being put in a scallop tank \u2014 an extremely specific and dangerous-sounding punishment delivered with complete bureaucratic calm",
+      "craft_total": 7.53,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Extends the whale biologist's character nicely. The specificity of the scallop tank (not just 'a tank') and the casual delivery suggest this is a well-established punishment he uses. Good character building through dark specificity."
+    },
+    {
+      "index": 33,
+      "text": "Fry orders coffee at a caf\u00e9; offered 'Guppy, trout, mermaid or\u2014'; Fry: 'Whale, please.'",
+      "characters": [
+        "Fry",
+        "Caf\u00e9 Server"
+      ],
+      "joke_types": [
+        "absurdist",
+        "setup_punchline"
+      ],
+      "setup": "Fry, on cup 2 of his 100-coffee plan, goes to a caf\u00e9 and orders coffee. The server lists coffee sizes by fish/sea creature.",
+      "punchline": "The sizes go 'guppy, trout, mermaid, whale' \u2014 whale being the largest, and Fry, obsessed with his whale swimming plans, gets extra comic value from ordering a 'whale'",
+      "craft_total": 7.64,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The futuristic coffee size names are a good background-world joke. The mermaid and whale sizes are the payoff \u2014 clever worldbuilding that doubles as a character moment since Fry is the one ordering 'whale.' The joke works on two levels."
+    },
+    {
+      "index": 34,
+      "text": "Kif's gift to Amy: a watch 'powered by love' \u2014 then immediately: 'Also, you have to wind it.'",
+      "characters": [
+        "Kif",
+        "Amy"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Kif presents a romantic watch and delivers a heartfelt line: 'It shows the time wherever we both are, and it's powered by love.'",
+      "punchline": "'Also, you have to wind it.' \u2014 immediately deflating the romantic sentiment with a mundane mechanical requirement",
+      "craft_total": 8.04,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Four words demolish the romantic setup. The joke is structurally near-perfect \u2014 the pause implied before 'Also, you have to wind it' is the comedy. Economy score is nearly maxed. This kind of setup/deflation is hard to do this cleanly."
+    },
+    {
+      "index": 35,
+      "text": "Amy's tattoo to Kif's new watch: 'Oh! Somebody won big at Skee-Ball!' \u2014 You shut up!",
+      "characters": [
+        "Amy's Tattoo",
+        "Kif"
+      ],
+      "joke_types": [
+        "absurdist",
+        "running_gag"
+      ],
+      "setup": "Amy coos over Kif's gift watch; the tattoo weighs in",
+      "punchline": "The tattoo insults the watch as a Skee-Ball prize \u2014 calling it the cheapest possible gift \u2014 and Kif tells it to shut up, establishing the tattoo as a recurring antagonist",
+      "craft_total": 7.58,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The talking tattoo running gag is well-deployed. 'Skee-Ball' is specifically the right kind of cheap \u2014 it implies a child's arcade prize, perfectly calibrated to wound Kif's romantic pride. The dynamic of the tattoo versus Kif is being built effectively."
+    },
+    {
+      "index": 36,
+      "text": "Amy: 'I love it, Kif. I'll use it whenever I want to know what time it is.'",
+      "characters": [
+        "Amy"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Amy enthusiastically says she loves the love-powered watch",
+      "punchline": "Her actual use case for it \u2014 'whenever I want to know what time it is' \u2014 reduces a romantic gesture to its most basic utility",
+      "craft_total": 7.66,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Clean deflation: Kif has attached romantic significance, Amy reduces it to a time-telling device. Works well as a character joke about Amy's obliviousness to romance."
+    },
+    {
+      "index": 37,
+      "text": "Fry and Leela paddle past on a giant swan boat; someone yells 'Keep peddling! Oh, for the love of God, keep peddling!' then screams; the crowd screams; then someone calls 'Bye, Fry and Leela!'",
+      "characters": [
+        "Fry",
+        "Leela",
+        "Crowd"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "escalation"
+      ],
+      "setup": "Kif and Amy enjoy their paddle plane date on the water; Fry and Leela happen to pass by on a swan boat",
+      "punchline": "The 'keep peddling' desperation and subsequent screaming suggests something has gone catastrophically wrong with the swan boat \u2014 disaster played off-screen while the scene continues with Amy waving goodbye",
+      "craft_total": 6.53,
+      "impact_score": 6.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Physical comedy inferred from dialogue \u2014 'keep peddling!' implies a crisis escalating to screaming. The cheerful 'Bye, Fry and Leela!' from Amy immediately after is a good beat. Works as background chaos."
+    },
+    {
+      "index": 38,
+      "text": "Kif: 'Oh! I can't wait till the tattoos on Amy's butt hear about this!' \u2014 then the butt tattoos do hear about it and react excitedly",
+      "characters": [
+        "Kif",
+        "Amy's Butt Tattoos"
+      ],
+      "joke_types": [
+        "absurdist",
+        "running_gag"
+      ],
+      "setup": "The talking tattoo on Amy's arm has been established as a recurring character",
+      "punchline": "There are ALSO tattoos on Amy's butt who have their own social network within the tattoo ecosystem \u2014 the absurdist conceit expands",
+      "craft_total": 7.72,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The extension of the tattoo mythology to include butt tattoos who eagerly want gossip is a great absurdist worldbuilding payoff. The butt tattoos' eagerness ('About what? Tell us!') gives them distinct personalities. This is the kind of inventive expansion that Futurama does well."
+    },
+    {
+      "index": 39,
+      "text": "Kif sobs over the watch being swallowed by the whale. Leela says 'This reminds me of that time I ate that other watch Kif gave you.'",
+      "characters": [
+        "Leela",
+        "Kif",
+        "Amy"
+      ],
+      "joke_types": [
+        "callback",
+        "absurdist"
+      ],
+      "setup": "Kif despairs that the whale swallowed Amy's precious watch",
+      "punchline": "Leela casually mentions she once ate a previous watch Kif gave Amy \u2014 establishing this as a PATTERN, with no acknowledgment of how strange that is",
+      "craft_total": 7.94,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The joke reveals an absurd personal history \u2014 Leela ate a previous watch \u2014 which turns a unique tragedy into a running pattern. The complete casualness with which everyone processes this is perfect. 'That was the solution. Everywhere it went.' is a great follow-up line treating Leela's watch-eating as an established fact."
+    },
+    {
+      "index": 40,
+      "text": "'That was the solution. Everywhere it went.' \u2014 referring to vomiting as a universal solution for watch-eating",
+      "characters": [
+        "Amy",
+        "Leela"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "absurdist"
+      ],
+      "setup": "Leela remembers eating the watch; the solution was inducing vomiting",
+      "punchline": "'That was the solution. Everywhere it went.' \u2014 delivered with the fond reminiscence of a fond memory, treating chronic vomit-induction as a delightful tradition",
+      "craft_total": 7.44,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good deadpan follow-through on the watch-eating premise. The fondness of the memory is the joke. Functions as part of a larger bit more than as a standalone."
+    },
+    {
+      "index": 41,
+      "text": "Scruffy's plan involves 'a ready source of nauseating rotten fish' \u2014 then cut to Fry being asked to freshen his coffee",
+      "characters": [
+        "Scruffy",
+        "Fry",
+        "Server"
+      ],
+      "joke_types": [
+        "callback",
+        "misdirection"
+      ],
+      "setup": "Scruffy proposes they need 'nauseating rotten fish' to make the whale vomit; the scene cuts immediately",
+      "punchline": "The cut goes to Fry's coffee scene \u2014 the rotten fish source will be the caf\u00e9 subplot, but it plays first as Fry being pestered about coffee, then revealed as plot connection",
+      "craft_total": 6.96,
+      "impact_score": 6.25,
+      "quotability": 3.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good structural use of scene transition as comedy. The juxtaposition of 'nauseating rotten fish' with 'freshen your coffee?' is a clever cut."
+    },
+    {
+      "index": 42,
+      "text": "Hyperactive Fry at the coffee counter: 'Put the pot down. Get away!'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Fry is on his coffee marathon; server offers to freshen his cup",
+      "punchline": "Fry aggressively refuses a refill \u2014 he wants new cups, not refills, because he's counting toward 100 cups, and a refill doesn't count",
+      "craft_total": 6.97,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good callback development \u2014 Fry's coffee obsession has escalated to paranoid territory. The refusal of a refill implies he's counting individual cups obsessively. His aggression is a sign of coffee-induced mania building nicely."
+    },
+    {
+      "index": 43,
+      "text": "Two elderly people at the caf\u00e9: 'You're so young in spirit. It's hard to believe you're as old as 25.'",
+      "characters": [
+        "Elderly Caf\u00e9 Patrons"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "observational"
+      ],
+      "setup": "Two elderly-looking people have a warm conversation at the caf\u00e9",
+      "punchline": "One of them compliments the other as being 'young in spirit' despite being 'as old as 25' \u2014 in the future, 25 is considered ancient",
+      "craft_total": 6.61,
+      "impact_score": 6.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Sharp future-world joke. The premise that 25 = ancient implies medical advances have extended lifespans so dramatically that today's 'young adult' age is the future's 'elderly.' Efficient sci-fi comedy in one line."
+    },
+    {
+      "index": 44,
+      "text": "'The key is to grab life by the ho-joes. Live every day like it might be your last.'",
+      "characters": [
+        "Elderly Caf\u00e9 Patron"
       ],
       "joke_types": [
         "wordplay_pun",
         "character_comedy"
       ],
-      "setup": "Police witness Bender stealing the expensive cigar",
-      "punchline": "Treating cigar theft as 'grand-theft tobacco' like car theft",
-      "craft_total": 6.67,
-      "impact_score": 6.33,
-      "quotability": 7.0,
+      "setup": "Elderly caf\u00e9 patron shares wisdom about staying young in spirit at age 25",
+      "punchline": "'Grab life by the ho-joes' \u2014 an invented euphemism replacing an obvious body part idiom, funnier for being a specific made-up word",
+      "craft_total": 6.53,
+      "impact_score": 6.17,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good wordplay creating a new category of crime by adapting familiar legal terminology"
+      "explanation": "Future-slang joke \u2014 'ho-joes' as a euphemism. Works because it sounds specific and real without being explained. The 'live like it's your last day' clich\u00e9 delivered by someone who considers 25 ancient adds an extra layer."
     },
     {
-      "index": 27,
-      "text": "This isn't Yemeni! It's Sulawesi! The cup's shaking! I don't want my coffee shaking!",
+      "index": 45,
+      "text": "Elderly patron at caf\u00e9 orders 'One bowl of mild farina' \u2014 the world's most conservative food order after philosophizing about living boldly",
+      "characters": [
+        "Elderly Caf\u00e9 Patron"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "deadpan_understatement"
+      ],
+      "setup": "Elderly patron advises 'live every day like it might be your last' and grabs life by the 'ho-joes'",
+      "punchline": "He immediately orders the blandest, safest, most elderly food imaginable \u2014 mild farina \u2014 completely contradicting his bold philosophy",
+      "craft_total": 7.42,
+      "impact_score": 6.75,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect structural irony \u2014 the immediate undercut of bold life philosophy with a bowl of beige, inoffensive hot cereal. 'Mild farina' is specifically the funniest food he could order. The joke is in the instant hypocrisy."
+    },
+    {
+      "index": 46,
+      "text": "Zoidberg receives 'foie gras and caviar' and complains: 'Goose liver? Fish eggs? Where's the goose? Where's the fish?'",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "A waiter presents Zoidberg with expensive luxury food \u2014 foie gras and caviar",
+      "punchline": "Zoidberg, as a literal seafood creature who eats garbage, cannot understand why you'd want only the liver or only the eggs when the whole animal is right there \u2014 his alien perspective exposes the absurdity of luxury food",
+      "craft_total": 8.3,
+      "impact_score": 8.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional character joke. Zoidberg's literal, scavenging perspective makes him the ideal character to point out that luxury food is essentially organ and reproductive waste. 'Where's the goose? Where's the fish?' is genuinely funny as a complaint \u2014 he wants the WHOLE animal. Only Zoidberg can make this observation with this level of authority and sincerity. Strong candidate for episode MVP."
+    },
+    {
+      "index": 47,
+      "text": "'Hey, that's what rich people eat. The garbage parts of the food.' 'I ate garbage yesterday, and it didn't cost me $300!'",
+      "characters": [
+        "Waiter",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Waiter defends luxury food as 'what rich people eat'",
+      "punchline": "Zoidberg points out he ate garbage yesterday for free \u2014 exposing that rich food is literally the same category as what he already scavenges",
+      "craft_total": 8.31,
+      "impact_score": 8.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best jokes and a candidate for genuine top-tier Futurama writing. The two-line exchange ('the garbage parts of food' / 'I ate garbage yesterday for free') is a perfect comic syllogism. The irony that Zoidberg's baseline is exactly what the wealthy call luxury food is both a character joke and a genuine satirical observation about class and food culture. The logic is airtight and the delivery is perfectly economical. Compares favorably to the 8.0 anchor \u2014 this exceeds it."
+    },
+    {
+      "index": 48,
+      "text": "Zoidberg exits restaurant doing the Three Stooges impression again",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "running_gag",
+        "physical_slapstick"
+      ],
+      "setup": "Zoidberg refuses to pay and says farewell to the waiter",
+      "punchline": "Three Stooges impression as his exit move \u2014 established as his recurring comedic signature",
+      "craft_total": 5.94,
+      "impact_score": 5.67,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "The running gag repeat. Less effective the second time without escalation \u2014 it works as a Zoidberg tic but doesn't add new comedy. Functions as structural repetition for the gag, setting up potential payoff."
+    },
+    {
+      "index": 49,
+      "text": "Bender steals the Grand Cigar: 'The Grand Cigar, she is mine. And with absolutely no consequences.' [immediately monsters appear]",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "setup_punchline"
+      ],
+      "setup": "Bender successfully steals the cigar and monologues about his triumph",
+      "punchline": "'With absolutely no consequences' \u2014 immediately followed by monster growl sounds indicating very immediate consequences",
+      "craft_total": 7.35,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic dramatic irony setup \u2014 character announces no consequences, consequences immediately follow. Slightly predictable but well-timed. Bender's self-congratulation makes the fall funnier."
+    },
+    {
+      "index": 50,
+      "text": "Monster growl plays immediately after Bender claims 'no consequences'",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "irony_sarcasm"
+      ],
+      "setup": "Bender declares 'absolutely no consequences' while chuckling",
+      "punchline": "An ominous monster growl immediately follows \u2014 the universe's response to his hubris, compressed into a sound effect",
+      "craft_total": 6.79,
+      "impact_score": 6.5,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": null
+    },
+    {
+      "index": 51,
+      "text": "'Grand-theft tobacco. Time to get off our fat cop asses and ride.'",
+      "characters": [
+        "Cop"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "observational"
+      ],
+      "setup": "Cops witness Bender stealing the cigar on their screen",
+      "punchline": "The crime is 'grand-theft tobacco' \u2014 treated with the same seriousness as any grand theft. Then the cop self-describes their asses as 'fat cop asses' before getting motivated.",
+      "craft_total": 6.65,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good institutional parody \u2014 the cops treating cigarette theft with grand-theft urgency while acknowledging their own laziness in the same breath. 'Fat cop asses' is self-aware cop humor that's honest rather than hacky in context."
+    },
+    {
+      "index": 52,
+      "text": "Hermes asleep and snoring \u2014 the Boogie Boots subplot has him completely unconscious from the ordeal",
+      "characters": [
+        "Hermes"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "physical_slapstick"
+      ],
+      "setup": "Hermes was last seen being violently dragged by the Boogie Boots",
+      "punchline": "He's now passed out cold and snoring \u2014 the boots exhausted him completely",
+      "craft_total": 6.47,
+      "impact_score": 6.17,
+      "quotability": 2.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Visual callback to the boots subplot. The exhaustion payoff is fine but not exceptional \u2014 works primarily as a transition beat."
+    },
+    {
+      "index": 53,
+      "text": "'This fish is slightly too rotten to even make jambalaya' \u2014 the fish vendor's quality threshold",
+      "characters": [
+        "Fish Vendor"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "absurdist"
+      ],
+      "setup": "Someone is sourcing 'nauseating rotten fish' for Scruffy's whale-vomiting plan",
+      "punchline": "The fish is described as 'slightly too rotten to make jambalaya' \u2014 jambalaya being an already-not-fussy dish, implying this fish is beyond even the most forgiving culinary application",
+      "craft_total": 6.93,
+      "impact_score": 6.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good absurdist specificity \u2014 'too rotten for jambalaya' establishes a quality floor that is itself already very low. The joke is the implied hierarchy of rotten fish use-cases, with jambalaya as rock-bottom benchmark."
+    },
+    {
+      "index": 54,
+      "text": "Fry, wired on coffee: 'This isn't Yemeni! It's Sulawesi! The cup's shaking! I don't want my coffee shaking!'",
       "characters": [
         "Fry"
       ],
       "joke_types": [
-        "escalation",
-        "character_comedy"
+        "character_comedy",
+        "escalation"
       ],
-      "setup": "Fry's increasing coffee obsession and expertise",
-      "punchline": "Becoming a coffee snob while also having physical withdrawal symptoms",
-      "craft_total": 7.07,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character progression showing Fry's simultaneous expertise and addiction from his coffee binge"
+      "setup": "Fry is deep into his 100-cup coffee marathon and has become a deranged coffee connoisseur",
+      "punchline": "He can now distinguish between Yemeni and Sulawesi coffee varieties while also being so jittery the cup is shaking \u2014 his expertise and his incapacitation are happening simultaneously",
+      "craft_total": 7.79,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Beautiful character escalation. Fry, who started knowing nothing about coffee, has become a discriminating coffee critic due to volume \u2014 distinguishing Yemeni from Sulawesi \u2014 while simultaneously being physically incapacitated by the caffeine. The contradiction is the joke. 'The cup's shaking!' is a great visual."
     },
     {
-      "index": 28,
-      "text": "No. You can't blow the smoke from such a majestic stogy in just anyone's face. I'm saving it for the fancy-pantses at Zapp Brannigan's black-tie reception.",
+      "index": 55,
+      "text": "Fry: 'Of course I've been up all night! It was insomnia. I couldn't stop thinking about coffee.'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Someone asks if Fry's been up all night; he confirms with a defense",
+      "punchline": "He blames his insomnia on 'thinking about coffee' \u2014 the cause of his insomnia IS the coffee, but he frames thinking about it (not drinking it) as the culprit, showing complete denial",
+      "craft_total": 7.88,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Perfect addiction comedy logic: he's in denial about the coffee causing his insomnia, instead claiming he couldn't stop THINKING about coffee, as if that's a separate problem. The logic is circular and completely believable as addiction rationalization."
+    },
+    {
+      "index": 56,
+      "text": "'I need a nap.' / 'Coffee time!'",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Fry admits he needs a nap after being up all night",
+      "punchline": "He immediately decides it's 'coffee time' instead \u2014 using coffee to solve the problem caused by coffee",
+      "craft_total": 7.67,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Two lines, maximum efficiency. The addiction loop \u2014 coffee causes the problem, coffee is the solution \u2014 is captured perfectly. The reversal happens in four words: 'Coffee time!'"
+    },
+    {
+      "index": 57,
+      "text": "Bender won't smoke the cigar yet because he's 'saving it for the fancy-pantses at Zapp Brannigan's black-tie reception'",
       "characters": [
         "Bender"
       ],
@@ -548,75 +1115,97 @@
         "character_comedy",
         "setup_punchline"
       ],
-      "setup": "Someone urges Bender to smoke his stolen cigar",
-      "punchline": "Bender's elaborate plan to blow smoke specifically at fancy people, treating rudeness as ceremonial",
-      "craft_total": 6.8,
-      "impact_score": 6.25,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
+      "setup": "Bender's friend urges him to just smoke the cigar already",
+      "punchline": "Bender has aspirations of blowing smoke in rich people's faces \u2014 not smoking it for pleasure, but as a class-war act of ostentatious disrespect",
+      "craft_total": 7.5,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Bender characterization - treating antisocial behavior as a special occasion requiring the right target. 'Fancy-pantses' is wonderfully juvenile."
+      "explanation": "Good Bender characterization \u2014 his aspiration isn't to enjoy the cigar but to use it as social aggression against the wealthy. 'Fancy-pantses' is a very Bender word. Sets up the reception scene payoff."
     },
     {
-      "index": 29,
-      "text": "And the fifth reason whales kill is for the sheer fun of it. Anything else? You're lumpy and you smell awful.",
+      "index": 58,
+      "text": "Whale biologist's five reasons whales kill: the fifth is 'for the sheer fun of it.' Then: 'Anything else?' 'You're lumpy and you smell awful.'",
+      "characters": [
+        "Whale Biologist",
+        "Unknown Speaker"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Whale biologist is listing reasons whales kill; the fifth reason is 'for the sheer fun of it' \u2014 already funny",
+      "punchline": "When asked 'anything else?' the response is a personal attack on the biologist's appearance and hygiene, non-sequitur from the whale lecture",
+      "craft_total": 7.62,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Two jokes packed together: the anthropomorphizing of whale violence ('for the sheer fun of it') and then the pivot to a personal attack masquerading as additional information. The biologist accepting the personal insult as a legitimate 'anything else' is the comedy."
+    },
+    {
+      "index": 59,
+      "text": "'Hey, I calls them like I sees them. I'm a whale biologist.'",
       "characters": [
         "Whale Biologist"
       ],
       "joke_types": [
         "character_comedy",
-        "escalation"
+        "deadpan_understatement"
       ],
-      "setup": "Biologist explaining whale behavior",
-      "punchline": "Adding gratuitous personal insults to his educational lecture",
-      "craft_total": 6.62,
-      "impact_score": 6.5,
+      "setup": "Someone says the biologist is lumpy and smells awful",
+      "punchline": "He responds as if being told he's lumpy and smelly is just honest feedback he's entitled to give \u2014 treating his professional identity as a universal license for bluntness",
+      "craft_total": 7.97,
+      "impact_score": 7.5,
       "quotability": 6.5,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Consistent character work - the whale biologist's unprofessional rudeness matches his earlier whale hatred"
+      "is_callback": 1,
+      "explanation": "'I'm a whale biologist' has become a running self-justification for all of his personality. The character has found his catchphrase/mantra. Works as escalation of the character joke."
     },
     {
-      "index": 30,
-      "text": "Hey, I calls them like I sees them. I'm a whale biologist.",
+      "index": 60,
+      "text": "Whale eats Fry's swimsuit. Biologist: 'It was ugly! Whale biologist.'",
       "characters": [
+        "Fry",
         "Whale Biologist"
       ],
       "joke_types": [
         "character_comedy",
         "running_gag"
       ],
-      "setup": "Justifying his rude behavior",
-      "punchline": "Using his professional credentials to justify personal insults",
-      "craft_total": 6.97,
-      "impact_score": 6.5,
+      "setup": "The whale eats Fry's suit; Fry is upset",
+      "punchline": "The biologist editorializes that the suit was ugly, then signs off with 'Whale biologist' \u2014 using his title as punctuation for personal aesthetic opinions",
+      "craft_total": 8.14,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'Whale biologist.' used as a period for fashion commentary is the character joke fully matured. Three words \u2014 'It was ugly!' \u2014 followed by his professional title as if it authorizes the opinion. The whale biologist is a mini-masterpiece of one-episode character writing."
+    },
+    {
+      "index": 61,
+      "text": "Zoidberg attempts golf and is terrible: 'Perhaps if you tightened your grip, sir.' 'Thank you, golf slave.'",
+      "characters": [
+        "Zoidberg",
+        "Golf Slave"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "absurdist"
+      ],
+      "setup": "Zoidberg tries rich-person activities, having apparently hired a 'golf slave'",
+      "punchline": "'Golf slave' \u2014 the future has caddie labor so entrenched it's openly called slavery; Zoidberg using this term with complete casualness is the joke",
+      "craft_total": 7.47,
+      "impact_score": 6.75,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good running gag development - his professional identity becoming his excuse for everything"
+      "explanation": "Two words of worldbuilding: 'golf slave.' The casualness is the joke \u2014 in the future, golf caddies are slaves and everyone's fine with it. Dark subversion through terminology."
     },
     {
-      "index": 31,
-      "text": "Oh, crud. He ate my suit. It was ugly! Whale biologist.",
-      "characters": [
-        "Whale Biologist"
-      ],
-      "joke_types": [
-        "reaction_beat",
-        "character_comedy"
-      ],
-      "setup": "The whale eating his suit",
-      "punchline": "Admitting his own suit was ugly while maintaining professional authority",
-      "craft_total": 7.02,
-      "impact_score": 6.17,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character consistency - even when insulting himself, he maintains his professional signature"
-    },
-    {
-      "index": 32,
-      "text": "Rich people wouldn't waste their time on this nonsense. Plus, these eggs are gritty and tasteless.",
+      "index": 62,
+      "text": "Zoidberg: 'Rich people wouldn't waste their time on this nonsense. Plus, these eggs are gritty and tasteless.'",
       "characters": [
         "Zoidberg"
       ],
@@ -624,207 +1213,327 @@
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Zoidberg critiques his expensive meal experience",
-      "punchline": "Completely missing the point of luxury while accurately describing caviar",
-      "craft_total": 6.79,
-      "impact_score": 6.25,
+      "setup": "Zoidberg tries golf and caviar, both failing to impress him",
+      "punchline": "He criticizes caviar as 'gritty and tasteless' \u2014 he who eats garbage \u2014 delivering the criticism with genuine connoisseur disdain",
+      "craft_total": 7.73,
+      "impact_score": 7.17,
       "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good Zoidberg character work - his outsider perspective accidentally delivers accurate food criticism"
+      "explanation": "Zoidberg is a garbage-eater finding caviar beneath his standards. The character irony is strong but has been tapped several times now; this is a slightly diminishing return on the Zoidberg-finds-luxury-food-gross premise."
     },
     {
-      "index": 33,
-      "text": "Come on, Mushu! Barf! Barf like a freshman!",
+      "index": 63,
+      "text": "'Presenting Mushu! The educated whale who thinks he's better than you!'",
       "characters": [
-        "Fry"
+        "Whale Show Announcer"
       ],
       "joke_types": [
-        "escalation",
-        "observational"
+        "absurdist",
+        "setup_punchline"
       ],
-      "setup": "Fry desperately needs the whale to vomit up the watch",
-      "punchline": "The oddly specific college reference for vomiting",
-      "craft_total": 6.68,
-      "impact_score": 6.5,
-      "quotability": 6.5,
+      "setup": "An aquarium show is about to begin; the announcer introduces the whale",
+      "punchline": "The whale is described as 'educated' and \u2014 crucially \u2014 as thinking 'he's better than you,' which is a specific social put-down aimed at the audience",
+      "craft_total": 7.47,
+      "impact_score": 7.5,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Decent observational humor connecting whale vomiting to college drinking culture"
+      "explanation": "The whale's personality as 'educated and thinks he's better than you' is a hilariously specific and unexpected character descriptor. The announcer presenting this as a selling point for the show is a great absurdist touch."
     },
     {
-      "index": 34,
-      "text": "Better do what he says. He's a whale biologist.",
+      "index": 64,
+      "text": "'Come on, Mushu! Barf! Barf like a freshman!'",
       "characters": [
-        "Fry"
+        "Kif",
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "absurdist",
+        "setup_punchline"
+      ],
+      "setup": "The gang needs the whale to vomit to retrieve the watch",
+      "punchline": "'Barf like a freshman' \u2014 a specific, evocative simile that places whale vomiting on the spectrum of human experience (college drinking)",
+      "craft_total": 7.99,
+      "impact_score": 8.17,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Barf like a freshman' is a genuinely inspired expression \u2014 original, economical, and deeply quotable. It works because 'freshman' carries such specific cultural baggage (first night of drinking freedom) that it creates a perfect, vivid image of projectile enthusiasm. One of the episode's most quotable lines."
+    },
+    {
+      "index": 65,
+      "text": "'And now, ignorant whale lovers... we'll see who's boss as I make Mushu jump through this hoop! Jump, Mushu.' [Mushu does not jump]",
+      "characters": [
+        "Whale Biologist"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "setup_punchline"
+      ],
+      "setup": "Whale biologist takes over the show, directly antagonizing both the audience and the whale",
+      "punchline": "He calls the audience 'ignorant whale lovers,' frames the hoop as a dominance test, issues the command \u2014 and Mushu presumably ignores him",
+      "craft_total": 7.86,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The whale biologist is at peak character here \u2014 simultaneously contemptuous of the audience AND the whale, framing himself as the authority in a battle of wills he's clearly losing. 'Ignorant whale lovers' is a great insult because it makes loving whales the problem."
+    },
+    {
+      "index": 66,
+      "text": "Child crying 'Mushu is sad!' while the whale vomits the watch in a torrent",
+      "characters": [
+        "Child",
+        "Mushu"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "physical_slapstick"
+      ],
+      "setup": "The gang's plan works and the whale vomits",
+      "punchline": "A child's concerned cry of 'Mushu is sad!' while everyone is being drenched in whale vomit \u2014 the child's emotional priority is completely misplaced",
+      "craft_total": 7.06,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good juxtaposition: chaos of whale vomiting, child's sole concern is the whale's emotional state. The misplaced empathy is funny in context. Works better visually."
+    },
+    {
+      "index": 67,
+      "text": "'Better do what he says. He's a whale biologist.' \u2014 arresting Kif",
+      "characters": [
+        "Aquarium Security"
       ],
       "joke_types": [
         "running_gag",
         "character_comedy"
       ],
-      "setup": "Police want to arrest Fry for stealing aquarium property",
-      "punchline": "Fry deferring to the whale biologist's authority in all matters",
-      "craft_total": 6.3,
-      "impact_score": 6.0,
-      "quotability": 6.0,
+      "setup": "Security guards are about to arrest Kif for taking aquarium property",
+      "punchline": "The whale biologist's professional title is invoked as a reason to comply with his arbitrary demands \u2014 his professional status has become an absurd all-purpose authority",
+      "craft_total": 7.51,
+      "impact_score": 7.17,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Running gag payoff - the whale biologist's authority extending beyond his actual expertise"
+      "is_callback": 1,
+      "explanation": "'He's a whale biologist' as justification for arresting someone is the running gag at near-peak. The title's authority has metastasized into a legal justification. Good callback payoff."
     },
     {
-      "index": 35,
-      "text": "Crazy bugs actually wove this tapestry of my heroic conquest while I was still killing them.",
+      "index": 68,
+      "text": "Zapp at the reception: 'The Spidarians, though weak and womanlike on the battlefield... are masters of the textile arts. Taste like king crab, by the way.'",
       "characters": [
-        "Zapp"
+        "Zapp Brannigan"
       ],
       "joke_types": [
-        "dark_subversive",
-        "character_comedy"
+        "character_comedy",
+        "dark_subversive"
       ],
-      "setup": "Zapp describes the Spidarian tapestry",
-      "punchline": "Reveals the aliens wove artwork of their own defeat while being massacred, which Zapp finds impressive rather than horrific",
-      "craft_total": 8.21,
-      "impact_score": 7.75,
+      "setup": "Zapp shows off the silk tapestry of his 'heroic conquest'",
+      "punchline": "'Taste like king crab, by the way' \u2014 Zapp has eaten the spider aliens he was just describing as artisans, and casually mentions their flavor mid-compliment",
+      "craft_total": 8.08,
+      "impact_score": 8.17,
       "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliantly dark and perfectly Zapp. The image of aliens documenting their own genocide while it happens is horrifically funny, and Zapp's casual pride makes it even darker."
+      "explanation": "Exceptional joke. The structure is perfect: Zapp starts what sounds like a grudging compliment to the enemy (they're masters of textile arts), then pivot-deploys the most casually horrifying information possible \u2014 he ate them. 'Taste like king crab, by the way' lands as a sucker-punch non-sequitur that reveals Zapp's complete moral absence. The specificity of 'king crab' makes it somehow funnier. Only Zapp could deliver this line this way."
     },
     {
-      "index": 36,
-      "text": "What? It's not even scratch and sniff.",
+      "index": 69,
+      "text": "The spiders 'actually wove this tapestry of my heroic conquest while I was still killing them'",
       "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "observational"
-      ],
-      "setup": "Bender examines the billion-dollar tapestry",
-      "punchline": "Judging priceless art by lack of novelty features",
-      "craft_total": 7.15,
-      "impact_score": 7.0,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Bender perspective - reducing high art to its lack of gimmicky features shows his materialistic worldview"
-    },
-    {
-      "index": 37,
-      "text": "But if rich people think it's good, I'll buy it. One art, please!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Bender decides the art must be good based on price",
-      "punchline": "Ordering art like a commodity with the phrase 'one art'",
-      "craft_total": 7.07,
-      "impact_score": 7.0,
-      "quotability": 9.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant character comedy - 'One art, please!' perfectly captures Bender's mechanical approach to culture and became a widely quoted line"
-    },
-    {
-      "index": 38,
-      "text": "What a clever impersonation of a stupid poor person.",
-      "characters": [
-        "Rich Person"
-      ],
-      "joke_types": [
-        "irony_sarcasm"
-      ],
-      "setup": "Rich person observes Bender's behavior",
-      "punchline": "Assuming his genuine ignorance is performance art",
-      "craft_total": 7.42,
-      "impact_score": 7.5,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Sharp class commentary - the rich person's inability to recognize genuine working-class behavior"
-    },
-    {
-      "index": 39,
-      "text": "The only way to keep the butler from running away is to cut off his foot.",
-      "characters": [
-        "Rich Woman"
+        "Zapp Brannigan"
       ],
       "joke_types": [
         "dark_subversive",
-        "character_comedy"
+        "absurdist"
       ],
-      "setup": "Rich woman tells what she thinks is a funny story",
-      "punchline": "Casually describes maiming servants as household management advice",
-      "craft_total": 7.64,
-      "impact_score": 7.5,
-      "quotability": 8.0,
+      "setup": "Zapp explains the tapestry depicts his conquest",
+      "punchline": "The spiders were weaving the tapestry documenting their own defeat in real-time during the battle \u2014 multitasking their own subjugation",
+      "craft_total": 8.47,
+      "impact_score": 8.33,
+      "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent dark comedy about wealthy sociopathy. The casual tone makes the horrific content even funnier."
+      "explanation": "Brilliantly dark: the spiders are such natural weavers that they instinctively documented their own genocide while it was happening. It's absurd, specific to the spider/silk premise established at the episode's start, and has a horrible internal logic that makes it funnier. Great piece of sci-fi dark comedy."
     },
     {
-      "index": 40,
-      "text": "Yes, it reminds me of a joke I heard about upper-middle-class people.",
+      "index": 70,
+      "text": "Zoidberg: 'What? It's not even scratch and sniff. But if rich people think it's good, I'll buy it. One art, please!'",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
         "character_comedy",
-        "meta_self_referential"
+        "irony_sarcasm"
       ],
-      "setup": "Zoidberg tries to relate to rich people's conversation",
-      "punchline": "His complete misunderstanding of social class hierarchies",
-      "craft_total": 7.17,
-      "impact_score": 6.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
+      "setup": "Zoidberg examines the art at the reception",
+      "punchline": "'One art, please!' \u2014 Zoidberg ordering art like it's a menu item, having abandoned his own judgment entirely in favor of rich-people signaling",
+      "craft_total": 8.08,
+      "impact_score": 7.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good Zoidberg character moment showing his social obliviousness and misplaced aspirations"
+      "explanation": "'One art, please!' is one of the episode's most quotable lines \u2014 treating art as an undifferentiated commodity ordered like a sandwich is both a Zoidberg-character joke and a satire of conspicuous consumption. The 'scratch and sniff' test for art quality is delightfully alien/crustacean."
     },
     {
-      "index": 41,
-      "text": "Jail's not so bad. You can make sangria in the toilet. Of course, it's shank or be shanked.",
+      "index": 71,
+      "text": "Nixon on the $1 billion tapestry: 'How much is that place mat actually worth, Brannigan?' '$1 billion.' 'Now, that's walking-around money.'",
       "characters": [
-        "Leela"
+        "Nixon",
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Zapp shows off the silk tapestry he's displaying; Nixon asks its value",
+      "punchline": "Nixon describes $1 billion as 'walking-around money' \u2014 a phrase used for petty cash, implying a billion is pocket change to the future president",
+      "craft_total": 7.7,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Walking-around money' applied to $1 billion is a great class-satire one-liner. Only Nixon-as-president-head could deliver this with the required casual entitled tone. Also characterizes the absurd wealth gap of the future."
+    },
+    {
+      "index": 72,
+      "text": "Rich party guest: 'What a clever impersonation of a stupid poor person.' (responding to Nixon)",
+      "characters": [
+        "Rich Guest"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Nixon is at a fancy party behaving vulgarly",
+      "punchline": "A sycophant interprets Nixon's genuine stupidity as a sophisticated performance piece \u2014 the rich mistaking authenticity for irony",
+      "craft_total": 8.12,
+      "impact_score": 7.75,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Sharp social satire \u2014 the wealthy class can't recognize genuine vulgarity, reframing it as high-concept performance. Also a meta-joke about how Nixon's actual behavior is indistinguishable from parody of Nixon."
+    },
+    {
+      "index": 73,
+      "text": "Nixon: 'What? Hey!' [reacts to something off-screen at the reception]",
+      "characters": [
+        "Nixon"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "visual_gag"
+      ],
+      "setup": "Nixon is at the reception; something happens off-screen that startles/offends him",
+      "punchline": "Nixon's startled reaction \u2014 something (presumably Bender's theft or Zoidberg's antics) catches him off guard. The joke is the vague outrage from a corrupt historical president",
+      "craft_total": 5.84,
+      "impact_score": 5.5,
+      "quotability": 3.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Pure reaction beat \u2014 works better as visual comedy. In transcript only, it's an unclear transition moment. Not strong as a standalone joke."
+    },
+    {
+      "index": 74,
+      "text": "'So I said to Kitty, the only way to keep the butler from running away is to cut off his foot.' \u2014 rich person party chat",
+      "characters": [
+        "Rich Party Guest"
       ],
       "joke_types": [
         "dark_subversive",
         "character_comedy"
       ],
-      "setup": "Leela tries to comfort Amy about Kif being in jail",
-      "punchline": "Her comforting words immediately contradicted by prison violence reality",
-      "craft_total": 6.8,
-      "impact_score": 6.83,
+      "setup": "Rich guests mingle at the party making small talk",
+      "punchline": "Small talk casually includes amputating servants to prevent them from leaving \u2014 treating slavery as a minor household management tip",
+      "craft_total": 7.45,
+      "impact_score": 7.33,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good dark comedy structure - the attempt at comfort immediately undercut by harsh reality"
+      "explanation": "Good dark comedy \u2014 the casual delivery of horrific advice is the joke. 'Kitty' as a society name and the butler problem as a domestic concern parodies upper-class party conversation perfectly. Works as background class satire."
     },
     {
-      "index": 42,
-      "text": "Precious hamburgers?",
+      "index": 75,
+      "text": "Zoidberg: 'Yes, it reminds me of a joke I heard about upper-middle-class people.' [sobbing follows]",
       "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Zoidberg tries to join rich conversation, saying he has a relevant joke",
+      "punchline": "He doesn't tell the joke \u2014 instead he bursts into sobbing, apparently unable to process the class dynamics or simply failing socially in the most complete way",
+      "craft_total": 8.09,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Beautiful misdirection: the setup promises a joke punchline; the actual punchline is Zoidberg's social failure and emotional breakdown. 'I've never been sad at a party before' as his self-reflection is a perfect character line. The specificity of 'upper-middle-class people' as a joke category implies Zoidberg knows the class hierarchy enough to have jokes about it but not enough to actually fit in."
+    },
+    {
+      "index": 76,
+      "text": "Zoidberg: 'I've never been sad at a party before. I wonder if my mind is thinking about Kif being in jail?'",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Zoidberg sobs at the party",
+      "punchline": "'I wonder if my mind is thinking about Kif being in jail?' \u2014 Zoidberg's self-analysis is so distanced from his own emotions that he doesn't know if he's sad or why, and refers to his mind as a separate entity",
+      "craft_total": 7.32,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'I wonder if my mind is thinking' is a peculiar and very specific construction that suggests Zoidberg has so little self-awareness he consults his brain as an external source of information. It's simultaneously alien biology humor and character comedy."
+    },
+    {
+      "index": 77,
+      "text": "'Jail's not so bad. You can make sangria in the toilet. Of course, it's shank or be shanked.'",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "setup_punchline"
+      ],
+      "setup": "Zoidberg worries about Kif in jail",
+      "punchline": "Leela offers comfort \u2014 jail has toilet sangria \u2014 then immediately qualifies this upside with the violence ('shank or be shanked'). 'Of course' is the key word \u2014 she treats prison violence as given",
+      "craft_total": 8.23,
+      "impact_score": 8.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'You can make sangria in the toilet. Of course, it's shank or be shanked.' The structure is a mini-arc \u2014 upside, qualifier, nonchalant acceptance of the qualifier as natural law. 'Of course' does enormous work, treating prison violence as a known law of nature. 'Shank or be shanked' is a satisfying verbal construction. Highly quotable."
+    },
+    {
+      "index": 78,
+      "text": "Biologist: 'I don't want your watch. You're covered in precious ambergris.' Kif: 'Precious hamburgers?'",
+      "characters": [
+        "Whale Biologist",
         "Kif"
       ],
       "joke_types": [
         "wordplay_pun",
-        "character_comedy"
+        "setup_punchline"
       ],
-      "setup": "Whale biologist mentions 'precious ambergris'",
-      "punchline": "Kif's innocent mishearing of the word",
-      "craft_total": 6.19,
-      "impact_score": 5.67,
-      "quotability": 6.0,
+      "setup": "The biologist drops charges if he can have the ambergris coating Kif",
+      "punchline": "Kif mishears 'ambergris' as 'precious hamburgers' \u2014 a malapropism that reveals both his confusion and creates an absurd image",
+      "craft_total": 7.49,
+      "impact_score": 7.17,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Simple wordplay humor that fits Kif's innocent character but isn't particularly clever"
+      "explanation": "'Precious hamburgers' as a mishear of 'precious ambergris' is a funny malapropism \u2014 works because it rhymes/sounds vaguely similar and because the image of precious hamburgers is absurdly specific. Sets up the Roseanne gag."
     },
     {
-      "index": 43,
-      "text": "This has been Roseanne, your guide to the world of facts.",
+      "index": 79,
+      "text": "Roseanne Barr appears as the episode's authoritative 'guide to the world of facts' defining ambergris",
       "characters": [
         "Roseanne"
       ],
@@ -832,95 +1541,233 @@
         "meta_self_referential",
         "absurdist"
       ],
-      "setup": "Educational definition of ambergris",
-      "punchline": "Roseanne Barr as an unlikely educational narrator",
-      "craft_total": 6.62,
-      "impact_score": 6.83,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Kif mishears ambergris; they need to know what it is",
+      "punchline": "Roseanne Barr interrupts the narrative to provide a dictionary definition, framed as a public service \u2014 'This has been Roseanne, your guide to the world of facts'",
+      "craft_total": 7.74,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Amusing absurdist choice - using Roseanne as an educational authority is unexpected but not deeply funny"
+      "explanation": "Roseanne Barr as an omniscient fact-guide who interrupts animated sitcom reality is a genuinely strange and original comedic choice. The formality of the presentation ('This has been Roseanne, your guide to the world of facts') treats her as a public service announcement within the show's universe. The choice of Roseanne specifically \u2014 not a scientist or expert \u2014 is the joke. Sets up a running bit."
     },
     {
-      "index": 44,
-      "text": "Or better yet, I'll simply shed my skin.",
+      "index": 80,
+      "text": "Kif: 'Or better yet, I'll simply shed my skin.' [grunts as he peels off his skin in one sheet]",
       "characters": [
         "Kif"
       ],
       "joke_types": [
-        "visual_gag",
-        "character_comedy"
+        "physical_slapstick",
+        "absurdist"
       ],
-      "setup": "Kif needs to remove the valuable ambergris coating",
-      "punchline": "His alien ability to shed skin as a practical solution",
-      "craft_total": 7.45,
-      "impact_score": 7.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "The biologist wants Kif to scrape off the ambergris coating; Kif offers a more efficient alternative",
+      "punchline": "Kif literally sheds his entire skin in one piece \u2014 a disgusting and comic revelation of his alien biology, played completely matter-of-factly",
+      "craft_total": 7.67,
+      "impact_score": 7.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent use of Kif's alien biology for practical problem-solving - very species-specific humor"
+      "explanation": "Good alien-biology comedy. Kif presenting skin-shedding as a convenient alternative to scraping is both character-consistent (his species is never fully explained) and visually strong as animation. 'Stop it. Stop it. It's fine. I will destroy you!' from onlookers is a great reaction escalation."
     },
     {
-      "index": 45,
-      "text": "You, wrinkled as a prune. You, fat as the queen of sea cows. I love you!",
+      "index": 81,
+      "text": "Onlooker reaction to Kif shedding his skin: 'Stop it. Stop it. It's fine. I will destroy you!'",
       "characters": [
-        "Professor",
-        "Amy"
+        "Onlooker"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "escalation"
+      ],
+      "setup": "Kif sheds his skin in public",
+      "punchline": "The onlooker's reaction escalates from protest to self-reassurance to threat in four short phrases \u2014 a complete emotional arc of horrified disgust",
+      "craft_total": 7.81,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Stop it. Stop it. It's fine. I will destroy you.' is an excellent micro-comedic escalation \u2014 the pivot from 'it's fine' (clearly not fine) to 'I will destroy you' is a hilariously unhinged threat following a moment of forced acceptance. Great economy."
+    },
+    {
+      "index": 82,
+      "text": "'Gotta go. Fight club.' \u2014 Hermes wakes from his boot-induced coma to announce this",
+      "characters": [
+        "Hermes"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Hermes wakes up from his exhaustion/knocked-out state",
+      "punchline": "His immediate priority upon waking is 'fight club' \u2014 he has a fight club commitment to attend, delivered with total bureaucratic calm",
+      "craft_total": 7.49,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Two words that completely recontextualize Hermes as a character \u2014 he has a secret fight club life. 'Gotta go. Fight club.' delivered as casually as 'gotta go, dentist appointment' is maximum economy comedy. Works as character revelation and pure absurdism."
+    },
+    {
+      "index": 83,
+      "text": "Young woman's date reveals his face was 'a blob of living gunk I bought with my tax refund'",
+      "characters": [
+        "Hubie",
+        "Punk Girl"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "A young punk woman and her date have been together; his face and appearance seem normal",
+      "punchline": "His attractive face was purchased alien gunk; without it he presumably looks completely different \u2014 his entire attractiveness was a $300 purchase",
+      "craft_total": 7.34,
+      "impact_score": 7.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good premise execution \u2014 both halves of the couple spent their $300 on physical upgrades, making their relationship accidentally authentic when both drop the pretense. 'Blob of living gunk' is a funny product description."
+    },
+    {
+      "index": 84,
+      "text": "Punk girl reveals she 'also spent my tax refund on a crazy treatment' \u2014 revealed as stem cells, turning her into something dramatically different",
+      "characters": [
+        "Punk Girl"
+      ],
+      "joke_types": [
+        "callback",
+        "setup_punchline"
+      ],
+      "setup": "The young man confesses his face was fake; she says she has a parallel confession",
+      "punchline": "She reveals she also bought a physical transformation (presumably the stem cell treatment from earlier), meaning BOTH people in this romantic couple were unrecognizable before the rebate",
+      "craft_total": 6.99,
+      "impact_score": 7.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Good callback that closes the stem cell thread and parallels the episode's theme: the tax refund revealed something true by temporarily making something false. The symmetry of both people having fake appearances is structurally satisfying."
+    },
+    {
+      "index": 85,
+      "text": "'You, wrinkled as a prune.' 'You, fat as the queen of sea cows.' 'I love you!'",
+      "characters": [
+        "Hubie",
+        "Punk Girl"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Both confess to fake appearances; the moment calls for genuine acceptance",
+      "punchline": "Their 'acceptance' is framed as brutal mutual insults \u2014 'wrinkled as a prune,' 'fat as the queen of sea cows' \u2014 followed by sincere 'I love you!' implying this is their authentic selves and they prefer the honesty",
+      "craft_total": 7.35,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Fat as the queen of sea cows' is a great line \u2014 specific, future-world, absurd. The romantic culmination in mutual brutal honesty is a funny subversion of the 'I love you just as you are' trope. 'I love you!' after describing each other as prune-people is the structural payoff."
+    },
+    {
+      "index": 86,
+      "text": "Kif: 'I managed to sneak some [ambergris] out in the usual place.'",
+      "characters": [
+        "Kif",
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Both characters reveal their true appearances",
-      "punchline": "Expressing love immediately after brutal honest descriptions",
-      "craft_total": 7.04,
-      "impact_score": 6.75,
+      "setup": "Kif tells Farnsworth he has some ambergris to make perfume for Amy",
+      "punchline": "'The usual place' \u2014 implies he has smuggled things before, always in the same bodily location, which is both funny as alien biology and as a criminal record of contraband-hiding",
+      "craft_total": 7.73,
+      "impact_score": 7.0,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good romantic comedy structure - brutal honesty leading to genuine acceptance and love"
+      "explanation": "'The usual place' is great for its implication \u2014 Kif has an established bodily smuggling location and this is routine. The joke is in what's unsaid. Good economy."
     },
     {
-      "index": 46,
-      "text": "Using that, I'll make you a perfume of lilac and jasmine and frankenberry.",
+      "index": 87,
+      "text": "Farnsworth's perfume recipe: 'lilac and jasmine and frankenberry'",
       "characters": [
-        "Kif"
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "absurdist",
-        "character_comedy"
+        "setup_punchline"
       ],
-      "setup": "Kif promises to make perfume from the ambergris",
-      "punchline": "Including breakfast cereal as a romantic fragrance component",
-      "craft_total": 6.68,
-      "impact_score": 6.33,
-      "quotability": 6.5,
+      "setup": "Farnsworth promises to make Amy a fine perfume from the ambergris",
+      "punchline": "'Frankenberry' \u2014 after two legitimate perfume ingredients (lilac, jasmine), the third is the monster-themed cereal mascot, presented as an equally valid scent component",
+      "craft_total": 7.88,
+      "impact_score": 7.25,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good absurdist touch - mixing elegant perfume ingredients with cartoon cereal shows Kif's sweet naivety"
+      "explanation": "Classic Futurama list-joke: two normal items, one absurd interloper. 'Frankenberry' is specifically funny because it's a children's breakfast cereal of pink monster-themed flavor. The juxtaposition with 'lilac and jasmine' is a perfect tonal whiplash."
     },
     {
-      "index": 47,
-      "text": "Who smells like freaking porpoise hork? I do!",
+      "index": 88,
+      "text": "Amy sprays the whale-derived ambergris perfume and it smells terrible: 'Who smells like freaking porpoise hork?'",
       "characters": [
+        "Amy",
+        "Crowd"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "callback"
+      ],
+      "setup": "Amy excitedly applies the romantic perfume made from whale-processed ambergris",
+      "punchline": "It smells catastrophically bad \u2014 'porpoise hork' \u2014 because it came from inside a whale's digestive tract, which is exactly what ambergris is",
+      "craft_total": 7.72,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'Porpoise hork' is an excellent invented compound \u2014 specific enough to be vivid, disgusting enough to be funny. The setup-payoff is clean: romantic perfume turns out to smell like what it literally is (whale digestive tract waste). The Roseanne ambergris definition now fully pays off."
+    },
+    {
+      "index": 89,
+      "text": "Kif kisses Amy anyway despite the awful smell",
+      "characters": [
+        "Kif",
         "Amy"
       ],
       "joke_types": [
-        "physical_slapstick",
+        "character_comedy",
         "cringe_discomfort"
       ],
-      "setup": "Amy excitedly puts on the 'perfume' made from whale vomit",
-      "punchline": "Her enthusiastic self-identification with the horrible smell",
-      "craft_total": 6.65,
-      "impact_score": 6.33,
-      "quotability": 6.5,
+      "setup": "Amy smells horrifically of whale digestive waste",
+      "punchline": "Kif declares 'Kiss me, Kif' and kisses her anyway \u2014 Kif's devoted suffering extends to willingly kissing someone covered in whale vomit scent",
+      "craft_total": 7.38,
+      "impact_score": 7.25,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good cringe comedy - Amy's proud announcement of smelling terrible creates awkward humor"
+      "explanation": "Good character button \u2014 Kif's devotion expressed through willingness to endure extreme discomfort. Works as Kif character comedy though not particularly surprising."
     },
     {
-      "index": 48,
-      "text": "Ah. So now I'm in the gutter, surrounded by bums who eat garbage? Money brought me no happiness. Bupkis.",
+      "index": 90,
+      "text": "Amy demands Kif kiss her while reeking of porpoise hork. He does.",
+      "characters": [
+        "Amy",
+        "Kif"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Amy smells awful from the perfume",
+      "punchline": "The romantic moment proceeds anyway \u2014 Kif's devotion transcends the horrible smell. The cringe is in imagining the kiss.",
+      "craft_total": 6.4,
+      "impact_score": 6.0,
+      "quotability": 3.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A mild payoff to the perfume bit. The comedy is in the visual grossness and Kif's commitment. Not exceptional."
+    },
+    {
+      "index": 91,
+      "text": "Zoidberg: 'Oh, what a foolish squid I've been. I'm not rich. I can't even buy one measly masterpiece.'",
       "characters": [
         "Zoidberg"
       ],
@@ -928,210 +1775,322 @@
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Zoidberg realizes his situation after spending his money",
-      "punchline": "Not realizing he was already eating garbage before having money",
-      "craft_total": 6.82,
-      "impact_score": 6.5,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good callback to Zoidberg's earlier garbage eating - his lack of self-awareness about his unchanged situation"
-    },
-    {
-      "index": 49,
-      "text": "Everyone, to the fire door! It's on fire!",
-      "characters": [
-        "Zapp"
-      ],
-      "joke_types": [
-        "absurdist",
-        "escalation"
-      ],
-      "setup": "Emergency evacuation announcement",
-      "punchline": "The escape route is also on fire",
-      "craft_total": 6.71,
-      "impact_score": 6.33,
+      "setup": "Zoidberg comes to terms with the limits of $300 for his rich dreams",
+      "punchline": "'What a foolish squid I've been' \u2014 Zoidberg's self-reproach uses his own species as the insult, which is both alien and implies he thinks of 'squid' as a derogatory self-description",
+      "craft_total": 7.49,
+      "impact_score": 6.75,
       "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good absurdist escalation - the emergency exit being part of the problem creates perfectly illogical comedy"
+      "explanation": "'What a foolish squid I've been' is a perfect Zoidberg line \u2014 he uses his species as a derogatory self-descriptor, which is both alien and deeply sad. The 'one measly masterpiece' as his bare minimum aspiration is great characterization."
     },
     {
-      "index": 50,
-      "text": "Coffee, coffee, coffee!",
+      "index": 92,
+      "text": "Zoidberg: 'Money brought me no happiness. Bupkis.' \u2014 then vagrant: 'This boot's got a little pudding at the bottom.'",
+      "characters": [
+        "Zoidberg",
+        "Vagrant"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Zoidberg laments money's failure to bring happiness",
+      "punchline": "The vagrant's non-sequitur response \u2014 boot pudding \u2014 completely undercuts Zoidberg's existential despair with the most specific, absurd, physical detail possible",
+      "craft_total": 7.68,
+      "impact_score": 7.25,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'This boot's got a little pudding at the bottom' is an exceptional non-sequitur line. The juxtaposition with 'money brought me no happiness' is structurally perfect \u2014 Zoidberg's philosophical despair is immediately followed by the most grounded, basic, and absurd form of hobo contentment. 'A little pudding' at the bottom of a boot is a specific and deeply funny image."
+    },
+    {
+      "index": 93,
+      "text": "'Interestingly, the Spidarians are more closely related to our elephants than our spiders.'",
+      "characters": [
+        "Background Character / Farnsworth"
+      ],
+      "joke_types": [
+        "absurdist",
+        "observational"
+      ],
+      "setup": "Random piece of Spidarian biology delivered as a throwaway aside",
+      "punchline": "Spider aliens are genetically closer to elephants than Earth spiders \u2014 a totally unprompted and deeply weird fact that recontextualizes the entire opening battle",
+      "craft_total": 7.49,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Pure Futurama science-worldbuilding joke. Spider-shaped aliens being taxonomically elephants is both surprising and internally logical in a sci-fi context. Delivered as a random aside makes it funnier \u2014 no one asked for this information. Sets up the stampede payoff."
+    },
+    {
+      "index": 94,
+      "text": "Spider aliens stampede through the reception like elephants \u2014 screaming and chaos",
+      "characters": [
+        "Spidarians",
+        "Reception Guests"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "callback"
+      ],
+      "setup": "'Interestingly, the Spidarians are more closely related to our elephants than our spiders.'",
+      "punchline": "Immediately the spider aliens charge through the room with elephant-like destructive stampede \u2014 the taxonomy factoid was a setup for physical chaos",
+      "craft_total": 6.87,
+      "impact_score": 7.17,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Beautiful delayed setup-punchline: the biology factoid 5 seconds earlier was the setup, and now spider-aliens stampede like elephants through the fancy reception. The structure of delivering the science fact before the physical consequence is excellent craftsmanship. Callback to the episode's opening conflict. Works brilliantly as animation."
+    },
+    {
+      "index": 95,
+      "text": "'The loot! The loot! The loot is on fire!'",
+      "characters": [
+        "Nixon"
+      ],
+      "joke_types": [
+        "wordplay_pun",
+        "character_comedy"
+      ],
+      "setup": "The reception is in chaos; the silk treasure/tapestry is on fire",
+      "punchline": "'The loot is on fire!' \u2014 a parody of 'The Roof Is on Fire' by Rock Master Scott, but with Nixon singing about the silk surplus burning. Nixon rapping is the meta-joke.",
+      "craft_total": 7.92,
+      "impact_score": 7.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Nixon-head singing a hip-hop song about the national silk surplus catching fire is inherently funny. The song reference is well-chosen ('We don't need no water / let the motherf***er burn' becomes absurdly appropriate for the national treasure burning). Highly quotable."
+    },
+    {
+      "index": 96,
+      "text": "Zapp: 'Leela, my precious rock dove! I'll save you!'",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Fire and chaos erupt; Zapp spots Leela in danger",
+      "punchline": "'My precious rock dove!' \u2014 Zapp's pet name for Leela is a rock dove (street pigeon), which he delivers with romantic ardor; calling someone a pigeon as a term of endearment is bathetic",
+      "craft_total": 7.91,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Rock dove' is the formal/biological name for pigeon \u2014 using it as a romantic pet name is exactly the kind of technical-but-romantic miscalibration only Zapp could produce. The romantic heroics framed around calling someone a pigeon is great character comedy."
+    },
+    {
+      "index": 97,
+      "text": "Zapp: 'We're trapped, my sweet hippopotamus!'",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "running_gag"
+      ],
+      "setup": "Zapp is trying to save Leela; they find the fire exit is blocked",
+      "punchline": "'My sweet hippopotamus!' \u2014 another Zapp endearment, this time calling Leela a hippo while apparently meaning it as a compliment or term of affection",
+      "craft_total": 7.83,
+      "impact_score": 7.75,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'My sweet hippopotamus' as a term of romantic endearment immediately after 'precious rock dove' establishes that Zapp's compliments are large-animal-themed. The escalation from pigeon to hippo is the running gag's punchline. Both are delivered with complete sincerity. Extremely quotable."
+    },
+    {
+      "index": 98,
+      "text": "Fry's heartbeat RACING \u2014 long sequence of Fry glowing/vibrating as 100 cups of coffee metabolize through him during the fire",
       "characters": [
         "Fry"
       ],
       "joke_types": [
         "physical_slapstick",
-        "character_comedy"
+        "escalation"
       ],
-      "setup": "Fry is completely wired from 100 cups of coffee during the fire",
-      "punchline": "His manic chanting while presumably moving at super speed to save everyone",
-      "craft_total": 6.5,
-      "impact_score": 6.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Fry has consumed ~100 cups of coffee over the episode; the fire creates urgency",
+      "punchline": "The coffee fully kicks in all at once \u2014 Fry becomes a superhuman blur that presumably saves everyone, the payoff of the entire coffee subplot (confirmed by the next scene)",
+      "craft_total": 8.71,
+      "impact_score": 9.25,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good payoff to the coffee subplot. The manic energy and single-minded focus perfectly captures extreme caffeine effects."
+      "explanation": "The long-form payoff of the episode's most sustained comedic subplot. Every cup of coffee, every escalating addiction beat, every 'coffee, coffee, coffee' has been building to this moment where Fry's stimulant-fueled body becomes a crisis-solving device. The structure is impeccable: 17+ minutes of setup for a payoff that happens mostly off-screen (confirmed by survival in the next scene). This is how you execute a long-form joke. The only reason it doesn't score higher on quotability is it's primarily a visual/structural payoff."
     },
     {
-      "index": 51,
-      "text": "I think we were saved by a mysterious orange blur.",
+      "index": 99,
+      "text": "'I think we were saved by a mysterious orange blur.' \u2014 confirmation that Fry's coffee-fueled superspeed saved everyone",
       "characters": [
-        "Professor"
+        "Dwight"
       ],
       "joke_types": [
-        "visual_gag",
-        "character_comedy"
+        "callback",
+        "deadpan_understatement"
       ],
-      "setup": "Characters trying to understand how they escaped the fire",
-      "punchline": "Describing Fry's coffee-fueled super-speed as a mysterious phenomenon",
-      "craft_total": 6.85,
-      "impact_score": 6.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good payoff to Fry's coffee subplot - his hyperactivity becoming heroic from others' perspective"
+      "setup": "Everyone is now safe outside; they don't know how they escaped",
+      "punchline": "'Mysterious orange blur' \u2014 Fry, who wears orange, moved so fast from caffeine that no one recognized him as the hero",
+      "craft_total": 7.62,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "'Mysterious orange blur' is a great payoff line \u2014 specific enough to be clearly Fry (orange shirt), vague enough to function as a mystery. The joke rewards viewers who tracked the coffee subplot. The confirmation that Fry's coffee addiction accidentally made him heroic is a satisfying structural close."
     },
     {
-      "index": 52,
-      "text": "Oysters Rockefeller here has provided genuine turkey dogs.",
+      "index": 100,
+      "text": "'Heck, you're never too rich to enjoy a free turkey dog.' \u2014 Zoidberg's closing philosophy",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
         "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Zoidberg introduces the feast provider",
-      "punchline": "Giving someone a fancy nickname for providing cheap hot dogs",
-      "craft_total": 6.97,
-      "impact_score": 6.25,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good Zoidberg character work - his misplaced formality and gratitude for simple generosity"
-    },
-    {
-      "index": 53,
-      "text": "I'm gonna take this and buy five shares of Amazon.com. A risk-taker. That's my boy.",
-      "characters": [
-        "Dwight",
-        "Professor"
-      ],
-      "joke_types": [
-        "observational",
-        "meta_self_referential"
-      ],
-      "setup": "Dwight plans to invest his penny",
-      "punchline": "His father calling tiny stock investment 'risk-taking' in the dot-com era",
-      "craft_total": 6.3,
-      "impact_score": 5.83,
-      "quotability": 5.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Good period humor about dot-com era investment attitudes, works better in hindsight"
-    },
-    {
-      "index": 54,
-      "text": "Why did I have to issue that crooked tax rebate? At least we got a few mildly interesting stories out of it.",
-      "characters": [
-        "Nixon"
-      ],
-      "joke_types": [
-        "meta_self_referential",
         "observational"
       ],
-      "setup": "Nixon regrets his policy decision",
-      "punchline": "Meta-commentary on the episode's anthology structure being 'mildly interesting'",
-      "craft_total": 7.13,
-      "impact_score": 6.25,
-      "quotability": 5.5,
+      "setup": "Zoidberg presides over his turkey dog feast",
+      "punchline": "'Never too rich to enjoy a free turkey dog' \u2014 a fortune-cookie life lesson built around the least prestigious possible food item",
+      "craft_total": 7.73,
+      "impact_score": 7.25,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good meta-humor acknowledging the episode format while staying in character for Nixon"
+      "explanation": "Good aphorism comedy \u2014 the structure of wisdom ('never too rich to...') applied to the most humble possible item ('free turkey dog') is the joke. Works as Zoidberg character philosophy."
     },
     {
-      "index": 55,
-      "text": "Oh, what a McGovern I've been.",
+      "index": 101,
+      "text": "Hermes gives Dwight the 1-cent change: 'Here, Dwight. The boots only cost $299.99.' 'I'm gonna take this and buy five shares of Amazon.com.'",
+      "characters": [
+        "Hermes",
+        "Dwight"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "callback"
+      ],
+      "setup": "Hermes gives Dwight one penny \u2014 the change from the Boogie Boots \u2014 for Dwight's investment dreams",
+      "punchline": "Dwight plans to invest his penny in Amazon.com (a 2003 reference \u2014 Amazon was a low-value stock at the time of airing; buying shares of Amazon with a penny is the joke about how cheap the stock once was, or simply how deluded the investment plan is)",
+      "craft_total": 7.83,
+      "impact_score": 7.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Multi-layer joke: Dwight aspired to prudent investment, Hermes gives him one cent from the boots disaster, and Dwight's investment choice is Amazon.com \u2014 which in 2003 was mid-recovery and actually would have been a legendary investment. The joke ages well because Amazon did make early investors rich: the 'risk-taker' framing becomes inadvertently correct. 'A risk-taker. That's my boy.' is a perfect button."
+    },
+    {
+      "index": 102,
+      "text": "Nixon: 'The entire surplus is gone! Oh, what a McGovern I've been.'",
       "characters": [
         "Nixon"
       ],
       "joke_types": [
         "character_comedy",
-        "observational"
+        "wordplay_pun"
       ],
-      "setup": "Nixon realizes his tax rebate policy failed",
-      "punchline": "Uses 'McGovern' as an insult/self-criticism, referencing his political rival",
-      "craft_total": 7.04,
-      "impact_score": 6.25,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
+      "setup": "Nixon surveys the destruction \u2014 the silk surplus has been burned in the chaos",
+      "punchline": "'What a McGovern I've been' \u2014 Nixon uses his 1972 landslide-defeat opponent as a synonym for 'idiot' or 'loser,' having apparently turned George McGovern's name into a common insult",
+      "craft_total": 9.04,
+      "impact_score": 8.67,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Nixon characterization using political rival's name as insult. Shows his competitive nature and historical awareness."
+      "explanation": "One of the episode's genuinely exceptional jokes. Nixon-head using 'McGovern' as a self-deprecating insult \u2014 treating his 1972 landslide victim's name as a synonym for failure \u2014 is historically specific, character-perfect, and deeply funny. The joke assumes and rewards historical knowledge (McGovern lost 520-17 in the Electoral College) while being funny even without it from context. Only Nixon could say this. The economy is perfect: six words contain a complete historical joke. This is what a 9+ looks like."
     },
     {
-      "index": 56,
-      "text": "Speaking of which, my story kind of petered out... Without me learning a lesson. There he is. All right! Closure!",
+      "index": 103,
+      "text": "Nixon: 'At least we got a few mildly interesting stories out of it.' Farnsworth: 'Oh, my, yes.'",
       "characters": [
-        "Bender",
-        "Police"
+        "Nixon",
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "meta_self_referential",
-        "setup_punchline"
+        "irony_sarcasm"
       ],
-      "setup": "Bender notes his story lacked resolution",
-      "punchline": "Police immediately arriving to provide artificial closure",
-      "craft_total": 7.58,
+      "setup": "Nixon mourns the loss of the surplus",
+      "punchline": "The show acknowledges its own anthology structure \u2014 'mildly interesting stories' \u2014 as if critiquing its own episode from within",
+      "craft_total": 7.69,
       "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Excellent meta-comedy - Bender's self-awareness about narrative structure immediately resolved by convenient plot device"
-    },
-    {
-      "index": 57,
-      "text": "Futurama. Noun. I don't know. You just watched it, dummy. What are you asking me for? Hey, here's a fun definition. Idiot. Noun. You! This has been Roseanne, your guide to the world of facts.",
-      "characters": [
-        "Roseanne"
-      ],
-      "joke_types": [
-        "meta_self_referential",
-        "character_comedy"
-      ],
-      "setup": "Educational closing segment about the show itself",
-      "punchline": "Roseanne breaking character to insult the audience directly",
-      "craft_total": 6.96,
-      "impact_score": 6.67,
       "quotability": 6.0,
       "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good meta-callback - Roseanne's educational persona breaking down into direct audience hostility"
+      "is_callback": 0,
+      "explanation": "'Mildly interesting stories' as the episode's self-assessment is a good meta joke. Farnsworth's 'Oh, my, yes' with apparent genuine enthusiasm for something merely 'mildly interesting' is the button."
     },
     {
-      "index": 58,
-      "text": "'Futurama'. Noun. I don't know. You just watched it, dummy. What are you asking me for?",
+      "index": 104,
+      "text": "Farnsworth: 'Speaking of which, my story kind of petered out without me learning a lesson.'",
       "characters": [
-        "Roseanne"
+        "Professor Farnsworth"
       ],
       "joke_types": [
         "meta_self_referential",
         "character_comedy"
       ],
-      "setup": "Roseanne returns as the facts narrator for the show's title",
-      "punchline": "Her hostile response to defining the show we just watched, breaking fourth wall",
-      "craft_total": 7.31,
-      "impact_score": 7.0,
-      "quotability": 8.0,
+      "setup": "Everyone is reflecting on what they learned from their $300 experiences",
+      "punchline": "Farnsworth acknowledges his subplot had no resolution or moral \u2014 breaking the sitcom convention of everyone learning something \u2014 while treating this as a slightly unfortunate but acceptable outcome",
+      "craft_total": 8.05,
+      "impact_score": 7.67,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Smart meta-commentary: the character explicitly acknowledges his subplot was unresolved and lesson-free, which is both honest about the episode's structure and funny as a subversion of the 'everyone learns something' sitcom formula. Works as both character comedy (Farnsworth's eccentric directness) and meta-humor."
+    },
+    {
+      "index": 105,
+      "text": "'There he is.' \u2014 Bender is dragged in being beaten by the cops; 'All right! Closure!' / 'Ow!'",
+      "characters": [
+        "Bender",
+        "Cops"
+      ],
+      "joke_types": [
+        "callback",
+        "setup_punchline"
+      ],
+      "setup": "After Farnsworth complains his story had no closure, someone spots Bender",
+      "punchline": "Bender being beaten by police IS Farnsworth's closure \u2014 seeing a criminal get his comeuppance constitutes a complete narrative arc, which Bender celebrates while being beaten: 'All right! Closure!'",
+      "craft_total": 7.98,
+      "impact_score": 7.67,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Brilliant meta ending. Roseanne's hostile refusal to explain the show title while acknowledging the audience just watched it is perfectly subversive."
+      "explanation": "Exceptional structural joke: the meta-complaint about no lesson/closure is immediately answered by Bender's arrest, but the callback is Bender himself shouting 'Closure!' while being beaten \u2014 he's satisfied with his own punishment as narrative resolution. The joke works on character level (Bender's perverse priorities), structural level (the episode genuinely providing closure), and meta level (acknowledging the narrative formula). One of the episode's best."
+    },
+    {
+      "index": 106,
+      "text": "Roseanne's closing definition: 'Futurama. Noun. I don't know. You just watched it, dummy. What are you asking me for?'",
+      "characters": [
+        "Roseanne"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "callback"
+      ],
+      "setup": "Roseanne has been established as 'your guide to the world of facts'; the episode ends with her defining 'Futurama'",
+      "punchline": "She doesn't know what Futurama means and turns the question back on the viewer with mild hostility \u2014 the omniscient fact-guide has limits, and the show's title is beyond her",
+      "craft_total": 8.26,
+      "impact_score": 8.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect closing meta-joke. The character who has been an authoritative fact-source all episode fails completely when asked to define the show itself, then addresses the viewer directly with 'dummy' \u2014 breaking fourth wall and subverting her own authority. 'You just watched it, dummy' is an excellent line."
+    }
+  ],
+  "air_date": "2003-06-15",
+  "tmdb_overview": "With the help of a $300 government refund, the Planet Express crew pursue their dreams and desires.",
+  "still_path": "/v8FERGzRijN53AyDhFs0j1hC7Qo.jpg",
+  "director": [
+    "Swinton O. Scott III"
+  ],
+  "writers": [
+    "Eric Kaplan"
+  ],
+  "guest_stars": [
+    {
+      "name": "Roseanne Barr",
+      "character": "Roseanne Barr (voice)",
+      "profile_path": "/oyY5lWTFzhymLB4sJ1OODseI3jR.jpg"
     }
   ],
   "imdb_rating": 8.2,
-  "imdb_votes": 2759,
-  "tmdb_overview": "With the help of a $300 government refund, the Planet Express crew pursue their dreams and desires.",
-  "still_path": "/v8FERGzRijN53AyDhFs0j1hC7Qo.jpg"
+  "imdb_votes": 2826
 }

@@ -3,15 +3,15 @@
   "slug": "futurama",
   "season": 3,
   "episode_number": 8,
-  "title": "Thats Lobstertainment",
-  "humor_index": 72.2,
-  "jpm": 3.27,
-  "avg_craft": 6.69,
-  "avg_impact": 6.26,
-  "total_jokes": 72,
-  "war": 34.2,
-  "dominant_joke_types": "[\"character_comedy\", \"absurdist\", \"observational\"]",
-  "standout_joke_ids": "[38, 54, 61]",
+  "title": "That's Lobstertainment!",
+  "humor_index": 88.8,
+  "jpm": 4.68,
+  "avg_craft": 7.07,
+  "avg_impact": 6.96,
+  "total_jokes": 103,
+  "war": 104.5,
+  "dominant_joke_types": "[\"character_comedy\", \"setup_punchline\", \"deadpan_understatement\"]",
+  "standout_joke_ids": "[62, 96, 15]",
   "weakest_section": null,
   "jokes": [
     {
@@ -21,190 +21,175 @@
         "Humorbot 5.0"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "setup_punchline"
+        "setup_punchline",
+        "wordplay_pun"
       ],
-      "setup": "Robot comedian delivering a pun based on mishearing 'Super Collider'",
-      "punchline": "The classic 'I just met her' response to scientific terminology",
-      "craft_total": 5.3,
-      "impact_score": 4.67,
-      "quotability": 6.0,
+      "setup": "A robot comedian opens with a physics pun at a comedy club in the year 3000",
+      "punchline": "The 'I just met her' pun on 'Super Collider' \u2014 a groan-worthy wordplay gag delivered by a robot with zero self-awareness",
+      "craft_total": 6.37,
+      "impact_score": 6.17,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic pun format but executed well for a robot character, economy is perfect"
+      "explanation": "The joke is deliberately bad \u2014 that's the point. A robot performing hacky wordplay is a meta-joke about terrible comedy. The physics/sci-fi angle gives it a Futurama-specific flavor. The craft is intentionally low but the intentionality elevates it slightly."
     },
     {
       "index": 2,
-      "text": "And then they built the Super Collider. Thank you. You've been great.",
+      "text": "Humorbot 5.0, ladies and gentlemen. Our next standup's a veteran of four comedy traffic schools.",
       "characters": [
-        "Humorbot 5.0"
+        "MC"
       ],
       "joke_types": [
-        "absurdist",
-        "deadpan_understatement"
+        "setup_punchline",
+        "character_comedy"
       ],
-      "setup": "Following up the pun with real-world consequence",
-      "punchline": "Casual acknowledgment that his joke somehow caused construction of actual Super Collider",
-      "craft_total": 6.93,
-      "impact_score": 6.17,
-      "quotability": 5.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant absurdist follow-up that gives consequence to throwaway joke, very Futurama-esque"
-    },
-    {
-      "index": 3,
-      "text": "Our next standup's a veteran of four comedy traffic schools.",
-      "characters": [
-        "Comedy Club Host"
-      ],
-      "joke_types": [
-        "absurdist",
-        "wordplay_pun"
-      ],
-      "setup": "Introducing next comedian with credentials",
-      "punchline": "Comedy traffic schools as if they're legitimate comedy training",
-      "craft_total": 6.22,
-      "impact_score": 5.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Solid wordplay mixing traffic school with comedy credentials"
-    },
-    {
-      "index": 4,
-      "text": "Give it way up for Bobcat Zoidberg!",
-      "characters": [
-        "Comedy Club Host"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Introducing Zoidberg as comedian",
-      "punchline": "Portmanteau of 'Bobcat Goldthwait' and 'Zoidberg'",
-      "craft_total": 6.28,
-      "impact_score": 5.5,
+      "setup": "An MC introduces the next act with a credentials preamble, as is standard",
+      "punchline": "'Comedy traffic schools' \u2014 the futuristic equivalent of the lowest-rung comedy venue, implying Zoidberg's career is embarrassingly minor",
+      "craft_total": 7.08,
+      "impact_score": 7.0,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Clever reference combining real comedian with character name"
+      "explanation": "A compact worldbuilding joke that also serves as Zoidberg character establishment. 'Comedy traffic schools' is a clever extrapolation of the real-world worst comedy venue into the future \u2014 efficient and original."
     },
     {
-      "index": 5,
+      "index": 3,
+      "text": "Give it way up for Bobcat Zoidberg!",
+      "characters": [
+        "MC"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "MC introduces the next act in standard fashion",
+      "punchline": "'Bobcat Zoidberg' \u2014 a fusion of Bobcat Goldthwait's name with Zoidberg's, implying Zoidberg's comedy style is as manic and desperate as Bobcat Goldthwait's",
+      "craft_total": 7.38,
+      "impact_score": 7.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Two words of joke \u2014 dense, efficient, and character-specific. The Bobcat Goldthwait reference perfectly previews Zoidberg's desperate, unhinged comedic style before we even see him perform. Great economy."
+    },
+    {
+      "index": 4,
       "text": "Earth. What a planet. On Earth, you enjoy eating a tasty clam. On my planet, clams enjoy eating a tasty you!",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
         "setup_punchline",
-        "observational"
+        "character_comedy"
       ],
-      "setup": "Classic 'on my planet' setup with food comparison",
-      "punchline": "Role reversal where clams eat people",
-      "craft_total": 6.25,
-      "impact_score": 5.33,
-      "quotability": 6.0,
+      "setup": "Zoidberg does an 'observational' riff on Earth vs. his home planet in the tradition of generic 'have you noticed?' stand-up",
+      "punchline": "The reversal \u2014 on his planet the prey becomes predator \u2014 is a solid structure but delivered with such desperation it becomes sad comedy about Zoidberg's attempt to be a comedian",
+      "craft_total": 6.5,
+      "impact_score": 6.0,
+      "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good structure and character-appropriate alien perspective joke"
+      "explanation": "The joke is deliberately mediocre as a stand-up bit \u2014 we're meant to cringe at Zoidberg bombing. The reversal structure is functional but generic. Its real comedy value is Zoidberg's delusion about his own material."
     },
     {
-      "index": 6,
+      "index": 5,
       "text": "Maybe I'm not loud enough. On Earth, everybody is looking for a squid! On my planet...",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
         "cringe_discomfort",
-        "escalation"
+        "character_comedy"
       ],
-      "setup": "Zoidberg thinks volume is the problem, tries another planet joke",
-      "punchline": "His desperation and misunderstanding of why the joke failed",
-      "craft_total": 5.78,
-      "impact_score": 6.33,
-      "quotability": 3.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Effective cringe comedy showing Zoidberg's lack of self-awareness"
-    },
-    {
-      "index": 7,
-      "text": "Reload.",
-      "characters": [
-        "Audience Member"
-      ],
-      "joke_types": [
-        "reaction_beat",
-        "deadpan_understatement"
-      ],
-      "setup": "Zoidberg bombing on stage",
-      "punchline": "Treating bad comedy like ammunition that needs reloading",
-      "craft_total": 6.98,
+      "setup": "Zoidberg's first joke tanks, so he tries to diagnose what went wrong and pivots to a new bit that also doesn't land",
+      "punchline": "His self-diagnosis that volume is the problem \u2014 not the material \u2014 and the incomplete new bit that trails off into silence is the real joke",
+      "craft_total": 7.26,
       "impact_score": 7.17,
-      "quotability": 7.0,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Brilliant economy and original metaphor for bombing comedian"
+      "explanation": "Pure cringe comedy. Zoidberg's instinct that VOLUME is the issue when the crowd is silent is a perfect character beat \u2014 it reveals his total lack of self-awareness. The incomplete squid bit dangling mid-air compounds the disaster beautifully."
     },
     {
-      "index": 8,
-      "text": "So these three parasitic worms bore into a human's head. And they walk up to the bar and then... Wait! Stop! I've got more!",
+      "index": 6,
+      "text": "Reload. [sound of projectile being loaded] So these three parasitic worms bore into a human's head. And they walk up to the bar and then... Wait! Stop! I've got more!",
       "characters": [
-        "Zoidberg"
+        "Zoidberg",
+        "Audience member"
       ],
       "joke_types": [
         "cringe_discomfort",
-        "escalation"
+        "escalation",
+        "dark_subversive"
       ],
-      "setup": "Starting another failed joke setup",
-      "punchline": "Desperately trying to continue despite being booed off",
-      "craft_total": 6.58,
-      "impact_score": 6.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
+      "setup": "An audience member has apparently pulled out a projectile weapon to get Zoidberg off stage; Zoidberg's reaction is to beg for more time rather than flee",
+      "punchline": "'Reload' as a stage direction \u2014 the audience is so hostile they're literally shooting at him, and his response is to keep pitching a parasitic worm joke. His desperation is the comedy.",
+      "craft_total": 7.58,
+      "impact_score": 7.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good cringe comedy showing bombing comedian's desperation"
+      "explanation": "One of the episode's standout moments. The 'Reload' visual/sound gag before Zoidberg keeps pitching is a perfect synthesis of his character \u2014 complete disregard for self-preservation in pursuit of laughs. The parasitic worm set-up that never gets finished is an excellent comedy structure (the implied punchline is always funnier). The 'I've got more!' as someone is literally reloading a weapon to shoot him is both dark and deeply true to Zoidberg's pathetic optimism. Earns the 8.5."
     },
     {
-      "index": 9,
+      "index": 7,
+      "text": "Reload. [Crowd member shoots tomato gun at Zoidberg]",
+      "characters": [
+        "Crowd Member",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "escalation"
+      ],
+      "setup": "The audience is already booing Zoidberg; they have been throwing vegetables",
+      "punchline": "A crowd member has a TOMATO GUN and needs to reload \u2014 implying the pelting has been sustained and industrial-scale",
+      "craft_total": 7.95,
+      "impact_score": 8.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional economy \u2014 a single word ('Reload') does enormous comedic work. The visual implication (a gun designed specifically for tomato-pelting) escalates the classic bad-comedian-gets-booed premise to an absurdist, futuristic extreme. The timing is perfect: it cuts Zoidberg off mid-attempt. One of the episode's best gags. The 'Reload' delivery is quotable in context."
+    },
+    {
+      "index": 8,
       "text": "My whole life I worked on that act. And they hated it.",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
-        "cringe_discomfort",
+        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Zoidberg's lifetime of preparation",
-      "punchline": "Complete failure after lifelong dedication",
-      "craft_total": 6.12,
-      "impact_score": 5.75,
-      "quotability": 4.0,
+      "setup": "Zoidberg exits the stage after being shot at and reflects on the performance",
+      "punchline": "The total mismatch between 'my whole life' of preparation and the spectacular failure delivered with genuine pathos rather than self-awareness",
+      "craft_total": 6.63,
+      "impact_score": 6.33,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Effective pathos mixed with comedy, character-appropriate disappointment"
+      "explanation": "Economy and character integration are exceptional. 'My whole life I worked on that act' implies the clam/squid bits are the pinnacle of his material. The flat delivery makes it land harder than any dramatic reading would. Classic Futurama Zoidberg pathetic-but-lovable."
+    },
+    {
+      "index": 9,
+      "text": "You're a crazy lobster doctor! You shouldn't be a comedian!",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Zoidberg laments being hated; Fry delivers a blunt assessment",
+      "punchline": "Fry's complete lack of filter \u2014 calling him a 'crazy lobster doctor' is both accurate and brutally dismissive, and Fry means it as helpful advice",
+      "craft_total": 6.19,
+      "impact_score": 5.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional Fry moment \u2014 his blunt honesty is a reliable character beat. 'Crazy lobster doctor' is a funny taxonomy. Not exceptional but serves the scene."
     },
     {
       "index": 10,
-      "text": "You're a crazy lobster doctor! You shouldn't be a comedian!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy"
-      ],
-      "setup": "Zoidberg's failed comedy career",
-      "punchline": "Bender's blunt assessment of career mismatch",
-      "craft_total": 5.78,
-      "impact_score": 5.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Bender bluntness, economical delivery"
-    },
-    {
-      "index": 11,
       "text": "But comedy is in my valves.",
       "characters": [
         "Zoidberg"
@@ -213,71 +198,91 @@
         "character_comedy",
         "wordplay_pun"
       ],
-      "setup": "Defending his comedy ambitions",
-      "punchline": "Anatomically specific version of 'in my blood'",
-      "craft_total": 6.82,
-      "impact_score": 6.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Fry tells Zoidberg he should give up comedy; Zoidberg insists it's his calling",
+      "punchline": "Instead of 'heart' or 'blood,' Zoidberg has 'valves' \u2014 alien biology substituted into a clich\u00e9 produces a fresh gag while also being genuinely poignant for Zoidberg",
+      "craft_total": 8.04,
+      "impact_score": 7.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Nice character-specific twist on common expression"
+      "explanation": "Four words, maximum efficiency. The substitution of 'valves' for 'heart' or 'blood' is a perfect example of Futurama's signature move: taking a human emotional clich\u00e9 and making it alien-specific in a way that's simultaneously funny AND deepens the character. Could only be Zoidberg. High quotability \u2014 this is a line fans remember. Earns the 8+ score."
     },
     {
-      "index": 12,
+      "index": 11,
       "text": "My Uncle Harold was a big star back in the era of silent holograms.",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
-        "absurdist",
-        "wordplay_pun"
+        "setup_punchline",
+        "observational"
       ],
-      "setup": "Reference to family in entertainment",
-      "punchline": "Futuristic twist on 'silent films' - silent holograms",
-      "craft_total": 6.95,
-      "impact_score": 6.5,
-      "quotability": 7.0,
+      "setup": "Zoidberg mentions his famous uncle as consolation/context",
+      "punchline": "'Silent holograms' \u2014 a futuristic extrapolation of 'silent films' that creates a whole implied history of holographic cinema",
+      "craft_total": 7.18,
+      "impact_score": 6.67,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Clever sci-fi twist on film history, good world-building humor"
+      "explanation": "Clean worldbuilding joke with a tight structure. 'Silent holograms' as the future's 'silent films' is clever and economical \u2014 it establishes the whole premise of Harold Zoid's career in two words."
     },
     {
-      "index": 13,
+      "index": 12,
       "text": "Why, I've been a fan since back when my hips were made of bone!",
       "characters": [
-        "Professor Farnsworth"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "absurdist"
-      ],
-      "setup": "Expressing how long he's been a fan",
-      "punchline": "Referencing his ancient age via body part replacement",
-      "craft_total": 7.4,
-      "impact_score": 6.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Farnsworth line - absurd age reference with medical specificity"
-    },
-    {
-      "index": 14,
-      "text": "As it happens, I still have some of my original 78s.",
-      "characters": [
-        "Professor Farnsworth"
+        "Leela"
       ],
       "joke_types": [
         "character_comedy",
         "observational"
       ],
-      "setup": "Continuing his old age theme",
-      "punchline": "Casually mentioning ancient record format",
-      "craft_total": 6.5,
-      "impact_score": 5.5,
+      "setup": "Leela expresses enthusiasm for Harold Zoid",
+      "punchline": "Her hips used to be made of bone \u2014 implying she (or everyone in the future) has had so much prosthetic work that natural bones are now a distant memory, used as a time marker",
+      "craft_total": 7.31,
+      "impact_score": 6.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Another great economy joke. Using 'back when my hips were made of bone' as a temporal marker casually implies an entire future history of human body modification. The casualness of the delivery is what sells it \u2014 she's not making a point, just giving a time reference."
+    },
+    {
+      "index": 13,
+      "text": "As it happens, I still have some of my original 78s.",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Leela mentions she has some of Harold's '78s' \u2014 which in context of holograms should mean holographic recordings",
+      "punchline": "The ambiguity \u2014 '78s' could refer to vinyl records (Harold's era) or could be a futuristic equivalent, played straight to let the audience parse it",
+      "craft_total": 5.46,
+      "impact_score": 4.75,
       "quotability": 4.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character consistency, reinforces his extreme age"
+      "explanation": "Mild gag \u2014 the anachronism of '78s' existing 1000 years in the future is a light touch. Functional but not exceptional."
+    },
+    {
+      "index": 14,
+      "text": "He's a lot funnier than you could ever be. Maybe, but perhaps if I wrote him and asked for a few hundred pointers...",
+      "characters": [
+        "Fry",
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Fry bluntly tells Zoidberg his uncle is funnier than him",
+      "punchline": "'A few hundred pointers' \u2014 the exaggerated number implies Zoidberg knows on some level how much work he needs, but frames it as a reasonable ask",
+      "craft_total": 6.63,
+      "impact_score": 6.17,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'A few hundred' is the right Zoidberg number \u2014 enough self-awareness to know the task is enormous, not enough to be discouraged. Good character specificity."
     },
     {
       "index": 15,
@@ -287,38 +292,19 @@
       ],
       "joke_types": [
         "character_comedy",
-        "visual_gag"
+        "absurdist"
       ],
-      "setup": "Zoidberg wanting to write personal letter",
-      "punchline": "Using literal squid ink instead of pen ink",
-      "craft_total": 7.32,
-      "impact_score": 7.0,
+      "setup": "Zoidberg prepares to write a personal letter to his uncle",
+      "punchline": "He writes in his own biological ink \u2014 a cephalopod squirting ink as a form of self-expression, presented with complete earnestness as if this is a universal sign of sincerity",
+      "craft_total": 8.38,
+      "impact_score": 8.17,
       "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent character-specific humor, perfectly Zoidberg biology joke"
+      "explanation": "One of the episode's best jokes. The biological literalism \u2014 cephalopods squirt ink, so Zoidberg's 'personal' touch is to literally write in his own secreted ink \u2014 is a perfect Futurama alien gag. It's completely logical within Zoidberg's biology while being absurdly funny to humans. The visual of him literally inking the page himself makes it a visual gag too. High character integration: only Zoidberg could deliver this. Earns the 8.3."
     },
     {
       "index": 16,
-      "text": "Norm and Sam and Sadie's boy? Remember?",
-      "characters": [
-        "Zoidberg"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "observational"
-      ],
-      "setup": "Trying to help uncle remember him",
-      "punchline": "Generic Jewish family names applied to lobster alien",
-      "craft_total": 6.28,
-      "impact_score": 5.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character humor mixing alien with Jewish cultural references"
-    },
-    {
-      "index": 17,
       "text": "Now I'm the most important doctor at the company where I work.",
       "characters": [
         "Zoidberg"
@@ -327,223 +313,248 @@
         "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Zoidberg trying to impress his uncle",
-      "punchline": "Audience knows he's incompetent and not important at all",
-      "craft_total": 6.23,
-      "impact_score": 6.17,
-      "quotability": 4.0,
-      "rewatch_bonus": 1,
+      "setup": "Zoidberg writes in his letter trying to impress his uncle with his credentials",
+      "punchline": "The deeply unimpressive claim phrased as grandly as possible \u2014 'the company where I work' instead of 'Planet Express' signals he knows the name won't impress; 'most important doctor' when he's the only doctor and consistently terrible at medicine",
+      "craft_total": 6.83,
+      "impact_score": 6.33,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good ironic humor for fans who know Zoidberg's actual status"
+      "explanation": "The vagueness of 'the company where I work' paired with the grandiose 'most important' reads immediately as a self-inflating nobody. Pure Zoidberg: low status presented with maximum dignity."
     },
     {
-      "index": 18,
+      "index": 17,
       "text": "But my life is bereft of laughter.",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
+        "deadpan_understatement",
+        "character_comedy"
       ],
-      "setup": "Zoidberg explaining his situation",
-      "punchline": "Overly formal 'bereft' for simple concept",
-      "craft_total": 5.95,
-      "impact_score": 4.75,
+      "setup": "Zoidberg's letter continues with his plea for comedy training",
+      "punchline": "The overwrought vocabulary ('bereft') from a character who moments ago was bombing with clam jokes is inherently funny \u2014 Zoidberg has literary pretensions",
+      "craft_total": 5.94,
+      "impact_score": 5.17,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Mild humor from Zoidberg's tendency toward overwrought language"
+      "explanation": "Mild gag on Zoidberg's verbal pomposity in formal writing. Works as a character beat but not a standout."
+    },
+    {
+      "index": 18,
+      "text": "What's that scribble-di-gook? It's a letter from my rich nephew, who just might be my ticket out of this flophouse, he might.",
+      "characters": [
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "We cut to Harold Zoid reading Zoidberg's personally-inked letter",
+      "punchline": "Harold immediately dismisses the alien-ink writing as 'scribble-di-gook' and then pivots purely to mercenary excitement about a 'rich nephew' \u2014 zero interest in family connection, 100% interest in money",
+      "craft_total": 6.89,
+      "impact_score": 6.83,
+      "quotability": 6.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The callback to the personal ink gag pays off perfectly \u2014 Harold can't even read it, undercutting Zoidberg's sincere gesture. 'Scribble-di-gook' is a funny invented word. Harold's immediate mercenary calculation is strong character establishment in very few words."
     },
     {
       "index": 19,
-      "text": "What's that scribble-di-gook?",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Harold receiving the ink-written letter",
-      "punchline": "Dismissive made-up word for the elaborate letter",
-      "craft_total": 6.2,
-      "impact_score": 5.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character voice with invented dismissive term"
-    },
-    {
-      "index": 20,
-      "text": "It's a letter from my rich nephew... who just might be my ticket out of this flophouse, he might.",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Harold's immediate change in attitude about the letter",
-      "punchline": "Instantly seeing Zoidberg as meal ticket, redundant 'he might'",
-      "craft_total": 6.22,
-      "impact_score": 5.5,
-      "quotability": 4.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character establishment - opportunistic relative"
-    },
-    {
-      "index": 21,
       "text": "Yeah, you'd better run!",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
-        "physical_slapstick",
-        "reaction_beat"
+        "reaction_beat",
+        "character_comedy"
       ],
-      "setup": "Harold presumably chasing/fighting someone",
-      "punchline": "Tough guy posturing after the fact",
-      "craft_total": 5.45,
-      "impact_score": 4.83,
+      "setup": "Implied that someone (a creditor, landlord, etc.) has left after Harold opens a letter; he shouts after them",
+      "punchline": "The visual context of Harold living in a 'flophouse' with people he threatens \u2014 shouting 'you'd better run' at someone who has already left implies Harold is all bluster in reduced circumstances",
+      "craft_total": 5.77,
+      "impact_score": 5.5,
       "quotability": 4.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Basic tough guy posturing humor, establishes character as washed up"
+      "explanation": "Quick character beat establishing Harold's faded tough-guy persona. Not a standout joke but serves the scene economically."
     },
     {
-      "index": 22,
-      "text": "P.S: cashier's check.",
+      "index": 20,
+      "text": "Dear Rich Doctor Nephew... The first funny thing you must do is put your money in check form and come to Hollywood. Sincerely, Harold Zoid. P.S: cashier's check.",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
+        "setup_punchline",
         "character_comedy",
         "escalation"
       ],
-      "setup": "Harold's letter requesting money",
-      "punchline": "Specific financial demand in postscript",
-      "craft_total": 6.83,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Harold responds to Zoidberg's heartfelt plea for comedy mentorship",
+      "punchline": "The 'first funny thing' is putting money in a check \u2014 Harold's mentorship advice is entirely about extracting money. The P.S. specifying cashier's check is the escalation that makes it great.",
+      "craft_total": 7.81,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good escalation showing Harold's opportunism and specificity"
+      "explanation": "The structure is excellent: framing financial exploitation as 'comedy lesson #1' recontextualizes his mentorship as a scam from the first moment. The P.S. specifying 'cashier's check' (as opposed to personal check, which could bounce) is the perfect escalation \u2014 Harold has done this before and learned from experience. Great Harold Zoid character work."
     },
     {
-      "index": 23,
-      "text": "I'm kidding. That never happens.",
+      "index": 21,
+      "text": "Did you hear that? I'm going to Hollywood!",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Zoidberg reacts with pure elation to a letter that is transparently a con",
+      "punchline": "His complete obliviousness to being fleeced \u2014 he hears only 'come to Hollywood' and is overjoyed, missing every red flag",
+      "craft_total": 6.03,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Zoidberg innocence. The gap between what the letter says and what he hears is the joke. His joy is genuine, which makes it both funny and slightly sad."
+    },
+    {
+      "index": 22,
+      "text": "Welcome to Hollywood! I must warn you, there's no refund if you get discovered and leave the tour. I'm kidding. That never happens.",
       "characters": [
         "Tour Guide"
       ],
       "joke_types": [
-        "deadpan_understatement",
-        "setup_punchline"
+        "setup_punchline",
+        "deadpan_understatement"
       ],
-      "setup": "Warning about no refunds if tourists get discovered",
-      "punchline": "Immediate deflation - it never actually happens",
-      "craft_total": 6.35,
-      "impact_score": 5.83,
-      "quotability": 5.0,
+      "setup": "A Hollywood tour begins with a standard 'welcome' and a mock warning about tourists getting discovered",
+      "punchline": "'That never happens' \u2014 the gag is that in this future Hollywood, no one gets discovered from tours, deflating any romantic notion of Hollywood magic. The deadpan delivery makes it land.",
+      "craft_total": 6.56,
+      "impact_score": 6.33,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good setup/punchline structure with economic delivery"
+      "explanation": "Solid joke on Hollywood cynicism transplanted to the future. The 'I'm kidding / that never happens' structure is well-executed."
     },
     {
-      "index": 24,
-      "text": "Fox uses searchlights to blind pilots... then film the resulting plane crashes.",
+      "index": 23,
+      "text": "Now, to your right, you'll see 30th Century Fox Studios. Fox uses searchlights to blind pilots, then film the resulting plane crashes.",
       "characters": [
         "Tour Guide"
       ],
       "joke_types": [
         "dark_subversive",
-        "observational"
+        "setup_punchline"
       ],
-      "setup": "Describing Fox Studios practices",
-      "punchline": "Absurdly dark and unethical content creation method",
-      "craft_total": 6.87,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Tour guide points out the Fox Studios building as a tourist attraction",
+      "punchline": "Fox's 'creative process' is deliberately blinding pilots to manufacture crash footage \u2014 a dark satirical jab at Fox's reputation for shameless exploitation, also a Futurama meta-joke (Fox network)",
+      "craft_total": 7.24,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good dark humor about media industry ethics"
+      "explanation": "The meta joke \u2014 Futurama (a Fox show) mocking Fox for exploitative programming \u2014 gives this extra resonance. The specific detail of blinding pilots WITH the searchlights is the right escalation beyond just 'Fox films crashes.'"
     },
     {
-      "index": 25,
-      "text": "Ahead... you'll see the home of Mel Gibson, star of the hit film Bravehead.",
+      "index": 24,
+      "text": "Ahead, you'll see the home of Mel Gibson, star of the hit film Bravehead.",
       "characters": [
         "Tour Guide"
       ],
       "joke_types": [
-        "wordplay_pun",
-        "observational"
+        "setup_punchline",
+        "misdirection"
       ],
-      "setup": "Celebrity home tour",
-      "punchline": "Future version of 'Braveheart' with head pun",
-      "craft_total": 5.43,
-      "impact_score": 4.67,
-      "quotability": 5.0,
+      "setup": "Tour guide names a celebrity home",
+      "punchline": "'Bravehead' \u2014 Braveheart + head gag (the decapitation in Braveheart's spirit), plus Gibson in the year 3000 is still alive and still famous",
+      "craft_total": 6.1,
+      "impact_score": 6.17,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Simple pun on famous movie title, adequate but not inspired"
+      "explanation": "Clean quick gag. The altered movie title is a classic Futurama move. 'Bravehead' works on two levels (the Braveheart pun + the implied decapitation). Efficient but not deep."
     },
     {
-      "index": 26,
-      "text": "Are you my hot-water heater?",
+      "index": 25,
+      "text": "Do we have any fans of Calculon, star of the robot soap All My Circuits? I am! Me! Bender is!",
       "characters": [
-        "Calculon"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Calculon meeting Bender",
-      "punchline": "Robot soap opera star confusing robot types",
-      "craft_total": 6.8,
-      "impact_score": 6.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good robot-specific confusion humor, economical delivery"
-    },
-    {
-      "index": 27,
-      "text": "Unless you can heat water to 212 degrees, I'm not interested.",
-      "characters": [
-        "Calculon"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "deadpan_understatement"
-      ],
-      "setup": "Calculon's dismissal of Bender",
-      "punchline": "Very specific temperature requirement for robot friendship",
-      "craft_total": 6.75,
-      "impact_score": 5.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good robot logic humor with specific technical requirements"
-    },
-    {
-      "index": 28,
-      "text": "That was the other guy. My name's Boiler.",
-      "characters": [
+        "Tour Guide",
         "Bender"
       ],
       "joke_types": [
         "character_comedy",
-        "misdirection"
+        "running_gag"
       ],
-      "setup": "Bender trying to impress Calculon",
-      "punchline": "Pretending to be a water-heating robot",
-      "craft_total": 6.58,
-      "impact_score": 6.0,
+      "setup": "Tour guide asks if anyone is a fan of Calculon from 'All My Circuits' (established show-within-a-show in Futurama)",
+      "punchline": "Bender's frantic self-identification \u2014 'I am! Me! Bender is!' \u2014 is both a character gag (Bender never misses a chance to assert himself) and sets up his fanboy subplot",
+      "craft_total": 6.56,
+      "impact_score": 6.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Bender character beat. The triple self-identification is slightly repetitive for comedy effect and captures his ego-mania perfectly. Functional setup for the Bender/Calculon subplot."
+    },
+    {
+      "index": 26,
+      "text": "Then you'll want to get a close look at his Bel Air home. Yes, I will. [Bender jumps off the tour]",
+      "characters": [
+        "Tour Guide",
+        "Bender"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "character_comedy"
+      ],
+      "setup": "Tour guide offers a 'close look' at Calculon's home",
+      "punchline": "Bender takes 'close look' literally and immediately abandons the tour group, implying he jumped off the vehicle toward Calculon's house",
+      "craft_total": 6.71,
+      "impact_score": 6.5,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character moment showing Bender's opportunistic lying"
+      "explanation": "Good visual gag. Bender's impulsiveness rendered in a single 'Yes, I will' with total conviction. The physical comedy of abandoning a moving tour bus for a celebrity is pure Bender."
+    },
+    {
+      "index": 27,
+      "text": "Are you my hot-water heater? No. We met once. Remember? Absolutely not. Remember I was bugging you a lot? You remember, right? Look, I'm programmed to be very busy. Unless you can heat water to 212 degrees, I'm not interested.",
+      "characters": [
+        "Bender",
+        "Calculon"
+      ],
+      "joke_types": [
+        "cringe_discomfort",
+        "character_comedy"
+      ],
+      "setup": "Bender approaches Calculon at his home, trying to get recognized as an old acquaintance",
+      "punchline": "Calculon's criterion for remembering someone is whether they can heat water to 212\u00b0F \u2014 an absurd robot-specific metric that reveals his total self-absorption. Bender's only memory marker is 'I was bugging you a lot' which is not a positive credential.",
+      "craft_total": 7.44,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The 212-degree criterion is the episode's best Calculon gag \u2014 it's simultaneously an absurd robot detail AND a perfect metaphor for celebrity indifference ('I only care about people who are useful to me'). 'I was bugging you a lot' as Bender's self-introduction is also excellent \u2014 he genuinely thinks this is a memorable positive trait."
+    },
+    {
+      "index": 28,
+      "text": "Have you got an extra GOTO 10 line? I don't need a Bender. That was the other guy. My name's Boiler.",
+      "characters": [
+        "Bender",
+        "Calculon"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy",
+        "misdirection"
+      ],
+      "setup": "Calculon rejects Bender; Bender tries a new tactic by pretending to be someone else",
+      "punchline": "Bender immediately renames himself 'Boiler' to get past Calculon's rejection \u2014 both robots speak in programming language ('GOTO 10'), and Bender's transparent alias fools no one but himself",
+      "craft_total": 7.54,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The GOTO 10 reference is a nerd-comedy bonus (infinite loop in BASIC), but the real joke is Bender's shameless identity switch. The 'Boiler' alias is a good robot name pun. Calculon's next line accepting it makes the joke land on a double beat."
     },
     {
       "index": 29,
@@ -554,16 +565,16 @@
       ],
       "joke_types": [
         "callback",
-        "irony_sarcasm"
+        "character_comedy"
       ],
-      "setup": "Calculon accepting the lie, Bender's response",
-      "punchline": "Immediately revealing his real name after the deception worked",
-      "craft_total": 7.2,
-      "impact_score": 7.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
+      "setup": "Calculon compliments 'Boiler' on pitching the movie deal",
+      "punchline": "Bender immediately drops the alias the second it's served its purpose \u2014 'call me Bender' with zero attempt to maintain the ruse",
+      "craft_total": 7.73,
+      "impact_score": 7.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good payoff to the Boiler bit, shows Bender's casual attitude to deception"
+      "explanation": "Perfect callback payoff. The instant reversal \u2014 Bender drops the pretense the moment the scam works \u2014 is a tight two-beat joke that rewards attention. Great economy: three words to land the callback."
     },
     {
       "index": 30,
@@ -575,14 +586,14 @@
         "character_comedy",
         "deadpan_understatement"
       ],
-      "setup": "Zoidberg going to meet his uncle",
-      "punchline": "Low expectations - just hopes to have eaten by next meeting",
-      "craft_total": 7.0,
-      "impact_score": 7.17,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Zoidberg says goodbye before going to meet his famous uncle at a restaurant",
+      "punchline": "In any other show: 'don't be surprised if I've changed' \u2014 Zoidberg's version is about eating, revealing that food security is his primary measure of success",
+      "craft_total": 8.36,
+      "impact_score": 8.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect Zoidberg poverty humor with understated delivery"
+      "explanation": "This is a gem of character comedy. The substitution of 'eating' for any normal marker of success or transformation perfectly encapsulates Zoidberg's poverty and alien priorities. It's both funny and weirdly poignant \u2014 his Hollywood dream is just to eat a meal. Could only come from Zoidberg. High quotability."
     },
     {
       "index": 31,
@@ -591,17 +602,17 @@
         "Zoidberg"
       ],
       "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
+        "setup_punchline",
+        "character_comedy"
       ],
-      "setup": "Zoidberg greeting his uncle",
-      "punchline": "Fishing reference applied to lobster relative",
-      "craft_total": 7.53,
+      "setup": "Zoidberg greets his elderly uncle at the restaurant",
+      "punchline": "'Thrown back' \u2014 a fishing reference (too small to keep) used as a compliment about looking young in lobster/crustacean culture",
+      "craft_total": 7.52,
       "impact_score": 7.0,
       "quotability": 7.5,
-      "rewatch_bonus": 0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent species-specific humor, perfect character integration"
+      "explanation": "Another excellent alien-culture joke. 'Thrown back' as a compliment only makes sense from a crustacean's perspective \u2014 small = young = good. The complete inversion of human logic (we want to keep the big ones) is done in five words. Strong character integration."
     },
     {
       "index": 32,
@@ -610,132 +621,135 @@
         "Harold Zoid"
       ],
       "joke_types": [
+        "setup_punchline",
         "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Harold greeting Zoidberg",
-      "punchline": "Expecting meal instead of hug, showing his opportunism",
-      "craft_total": 6.78,
-      "impact_score": 6.33,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character establishment showing Harold's priorities"
-    },
-    {
-      "index": 33,
-      "text": "So, here we are. A still-famous film comedian... And a rich, respected doctor with surviving patients. Eating in a restaurant, as we both often do.",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Harold describing their meeting",
-      "punchline": "Multiple lies about both their statuses, awkward attempt at normalcy",
-      "craft_total": 6.48,
-      "impact_score": 5.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Good layered irony showing both characters' delusions and desperation"
-    },
-    {
-      "index": 34,
-      "text": "That dream dies now! You're unfunny and untalented!",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "cringe_discomfort"
-      ],
-      "setup": "Zoidberg sharing his comedy dreams",
-      "punchline": "Harold's brutal, immediate dismissal",
-      "craft_total": 6.73,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good cringe comedy with economical brutal honesty"
-    },
-    {
-      "index": 35,
-      "text": "That's why you're perfect for drama!",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
         "misdirection"
       ],
-      "setup": "Calling Zoidberg unfunny and untalented",
-      "punchline": "Somehow this makes him perfect for drama",
-      "craft_total": 7.38,
-      "impact_score": 7.25,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good misdirection and backhanded compliment structure"
-    },
-    {
-      "index": 36,
-      "text": "I'll be back on top after 50 miserable years... of fame.",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "irony_sarcasm",
-        "character_comedy"
-      ],
-      "setup": "Harold describing his comeback plan",
-      "punchline": "Describing 50 years of fame as 'miserable'",
-      "craft_total": 7.38,
-      "impact_score": 6.75,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character moment showing Harold's jaded perspective on success"
-    },
-    {
-      "index": 37,
-      "text": "This film has a juicy part for you... if you completely finance it with your money.",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Offering Zoidberg a movie role",
-      "punchline": "The 'juicy part' is being the financier",
-      "craft_total": 7.08,
+      "setup": "Harold greets his nephew with apparent warmth",
+      "punchline": "Instead of 'a hug' or 'a kiss,' Harold asks for a 'meal' \u2014 substituting food/money for affection in the greeting, consistent with his established mercenary character",
+      "craft_total": 6.95,
       "impact_score": 6.5,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good scam artist humor with clear misdirection"
+      "explanation": "Good character joke \u2014 Harold's first words to his nephew confirm the mercenary reading established in his flophouse scene. The warmth of 'rich nephew!' followed immediately by a request for a meal is classic comedic deflation."
     },
     {
-      "index": 38,
-      "text": "What can I get you? Is bread free? Yeah. We'll split an order.",
+      "index": 33,
+      "text": "So, here we are. A still-famous film comedian... And a rich, respected doctor with surviving patients.",
       "characters": [
-        "Waiter",
         "Harold Zoid"
       ],
       "joke_types": [
-        "character_comedy",
-        "escalation"
+        "irony_sarcasm",
+        "deadpan_understatement"
       ],
-      "setup": "Waiter asking for order after big Hollywood deal",
-      "punchline": "Harold's extreme cheapness - splitting free bread",
-      "craft_total": 7.57,
-      "impact_score": 7.67,
+      "setup": "Harold tries to establish the meeting's framing for mutual benefit",
+      "punchline": "'With surviving patients' \u2014 Zoidberg's medical credentials get the qualifier 'surviving,' subtly acknowledging Zoidberg's terrible record as a doctor",
+      "craft_total": 7.61,
+      "impact_score": 7.33,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Excellent escalation showing extreme cheapness after claiming success"
+      "explanation": "Compact, perfectly placed. 'With surviving patients' as a medical credential modifier is sharp \u2014 it implies patients surviving is unusual enough to be worth noting. Also a callback to established Zoidberg lore about his incompetence. Good economy."
+    },
+    {
+      "index": 34,
+      "text": "Eating in a restaurant, as we both often do.",
+      "characters": [
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "deadpan_understatement"
+      ],
+      "setup": "Harold continues framing the meeting in grandiose terms",
+      "punchline": "Harold lives in a flophouse and can barely afford bread; his 'as we both often do' is transparently false, but he maintains the pretense with total commitment",
+      "craft_total": 6.56,
+      "impact_score": 6.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good character continuation \u2014 Harold maintaining the fiction of mutual comfort and success. The payoff comes shortly when he can't afford bread, which retroactively makes this funnier."
+    },
+    {
+      "index": 35,
+      "text": "That dream dies now! You're unfunny and untalented! That's why you're perfect for drama!",
+      "characters": [
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "Zoidberg says comedy is his lifelong dream; we expect Harold to encourage him",
+      "punchline": "Harold validates the crushing insult and then immediately reframes it as a positive for drama \u2014 the logic being drama requires no comedy skills, and Zoidberg has none",
+      "craft_total": 7.57,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The pivot is sharp: 'That dream dies now' is harsh enough to be funny on its own, but reversing it into a compliment for drama ('that's why you're PERFECT') is a clean misdirection with great structure. The implication that drama requires zero talent is also a cutting bit of Hollywood satire."
+    },
+    {
+      "index": 36,
+      "text": "The script is dynamite! I know because I wrote it myself.",
+      "characters": [
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Harold pitches the film project with enthusiasm",
+      "punchline": "His proof that the script is 'dynamite' is that he wrote it himself \u2014 circular logic where self-authorship equals quality endorsement",
+      "craft_total": 6.3,
+      "impact_score": 5.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional ego-comedy. The circular logic is a well-worn joke type but Harold's delivery makes it character-specific. Not exceptional but clean."
+    },
+    {
+      "index": 37,
+      "text": "Then it's settled. Another big Hollywood deal! What can I get you? Is bread free? Yeah. We'll split an order.",
+      "characters": [
+        "Harold Zoid",
+        "Waiter"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy",
+        "escalation"
+      ],
+      "setup": "Harold has just negotiated a million-dollar film deal; the celebratory dinner begins",
+      "punchline": "The man who just arranged a million dollars immediately asks if bread is free and opts to split a single order \u2014 the gap between his Hollywood grandeur and his poverty is the joke",
+      "craft_total": 7.94,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The juxtaposition is executed perfectly. The transition from 'big Hollywood deal' to 'is bread free / we'll split an order' is a textbook escalation-deflation that earns a genuine laugh. The specificity of splitting bread (not just ordering cheaply \u2014 literally splitting a single order) is the right detail. Strong structure and economy."
+    },
+    {
+      "index": 38,
+      "text": "What's with Monstro? He promised his uncle a million bucks.",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "character_comedy"
+      ],
+      "setup": "Fry and Leela watch Zoidberg looking overwhelmed/miserable",
+      "punchline": "'Monstro' as Fry's nickname for Zoidberg \u2014 casual dehumanization that Fry means affectionately \u2014 and the flat explanation of the situation",
+      "craft_total": 5.71,
+      "impact_score": 5.33,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Mild gag. 'Monstro' is a cute nickname. The scene is mostly exposition here with a light comedic tone."
     },
     {
       "index": 39,
@@ -744,155 +758,218 @@
         "Zoidberg"
       ],
       "joke_types": [
-        "observational",
+        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Zoidberg reflecting on his Hollywood experience",
-      "punchline": "Rapid transformation into stereotypical Hollywood fake",
-      "craft_total": 6.57,
+      "setup": "Zoidberg reflects on having promised a million dollars he doesn't have",
+      "punchline": "The pride in his voice at being a 'Hollywood phony' \u2014 as if this is an achievement rather than a shame",
+      "craft_total": 6.31,
       "impact_score": 6.0,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good self-aware humor about Hollywood corruption"
+      "explanation": "Good Zoidberg moment \u2014 his standards are so low that becoming a 'phony' feels like social advancement. The speed of his corruption (one day) is well-noted."
     },
     {
       "index": 40,
-      "text": "Since when have you been in the biz? Long enough, little man. Long enough.",
+      "text": "Perhaps I could call on TV's Calculon to help, now that I'm in show biz. Since when have you been in the biz? Long enough, little man. Long enough.",
       "characters": [
-        "Fry",
-        "Bender"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Fry questioning Bender's Hollywood credentials",
-      "punchline": "Bender's affected Hollywood veteran response",
-      "craft_total": 6.2,
-      "impact_score": 5.5,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good character moment showing Bender adopting Hollywood attitude"
-    },
-    {
-      "index": 41,
-      "text": "Get this. For a scant $1 million investment... you can be the star.",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
-      ],
-      "setup": "Harold pitching movie to Calculon",
-      "punchline": "Describing million dollars as 'scant'",
-      "craft_total": 6.85,
-      "impact_score": 6.25,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good con man language minimizing huge investment"
-    },
-    {
-      "index": 42,
-      "text": "No. No, I don't like the font.",
-      "characters": [
-        "Calculon"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Calculon reviewing the script",
-      "punchline": "Rejecting based on typography instead of content",
-      "craft_total": 7.13,
-      "impact_score": 6.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Excellent absurd actor behavior, very Calculon-like superficiality"
-    },
-    {
-      "index": 43,
-      "text": "I can guarantee anything.",
-      "characters": [
-        "Harold Zoid"
+        "Bender",
+        "Fry"
       ],
       "joke_types": [
         "character_comedy",
         "deadpan_understatement"
       ],
-      "setup": "Calculon asking about Oscar guarantee",
-      "punchline": "Harold's casual admission of complete dishonesty",
-      "craft_total": 6.62,
-      "impact_score": 6.17,
-      "quotability": 7.0,
+      "setup": "Bender announces he can leverage his industry connections for the movie",
+      "punchline": "'Long enough, little man. Long enough.' \u2014 Bender's completely unearned Hollywood insider pose is pure ego. He has been 'in the biz' for approximately 30 minutes.",
+      "craft_total": 6.77,
+      "impact_score": 6.67,
+      "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect economy and reveals character's shameless dishonesty"
+      "explanation": "'Long enough, little man. Long enough' is a great Bender line \u2014 maximally pompous with zero justification. The repetition ('long enough...long enough') gives it a deflating comedy rhythm. High quotability for fans."
+    },
+    {
+      "index": 41,
+      "text": "I would be remiss if I didn't bring you scripts that can make you an international film star. Tell me about the project. It's a movie. Interesting. Tell me more.",
+      "characters": [
+        "Bender",
+        "Calculon"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Bender pitches Calculon on a film opportunity",
+      "punchline": "Calculon's 'It's a movie. Interesting. Tell me more.' \u2014 the incremental reveals with theatrical fascination implies his intelligence (or Bender's pitch) is extremely limited",
+      "craft_total": 7.47,
+      "impact_score": 7.25,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Calculon's theatrical 'interesting' to 'it's a movie' is a great beat \u2014 the pretense of deep consideration for a completely generic pitch. This is a very Calculon character gag (his overwrought robot-actor persona)."
+    },
+    {
+      "index": 42,
+      "text": "Get this. For a scant $1 million investment, you can be the star. And? And it'll win you an Oscar. An Oscar, you say? That would get me out of television once and for all.",
+      "characters": [
+        "Bender",
+        "Calculon"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Bender pitches the investment opportunity; Calculon's vanity is being targeted",
+      "punchline": "Calculon's motivation for film: not artistry, not the role \u2014 getting OUT of television, despite being a beloved TV star. His hatred of his own success is the joke.",
+      "craft_total": 6.93,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good satire of Hollywood's TV snobbery. Calculon's desire to escape television (his source of fame and success) is a recognizable type. 'Once and for all' implies he's been trying to escape for some time."
+    },
+    {
+      "index": 43,
+      "text": "Let me see the script. No. No, I don't like the font.",
+      "characters": [
+        "Calculon",
+        "Bender"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Calculon asks to review the script before committing",
+      "punchline": "Bender refuses to show the script, citing font as his reason \u2014 implying either there is no script or it's terrible, and the font concern is a hilariously specific fake-out objection",
+      "craft_total": 7.92,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Four words, maximum punch. 'No. No, I don't like the font.' is a perfect non-sequitur deflection that simultaneously tells us Bender hasn't seen the script, can't defend it, and is willing to cite any nonsense objection to avoid scrutiny. The specificity of 'font' is exactly right \u2014 specific enough to sound like a real objection, absurd enough to be obviously fake. High quotability, great economy."
     },
     {
       "index": 44,
-      "text": "That makes sense. Wink, wink.",
+      "text": "Good heavens. A chance to work with the legendary Harold Zoid! He's one of my idols!",
       "characters": [
-        "Actor"
+        "Calculon"
       ],
       "joke_types": [
-        "absurdist",
-        "meta_self_referential"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Actor responding to plot description",
-      "punchline": "Saying 'wink, wink' instead of actually winking",
-      "craft_total": 6.35,
-      "impact_score": 5.75,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Bender reveals Harold Zoid wrote the script",
+      "punchline": "Calculon's sudden star-struck reaction \u2014 the mega-star is a fanboy for an obscure silent hologram comedian \u2014 is an unexpected reversal that also sets up the later Stallone-in-the-tar-pit parallel",
+      "craft_total": 7.37,
+      "impact_score": 7.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good absurdist literalization of common expression"
+      "explanation": "Good reversal \u2014 the arrogant TV star being a humble fanboy is a nice character wrinkle. Sets up the episode's emotional throughline about Harold's legacy. Not a standout laugh but well-placed."
     },
     {
       "index": 45,
+      "text": "You can guarantee me the Oscar? I can guarantee anything.",
+      "characters": [
+        "Calculon",
+        "Bender"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Calculon demands an Oscar guarantee before investing",
+      "punchline": "Bender's 'I can guarantee anything' \u2014 the most honest dishonest statement possible, essentially admitting guarantees mean nothing coming from him",
+      "craft_total": 7.53,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Brilliant in its economy. 'I can guarantee anything' is a self-undermining guarantee \u2014 it simultaneously closes the deal and reveals it's meaningless. Bender's con-man persona in four words. Earns the high scores for economy and character integration."
+    },
+    {
+      "index": 46,
+      "text": "Thank you. A more classic movie plot there isn't. A son doesn't want to follow in his father's business. And that business is being president of Earth. The son is vice president. That makes sense. Wink, wink.",
+      "characters": [
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Harold presents his 'classic' and 'dynamite' script to the cast and crew",
+      "punchline": "The 'classic' plot is absurd on its face (son is vice-president of Earth, won't take over presidency). Harold literally says 'wink, wink' out loud \u2014 breaking the theater convention of implicit dramatic subtext",
+      "craft_total": 6.86,
+      "impact_score": 6.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Harold literally saying 'wink, wink' out loud is a great character gag \u2014 he's so old-school that theatrical conventions have become literal stage directions for him. Also works as Futurama's commentary on clunky dramatic writing."
+    },
+    {
+      "index": 47,
       "text": "No, I didn't. Raise middle finger.",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
-        "absurdist",
-        "escalation"
+        "setup_punchline",
+        "meta_self_referential"
       ],
-      "setup": "Denial of saying 'wink, wink'",
-      "punchline": "Literally directing actor to flip someone off",
-      "craft_total": 7.02,
-      "impact_score": 6.83,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Harold denies saying 'wink, wink' out loud",
+      "punchline": "He then immediately does the same thing by calling out another stage direction ('Raise middle finger') rather than just making the gesture \u2014 proving he literally cannot stop narrating his own physical actions",
+      "craft_total": 8.1,
+      "impact_score": 8.17,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good escalation of the literalization theme"
+      "explanation": "One of the episode's standout moments. The 'raise middle finger' callback perfectly escalates the 'wink, wink' joke \u2014 Harold is constitutionally incapable of performing actions without announcing them, a brilliant character tick. The punchline denies the first action then immediately repeats the behavior. Excellent structure, great visual comedy, and perfectly character-integrated for an old silent-era director who's never learned to stop giving directions to himself."
     },
     {
-      "index": 46,
-      "text": "I said this is a talkie! You've got to emote more! And you extras? Wave your arms! What is this, a morgue?",
+      "index": 48,
+      "text": "Now, remember, I can't stress this enough, this is a talkie. So I want the full gamut of emotions from every actor in every scene.",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
         "character_comedy",
-        "escalation"
+        "irony_sarcasm"
       ],
-      "setup": "Harold directing actors in dramatic scene",
-      "punchline": "Demanding over-the-top silent movie acting in sound film",
-      "craft_total": 6.4,
-      "impact_score": 5.67,
-      "quotability": 5.0,
+      "setup": "Harold prepares his cast for filming",
+      "punchline": "The overwrought stress on 'this is a talkie' \u2014 as if this is an extraordinary and recent development \u2014 establishes Harold as hopelessly stuck in the silent-hologram era",
+      "craft_total": 7.33,
+      "impact_score": 6.83,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character humor showing Harold's outdated directing style"
+      "explanation": "Harold's silent-hologram background being his biggest liability as a director is a running gag well-established here. His solemn insistence that they'll be TALKING is pitch-perfect period-fish-out-of-water comedy."
     },
     {
-      "index": 47,
-      "text": "Just because it's a dramatic scene... doesn't mean you can't do a little comedy. Throw a pie, for God's sake!",
+      "index": 49,
+      "text": "The Magnificent Three. Scene 10, take 95. Action! And I mean circus-grade action.",
+      "characters": [
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "We cut from scene 1, take 1 to scene 10, take 95",
+      "punchline": "The jump to take 95 tells us everything about how the shoot is going. Harold's 'circus-grade action' note is a perfect absurd directing instruction.",
+      "craft_total": 7.27,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Take 95' is efficient escalation \u2014 the entire disaster of the shoot is implied in two words. 'Circus-grade action' as a directing note is a funny Harold-specific absurdism."
+    },
+    {
+      "index": 50,
+      "text": "People, please. Just because it's a dramatic scene doesn't mean you can't do a little comedy. Throw a pie, for God's sake!",
       "characters": [
         "Harold Zoid"
       ],
@@ -900,492 +977,1058 @@
         "character_comedy",
         "absurdist"
       ],
-      "setup": "Harold frustrated with dramatic acting",
-      "punchline": "Suggesting slapstick in dramatic scene",
-      "craft_total": 6.4,
-      "impact_score": 6.0,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Actors are failing to deliver the dramatic gravitas Harold wants",
+      "punchline": "Harold's solution to poor drama is pie-throwing \u2014 revealing that his entire directorial vocabulary is slapstick comedy, making him fundamentally unable to direct drama",
+      "craft_total": 8.02,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good character consistency showing Harold's comedy background"
+      "explanation": "One of the episode's best character moments. 'Throw a pie, for God's sake!' as directorial frustration perfectly crystallizes Harold's core problem \u2014 he's a comedian trying to make drama and cannot suppress his instincts. The exasperation ('for God's sake!') makes it land harder. Great character integration: could only come from a desperate old comedian-turned-director."
     },
     {
-      "index": 48,
+      "index": 51,
+      "text": "[Calculon gets hit by a pie on screen] No!",
+      "characters": [
+        "Calculon"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "reaction_beat"
+      ],
+      "setup": "Harold has demanded pie be thrown; the actors comply mid-dramatic scene",
+      "punchline": "Calculon's anguished 'No!' is simultaneously his dramatic line AND his real reaction to being pied \u2014 the acting and the reality converge",
+      "craft_total": 7.2,
+      "impact_score": 7.5,
+      "quotability": 5.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The visual payoff of the pie gag works well \u2014 the blurring of actor and character reaction is a classic slapstick beat. Rewatch bonus because the layering of in-movie drama with real pie-reaction is funnier on reflection."
+    },
+    {
+      "index": 52,
+      "text": "Cut! Cut it! Look, it's all right, kid. We'll get it in editing. That's a wrap!",
+      "characters": [
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "The pie scene goes badly; Harold tries to salvage it",
+      "punchline": "'We'll get it in editing' is the classic producer/director lie for 'we can't fix this' \u2014 Harold calling a scene featuring unplanned pie assault 'a wrap' is maximum denial",
+      "craft_total": 5.97,
+      "impact_score": 5.67,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional industry-satire gag. 'We'll fix it in editing' is a well-worn filmmaking joke but it fits Harold's denial perfectly. Not exceptional but serves the sequence."
+    },
+    {
+      "index": 53,
       "text": "Editing is a long and expensive process. We spent all the money on pies, so it'll be ready Friday.",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
-        "absurdist",
-        "callback"
+        "setup_punchline",
+        "escalation",
+        "character_comedy"
       ],
-      "setup": "Explaining quick turnaround for movie",
-      "punchline": "Budget blown on pie gags, callback to pie direction",
-      "craft_total": 6.4,
-      "impact_score": 5.67,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Someone asks about the premiere date; Harold explains the editing timeline",
+      "punchline": "All the money went on pies (not filming, not production design \u2014 pies) so post-production will be expedited to 'Friday' \u2014 two escalating absurdities stacked",
+      "craft_total": 8.13,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Good callback to pie joke with absurd budget priorities"
+      "explanation": "One of the episode's best jokes. The callback to pies being the budget-consuming element is unexpected and perfectly timed. The escalation from 'all the money went on pies' to '...so it'll be ready Friday' is a double-beat that earns full laugh. The logic is both absurd and internally consistent (no editing budget = no time). Earns the 8.5."
     },
     {
-      "index": 49,
-      "text": "Pay the valet the 2 bucks. No! It's the principle of the thing. I see a parking lot ahead.",
+      "index": 54,
+      "text": "Nice turnout. That Oscar's practically on your mantel.",
       "characters": [
-        "Leela",
+        "Bender"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "The premiere of The Magnificent Three arrives; the turnout appears sparse",
+      "punchline": "Bender's hollow reassurance uses 'practically' as a legal escape hatch \u2014 calling back to his earlier guarantee. The over-enthusiasm masks obvious incoming disaster.",
+      "craft_total": 6.37,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Gentle callback gag. 'Practically' as Bender's hedge is clever, payoff comes when Calculon points it out in the next beat."
+    },
+    {
+      "index": 55,
+      "text": "I just pray they like me half as much as I do.",
+      "characters": [
+        "Calculon"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Calculon expresses pre-premiere nerves",
+      "punchline": "His expression of hope that the audience will like him 'half as much as I do' \u2014 Calculon's self-love is his baseline metric, implying he adores himself totally and would accept 50% of that from strangers",
+      "craft_total": 7.92,
+      "impact_score": 7.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's best lines. The Calculon-specific narcissism is compressed into a perfect grammatical structure: self-love as the benchmark, the audience as the lesser standard. Could only be Calculon. High quotability. Earns the 8.4."
+    },
+    {
+      "index": 56,
+      "text": "I agreed to be your vice president! But I never agreed to be your son!",
+      "characters": [
+        "Calculon"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "absurdist"
+      ],
+      "setup": "We see the premiere screening \u2014 The Magnificent Three's dialogue begins",
+      "punchline": "The political and familial logic are absurdly separated \u2014 being vice president is a professional arrangement but father-son relationship requires additional consent, in this universe",
+      "craft_total": 6.67,
+      "impact_score": 6.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The absurd logic of consenting to political role but not family relationship is a good Futurama-style gag. The film's terrible quality is also beginning to be evident."
+    },
+    {
+      "index": 57,
+      "text": "We're missing it! My life's goal is to attend a Hollywood shindig.",
+      "characters": [
         "Fry"
       ],
       "joke_types": [
         "character_comedy",
-        "escalation"
+        "observational"
       ],
-      "setup": "Arriving at movie premiere",
-      "punchline": "Fry's extreme cheapness causing them to miss the event",
-      "craft_total": 5.92,
-      "impact_score": 5.5,
-      "quotability": 4.0,
+      "setup": "Fry, Leela, and Bender are stuck in Hollywood traffic",
+      "punchline": "Fry's 'life goal' is the incredibly modest aim of attending a party \u2014 not achieving anything at the party, just attending one",
+      "craft_total": 5.6,
+      "impact_score": 5.25,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character humor showing Fry's misguided priorities"
+      "explanation": "Mild Fry character beat. His low ambitions are well-established. Functional scene-filler."
     },
     {
-      "index": 50,
-      "text": "He's a visionary! Everyone walked out. They hated it.",
+      "index": 58,
+      "text": "Pay the valet the 2 bucks. No! It's the principle of the thing. I see a parking lot ahead.",
       "characters": [
-        "Harold Zoid",
-        "Zoidberg"
+        "Leela",
+        "Bender"
       ],
       "joke_types": [
-        "irony_sarcasm"
+        "character_comedy",
+        "setup_punchline"
       ],
-      "setup": "Harold calling himself visionary",
-      "punchline": "Immediate contradictory evidence of total failure",
-      "craft_total": 6.25,
-      "impact_score": 6.25,
+      "setup": "They're late for the premiere and valet parking is available for $2",
+      "punchline": "Bender refuses to pay $2 on principle when they desperately need to get inside \u2014 and opts to find parking instead, a classic penny-wise/pound-foolish comedic beat, amplified by Bender's known cheap-when-inconvenient character",
+      "craft_total": 5.56,
+      "impact_score": 5.25,
       "quotability": 5.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good juxtaposition between delusion and reality"
+      "explanation": "Functional gag on Bender's unpredictable relationship with money. Not exceptional but believable and quick."
     },
     {
-      "index": 51,
-      "text": "Plagues have had better opening nights.",
+      "index": 59,
+      "text": "He's a visionary! Everyone walked out. They hated it.",
       "characters": [
-        "Zoidberg"
+        "Harold Zoid",
+        "Bender"
       ],
       "joke_types": [
-        "observational",
-        "escalation"
+        "irony_sarcasm",
+        "reaction_beat"
       ],
-      "setup": "Movie premiere disaster",
-      "punchline": "Comparison to biblical disasters having better reception",
-      "craft_total": 7.27,
-      "impact_score": 7.33,
-      "quotability": 8.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Excellent escalation and originality in describing failure"
-    },
-    {
-      "index": 52,
-      "text": "That's why I used the qualifier 'practically.'",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Calculon angry about promised Oscar",
-      "punchline": "Harold hiding behind semantic technicality",
-      "craft_total": 7.22,
+      "setup": "The Magnificent Three screening; Harold thinks it went well while Bender/the others see the reality",
+      "punchline": "Harold's delusion vs. Bender's flat assessment \u2014 the contrast between 'visionary' and 'everyone walked out / they hated it' within the same breath",
+      "craft_total": 6.95,
       "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Good callback to his earlier promise - lawyer-like weaseling out of commitment"
-    },
-    {
-      "index": 53,
-      "text": "That's why I used the qualifier 'practically.'",
-      "characters": [
-        "Harold Zoid"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Calculon demanding promised Oscar",
-      "punchline": "Harold's lawyerly defense of his weasel words",
-      "craft_total": 6.55,
-      "impact_score": 6.0,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good scam artist defense showing attention to weasel words"
+      "explanation": "Solid quick gag on the immediate post-premiere reality check. Harold's self-deception is consistent with his character."
     },
     {
-      "index": 54,
+      "index": 60,
+      "text": "Plagues have had better opening nights.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Bender assesses the disaster of The Magnificent Three premiere",
+      "punchline": "Using 'plagues' as a comparative opening-night benchmark is a devastating insult that implies the film is literally less appealing than a disease",
+      "craft_total": 7.57,
+      "impact_score": 7.75,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's most quotable lines. 'Plagues have had better opening nights' is a perfect Bender line \u2014 dark, specific, confident, and completely unexpected. The benchmark of a plague as a comparison for entertainment failure is original. The economy is superb: six words that say everything. Earns the 8.3 craft score."
+    },
+    {
+      "index": 61,
+      "text": "You said the Oscar was practically mine! That's why I used the qualifier 'practically.'",
+      "characters": [
+        "Calculon",
+        "Bender"
+      ],
+      "joke_types": [
+        "callback",
+        "character_comedy"
+      ],
+      "setup": "Calculon is furious after the premiere disaster, confronting Bender",
+      "punchline": "Bender's defense: the word 'practically' was a legal disclaimer that covered him \u2014 he literally built in a hedge word so he could deny the guarantee",
+      "craft_total": 8.09,
+      "impact_score": 8.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the episode's best jokes and a perfect Bender callback. The setup (Bender casually saying 'practically') was planted several minutes earlier, and the payoff \u2014 that he consciously used 'practically' as a liability disclaimer \u2014 reveals premeditated con-man logic. This is how you do a callback: the recontextualization of the earlier line makes it retroactively funnier. High quotability, strong character integration."
+    },
+    {
+      "index": 62,
       "text": "Oy! Now he emotes.",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
-        "irony_sarcasm",
+        "setup_punchline",
+        "deadpan_understatement",
         "callback"
       ],
-      "setup": "Calculon's violent threats",
-      "punchline": "Harold noting good acting only appears during real anger",
-      "craft_total": 7.52,
-      "impact_score": 7.5,
-      "quotability": 7.5,
+      "setup": "Calculon is raging, threatening death \u2014 delivering exactly the kind of dramatic emotional performance Harold has been begging for throughout the film shoot",
+      "punchline": "Harold's deadpan observation that Calculon finally emotes NOW, when furious off-script, is the comic payoff of the entire 'I need more emotion!' directing arc",
+      "craft_total": 8.69,
+      "impact_score": 8.83,
+      "quotability": 9.0,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Excellent callback to directing notes with perfect timing and economy"
+      "explanation": "The best joke in the episode. Three words \u2014 'Now he emotes' \u2014 pay off a running gag that spans 30+ minutes of episode (Harold desperately demanding emotional performance from Calculon who couldn't deliver). The callback structure is perfect: the setup was built slowly across multiple scenes, and the payoff is compressed into four syllables. Harold's philosophical detachment while being threatened with death is peak character comedy. The 'Oy' makes it feel lived-in and authentic. This deserves the 8.9 craft score."
     },
     {
-      "index": 55,
-      "text": "That's the Emmy of movie awards!",
+      "index": 63,
+      "text": "Four hundred categories and not a single nomination for me.",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "observational"
+      ],
+      "setup": "Post-premiere, Zoidberg reviews the Oscar nominations",
+      "punchline": "400 Oscar categories and zero nominations \u2014 the scale of the snub is made absurd by how many opportunities existed to include him",
+      "craft_total": 7.2,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good worldbuilding gag (1074th Academy Awards has 400 categories) while also establishing Zoidberg's zero recognition. The scale of 400 categories makes the complete shutout more impressive/funny."
+    },
+    {
+      "index": 64,
+      "text": "But you won this Golden Globe! That's the Emmy of movie awards!",
+      "characters": [
+        "Bender",
+        "Calculon"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "observational"
+      ],
+      "setup": "Bender tries to console Calculon with his Golden Globe win",
+      "punchline": "Calculon describes the Golden Globe as 'the Emmy of movie awards' \u2014 meaning the lesser, less-prestigious equivalent, hierarchically diminishing it",
+      "craft_total": 7.96,
+      "impact_score": 8.0,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the most quotable lines in Futurama's history. 'That's the Emmy of movie awards' is a brilliantly compressed piece of Hollywood hierarchy satire \u2014 using an established award hierarchy (Oscar > Golden Globe) to create a new insult framework using a different hierarchy (Emmy < Oscar). The logic is airtight, the execution is effortless, and it has been quoted ever since. Earns the high marks."
+    },
+    {
+      "index": 65,
+      "text": "I want an Oscar! Then maybe you should act better.",
+      "characters": [
+        "Calculon",
+        "Bender"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Calculon demands an Oscar; Bender responds",
+      "punchline": "Bender's blunt 'then maybe you should act better' \u2014 the obvious solution no one wants to say, delivered with complete indifference by Bender",
+      "craft_total": 6.2,
+      "impact_score": 6.25,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Bender line \u2014 the unsympathetic pragmatic suggestion. Not as sharp as the Emmy line but well-placed immediately after."
+    },
+    {
+      "index": 66,
+      "text": "It's not about acting, it's about earning the respect of the creative community!",
       "characters": [
         "Calculon"
       ],
       "joke_types": [
-        "observational"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Harold mentioning Golden Globe win",
-      "punchline": "Dismissing Golden Globe as television-level award",
-      "craft_total": 6.7,
-      "impact_score": 6.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Great original insult with perfect character specificity"
-    },
-    {
-      "index": 56,
-      "text": "Oh, my God! Sylvester Stallone!",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "absurdist"
-      ],
-      "setup": "Characters trapped in tar pit",
-      "punchline": "Recognizing celebrity also stuck in tar",
-      "craft_total": 5.92,
-      "impact_score": 6.0,
-      "quotability": 5.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good absurd celebrity cameo in dire situation"
-    },
-    {
-      "index": 57,
-      "text": "No, I'm not. I'm an even bigger liar than you!",
-      "characters": [
-        "Stallone"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Assumption that Stallone is movie star",
-      "punchline": "Admission of being complete fraud",
-      "craft_total": 6.15,
-      "impact_score": 5.5,
+      "setup": "Bender suggests Calculon act better to win an Oscar",
+      "punchline": "Calculon's correction reveals his understanding of awards: they're political, not meritocratic \u2014 which is both a Hollywood satire and an admission that he can't actually act better",
+      "craft_total": 6.87,
+      "impact_score": 6.67,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation of Hollywood phoniness theme"
+      "explanation": "Good extension of the Oscar-as-politics joke. Calculon's cynicism about merit is both character-consistent and accurate Hollywood satire."
     },
     {
-      "index": 58,
-      "text": "My career went down the day they invented Smell-A-Vision.",
+      "index": 67,
+      "text": "We could rig the awards. That's fine!",
+      "characters": [
+        "Bender",
+        "Calculon"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Bender proposes rigging the Oscars as a solution",
+      "punchline": "Calculon's immediate 'That's fine!' \u2014 zero moral hesitation, instant acceptance of blatant fraud, consistent with his character and Hollywood satire",
+      "craft_total": 7.26,
+      "impact_score": 7.25,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Two words: 'That's fine!' \u2014 Calculon's instant moral surrender is both character-true and a perfect beat. The complete lack of deliberation is the joke. Great economy."
+    },
+    {
+      "index": 68,
+      "text": "It's no use. The tar is too thick. Plus, I think I flooded it.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "absurdist",
+        "setup_punchline"
+      ],
+      "setup": "Bender, Leela, and Fry have apparently driven into the La Brea Tar Pits; Bender is trying to start the car",
+      "punchline": "'Plus, I think I flooded it' \u2014 adding a mundane car problem (flooding the engine) to the catastrophic problem of being sunk in prehistoric tar pits is a perfect deadpan escalation",
+      "craft_total": 7.4,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good absurdist escalation. The mundane car mechanic problem added to the apocalyptic tar-pit situation is pitch-perfect Futurama humor \u2014 treating the normal and catastrophic as equivalent concerns."
+    },
+    {
+      "index": 69,
+      "text": "Well, we're gonna die. We might as well enjoy the sights.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "They're sinking in tar pits and are apparently going to die",
+      "punchline": "Fry's philosophical acceptance of death paired with tourist instincts \u2014 'enjoy the sights' of the tar pits while sinking in them",
+      "craft_total": 6.28,
+      "impact_score": 6.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Fry beat. His tourist instinct transcending mortal danger is character-consistent and funny. The casual acceptance of death is a Futurama staple."
+    },
+    {
+      "index": 70,
+      "text": "Oh, my God! Sylvester Stallone!",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "They're in the tar pits enjoying the 'sights'; Fry spots something",
+      "punchline": "Sylvester Stallone is also sunk in the La Brea Tar Pits \u2014 implying he's been there for centuries and is still alive, setting up the coming reveal about his career",
+      "craft_total": 6.66,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good setup/reveal. Stallone in the tar pits as a tourist sight is a funny visual premise that will pay off with the Smell-A-Vision joke. The pure surprise of the name is well-timed."
+    },
+    {
+      "index": 71,
+      "text": "This is where you live? I thought you were a movie star.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "Fry discovers Stallone lives in the tar pit",
+      "punchline": "The gap between expected celebrity lifestyle and living in a tar pit is the joke; Fry's straightforward observation of the discrepancy",
+      "craft_total": 6.5,
+      "impact_score": 6.33,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional setup line for the Smell-A-Vision payoff. The joke is in the contrast but the real punchline comes in the next line."
+    },
+    {
+      "index": 72,
+      "text": "No, I'm not. I'm an even bigger liar than you! My career went down the day they invented Smell-A-Vision.",
       "characters": [
         "Stallone"
       ],
       "joke_types": [
-        "absurdist",
-        "observational"
+        "setup_punchline",
+        "dark_subversive"
       ],
-      "setup": "Explaining career downfall",
-      "punchline": "Futuristic technology reveal ruining action star",
-      "craft_total": 7.42,
+      "setup": "Stallone confirms he's not a movie star",
+      "punchline": "'Smell-A-Vision' destroyed Stallone's career \u2014 the implication being that Stallone in person smells so bad that the invention of smell-broadcasting technology ended his ability to have fans. A dark celebrity joke.",
+      "craft_total": 7.28,
       "impact_score": 7.33,
-      "quotability": 7.0,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent original sci-fi gag with character specificity"
+      "explanation": "One of the episode's standout celebrity gags. The Smell-A-Vision concept is a clever futuristic extrapolation, and applying it to Stallone (as a smelly celebrity) is specific enough to be genuinely funny rather than generic celebrity-dunking. The 'I'm an even bigger liar than you' also lands as a callback to the episode's con-man theme. Earns the 8.0 craft score."
     },
     {
-      "index": 59,
-      "text": "As a pathetic has-been and forgotten relic, they remember me!",
+      "index": 73,
+      "text": "Calculon's gonna kill us. It's all everybody else's fault!",
       "characters": [
-        "Harold Zoid"
+        "Bender"
       ],
       "joke_types": [
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Zoidberg saying people remember Harold",
-      "punchline": "Harold's bitter acknowledgment of how he's remembered",
-      "craft_total": 6.92,
-      "impact_score": 6.5,
-      "quotability": 6.0,
+      "setup": "Bender acknowledges they're in trouble with Calculon over the rigging scheme",
+      "punchline": "Bender's immediate pivot to blame deflection \u2014 'it's all everybody else's fault' \u2014 with zero acknowledgment of his role as the architect of the entire scam",
+      "craft_total": 6.3,
+      "impact_score": 6.17,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good bitter character moment with self-awareness"
+      "explanation": "Good Bender character beat. His reflexive blame-shifting is consistent and funny, especially since he is objectively the most at fault. 'Everybody else' as a total externalization is the right word choice."
     },
     {
-      "index": 60,
-      "text": "No! This is one death I won't be responsible for. Zoidberg away!",
+      "index": 74,
+      "text": "Zoidberg away!",
       "characters": [
         "Zoidberg"
       ],
       "joke_types": [
-        "character_comedy"
+        "character_comedy",
+        "absurdist"
       ],
-      "setup": "Harold ready to give up and die",
-      "punchline": "Zoidberg's heroic moment with catchphrase",
-      "craft_total": 7.25,
-      "impact_score": 6.75,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "setup": "Zoidberg decides to take decisive action to prevent Harold from dying",
+      "punchline": "'Zoidberg away!' as a heroic battle cry \u2014 the most pathetic character in Futurama declaring himself a superhero in the moment of crisis, complete with what is presumably a dramatic exit from the tar pit",
+      "craft_total": 7.39,
+      "impact_score": 7.67,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good character growth moment with memorable catchphrase"
+      "explanation": "Two words that earn a genuine laugh. 'Zoidberg away!' is the character's most earnest heroic moment delivered in the most absurd possible context. His self-identification in the third person (superhero convention) while being a broke lobster doctor in a tar pit is character comedy at its best. High quotability \u2014 this line is well-remembered by fans."
     },
     {
-      "index": 61,
-      "text": "I've had so many face-lifts, they finally lifted it right off my body! It's true! It's true!",
+      "index": 75,
+      "text": "Hi. I'm Joan Rivers' head. I've had so many face-lifts, they finally lifted it right off my body! It's true! It's true!",
       "characters": [
-        "Joan Rivers"
+        "Joan Rivers' Head"
       ],
       "joke_types": [
-        "observational",
-        "escalation"
+        "setup_punchline",
+        "dark_subversive"
       ],
-      "setup": "Joan Rivers' head hosting awards",
-      "punchline": "Literal interpretation of excessive plastic surgery",
-      "craft_total": 7.48,
-      "impact_score": 7.33,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "setup": "At the Academy Awards, a celebrity head-in-a-jar introduces herself",
+      "punchline": "The Futurama-world explanation for why Joan Rivers is a disembodied head is face-lift overuse \u2014 her cosmetic surgery obsession taken to its logical extreme conclusion",
+      "craft_total": 7.56,
+      "impact_score": 7.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Great escalation of real celebrity characteristic to absurd extreme"
+      "explanation": "A great Futurama-universe celebrity gag. Using the show's established head-in-a-jar convention to create a character-specific origin story (face-lifts causing literal head detachment for Joan Rivers) is clever worldbuilding comedy. Her 'It's true! It's true!' self-confirmation makes it funnier \u2014 she's proud of it."
     },
     {
-      "index": 62,
+      "index": 76,
       "text": "Here comes Jack Nicholson's DNA, reconstituted in a gorilla body!",
       "characters": [
-        "Joan Rivers"
+        "Awards Announcer"
       ],
       "joke_types": [
         "absurdist",
-        "observational"
+        "setup_punchline"
       ],
-      "setup": "Introducing celebrity guest",
-      "punchline": "Futuristic resurrection in wrong body",
-      "craft_total": 7.12,
-      "impact_score": 6.75,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Celebrity arrivals are announced at the Awards",
+      "punchline": "Jack Nicholson doesn't appear as himself but as his DNA in a gorilla body \u2014 implying a future where celebrity genetic material is literally reconstituted into available animal bodies, and the choice was a gorilla",
+      "craft_total": 7.35,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent sci-fi absurdity with celebrity specificity"
+      "explanation": "Good absurdist gag with specific celebrity targeting. Reconstituting Nicholson as a gorilla is visually funny and character-specific (his feral intensity makes gorilla an appropriate vessel). The casual announcer delivery enhances it."
     },
     {
-      "index": 63,
-      "text": "My only marketable skill is to occupy space.",
+      "index": 77,
+      "text": "Catering.",
       "characters": [
+        "Jack Nicholson Gorilla"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "reaction_beat"
+      ],
+      "setup": "Jack Nicholson's DNA in a gorilla body arrives at the Oscars",
+      "punchline": "The gorilla's single word 'Catering' \u2014 presumably heading immediately to the food table \u2014 is the perfect anti-climactic celebrity arrival",
+      "craft_total": 7.62,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One word. Maximum economy. The massive buildup of 'Jack Nicholson's DNA reconstituted in a gorilla body' arriving at the Oscars \u2014 deflated entirely by one word: 'Catering.' The gorilla's single-minded food motivation reduces the celebrity grandeur to pure animal instinct. Earns the near-perfect economy score."
+    },
+    {
+      "index": 78,
+      "text": "Here's washed-up actor what's-his-name, Harold Zoid. Are you presenting one of the awards or getting one? I'm a seat filler. My only marketable skill is to occupy space.",
+      "characters": [
+        "Announcer",
         "Harold Zoid"
       ],
       "joke_types": [
-        "character_comedy",
-        "deadpan_understatement"
+        "setup_punchline",
+        "deadpan_understatement",
+        "character_comedy"
       ],
-      "setup": "Explaining his job as seat filler",
-      "punchline": "Brutally honest assessment of his worth",
-      "craft_total": 6.67,
-      "impact_score": 6.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "setup": "Harold Zoid arrives at the Oscars; the announcer doesn't know who he is",
+      "punchline": "'I'm a seat filler. My only marketable skill is to occupy space.' \u2014 Harold's self-assessment at the nadir of his career: not presenting, not nominated, just physically present to fill empty chairs",
+      "craft_total": 7.8,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent self-deprecating humor with perfect economy"
+      "explanation": "One of the episode's most poignant and funny character moments. 'My only marketable skill is to occupy space' is a perfectly self-aware Harold line \u2014 simultaneously funny and devastating. The announcer not knowing his name is the setup; Harold's matter-of-fact self-assessment is the punchline. Strong character integration and economy."
     },
     {
-      "index": 64,
+      "index": 79,
+      "text": "The second I don't win that award, you're cat food. Right, Boxy?",
+      "characters": [
+        "Calculon"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Calculon is at the Oscars, threatening Bender before the ceremony",
+      "punchline": "'Right, Boxy?' \u2014 Calculon checks in with an inanimate box robot for confirmation of his threat, treating 'Boxy' as a henchman/sidekick",
+      "craft_total": 6.79,
+      "impact_score": 6.33,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The 'Boxy' character is a running Futurama gag (a fan-favorite background joke). The villainous Calculon consulting his box robot henchman is a good absurdist beat."
+    },
+    {
+      "index": 80,
+      "text": "And now, the host of the 1074th Academy Awards... Billy Crystal!",
+      "characters": [
+        "Announcer"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "The awards ceremony begins with a host announcement",
+      "punchline": "Billy Crystal is still hosting the Oscars in 3000 AD \u2014 implying he's been doing it continuously for 1000 years, which tracks with his real-life multiple-hosting history",
+      "craft_total": 6.47,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good celebrity-continuity gag. Billy Crystal's Oscar association being so strong it extends 1000 years is a clean observation-to-absurdism escalation."
+    },
+    {
+      "index": 81,
       "text": "Now I know how a Pez dispenser feels.",
       "characters": [
         "Billy Crystal"
       ],
       "joke_types": [
-        "observational",
-        "absurdist"
+        "setup_punchline",
+        "meta_self_referential"
       ],
-      "setup": "Billy Crystal's head hosting awards show",
-      "punchline": "Comparing decapitated state to candy dispenser",
-      "craft_total": 6.98,
-      "impact_score": 6.5,
+      "setup": "Billy Crystal makes his entrance at the Oscars",
+      "punchline": "A visual gag payoff \u2014 Billy Crystal is apparently dispensing himself or parts of himself in Pez-dispenser fashion, likely referencing his head-in-a-jar format",
+      "craft_total": 6.95,
+      "impact_score": 6.67,
       "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good observational humor about disembodied head situation"
+      "explanation": "Good visual gag that requires the animated context. The Pez dispenser comparison for a head-in-a-jar celebrity making an entrance is an original and funny image. Works better as animation than transcript."
     },
     {
-      "index": 65,
-      "text": "It's some kind of hollow tube devoid of human life. The L.A. subway! We can blast our way in and escape!",
+      "index": 82,
+      "text": "Oh, you like that one, Jack?",
       "characters": [
-        "Leela"
+        "Billy Crystal"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "character_comedy"
+      ],
+      "setup": "Billy Crystal makes his Pez joke and then addresses the audience",
+      "punchline": "He specifically calls out Jack (Nicholson gorilla), who apparently laughed \u2014 the absurdity of the gorilla being the Pez joke's biggest fan in the audience",
+      "craft_total": 6.17,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Quick callback to the Nicholson gorilla. The image of a gorilla laughing at a Pez dispenser joke at the Oscars is a good visual beat. Light but fun."
+    },
+    {
+      "index": 83,
+      "text": "All right. We're already one hour behind. Our first award tonight, Best Cinematography.",
+      "characters": [
+        "Billy Crystal"
       ],
       "joke_types": [
         "observational",
-        "setup_punchline"
+        "deadpan_understatement"
       ],
-      "setup": "Describing mysterious hollow tube",
-      "punchline": "Revelation it's empty LA subway system",
-      "craft_total": 7.2,
-      "impact_score": 7.0,
-      "quotability": 6.5,
+      "setup": "Billy Crystal moves the ceremony along",
+      "punchline": "The Oscars running an hour behind before they've given the first award is a specific, accurate, and well-placed joke about the real Academy Awards' notorious length",
+      "craft_total": 5.48,
+      "impact_score": 5.33,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Excellent setup/punchline structure with real-world observation"
+      "explanation": "Functional Oscars satire. The joke about running late is real and accurate but not particularly original. Works as a contextual gag."
     },
     {
-      "index": 66,
-      "text": "What was that? A tar dolphin? Or a tar shark?",
+      "index": 84,
+      "text": "You want to play tic-tac-toe before we eat our shoes?",
       "characters": [
         "Fry"
       ],
       "joke_types": [
         "absurdist",
-        "character_comedy"
+        "deadpan_understatement"
       ],
-      "setup": "Something moving in the tar pit",
-      "punchline": "Fry's attempts to categorize impossible tar creatures",
-      "craft_total": 6.95,
-      "impact_score": 6.5,
+      "setup": "Fry, Leela, and Bender are trapped in the tar pits, having made peace with dying",
+      "punchline": "The combination of a children's game and shoe-eating as end-of-life entertainment is perfectly absurd \u2014 Fry's proposed bucket-list activities reveal his fundamental simplicity",
+      "craft_total": 7.21,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Excellent Fry character moment. 'Tic-tac-toe before we eat our shoes' encapsulates his whole personality \u2014 childlike, low expectations, surprisingly practical (shoes ARE edible if you're starving). The juxtaposition of trivial game vs. extreme survival behavior in one casual sentence is great economy."
+    },
+    {
+      "index": 85,
+      "text": "Oh, I knew I'd die at the bottom of a pit. But a pit full of tar? What was that? A tar dolphin? Or a tar shark?",
+      "characters": [
+        "Leela"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Leela has resigned herself to dying in a pit but quibbles with the specifics of which kind of pit",
+      "punchline": "The existential acceptance of pit-death combined with the taxonomical debate about tar creatures (tar dolphin vs. tar shark) \u2014 treating 'what KIND of pit' as the pressing issue",
+      "craft_total": 6.86,
+      "impact_score": 6.67,
       "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Typical Fry confusion about impossible situations - tries to apply logic"
+      "explanation": "'Tar dolphin' as a taxonomical category is the good gag here \u2014 the casual creation of a new terrifying tar-pit creature name. Leela's specificity about which pit she predicted dying in is a good character beat."
     },
     {
-      "index": 67,
-      "text": "Star Trek: The Pepsi Generation. They Call Me Mr. Pibb. And Snow White and the 7 Ups.",
+      "index": 86,
+      "text": "It's some kind of hollow tube devoid of human life. The L.A. subway! We can blast our way in and escape!",
       "characters": [
-        "Billy Crystal"
+        "Fry",
+        "Leela"
       ],
       "joke_types": [
-        "wordplay_pun",
+        "setup_punchline",
         "observational"
       ],
-      "setup": "Product placement award nominees",
-      "punchline": "Movies entirely named after products",
-      "craft_total": 6.8,
+      "setup": "They discover a strange tunnel in the tar pit",
+      "punchline": "The L.A. subway being 'devoid of human life' is an accurate Los Angeles transportation joke \u2014 the subway is real and famously underused",
+      "craft_total": 6.9,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good topical joke that works as a real-world observation translated to Futurama. The setup ('hollow tube devoid of human life') as a description before revealing it's the LA subway is a good misdirect-then-clarify structure."
+    },
+    {
+      "index": 87,
+      "text": "All right, but I still feel like having a shoe.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "callback",
+        "character_comedy"
+      ],
+      "setup": "Leela says they can escape; Fry agrees but",
+      "punchline": "Fry's still thinking about eating a shoe \u2014 maintaining his earlier casual suggestion even in the context of successful escape, because why not",
+      "craft_total": 7.17,
+      "impact_score": 7.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect callback to the shoe-eating bit. Fry's persistence in wanting a shoe even after the existential crisis is resolved is great character work \u2014 the callout survives into normalcy, which makes it funnier. Great economy."
+    },
+    {
+      "index": 88,
+      "text": "That leaves Best Product Placement... and Best Actor.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "dark_subversive"
+      ],
+      "setup": "Categories are being tracked; Bender lists remaining major awards",
+      "punchline": "'Best Product Placement' as an Oscar category equivalent to Best Actor in prestige \u2014 a satirical commentary on Hollywood's commercialism that's also pointed at the future where product placement has become fully legitimized",
+      "craft_total": 6.62,
       "impact_score": 6.5,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good product placement satire with clever movie title parodies"
+      "explanation": "Good satirical jab at Hollywood commercialism. 'Best Product Placement' as a legitimate Oscar category is a clean and pointed extrapolation."
     },
     {
-      "index": 68,
-      "text": "Play along, like with Marisa Tomei.",
+      "index": 89,
+      "text": "And the nominees for Best Product Placement are: Star Trek: The Pepsi Generation. They Call Me Mr. Pibb. And Snow White and the 7 Ups.",
       "characters": [
-        "Harold Zoid"
+        "Presenter"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "wordplay_pun",
+        "escalation"
+      ],
+      "setup": "Best Product Placement nominees are read",
+      "punchline": "Three escalating product-placement film titles, each a play on a real film: Star Trek + Pepsi, Mr. T/Mr. Pibb, Snow White + 7Up. The escalation from corporate tie-in to pure brand-name-as-movie-character is well-structured.",
+      "craft_total": 7.54,
+      "impact_score": 8.33,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the episode's most loved joke sequences. 'Snow White and the 7 Ups' is the strongest of the three \u2014 both a Disney parody AND a 7-Up reference AND a visual pun. 'They Call Me Mr. Pibb' is great for its Mr. T reference. The escalation structure (three nominees with ascending joke quality) is well-constructed. High quotability for fans."
+    },
+    {
+      "index": 90,
+      "text": "And now to present the award for Best Actor... a bit player in the flop movie The Magnificent Three... Dr. Zoidberg.",
+      "characters": [
+        "Presenter"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "deadpan_understatement"
+      ],
+      "setup": "An Oscar presenter is introduced",
+      "punchline": "The presenter introduction is ordinarily glowing; this one leads with 'a bit player in the flop movie The Magnificent Three' as Zoidberg's sole credential",
+      "craft_total": 6.91,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good callback to the film's failure. The flatness of 'a bit player in a flop movie' as intro credentials perfectly deflates the ceremony's grandeur and Zoidberg's status simultaneously."
+    },
+    {
+      "index": 91,
+      "text": "Sir Lawrence Ooooo in The Merchant of Venus. Hive Mind Gamma Seven X in Bikini Party Summer. The Soda Machine Robot in Bikini Party Summer.",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "absurdist",
+        "setup_punchline"
+      ],
+      "setup": "Zoidberg reads the Best Actor nominees",
+      "punchline": "The nominees include: Sir Lawrence Ooooo (Olivier \u2192 alien), a Hive Mind organism, AND a Soda Machine Robot \u2014 both from 'Bikini Party Summer,' implying the film had two separate acting performances worth nominating",
+      "craft_total": 7.46,
+      "impact_score": 7.75,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Good absurdist worldbuilding through award nominees. Sir Lawrence Ooooo is a clean alien-version-of-Olivier joke. The soda machine robot winning on merit of a beach movie performance is the strongest beat \u2014 both a commentary on acting credibility and absurdist comedy."
+    },
+    {
+      "index": 92,
+      "text": "And, instead of the fifth guy, Calculon, for his powerhouse performance in The Magnificent Three.",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "misdirection"
+      ],
+      "setup": "The fifth nominee is about to be read",
+      "punchline": "'Instead of the fifth guy' \u2014 Zoidberg has read the wrong name by design (to execute Bender's rigging scheme), phrasing it in a way that acknowledges the fraud while committing it on stage",
+      "craft_total": 7.45,
+      "impact_score": 7.33,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Instead of the fifth guy' is a perfect phrase for announcing a rigged nomination \u2014 it's both honest about the substitution and matter-of-fact. The confidence with which the fraud is committed in public is great comedic character work for Zoidberg."
+    },
+    {
+      "index": 93,
+      "text": "He read the wrong name. Play along, like with Marisa Tomei.",
+      "characters": [
+        "Bender"
       ],
       "joke_types": [
         "meta_self_referential",
-        "observational"
+        "dark_subversive"
       ],
-      "setup": "Wrong name read for Oscar",
-      "punchline": "Reference to real Oscar conspiracy theory",
-      "craft_total": 6.75,
-      "impact_score": 7.0,
-      "quotability": 6.0,
+      "setup": "Zoidberg reads Calculon's (wrong) name; someone nearby notes the error",
+      "punchline": "The Marisa Tomei Oscar myth \u2014 that her name was read accidentally from a mistaken envelope \u2014 is applied to justify going along with the fraud",
+      "craft_total": 7.88,
+      "impact_score": 8.33,
+      "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good meta-reference to real Hollywood controversy"
+      "explanation": "One of the more clever cultural-reference gags in the episode. The Marisa Tomei urban legend (that Jack Palance read the wrong name and nobody corrected it) is used as a how-to guide for Oscar fraud. The casual 'play along, like with Marisa Tomei' implies the legend is common knowledge in this universe. Well-targeted reference with a genuine comedic payoff."
     },
     {
-      "index": 69,
+      "index": 94,
+      "text": "Hooray! I won't be murdered! I'll live another day! Another day of... pathetic, forgotten misery.",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "escalation",
+        "character_comedy"
+      ],
+      "setup": "Bender celebrates that Calculon's name was announced, meaning he won't be killed",
+      "punchline": "The celebration immediately collapses into self-pity \u2014 'live another day of pathetic, forgotten misery' \u2014 Bender's existential crisis mid-celebration is the joke",
+      "craft_total": 7.49,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The collapse from relief to despair within one sentence is a good escalation beat. Bender's 'pathetic, forgotten misery' is an atypically self-aware moment that works because of the contrast with his usual arrogance."
+    },
+    {
+      "index": 95,
+      "text": "And the winner, instead of any of the nominees, is the legendary Harold Zoid!",
+      "characters": [
+        "Zoidberg"
+      ],
+      "joke_types": [
+        "escalation",
+        "callback"
+      ],
+      "setup": "Zoidberg is about to announce the Best Actor winner; the scheme has been revealed to go further than planned",
+      "punchline": "'Instead of ANY of the nominees' \u2014 the rigging has been escalated from replacing one nominee to replacing all five nominees with a write-in vote for Harold Zoid",
+      "craft_total": 7.94,
+      "impact_score": 7.75,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "One of the episode's best structural jokes. The original scheme was to name Calculon; Zoidberg's 'instead of ANY of the nominees' reveals he's gone further and awarded Harold instead. The 'instead of' phrasing is the callback to joke 99 ('instead of the fifth guy') \u2014 using the same verbal construction to execute an even bigger fraud. The scale escalation (one substitution \u2192 all five substituted) is perfectly structured. Earns the high scores."
+    },
+    {
+      "index": 96,
       "text": "But tonight I realize what's really important is to win two Oscars!",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
-        "misdirection",
-        "character_comedy"
+        "setup_punchline",
+        "misdirection"
       ],
-      "setup": "Touching speech about what's really important",
-      "punchline": "Subverts expectation by doubling down on superficiality",
-      "craft_total": 7.35,
-      "impact_score": 7.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
+      "setup": "Harold gives his acceptance speech, setting up a heartfelt lesson about what really matters",
+      "punchline": "The expected 'what really matters is people who love you' is subverted by 'to win two Oscars' \u2014 Harold breaks the sincere moment with pure vanity before catching himself",
+      "craft_total": 8.15,
+      "impact_score": 8.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent misdirection and character consistency"
+      "explanation": "Perfect speech misdirection. Harold leads the audience (in-universe and viewers) to expect the 'what really matters in life' revelation, then delivers 'two Oscars' with full sincerity before correcting himself. The 'I'm kidding' tag is well-placed. Great structure and character integration \u2014 Harold can't help himself even in his most sincere moment."
     },
     {
-      "index": 70,
-      "text": "Why are you upset? It's less fraudulent for you to have it.",
+      "index": 97,
+      "text": "Thank you, nephew. Now I can die happy... 10 seconds from now, when Calculon kills us.",
       "characters": [
         "Harold Zoid"
       ],
       "joke_types": [
-        "character_comedy",
-        "irony_sarcasm"
+        "dark_subversive",
+        "deadpan_understatement"
       ],
-      "setup": "Calculon getting fraudulent Oscar",
-      "punchline": "Harold's logical justification for the scam",
-      "craft_total": 7.32,
-      "impact_score": 7.17,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Harold has given his speech and had his moment; he thanks Zoidberg sincerely",
+      "punchline": "'10 seconds from now, when Calculon kills us' \u2014 the heartfelt moment has an explicit 10-second expiration before murder, delivered with complete calm",
+      "craft_total": 7.44,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good character logic and ironic reasoning"
+      "explanation": "Excellent dark comedy beat. The acceptance of imminent death with a specific countdown ('10 seconds from now') while framing it as a footnote to the touching moment is great gallows humor. Harold's matter-of-factness about being murdered makes it funnier than any dramatic delivery would."
     },
     {
-      "index": 71,
+      "index": 98,
+      "text": "Harold Zoid! Hit the deck! Where's that Oscar? Here. Enjoy. Why are you upset? It's less fraudulent for you to have it.",
+      "characters": [
+        "Calculon",
+        "Bender",
+        "Harold Zoid"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Calculon arrives to exact vengeance; he's given the Oscar",
+      "punchline": "'It's less fraudulent for you to have it' \u2014 Bender's logic for giving Calculon the Oscar is that while it WAS rigged, Calculon is somehow the more appropriate fraudulent holder, completing the episode's scam-within-a-scam",
+      "craft_total": 7.28,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Bender line. The logic of 'less fraudulent' for an award that was entirely fraudulent is peak Bender rationalization. His ability to find a gradient of dishonesty is a great character beat."
+    },
+    {
+      "index": 99,
+      "text": "Someday I hope to win one of my own.",
+      "characters": [
+        "Calculon"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Calculon holds the fraudulently obtained Oscar",
+      "punchline": "He just rigged an Oscar for himself and still says 'someday I hope to win one' \u2014 either he's categorically incapable of counting this one, or he means a 'real' one, both of which are funny",
+      "craft_total": 6.93,
+      "impact_score": 6.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Great character beat that crystallizes Calculon's obsession \u2014 he can't even count a fraudulent one toward his goal because he needs the REAL validation. His insatiable need for legitimate recognition is both funny and a pointed Hollywood satire."
+    },
+    {
+      "index": 100,
+      "text": "Yeah! Earthquake! Hit the deck! Let the earth quake! I've got somebody's Oscar!",
+      "characters": [
+        "Fry",
+        "Leela",
+        "Bender"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "escalation"
+      ],
+      "setup": "An earthquake hits mid-resolution; the characters react",
+      "punchline": "In the chaos, someone grabs an Oscar statue \u2014 the purely opportunistic theft of a cultural symbol during a natural disaster is a great Futurama comic beat",
+      "craft_total": 7.15,
+      "impact_score": 7.17,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good chaotic comedy beat. 'I've got somebody's Oscar!' during an earthquake is a funny character-consistent moment. Not the strongest joke but serves the frenetic ending."
+    },
+    {
+      "index": 101,
       "text": "I respect and admire Harold Zoid too much to beat him to death.",
       "characters": [
         "Calculon"
       ],
       "joke_types": [
-        "character_comedy",
-        "deadpan_understatement"
+        "dark_subversive",
+        "character_comedy"
       ],
-      "setup": "Calculon's violent threats",
-      "punchline": "Respectful reason for not committing murder",
-      "craft_total": 7.25,
-      "impact_score": 6.5,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
+      "setup": "Calculon considers whether to kill Harold and Bender",
+      "punchline": "His decision not to murder Harold is framed entirely as professional admiration \u2014 he WOULD beat him to death if he admired him less",
+      "craft_total": 7.23,
+      "impact_score": 7.5,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good character moment showing Calculon's dramatic sensibilities"
+      "explanation": "One of the episode's best lines and among the most quotable in the episode. The logic is impeccable: Calculon's admiration is the ONLY thing preventing murder, which means his respect is directly proportional to his restraint. 'Too much to beat him to death' is a perfect dark inversion of the phrase 'too much to hurt.' The matter-of-fact delivery makes it land. Exceptional character integration, economy, and dark edge."
     },
     {
-      "index": 72,
-      "text": "Oh, pardon me. I see you're with Mr. Stallone.",
+      "index": 102,
+      "text": "Then you're not gonna kill us? [The earthquake hits and everyone scrambles]",
       "characters": [
-        "Party Bouncer"
+        "Bender"
       ],
       "joke_types": [
-        "character_comedy",
-        "callback"
+        "reaction_beat",
+        "escalation"
       ],
-      "setup": "Bouncer initially refusing entry to the party",
-      "punchline": "Suddenly respectful when seeing Stallone from the tar pit",
-      "craft_total": 6.15,
-      "impact_score": 6.0,
-      "quotability": 4.0,
+      "setup": "Calculon declares he won't kill them",
+      "punchline": "Before they can celebrate, an earthquake immediately hits \u2014 survival from one mortal threat immediately replaced by another",
+      "craft_total": 5.71,
+      "impact_score": 5.75,
+      "quotability": 4.5,
       "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "A functional escalation beat. The earthquake replacing Calculon's threat is a classic 'out of the frying pan' structure. Not exceptional but serves the scene's rhythm."
+    },
+    {
+      "index": 103,
+      "text": "We made it! I'm at a Hollywood party! I'm sorry. This is a private... Oh, pardon me. I see you're with Mr. Stallone.",
+      "characters": [
+        "Fry",
+        "Party Guard"
+      ],
+      "joke_types": [
+        "callback",
+        "setup_punchline"
+      ],
+      "setup": "Fry finally achieves his life goal of attending a Hollywood party; the guard tries to stop them",
+      "punchline": "Stallone (the tar-pit celebrity) has enough residual name power to get them into a party even in 3000 AD, despite living in a tar pit \u2014 the name still works",
+      "craft_total": 6.98,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Pays off the earlier Stallone tar pit gag with Hollywood status worship"
+      "explanation": "Good Stallone callback at episode's end. The Stallone name still getting you into parties despite his ruined career is a funny commentary on lasting celebrity capital. Also closes Fry's subplot \u2014 his 'life goal' is achieved through Stallone's celebrity, which is a satisfying structural comedy callback."
+    }
+  ],
+  "air_date": "2001-02-25",
+  "tmdb_overview": "Dr. Zoidberg reunites with his uncle, silent hologram star Harold Zoid, and the two of them set out to make a movie together. They cast the temperamental Calculon in the lead role, who demands an Oscar for his performance, but the movie doesn't go over well with audiences.",
+  "still_path": "/gTQQIilN1YCWGF8UMEmWVYjY5d7.jpg",
+  "director": [
+    "Bret Haaland"
+  ],
+  "writers": [
+    "Patric M. Verrone"
+  ],
+  "guest_stars": [
+    {
+      "name": "Hank Azaria",
+      "character": "Harold Zoid (voice)",
+      "profile_path": "/yFDw4b0jucuFWNnGcBPfpYUtn16.jpg"
     }
   ],
   "imdb_rating": 7.1,
-  "imdb_votes": 2795,
-  "tmdb_overview": "Dr. Zoidberg reunites with his uncle, silent hologram star Harold Zoid, and the two of them set out to make a movie together. They cast the temperamental Calculon in the lead role, who demands an Oscar for his performance, but the movie doesn't go over well with audiences.",
-  "still_path": "/gTQQIilN1YCWGF8UMEmWVYjY5d7.jpg"
+  "imdb_votes": 2861
 }

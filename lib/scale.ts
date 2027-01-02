@@ -13,7 +13,6 @@
  */
 export const AWAITING_RESCORE: ReadonlySet<string> = new Set([
   'the-simpsons',
-  'futurama',
   'taxi',
   'the-fresh-prince-of-bel-air',
 ]);
@@ -34,12 +33,12 @@ export function awaitingRescore<T extends { slug: string; humor_index: number }>
 
 /**
  * Where an earlier-model show would probably land on the current model, without
- * re-scoring it. Four shows have been rescored under the same display formula
- * the four earlier-model shows still use; their gains set the range. Wide on
- * purpose: four data points, and the gain clearly depends on the show.
+ * re-scoring it. Five shows have been rescored under the same display formula
+ * the three earlier-model shows still use; their gains set the range. Wide on
+ * purpose: five data points, and the gain clearly depends on the show.
  *
- * Both ends of each pair were published before TV moved to real running time
- * (December 2026), so each gain compares like with like. The gains are what gets
+ * Both ends of each pair use the same running times (estimates for the first
+ * four, real ones for Futurama), so each gain compares like with like. The gains are what gets
  * applied; don't update one end alone.
  */
 export const RESCORE_GAINS: ReadonlyArray<{ slug: string; name: string; from: number; to: number }> = [
@@ -47,6 +46,7 @@ export const RESCORE_GAINS: ReadonlyArray<{ slug: string; name: string; from: nu
   { slug: 'its-always-sunny', name: "It's Always Sunny", from: 79.2, to: 87.5 },
   { slug: 'community', name: 'Community', from: 77.9, to: 91.9 },
   { slug: 'curb-your-enthusiasm', name: 'Curb Your Enthusiasm', from: 81.5, to: 88.9 },
+  { slug: 'futurama', name: 'Futurama', from: 75.6, to: 92.1 },
 ];
 
 export function estimateCurrent(legacyScore: number): { low: number; mid: number; high: number } {
@@ -64,8 +64,8 @@ export function estimateText(legacyScore: number): string {
 
 /**
  * Earlier-model shows as adjusted estimates for the leaderboard: the published
- * score plus the mean gain of the four rescored shows (a model "house
- * effect"), with the range of those gains. Not ranked and not tiered: four
+ * score plus the mean gain of the five rescored shows (a model "house
+ * effect"), with the range of those gains. Not ranked and not tiered: five
  * rescores can't pin a show's gain down well enough to rank it.
  */
 export function adjustedEstimates<T extends { slug: string; humor_index: number }>(shows: T[]): Array<T & { adjusted: { from: number; low: number; high: number } }> {

@@ -4,405 +4,635 @@
   "season": 4,
   "episode_number": 12,
   "title": "Where No Fan Has Gone Before",
-  "humor_index": 77.6,
-  "jpm": 2.86,
-  "avg_craft": 7.16,
-  "avg_impact": 6.64,
-  "total_jokes": 63,
-  "war": 56.7,
-  "dominant_joke_types": "[\"character_comedy\", \"escalation\", \"meta_self_referential\"]",
-  "standout_joke_ids": "[52, 13, 58]",
+  "humor_index": 98.2,
+  "jpm": 4.32,
+  "avg_craft": 7.63,
+  "avg_impact": 7.51,
+  "total_jokes": 95,
+  "war": 149.2,
+  "dominant_joke_types": "[\"character_comedy\", \"irony_sarcasm\", \"absurdist\"]",
+  "standout_joke_ids": "[20, 78, 77]",
   "weakest_section": null,
   "jokes": [
     {
       "index": 1,
-      "text": "Quiet, you! This court-Martial is now in session. The honorably sexy Zapp Brannigan residing.",
+      "text": "Shatner's log, airdate unknown. The impossible has happened. It would take days to recount the events I've witnessed, so settle in.",
+      "characters": [
+        "Shatner"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "meta_self_referential"
+      ],
+      "setup": "Classic Star Trek 'Captain's Log' format is a beloved convention",
+      "punchline": "Shatner narrates his own log, brags about how long the story will take, in Shatner's famously self-aggrandizing cadence",
+      "craft_total": 7.53,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Perfect cold-open joke that immediately establishes tone. 'Airdate unknown' subverts the log format cleverly, and 'settle in' is pure Shatner ego. Character integration is outstanding \u2014 this could only be Shatner."
+    },
+    {
+      "index": 2,
+      "text": "The honorably sexy Zapp Brannigan residing.",
       "characters": [
         "Zapp Brannigan"
       ],
       "joke_types": [
         "character_comedy",
-        "wordplay_pun"
+        "irony_sarcasm"
       ],
-      "setup": "Formal court martial opening with proper legal terminology",
-      "punchline": "Zapp calls himself 'honorably sexy' instead of 'honorable' - mixing legal formality with his narcissism",
-      "craft_total": 6.92,
-      "impact_score": 6.67,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "setup": "Court-martial is introduced with legal gravitas",
+      "punchline": "Zapp describes himself as 'honorably sexy' instead of 'honorable' \u2014 a legal title twisted through his narcissism",
+      "craft_total": 7.86,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect Zapp characterization - his vanity bleeding into official proceedings. Well-integrated character comedy."
+      "explanation": "Extremely economical joke \u2014 two words replace one, and the substitution ('sexy') tells you everything about Zapp's character. Classic Zapp Brannigan self-delusion."
     },
     {
-      "index": 2,
-      "text": "Do you understand the charges? One beep for yes, two beeps for no.",
+      "index": 3,
+      "text": "A crime punishable by 12 concurrent death sentences. Do you understand the charges? One beep for yes, two beeps for no.",
       "characters": [
         "Zapp Brannigan"
       ],
       "joke_types": [
         "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Standard legal question about understanding charges",
-      "punchline": "Treating a human defendant like a robot with beep responses",
-      "craft_total": 6.89,
-      "impact_score": 6.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Absurd legal procedure that fits Zapp's incompetence. Solid character-driven humor."
-    },
-    {
-      "index": 3,
-      "text": "Double yes. Guilty! I will now carry out the sentence. Kif, my gun. / Wait! He pled not guilty! / Order! Order in the court! Very well then, Mr. Fry. Please recount the events that led you to be guilty.",
-      "characters": [
-        "Fry",
-        "Zapp Brannigan",
-        "Kif"
-      ],
-      "joke_types": [
-        "character_comedy",
         "escalation"
       ],
-      "setup": "Fry pleads not guilty, Zapp misunderstands",
-      "punchline": "Zapp immediately moves to execute, gets corrected, then asks Fry to recount events 'that led you to be guilty' - still assuming guilt",
-      "craft_total": 7.3,
-      "impact_score": 6.67,
-      "quotability": 6.5,
+      "setup": "Standard court-martial charge reading",
+      "punchline": "12 CONCURRENT death sentences \u2014 not consecutive, which would make sense, but concurrent, which is both legally absurd and a dark escalation. Then immediately pivoting to the beeping instruction.",
+      "craft_total": 7.21,
+      "impact_score": 7.0,
+      "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent escalation showing Zapp's incompetence as a judge. The final line shows he's still convinced of guilt despite the plea."
+      "explanation": "'Concurrent' is the key word doing enormous comedic work \u2014 it implies legal precision applied to a logical impossibility. The beeping instruction (implying Fry is like a machine) layers a second absurdist gag immediately after."
     },
     {
       "index": 4,
-      "text": "Everybody hit the deck! Shh! Those words are forbidden. What words? Star Trek? Shh! Shut your gills!",
+      "text": "One beep for yes [Fry beeps]. Yes. So noted. Do you plead guilty? [two beeps, long pause] Double yes. Guilty!",
       "characters": [
-        "Fry",
-        "Bender",
-        "Leela"
+        "Zapp Brannigan",
+        "Fry"
       ],
       "joke_types": [
-        "escalation",
-        "absurdist"
+        "absurdist",
+        "character_comedy"
       ],
-      "setup": "Someone mentions Star Trek casually",
-      "punchline": "Immediate panic response treating it like a bomb went off, escalating to 'shut your gills'",
-      "craft_total": 7.04,
-      "impact_score": 6.33,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Great escalation and world-building. 'Shut your gills' is perfectly absurd Futurama alien anatomy humor."
+      "setup": "Zapp instructs one beep for yes, two beeps for no",
+      "punchline": "Fry beeps twice, which should mean 'no,' but Zapp interprets it as 'double yes' and immediately declares him guilty \u2014 Zapp's incompetence and bias compressed into one moment",
+      "craft_total": 8.46,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Near-perfect structured joke. Zapp establishes a clear rule, Fry follows it correctly (two beeps = not guilty), and Zapp immediately and confidently misinterprets it to get the outcome he wanted. 'Double yes. Guilty!' is a perfect punchline \u2014 fast, absurd, and completely revealing of Zapp's judicial competence. The pause between double-beep and Zapp's declaration is the comedic engine."
     },
     {
       "index": 5,
-      "text": "You mean the vast migration of Star Wars fans? No. That was the Star Wars Trek.",
+      "text": "Wait! He pled not guilty! / Order! Order in the court! / Very well then, Mr. Fry. Please recount the events that led you to be guilty.",
+      "characters": [
+        "Kif",
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Kif corrects Zapp \u2014 Fry actually pled not guilty",
+      "punchline": "Zapp acknowledges the correction but then asks Fry to recount events 'that led you to be guilty' \u2014 already assuming guilt regardless of the plea",
+      "craft_total": 7.73,
+      "impact_score": 7.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Beautiful escalation from joke #4. Zapp appears to capitulate to Kif's correction, then immediately reveals he's still operating from a predetermined verdict. 'The events that led you to be guilty' is a precise, economical line that shows Zapp's kangaroo court."
+    },
+    {
+      "index": 6,
+      "text": "Let's take these six Jim Carrey movies and record over them! You know what six movies average out to be good? The first six Star Trek movies!",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "observational"
+      ],
+      "setup": "Fry has six Jim Carrey movies ready",
+      "punchline": "He suggests recording over them with Star Trek \u2014 implying the Jim Carrey movies are so worthless they're better used as blank tape, but also that Star Trek movies are exactly six",
+      "craft_total": 6.93,
+      "impact_score": 6.67,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good joke for fans \u2014 the number six is doing double duty (Jim Carrey films worth replacing, exactly the number of Trek films). Slightly cheap because it's essentially just dunking on Jim Carrey without much twist, but the structural elegance of the number matching saves it."
+    },
+    {
+      "index": 7,
+      "text": "'Star Trek'? Shh! Those words are forbidden. / What words? Star Trek? / Shh! Shut your gills!",
+      "characters": [
+        "Bender",
+        "Fry"
+      ],
+      "joke_types": [
+        "running_gag",
+        "irony_sarcasm"
+      ],
+      "setup": "Someone says the forbidden words are 'Star Trek'",
+      "punchline": "Fry immediately repeats 'Star Trek' to ask what the forbidden words are \u2014 a classic recursive joke where the subject of the warning becomes the warning violation",
+      "craft_total": 6.91,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic comedy structure \u2014 the warning contains the thing being warned against. Fry's obliviousness is character-consistent. 'Shut your gills' as a futuristic exclamation adds a nice layer."
+    },
+    {
+      "index": 8,
+      "text": "Perhaps we could hear more about these forbidden words... From someone with a sexily seductive voice.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Court needs exposition about the Star Trek ban",
+      "punchline": "Zapp frames an evidentiary request as an opportunity to hear someone with a 'sexily seductive voice' \u2014 pure vanity dressed up as legal procedure",
+      "craft_total": 6.6,
+      "impact_score": 5.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional Zapp Brannigan character joke \u2014 he's essentially asking himself to speak. Not especially original but well integrated into the character's established vanity."
+    },
+    {
+      "index": 9,
+      "text": "You mean the vast migration of Star Wars fans? / No. That was the Star Wars Trek.",
       "characters": [
         "Zapp Brannigan",
         "Leela"
       ],
       "joke_types": [
         "wordplay_pun",
-        "misdirection"
+        "absurdist"
       ],
-      "setup": "Leela asks about 'Star Trek Wars'",
-      "punchline": "Zapp corrects her - that was the 'Star Wars Trek', implying multiple confusingly named conflicts",
-      "craft_total": 7.22,
-      "impact_score": 6.33,
-      "quotability": 8.0,
+      "setup": "Someone says 'Star Trek Wars' leading to confusion",
+      "punchline": "The clarification distinguishes 'Star Trek Wars' from 'Star Wars Trek' \u2014 two separately existing events, implying a future where both fandoms had violent conflicts that got their own names",
+      "craft_total": 7.93,
+      "impact_score": 8.17,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliant wordplay creating fictional historical events. The economy is perfect - maximum confusion in minimum words."
+      "explanation": "Excellent joke \u2014 extremely economical, gets a huge laugh from genre fans. The implication is that both Star Trek and Star Wars fandom escalated into wars so distinct they needed separate names. The reversal of the brand names is clever wordplay that rewards careful listening. Among the better crafted jokes in the episode."
     },
     {
-      "index": 6,
-      "text": "From a loose association of nerds with skin problems into a full-Blown religion.",
+      "index": 10,
+      "text": "And Scotty beamed them to the Klingon ship... Where they would be no tribble at all.",
       "characters": [
-        "Zapp Brannigan"
+        "Narrator"
       ],
       "joke_types": [
-        "observational",
-        "escalation"
+        "wordplay_pun",
+        "callback"
       ],
-      "setup": "Star Trek fandom evolved over centuries",
-      "punchline": "From nerds with skin problems to full religion - both the stereotype and the extreme escalation",
-      "craft_total": 6.2,
-      "impact_score": 5.83,
-      "quotability": 6.5,
+      "setup": "Historical narration of Star Trek fandom's religious phase",
+      "punchline": "'No tribble at all' \u2014 a pun on 'no trouble at all' using the Trek creature 'tribble,' delivered in the context of religious persecution",
+      "craft_total": 6.69,
+      "impact_score": 6.67,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Decent escalation joke playing on Trek fan stereotypes, though somewhat predictable."
+      "explanation": "Clean pun that will delight Trek fans \u2014 'tribble' substituting for 'trouble' is a natural fit. The dark context (religious persecution) under the light pun creates a nice tonal contrast."
     },
     {
-      "index": 7,
+      "index": 11,
       "text": "And so the Trekkies were executed in the manner most befitting virgins.",
       "characters": [
-        "Zapp Brannigan"
+        "Narrator"
       ],
       "joke_types": [
         "dark_subversive",
         "observational"
       ],
-      "setup": "World leaders were threatened by Trek movement power",
-      "punchline": "Dark implication about virgin sacrifice combined with Trek fan virgin stereotype",
-      "craft_total": 6.44,
-      "impact_score": 6.5,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark humor with good economy, though relies on stereotype. The historical parallel is clever."
-    },
-    {
-      "index": 8,
-      "text": "Along with that blooper reel where the door doesn't close all the way.",
-      "characters": [
-        "Zapp Brannigan"
-      ],
-      "joke_types": [
-        "meta_self_referential",
-        "observational"
-      ],
-      "setup": "Sacred texts dumped on forbidden planet",
-      "punchline": "Including the famous Trek blooper reel - treating production mistakes as equally sacred",
-      "craft_total": 7.33,
-      "impact_score": 7.67,
-      "quotability": 8.5,
+      "setup": "Narration of Trekkies being executed for their religious fandom",
+      "punchline": "'The manner most befitting virgins' \u2014 a brutal meta-joke implying virgins get executed differently (suggesting they were mocked even in death), with a dark nerd-culture dig",
+      "craft_total": 7.39,
+      "impact_score": 7.83,
+      "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Excellent meta-reference to actual Trek production issues. Shows deep knowledge while being funny to general audiences."
+      "explanation": "One of the sharpest lines in the episode. The euphemism 'manner most befitting virgins' is elegantly ambiguous \u2014 it could mean ritual sacrifice, volcano, or simply mockery \u2014 but the real joke is the casual equation of Trekkies and virginity as a cultural given. Delivered in straight narration, which maximizes the deadpan punch. High originality and economy."
     },
     {
-      "index": 9,
-      "text": "Another classic science-Fiction show cancelled before its time.",
+      "index": 12,
+      "text": "He's dead, Jim.",
       "characters": [
-        "Zapp Brannigan"
+        "Narrator"
+      ],
+      "joke_types": [
+        "callback",
+        "dark_subversive"
+      ],
+      "setup": "Trekkies are being executed",
+      "punchline": "Cut to someone being killed, punctuated with the iconic Star Trek catchphrase 'He's dead, Jim' \u2014 the show's famous line now literally applied",
+      "craft_total": 6.95,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Economy score is 10 \u2014 it's three words doing everything. The joke is essentially the application of a fictional catchphrase to a literal situation. Not highly original (it's pure fan service) but the deployment is perfect and the recognition laugh will be big."
+    },
+    {
+      "index": 13,
+      "text": "Along with that blooper reel where the door doesn't close all the way.",
+      "characters": [
+        "Narrator"
+      ],
+      "joke_types": [
+        "observational",
+        "meta_self_referential"
+      ],
+      "setup": "The sacred Star Trek texts \u2014 79 episodes and 6 movies \u2014 are being catalogued as dumped on Omega 3",
+      "punchline": "The list includes 'that blooper reel where the door doesn't close all the way' \u2014 a hyper-specific, loving jab at Trek's notoriously cheap production values",
+      "craft_total": 7.83,
+      "impact_score": 7.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Deeply specific, rewards Trekkie viewers. The joke treats a genuine production flaw as something so sacred it's preserved alongside the actual show. The specificity ('doesn't close all the way') is the key \u2014 it feels like an insider detail rather than a generic set jab."
+    },
+    {
+      "index": 14,
+      "text": "Another classic science-fiction show cancelled before its time.",
+      "characters": [
+        "Narrator"
       ],
       "joke_types": [
         "irony_sarcasm",
         "meta_self_referential"
       ],
-      "setup": "Star Trek was forever banned from human memory",
-      "punchline": "Calling it 'cancelled before its time' when it had 79 episodes and massive cultural impact",
-      "craft_total": 7.27,
-      "impact_score": 6.67,
+      "setup": "Star Trek has been banned and scoured from memory",
+      "punchline": "The narrator treats a totalitarian ban as equivalent to cancellation \u2014 with the meta-irony that Futurama itself was famously cancelled before its time",
+      "craft_total": 7.11,
+      "impact_score": 7.33,
       "quotability": 7.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Smart ironic commentary on Trek's actual longevity vs the 'cancelled too soon' narrative."
+      "explanation": "Self-aware meta-joke that works on two levels: Star Trek's actual cancellation history and Futurama's own cancellation (this episode aired during the original run's final season). The audience familiar with both shows gets a poignant extra layer."
     },
     {
-      "index": 10,
-      "text": "I've never heard of such a brutal and shocking injustice... That I cared so little about.",
+      "index": 15,
+      "text": "I've never heard of such a brutal and shocking injustice... That I cared so little about. Next witness!",
       "characters": [
         "Zapp Brannigan"
       ],
       "joke_types": [
-        "misdirection",
+        "deadpan_understatement",
         "character_comedy"
       ],
-      "setup": "Zapp seems moved by the tragic story",
-      "punchline": "Reveals complete indifference with perfect timing",
-      "craft_total": 7.73,
-      "impact_score": 7.17,
-      "quotability": 8.0,
+      "setup": "Zapp appears to be building to moral outrage about the Trek ban",
+      "punchline": "The sentence pivots mid-clause \u2014 'that I cared so little about' \u2014 deflating the setup completely. Then immediately 'Next witness!' to move on.",
+      "craft_total": 8.08,
+      "impact_score": 8.0,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Perfect misdirection with excellent structure. Pure Zapp - seeming empathetic then revealing selfishness."
+      "explanation": "Exceptional joke construction. The mid-sentence pivot is a classic misdirection technique but executed with unusual precision \u2014 'brutal and shocking injustice' creates maximum expectation before the clause reversal. Then 'Next witness!' closes the door on any comeback. Quotable, structurally tight, perfectly Zapp."
     },
     {
-      "index": 11,
-      "text": "She's all yours, buddy.",
+      "index": 16,
+      "text": "Please use the beeps. Oh. [Bender proceeds to testify in robot beeps]",
       "characters": [
+        "Zapp Brannigan",
         "Bender"
       ],
       "joke_types": [
-        "character_comedy",
-        "visual_gag"
+        "running_gag",
+        "absurdist"
       ],
-      "setup": "Bender called to testify and asked to take the stand",
-      "punchline": "Treats the witness stand like he's handing over a woman to another man",
-      "craft_total": 6.91,
-      "impact_score": 5.83,
-      "quotability": 6.5,
+      "setup": "Bender starts to speak normally while testifying",
+      "punchline": "Zapp reminds him to use the beep system \u2014 but Bender is a robot who actually can beep, making this suddenly literal. The joke is Bender complying by genuinely beeping his testimony.",
+      "craft_total": 7.23,
+      "impact_score": 7.0,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Classic Bender anthropomorphizing objects with his crude personality. Good character consistency."
+      "is_callback": 1,
+      "explanation": "Smart callback that inverts the earlier absurdity \u2014 the beep system that was comically applied to Fry (a human) becomes literally applicable to Bender (a robot), adding a layer. Bender's 'Oh.' of compliance is a great deadpan beat."
     },
     {
-      "index": 12,
+      "index": 17,
+      "text": "Mr. Nimoy! I came as soon as I heard what happened centuries ago.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "absurdist",
+        "character_comedy"
+      ],
+      "setup": "Fry rushes to Leonard Nimoy with urgency",
+      "punchline": "'As soon as I heard what happened centuries ago' \u2014 the temporal absurdity of rushing to address something 300 years old underlines Fry's obliviousness and the episode's comic premise",
+      "craft_total": 7.35,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Clean absurdist joke \u2014 the urgency ('I came as soon as I heard') collides with the timeframe ('centuries ago'). Captures Fry's earnestness perfectly."
+    },
+    {
+      "index": 18,
       "text": "You know, 1966? 79 episodes, about 30 good ones.",
       "characters": [
         "Fry"
       ],
       "joke_types": [
         "observational",
-        "meta_self_referential"
+        "dark_subversive"
       ],
-      "setup": "Nimoy claims not to remember Star Trek",
-      "punchline": "Fry's backhanded compliment about episode quality while trying to help",
+      "setup": "Nimoy claims no idea what Fry is talking about",
+      "punchline": "Fry casually drops 'about 30 good ones' \u2014 an honest but brutal assessment of Star Trek's quality ratio, particularly stinging because he's talking to Spock himself",
       "craft_total": 7.27,
-      "impact_score": 7.33,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Great meta-commentary on Trek quality while staying true to Fry's tactless character. Very quotable."
-    },
-    {
-      "index": 13,
-      "text": "Perhaps you're thinking of my one-Man show... About Vincent van Spock? I mean, van Gogh. Damn!",
-      "characters": [
-        "Nimoy"
-      ],
-      "joke_types": [
-        "wordplay_pun",
-        "character_comedy"
-      ],
-      "setup": "Nimoy trying to deflect from Star Trek references",
-      "punchline": "Accidentally creates 'Vincent van Spock' then catches himself",
-      "craft_total": 7.87,
-      "impact_score": 7.67,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Brilliant wordplay showing how Trek has infected Nimoy's psyche. The Freudian slip structure is perfect."
-    },
-    {
-      "index": 14,
-      "text": "But I just signed a six-Month lease on my apartment. I can't walk away from a commitment like that.",
-      "characters": [
-        "Nimoy"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "misdirection"
-      ],
-      "setup": "Emotional farewell as cast leaves Earth",
-      "punchline": "Nimoy stays for mundane lease obligations instead of friendship",
-      "craft_total": 7.51,
-      "impact_score": 7.17,
+      "impact_score": 7.0,
       "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect anticlimax - choosing practical concerns over dramatic gesture. Good misdirection structure."
+      "explanation": "'About 30 good ones' is a brilliantly casual critical dismissal \u2014 roughly 38% approval rate. Fry delivers it with total earnestness while trying to remind Nimoy of his own show. The unintentional insult makes it land harder."
     },
     {
-      "index": 15,
-      "text": "I'm literally angry with rage!",
+      "index": 19,
+      "text": "I've done too many things to remember one particular TV series... But if you want to discuss my books of poetry--",
       "characters": [
-        "Shatner"
+        "Leonard Nimoy"
       ],
       "joke_types": [
         "character_comedy",
-        "wordplay_pun"
-      ],
-      "setup": "Shatner expressing frustration about world turning back on them",
-      "punchline": "Redundant emphasis - 'literally angry with rage' is hilariously over-dramatic",
-      "craft_total": 6.8,
-      "impact_score": 6.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Shatner parody - the redundant dramatic emphasis is exactly his style of overacting."
-    },
-    {
-      "index": 16,
-      "text": "But it's set 800 years in the past.",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "observational",
         "irony_sarcasm"
       ],
-      "setup": "Fry says Star Trek gives people hope for the future",
-      "punchline": "Leela points out the logical flaw - it's actually set in their past",
-      "craft_total": 7.23,
-      "impact_score": 6.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "setup": "Fry tries to get Nimoy to engage with his Star Trek legacy",
+      "punchline": "Nimoy dismisses his most famous work as unmemorable and pivots to his poetry books \u2014 a real-life jab at Nimoy's actual published poetry career",
+      "craft_total": 7.45,
+      "impact_score": 7.17,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Smart sci-fi logic joke. Leela as voice of reason puncturing Fry's romantic speech with facts."
+      "explanation": "Nimoy is essentially playing a version of himself in denial. The reference to his real poetry books (he published 'I Am Not Spock' and 'I Am Spock' as well as poetry collections) is perfectly chosen as the thing he'd prefer to be remembered for. High character integration because it works only with Nimoy."
     },
     {
-      "index": 17,
-      "text": "'Cause it taught me so much. Like how you should accept people, whether they be black, white... Klingon, or even female.",
+      "index": 20,
+      "text": "Remember that episode where you got high on spores and smacked Kirk around? / No. Perhaps you're thinking of my one-man show... About Vincent van Spock? I mean, van Gogh. Damn!",
+      "characters": [
+        "Fry",
+        "Leonard Nimoy"
+      ],
+      "joke_types": [
+        "misdirection",
+        "character_comedy"
+      ],
+      "setup": "Fry asks if Nimoy remembers a specific Trek episode; Nimoy denies it and pivots to his one-man show",
+      "punchline": "Nimoy accidentally says 'Vincent van Spock' instead of 'Vincent van Gogh' \u2014 the very Spock persona he's trying to deny bleeds through involuntarily. 'Damn!' sells his frustration perfectly.",
+      "craft_total": 9.04,
+      "impact_score": 9.17,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The best joke in the episode and one of the finest in Futurama's run. The setup (Nimoy in denial about Trek) creates the expectation of a simple denial bit, but the payoff is a Freudian slip \u2014 'van Spock' \u2014 that perfectly dramatizes his suppressed identity. The self-correction and 'Damn!' complete it with emotional authenticity. Could only work with Nimoy, is completely character-specific, structurally airtight, and deeply quotable. Comparable to the highest-caliber jokes in the reference anchors."
+    },
+    {
+      "index": 21,
+      "text": "Uh. Jeez, don't get upset. I mean, okay, I outwitted you, but--",
       "characters": [
         "Fry"
       ],
       "joke_types": [
         "character_comedy",
-        "escalation"
+        "irony_sarcasm"
       ],
-      "setup": "Fry explaining Trek's important social messages about acceptance",
-      "punchline": "Lists 'female' last after aliens, revealing his priorities/prejudices",
-      "craft_total": 7.45,
-      "impact_score": 7.0,
-      "quotability": 7.0,
+      "setup": "Nimoy appears upset after being caught in his Spock slip",
+      "punchline": "Fry thinks Nimoy is upset about losing an argument, but Nimoy is actually upset about his old castmates having left Earth \u2014 Fry's self-congratulation ('I outwitted you') is completely tone-deaf",
+      "craft_total": 7.0,
+      "impact_score": 6.5,
+      "quotability": 6.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation revealing Fry's casual sexism even while praising acceptance. Character-consistent."
+      "explanation": "Fry's oblivious self-congratulation ('I outwitted you') is perfectly in-character \u2014 he genuinely thinks he won a trivia debate while missing the real emotional moment entirely."
     },
     {
-      "index": 18,
-      "text": "Forbidden, schmur-Schmidden. What are they gonna do, write a letter? I'm so scared! / I've lost control of the ship!",
+      "index": 22,
+      "text": "This planet doesn't appreciate us anymore, Leonard.",
       "characters": [
-        "Bender"
+        "Shatner"
       ],
       "joke_types": [
         "irony_sarcasm",
-        "escalation"
+        "character_comedy"
       ],
-      "setup": "Bender dismisses the danger of forbidden space mockingly",
-      "punchline": "Immediately loses control, proving his bravado wrong",
-      "craft_total": 6.94,
-      "impact_score": 6.33,
-      "quotability": 6.5,
+      "setup": "In flashback, Shatner tries to convince Nimoy to leave Earth",
+      "punchline": "The grandiose statement about a planet not appreciating them \u2014 delivered by Shatner with total sincerity \u2014 is both a joke about celebrity ego and a real-world commentary on how the Trek cast aged out of Hollywood",
+      "craft_total": 7.02,
+      "impact_score": 6.67,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Classic hubris-comeuppance structure with good timing. Bender's dismissive attitude gets immediate payoff."
+      "explanation": "Functional celebrity ego joke \u2014 Shatner speaking of 'this planet' not appreciating them is a delightfully grandiose framing for what is essentially a complaint about aging actors being forgotten."
     },
     {
-      "index": 19,
-      "text": "Oh, dip! / Dip, indeed.",
+      "index": 23,
+      "text": "Bill, you are and always shall be my friend.",
       "characters": [
-        "Fry",
-        "Nimoy"
+        "Leonard Nimoy"
       ],
       "joke_types": [
-        "character_comedy",
-        "deadpan_understatement"
+        "callback",
+        "character_comedy"
       ],
-      "setup": "Fry's mild exclamation at their crash",
-      "punchline": "Nimoy's overly formal agreement with the silly phrase",
-      "craft_total": 7.03,
-      "impact_score": 6.17,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
+      "setup": "Nimoy responds to Shatner's plea in this emotional flashback moment",
+      "punchline": "Nimoy delivers the iconic Spock farewell line from 'The Wrath of Khan' ('You have been and always shall be my friend') but personalized \u2014 'Bill' instead of 'Kirk' \u2014 making it simultaneously touching and a Trek reference",
+      "craft_total": 7.91,
+      "impact_score": 8.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Simple but effective contrast between Fry's casual speech and Nimoy's formal response to it."
+      "explanation": "The joke layers fiction and reality \u2014 Spock's famous movie line applied by Nimoy (the actor, not Spock) to Shatner (the actor, not Kirk). It's emotionally resonant while being knowingly comedic. The 'Bill' substitution does enormous work."
     },
     {
-      "index": 20,
-      "text": "I feel like hugging you. Well, I would, except you have no body. And we're both men.",
+      "index": 24,
+      "text": "But I just signed a six-month lease on my apartment. I can't walk away from a commitment like that.",
+      "characters": [
+        "Leonard Nimoy"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Nimoy and Shatner have had a profound, emotional exchange about leaving Earth forever",
+      "punchline": "Nimoy's reason for not going: a six-month apartment lease \u2014 the most mundane, banal reason imaginable to decline an interstellar voyage",
+      "craft_total": 8.18,
+      "impact_score": 8.5,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Beautiful escalation and deflation simultaneously. The scene has built to cosmic grandeur (the whole planet failing to appreciate them, the iconic farewell quote) and then Nimoy's reason for staying is an apartment lease. The 'commitment like that' treating a six-month lease with the same gravity as leaving humanity is superb deadpan understatement."
+    },
+    {
+      "index": 25,
+      "text": "Why did the world turn its back on our obvious greatness? I'm literally angry with rage!",
       "characters": [
         "Shatner"
       ],
       "joke_types": [
         "character_comedy",
-        "escalation"
+        "absurdist"
       ],
-      "setup": "Shatner wants to express affection for reunion",
-      "punchline": "Lists practical obstacle first, then reveals deeper hang-up about male affection",
-      "craft_total": 7.23,
+      "setup": "Shatner laments being forgotten by the world",
+      "punchline": "'I'm literally angry with rage!' \u2014 a Shatnerian redundancy (anger IS rage) delivered as if it's a meaningful intensifier, perfectly capturing his melodramatic character",
+      "craft_total": 7.91,
+      "impact_score": 8.0,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Literally angry with rage' is a perfect Shatner joke \u2014 the redundancy ('angry' + 'rage') delivered with utter conviction, combined with 'obvious greatness,' creates a portrait of unironic self-importance. Extremely quotable. Captures Shatner's particular brand of melodrama better than almost any other line in the episode."
+    },
+    {
+      "index": 26,
+      "text": "Like how you should accept people, whether they be black, white... Klingon, or even female.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "observational"
+      ],
+      "setup": "Fry explains why Star Trek matters \u2014 it taught him to accept all people",
+      "punchline": "'Or even female' \u2014 listed last as if women are the hardest group to accept, satirizing the show's actual progressive-but-limited 1960s feminism",
+      "craft_total": 7.95,
+      "impact_score": 8.0,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Sharp cultural satire. The joke mimics Trek's genuine progressive messaging ('black, white, Klingon') then undercuts it with 'or even female' \u2014 treating women as a further stretch than alien warriors. It's simultaneously a joke about Fry's limited worldview and a critique of 60s Trek's actual gender politics."
+    },
+    {
+      "index": 27,
+      "text": "When I didn't have any friends... It made me feel like maybe I did.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Fry explains why Star Trek matters, building toward an emotional point",
+      "punchline": "'It made me feel like maybe I did' \u2014 not 'I had friends' but the more pathetic and precise 'maybe I did' \u2014 the qualifier destroying any sentimentality while also being genuinely touching",
+      "craft_total": 8.19,
+      "impact_score": 7.83,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of Futurama's signature moves \u2014 genuine pathos wrapped in comedy. 'Maybe I did' is heartbreaking and funny simultaneously. It's more honest and therefore more devastating than 'it made me feel like I had friends.' This lands as both a laugh and an emotional gut punch. Extremely quotable, deeply character-specific to Fry."
+    },
+    {
+      "index": 28,
+      "text": "Well, that is touchingly pathetic. I guess I can't let you go alone.",
+      "characters": [
+        "Leonard Nimoy"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Fry has made an emotional appeal about Star Trek giving him imaginary friends",
+      "punchline": "'Touchingly pathetic' \u2014 an oxymoron that is both a compliment and an insult, capturing the joke perfectly. Nimoy validates the sentiment while also roasting it.",
+      "craft_total": 7.95,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "'Touchingly pathetic' is a beautifully compressed two-word joke \u2014 it validates Fry's emotion while completely acknowledging its absurdity. Economy is outstanding."
+    },
+    {
+      "index": 29,
+      "text": "Forbidden, schmur-Schmidden. What are they gonna do, write a letter? I'm so scared!",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Warning that they're entering forbidden space",
+      "punchline": "Bender dismisses it with 'schmur-schmidden' (a Yiddish-ism applied to 'forbidden') and the sarcastically terrified 'write a letter? I'm so scared!'",
+      "craft_total": 6.35,
+      "impact_score": 6.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "'Forbidden, schmur-schmidden' is a fun linguistic gag \u2014 applying the Yiddish dismissive prefix to a word it shouldn't go on. 'Write a letter?' is a dated irony (by 3000 standards, even more so) that works adequately."
+    },
+    {
+      "index": 30,
+      "text": "Oh, dip! / Dip, indeed.",
+      "characters": [
+        "Fry",
+        "Melllvar"
+      ],
+      "joke_types": [
+        "absurdist",
+        "deadpan_understatement"
+      ],
+      "setup": "Ship crash-lands on Omega 3 surrounded by Star Trek memorabilia",
+      "punchline": "Fry's casual 'Oh, dip!' (a mild futuristic expletive) is met by the all-powerful alien energy being with 'Dip, indeed' \u2014 the grandiosity of the being deflated by mirroring slang",
+      "craft_total": 7.9,
+      "impact_score": 7.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Two words of setup, two words of payoff. The humor comes entirely from the alien's choice to formally mirror Fry's casual slang \u2014 'Dip, indeed' sounds like an ancient being trying to sound grave while adopting colloquialism. Extremely economical."
+    },
+    {
+      "index": 31,
+      "text": "So many cardboard sets, so many memories.",
+      "characters": [
+        "Leonard Nimoy"
+      ],
+      "joke_types": [
+        "observational",
+        "character_comedy"
+      ],
+      "setup": "Nimoy sees all the Trek memorabilia and sets on Omega 3",
+      "punchline": "His nostalgic 'so many memories' is triggered by 'cardboard sets' \u2014 simultaneously sentimental and a dig at Trek's production budget",
+      "craft_total": 7.03,
       "impact_score": 6.5,
       "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation revealing masculine hang-ups. The practical then emotional obstacles create nice structure."
+      "explanation": "The juxtaposition of 'cardboard sets' (a real criticism of Trek's budget) with genuine nostalgia ('so many memories') creates a bittersweet joke that's also a loving dig at the show. Nimoy delivering this is the key."
     },
     {
-      "index": 21,
-      "text": "We did some musical reunion specials in the 2200s. But the guy who played Scotty had trouble yodeling. Ever since then, Welshie has been a welcome participant in our escapades.",
+      "index": 32,
+      "text": "I feel like hugging you. Well, I would, except you have no body. / And we're both men.",
+      "characters": [
+        "Shatner",
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Emotional reunion moment \u2014 Shatner wants to hug Fry",
+      "punchline": "Shatner first says he can't because Nimoy has 'no body' (he's a head in a jar) \u2014 which is the real obstacle \u2014 but then Fry adds 'and we're both men,' treating the gender thing as a comparable barrier",
+      "craft_total": 7.26,
+      "impact_score": 7.0,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Two-part joke \u2014 the first punchline (no body) is absurdist and original; Fry's addition (both men) is a mild-homophobia-of-the-era gag that's less interesting. The first part carries the joke."
+    },
+    {
+      "index": 33,
+      "text": "We did some musical reunion specials in the 2200s. But the guy who played Scotty had trouble yodeling.",
       "characters": [
         "Shatner"
       ],
@@ -410,174 +640,198 @@
         "absurdist",
         "character_comedy"
       ],
-      "setup": "Explaining how 'Welshie' joined the group",
-      "punchline": "Scotty actor was replaced for inability to yodel in musical specials",
-      "craft_total": 7.25,
-      "impact_score": 6.5,
+      "setup": "Introduction of 'Welshie,' who replaced the original Scotty actor",
+      "punchline": "The reason for replacing him: 'trouble yodeling' \u2014 an absurd skill requirement for a Star Trek musical special",
+      "craft_total": 7.74,
+      "impact_score": 7.67,
       "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Wonderfully absurd backstory. The idea of Trek musical specials requiring yodeling is perfectly ridiculous."
+      "explanation": "The joke is in the specificity of 'yodeling' \u2014 it's such a precise and random skill that its failure disqualifies someone from a Star Trek musical. The real-world resonance (James Doohan's actual death would have been recent for the original audience) adds a layer."
     },
     {
-      "index": 22,
-      "text": "Ven vee voke up, vee had these wah-Dies. / Now say 'nuclear wessels'! No!",
+      "index": 34,
+      "text": "When we woke up, we had bodies. Say it in Russian. / Ven vee voke up, vee had these wah-Dies. / Now say 'nuclear wessels'! / No!",
       "characters": [
-        "Chekov",
-        "Fry"
+        "Nichelle Nichols",
+        "Walter Koenig",
+        "George Takei"
       ],
       "joke_types": [
         "character_comedy",
-        "meta_self_referential"
+        "callback"
       ],
-      "setup": "Chekov explaining their situation with his accent",
-      "punchline": "Fry immediately wants him to say the famous Trek quote, Chekov refuses",
-      "craft_total": 6.97,
-      "impact_score": 6.83,
+      "setup": "Walter Koenig (Chekov) mentions they woke up with bodies",
+      "punchline": "'Say it in Russian' prompts Koenig to do his thick accent ('wah-Dies'); then 'nuclear wessels' \u2014 Chekov's famous mispronunciation from Star Trek IV \u2014 is demanded and firmly refused",
+      "craft_total": 7.94,
+      "impact_score": 8.33,
       "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Great meta-reference to famous Trek movie quote. Shows fan behavior and actor fatigue with catchphrases."
+      "explanation": "'Nuclear wessels' is a beloved fan reference (from Star Trek IV: The Voyage Home). Koenig's firm 'No!' is the punchline \u2014 he knows exactly what's being asked and has clearly been asked before. The 'No!' landing as a hard refusal from an actor tired of being reduced to a catchphrase is surprisingly sharp."
     },
     {
-      "index": 23,
-      "text": "Check out these abs. / Yowsa!",
+      "index": 35,
+      "text": "Check out these abs. / Yowsa! / But who's doing all this for you? / You know, we never thought about it. We're famous, we're used to this sort of treatment.",
       "characters": [
-        "Shatner",
-        "Fry"
+        "George Takei",
+        "Leela",
+        "Shatner"
       ],
       "joke_types": [
-        "visual_gag",
-        "character_comedy"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Shatner mentions they never age",
-      "punchline": "Shows off his abs, Fry's enthusiastic reaction",
-      "craft_total": 6.36,
-      "impact_score": 5.75,
-      "quotability": 5.0,
+      "setup": "The cast is living in paradise \u2014 eternal youth, provided for, never aging",
+      "punchline": "Shatner's reason for never asking who's behind their comfort: 'We're famous, we're used to this sort of treatment' \u2014 celebrity entitlement so deep they never questioned a magical alien planet catering to them",
+      "craft_total": 6.94,
+      "impact_score": 6.67,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Simple visual gag about aging Shatner having perfect abs. More setup for character vanity than strong comedy."
+      "explanation": "Celebrity entitlement as a joke vehicle works well here \u2014 Shatner's matter-of-fact acceptance that magical alien provision is just 'what happens to famous people' is both absurdist and a pointed celebrity dig."
     },
     {
-      "index": 24,
-      "text": "Welshie!",
+      "index": 36,
+      "text": "It is I! / Whoa! What a cheesy effect! / I'm not an effect!",
       "characters": [
-        "Everyone"
+        "Melllvar",
+        "Bender"
       ],
       "joke_types": [
-        "reaction_beat",
-        "visual_gag"
+        "meta_self_referential",
+        "character_comedy"
       ],
-      "setup": "Energy being demonstrates power by vaporizing someone",
-      "punchline": "Everyone's shocked reaction to losing 'Welshie'",
-      "craft_total": 6.62,
-      "impact_score": 6.17,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 1,
-      "explanation": "Simple shock reaction beat. The humor comes from the absurdity of the character name and quick elimination."
+      "setup": "Melllvar appears as an energy being with a dramatic entrance",
+      "punchline": "Bender immediately critiques the visual as 'cheesy' (a meta-joke about animation/special effects); Melllvar's offended 'I'm not an effect!' is the comedically wounded response",
+      "craft_total": 7.69,
+      "impact_score": 7.5,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Self-referential joke about production values \u2014 Bender calling Melllvar's appearance 'cheesy' is both a Futurama meta-comment and an echo of joke #13 (cardboard sets). Melllvar's wounded response humanizes the villain immediately and sets up his character perfectly."
     },
     {
-      "index": 25,
-      "text": "This court will now hear some very sensual testimony... From this court's ex-Lover, Turanga Leela. / Go **** yourself.",
+      "index": 37,
+      "text": "You doubt my power? I do! / Aye! / [Welshie is immediately killed]",
+      "characters": [
+        "Melllvar",
+        "Bender",
+        "Welshie"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "escalation"
+      ],
+      "setup": "Melllvar threatens to demonstrate his power; Bender immediately doubts him",
+      "punchline": "Welshie agrees ('Aye!') and is immediately obliterated \u2014 establishing Melllvar's lethality while also killing the most peripheral character (the made-up Scottish replacement)",
+      "craft_total": 7.82,
+      "impact_score": 7.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Fast, dark, perfectly structured. Welshie's 'Aye!' is a Scottish affirmative that fits the character (a Scotty replacement) and then he dies instantly. The joke is made funnier by Welshie being the least important, most recently introduced character \u2014 the show kills who it can afford to."
+    },
+    {
+      "index": 38,
+      "text": "This court will now hear some very sensual testimony... From this court's ex-lover, Turanga Leela. / Go **** yourself.",
       "characters": [
         "Zapp Brannigan",
         "Leela"
       ],
       "joke_types": [
         "character_comedy",
-        "setup_punchline"
+        "irony_sarcasm"
       ],
-      "setup": "Zapp introduces Leela as his ex-lover in court",
-      "punchline": "Leela's blunt, hostile response shuts him down immediately",
-      "craft_total": 7.18,
-      "impact_score": 7.0,
-      "quotability": 7.0,
-      "rewatch_bonus": 1,
+      "setup": "Zapp introduces Leela to testify with elaborate romantic framing",
+      "punchline": "Leela's response is bleeped out \u2014 presumably 'Go f*** yourself' \u2014 the hardest possible rejection, censored but perfectly clear",
+      "craft_total": 7.59,
+      "impact_score": 7.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect character dynamic - Zapp's inappropriate behavior met with Leela's no-nonsense response. Great timing."
+      "explanation": "The setup is elaborate (the framing, 'sensual testimony,' 'ex-lover') and the punchline is maximally terse and vulgar. The contrast between Zapp's self-delusion and Leela's contempt is the engine of their relationship comedy. The bleep makes it funnier by implying exactly what she said."
     },
     {
-      "index": 26,
-      "text": "All right, you gas, what's the deal?",
+      "index": 39,
+      "text": "Hey! A body! Buff, tan. Yeah, this is mine, all right.",
       "characters": [
         "Bender"
       ],
       "joke_types": [
         "character_comedy",
-        "deadpan_understatement"
+        "absurdist"
       ],
-      "setup": "Confronting powerful energy being who just demonstrated lethal powers",
-      "punchline": "Bender's casual, dismissive attitude toward cosmic threat",
-      "craft_total": 6.81,
-      "impact_score": 6.0,
-      "quotability": 7.0,
+      "setup": "Melllvar gives Bender a body as a demonstration of power",
+      "punchline": "Bender's immediate claim of ownership \u2014 'this is mine, all right' \u2014 treating a gifted human body like it's definitely his personal property based purely on aesthetics",
+      "craft_total": 7.16,
+      "impact_score": 6.67,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Pure Bender - treating a cosmic entity like an annoying stranger. Great economy and character consistency."
+      "explanation": "Bender's vanity and ownership instinct are perfectly expressed \u2014 of course he'd want a 'buff, tan' body, and of course he'd claim it on aesthetic grounds alone."
     },
     {
-      "index": 27,
-      "text": "I am Melllvar, Seer of the Tapes! Knower of the Episodes! Tremble before my encyclopedic knowledge of Star Trek!",
-      "characters": [
-        "Melllvar"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Powerful energy being reveals himself",
-      "punchline": "His ultimate power is... knowing a lot about Star Trek",
-      "craft_total": 7.42,
-      "impact_score": 7.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Great deflation of cosmic villain trope. The grandiose titles for mundane fan knowledge is perfect."
-    },
-    {
-      "index": 28,
-      "text": "Until time stops. / What? You can't do this!",
+      "index": 40,
+      "text": "Tremble before my encyclopedic knowledge of Star Trek! / Tremble? I laugh. Nobody knows more about Star Trek than me!",
       "characters": [
         "Melllvar",
         "Fry"
       ],
       "joke_types": [
-        "escalation",
-        "character_comedy"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Asking how long the convention will last",
-      "punchline": "Melllvar's casual 'until time stops' response",
-      "craft_total": 7.34,
-      "impact_score": 7.0,
-      "quotability": 7.5,
+      "setup": "Melllvar announces his Trek supremacy as a source of cosmic power",
+      "punchline": "Fry immediately challenges the all-powerful energy being over Star Trek trivia \u2014 not intimidated by the cosmic power, only by the claim to Trek knowledge",
+      "craft_total": 7.47,
+      "impact_score": 7.17,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Perfect escalation of the convention experience. The casual delivery of cosmic duration is great."
+      "explanation": "Fry's priorities are so completely Trek-focused that he doesn't register cosmic power as a threat \u2014 only the challenge to his fandom is a real provocation. Excellent character integration."
     },
     {
-      "index": 29,
-      "text": "Can people who hate Star Trek leave? Good question. No, you have to stay even longer! Oh!",
+      "index": 41,
+      "text": "Cool! A Star Trek convention!",
       "characters": [
-        "Amy",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Melllvar announces an elaborate schedule of forced events 'until time stops'",
+      "punchline": "Fry's reaction to being told they're trapped indefinitely at a Trek convention is unambiguous delight \u2014 completely missing the threat",
+      "craft_total": 7.58,
+      "impact_score": 7.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Pure Fry \u2014 his nerd joy at the situation is the joke. While others are horrified at being trapped, he's thrilled. Character integration is excellent."
+    },
+    {
+      "index": 42,
+      "text": "Can people who hate Star Trek leave? Good question. / No, you have to stay even longer! Oh!",
+      "characters": [
+        "Bender",
         "Melllvar"
       ],
       "joke_types": [
-        "misdirection",
-        "escalation"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Amy asks reasonable question about leaving",
-      "punchline": "Melllvar pretends to consider it then makes punishment worse",
-      "craft_total": 6.97,
-      "impact_score": 6.25,
-      "quotability": 6.0,
+      "setup": "Melllvar announces forced convention attendance",
+      "punchline": "Bender tries to opt out; Melllvar calls it 'a good question' before making the punishment worse \u2014 staying even longer",
+      "craft_total": 7.44,
+      "impact_score": 7.17,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good misdirection showing the villain's sadistic fan behavior"
+      "explanation": "The 'good question' before doubling down on the cruelty is a nice villain beat. Bender's 'Oh!' of despair works because it mirrors our reaction."
     },
     {
-      "index": 30,
+      "index": 43,
       "text": "Sign it to Melllvar. Melllvar has three L's. / I think I've done enough conventions to know how to spell Melllvar.",
       "characters": [
         "Melllvar",
@@ -587,214 +841,349 @@
         "character_comedy",
         "irony_sarcasm"
       ],
-      "setup": "Melllvar spelling out his name for autograph",
-      "punchline": "Shatner's sarcastic response about knowing how to spell the made-up alien name",
-      "craft_total": 7.28,
-      "impact_score": 6.67,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
+      "setup": "Melllvar asks Shatner for an autograph",
+      "punchline": "Shatner's convention-weary 'I think I've done enough conventions to know how to spell Melllvar' \u2014 treating an alien name he could never have encountered before as something he obviously knows from his extensive autograph experience",
+      "craft_total": 8.39,
+      "impact_score": 8.5,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good convention humor - the absurdity of being corrected on spelling an alien name by the alien himself."
+      "explanation": "One of the best jokes in the episode. Shatner's convention-fatigue applied to an impossible scenario (he's done enough conventions to know an alien name with three L's) captures celebrity exhaustion perfectly. The confidence is the joke \u2014 he speaks with total authority about something that can't possibly be based on prior experience. Highly quotable."
     },
     {
-      "index": 31,
-      "text": "I'm Slim Shady. Yes, I'm the real Shady. All you other Slim Shadys are just imitating. So won't the real Slim Shady please stand up? Please stand up? Please stand up? How can you do a spoken word version of a rap song?",
+      "index": 44,
+      "text": "I'm Slim Shady. Yes, I'm the real Shady. All you other Slim Shadys are just imitating. So won't the real Slim Shady please stand up? Please stand up? Please stand up?",
       "characters": [
-        "Shatner",
-        "Fry"
+        "Shatner"
       ],
       "joke_types": [
         "character_comedy",
         "meta_self_referential"
       ],
-      "setup": "Shatner performing Eminem in his spoken word style",
-      "punchline": "Fry questioning the fundamental contradiction of spoken word rap",
-      "craft_total": 7.5,
-      "impact_score": 7.17,
-      "quotability": 8.5,
+      "setup": "Melllvar's convention includes a Shatner spoken-word performance",
+      "punchline": "Shatner performs Eminem's 'The Real Slim Shady' in his signature dramatic spoken-word style \u2014 a real-world thing Shatner actually did (he covered pop songs on 'Has Been') applied here for maximum absurdity",
+      "craft_total": 8.02,
+      "impact_score": 8.5,
+      "quotability": 7.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Brilliant character integration - Shatner's famous spoken word albums meet modern rap. The logical contradiction is perfect."
+      "explanation": "Character integration is nearly perfect \u2014 Shatner's actual history of dramatic pop song spoken-word covers (which was well-known) makes this a real-world reference, not just a random joke. The timing in 2003 (Eminem was at peak cultural ubiquity) would have been particularly sharp."
     },
     {
-      "index": 32,
-      "text": "For 100 quatloos, who did the captain maroon on Ceti Alpha V? / Khan! / Uh, Khan? Correct!",
+      "index": 45,
+      "text": "How can you do a spoken word version of a rap song? / He found a way.",
+      "characters": [
+        "Nichelle Nichols",
+        "George Takei"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Shatner is performing his spoken-word Slim Shady",
+      "punchline": "Nichelle's exasperated question is answered with Takei's minimal, devastatingly resigned 'He found a way' \u2014 maximum defeat in three words",
+      "craft_total": 7.62,
+      "impact_score": 7.33,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'He found a way' is three words of perfect deadpan resignation. Takei's delivery (as voice actor) would be crucial, but even on the page it's excellent. The economy is about as high as it gets \u2014 the entire joke is those three words. Highly quotable, rewatch-worthy because you wait for it."
+    },
+    {
+      "index": 46,
+      "text": "For 100 quatloos, who did the captain maroon on Ceti Alpha V? / Khan! / Uh, Khan? / Correct! / My button has broken! The trivia contest has ended.",
       "characters": [
         "Melllvar",
         "Fry"
       ],
       "joke_types": [
         "character_comedy",
-        "meta_self_referential"
+        "absurdist"
       ],
-      "setup": "Trek trivia contest",
-      "punchline": "Fry answers correctly but with uncertainty, Melllvar seems surprised he got it right",
-      "craft_total": 6.92,
-      "impact_score": 6.5,
-      "quotability": 6.0,
+      "setup": "Trek trivia contest for quatloos (Trek currency)",
+      "punchline": "Fry wins, Melllvar panics and invents the reason 'my button has broken' to end the contest \u2014 transparently rigged to avoid Fry winning",
+      "craft_total": 7.67,
+      "impact_score": 7.83,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Decent trivia contest humor. The uncertainty in Fry's correct answer and Melllvar's surprise work well."
+      "explanation": "'My button has broken' is a brilliantly lame excuse \u2014 the all-powerful cosmic being resorts to the weakest possible justification when losing a trivia contest. Sets up the running Melllvar-as-petty-nerd characterization."
     },
     {
-      "index": 33,
+      "index": 47,
       "text": "You have my fan script? / I meant me! Melllvar's the ultimate fan! / Oh, I was confused because the scoreboard says something different.",
       "characters": [
         "Fry",
         "Melllvar"
       ],
       "joke_types": [
-        "setup_punchline",
-        "irony_sarcasm"
+        "irony_sarcasm",
+        "character_comedy"
       ],
-      "setup": "Confusion about who wrote the fan script",
-      "punchline": "Fry points out the scoreboard contradicts Melllvar's claim to ultimate fandom",
-      "craft_total": 6.79,
-      "impact_score": 6.17,
-      "quotability": 6.5,
+      "setup": "Melllvar announces they'll perform a fan script 'by the ultimate Trek fan'",
+      "punchline": "Fry thinks it's his script; Melllvar clarifies he meant himself; Fry points to the trivia scoreboard as evidence Melllvar is not the ultimate fan",
+      "craft_total": 7.44,
+      "impact_score": 7.0,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good deflation of Melllvar's ego. Fry using evidence against the supposed ultimate fan works well."
+      "is_callback": 1,
+      "explanation": "Good callback to the rigged contest \u2014 the scoreboard functioned as a punchline delivery mechanism planted two beats earlier. Fry's innocent 'I was confused because the scoreboard...' is perfectly calibrated deadpan."
     },
     {
-      "index": 34,
-      "text": "Usually on the show, someone would come up with a complicated plan... Then explain it with a simple analogy. / Hmm. If we can re-Route engine power through the primary weapons... And reconfigure them to Melllvar's frequency... That should overload his electro-Quantum structure. / Like putting too much air in a balloon! / Of course! It's so simple!",
+      "index": 48,
+      "text": "Now, I didn't make enough copies of the script... So George and Walter will have to share.",
       "characters": [
-        "Leela",
-        "Fry",
-        "Nimoy"
-      ],
-      "joke_types": [
-        "meta_self_referential",
-        "setup_punchline"
-      ],
-      "setup": "Leela describes Trek plot formula",
-      "punchline": "Fry immediately follows the formula perfectly, complete with balloon analogy",
-      "craft_total": 7.49,
-      "impact_score": 7.17,
-      "quotability": 8.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Excellent meta-commentary on Trek plot devices. The immediate execution of the formula after describing it is perfect structure."
-    },
-    {
-      "index": 35,
-      "text": "Of course! It's so simple!",
-      "characters": [
-        "Leela"
+        "Melllvar"
       ],
       "joke_types": [
         "character_comedy",
-        "irony_sarcasm"
+        "observational"
       ],
-      "setup": "Fry's nonsensical balloon analogy",
-      "punchline": "Leela pretending the useless analogy clarified everything",
-      "craft_total": 7.48,
-      "impact_score": 7.0,
-      "quotability": 6.0,
+      "setup": "Melllvar distributes fan scripts to the Trek cast",
+      "punchline": "The all-powerful cosmic being didn't make enough copies \u2014 the mundane fandom problem of under-prepared con organizers applied to an omnipotent alien",
+      "craft_total": 7.62,
+      "impact_score": 7.17,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good completion of the technobabble parody"
+      "explanation": "Consistent Melllvar characterization \u2014 the omnipotent being constrained by the same organizational failures as any fan convention coordinator. 'George and Walter will have to share' is delightfully mundane."
     },
     {
-      "index": 36,
+      "index": 49,
+      "text": "You probably don't want us to see you rehearsing, or it'll give away the ending. / That's right! The ending must not be ruined! / We'll go wait in the ship.",
+      "characters": [
+        "Leela",
+        "Melllvar",
+        "Crew"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Leela maneuvers to get the crew back to the ship during rehearsal",
+      "punchline": "Melllvar falls for the transparent trick \u2014 completely overriding his own cosmic suspicion because of the spoiler concern \u2014 a Con-goer's logic defeating a superbeing",
+      "craft_total": 7.31,
+      "impact_score": 6.83,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Melllvar's obsession with spoilers defeats his omniscience \u2014 a pointed and funny observation about fan behavior. The 'ending must not be ruined!' is Melllvar at his most recognizably fan-like."
+    },
+    {
+      "index": 50,
+      "text": "This is wrong. We shouldn't have abandoned them there. / I'm feeling pretty good about it.",
+      "characters": [
+        "Fry",
+        "Bender"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "deadpan_understatement"
+      ],
+      "setup": "Crew debates having left the Trek cast behind with the alien",
+      "punchline": "Bender's uncomplicated 'I'm feeling pretty good about it' \u2014 zero moral conflict, total comfort with abandonment",
+      "craft_total": 7.17,
+      "impact_score": 6.83,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic Bender \u2014 his moral compass operates exactly opposite to everyone else's. The economy is outstanding ('I'm feeling pretty good about it' is eight words doing perfect character work). Not the most original Bender joke but reliably effective."
+    },
+    {
+      "index": 51,
+      "text": "Usually on the show, someone would come up with a complicated plan... Then explain it with a simple analogy. / Hmm. If we can re-route engine power through the primary weapons... And reconfigure them to Melllvar's frequency... That should overload his electro-quantum structure. / Like putting too much air in a balloon! / Of course! It's so simple!",
+      "characters": [
+        "Fry",
+        "Leela"
+      ],
+      "joke_types": [
+        "meta_self_referential",
+        "irony_sarcasm"
+      ],
+      "setup": "The crew needs a plan; Fry notes a Trek storytelling convention",
+      "punchline": "The crew immediately enacts the exact convention Fry described \u2014 Leela gives a tech explanation, Fry gives the balloon analogy, Leela celebrates its simplicity. The joke is that they've narrated their own plot beat.",
+      "craft_total": 7.12,
+      "impact_score": 7.17,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Brilliant meta-structural joke. Fry describes the narrative template, and the characters immediately execute it step by step \u2014 making the audience complicit in recognizing the formula. The balloon analogy specifically is perfect because it's simultaneously an absurd oversimplification of the tech-plan AND exactly the kind of simple analogy Trek actually uses. Among the best-constructed jokes in the episode."
+    },
+    {
+      "index": 52,
       "text": "Alas, my ship, whom I love like a woman, is disabled.",
       "characters": [
         "Shatner"
       ],
       "joke_types": [
         "character_comedy",
-        "absurdist"
+        "irony_sarcasm"
       ],
-      "setup": "Explaining their ship problems",
-      "punchline": "Shatner's romantic relationship with his ship, including proper pronoun usage",
-      "craft_total": 7.07,
-      "impact_score": 6.5,
+      "setup": "In the fan script, the captain laments the disabled ship",
+      "punchline": "Kirk/Shatner's famous emotional connection to the Enterprise is rendered here as 'whom I love like a woman' \u2014 simultaneously a Shatner parody and a Kirk parody",
+      "craft_total": 7.5,
+      "impact_score": 7.0,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good Shatner character work. The grammatical care with 'whom' while expressing ship love is nicely absurd."
+      "explanation": "Clean character joke \u2014 Kirk's famous ship-devotion condensed to 'whom I love like a woman.' The 'alas' adds extra theatrical flourish. Works because it's genuinely representative of the character being parodied."
     },
     {
-      "index": 37,
-      "text": "Captain, I wope he will welp our vessel. / Wessel!",
+      "index": 53,
+      "text": "Oh, Lord. / Fascinating, captain, and logical too.",
       "characters": [
-        "Chekov",
-        "Shatner"
+        "Leonard Nimoy"
       ],
       "joke_types": [
         "character_comedy",
-        "callback"
+        "irony_sarcasm"
       ],
-      "setup": "Chekov speaking in character with accent",
-      "punchline": "Shatner correcting his pronunciation, callback to nuclear vessels",
-      "craft_total": 6.36,
-      "impact_score": 5.67,
-      "quotability": 6.5,
-      "rewatch_bonus": 1,
-      "is_callback": 1,
-      "explanation": "Decent callback to the earlier Chekov accent joke. The correction creates continuity with his speech patterns."
-    },
-    {
-      "index": 38,
-      "text": "When I directed Star Trek IV, I got a magnificent performance... Out of Bill because I respected him. And when I directed Star Trek V, I got a magnificent performance out of me... Because I respected me so much!",
-      "characters": [
-        "Shatner"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Shatner giving directing advice about respecting actors",
-      "punchline": "Reveals his ultimate respect is for himself, explaining his own great performance",
-      "craft_total": 7.56,
-      "impact_score": 7.17,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect Shatner ego moment. The escalation from respecting others to ultimate self-respect is brilliantly executed."
-    },
-    {
-      "index": 39,
-      "text": "Okay! I'm done re-ca-foobelling the energy motron, or whatever!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "absurdist",
-        "character_comedy"
-      ],
-      "setup": "Technical work on the ship",
-      "punchline": "Bender's made-up technobabble showing he doesn't understand/care",
-      "craft_total": 7.25,
-      "impact_score": 6.5,
+      "setup": "Nimoy is being made to perform the fan script; Shatner says something terrible",
+      "punchline": "Nimoy breaks character with 'Oh, Lord' (genuine exasperation) then immediately shifts to Spock mode with 'Fascinating, captain, and logical too' \u2014 the character bleed is the joke",
+      "craft_total": 7.43,
+      "impact_score": 7.0,
       "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great Bender moment showing his laziness and fake technical knowledge"
+      "explanation": "Two-beat joke: Nimoy as himself ('Oh, Lord') vs. Nimoy as Spock ('Fascinating, captain'). The transition between genuine exasperation and professional performance captures the actor's relationship to the role. The 'and logical too' addition suggests the fan script has Spock being even more Spock-like than normal."
     },
     {
-      "index": 40,
-      "text": "My, what a handsome energy creature you are! I love you. / Hey, you wrote it!",
+      "index": 54,
+      "text": "Captain, I wope he will welp our vessel. / Wessel!",
       "characters": [
-        "Shatner",
-        "Fry"
+        "Walter Koenig",
+        "Shatner"
       ],
       "joke_types": [
-        "meta_self_referential",
+        "running_gag",
         "character_comedy"
       ],
-      "setup": "Shatner delivering awkward fan script line to Melllvar",
-      "punchline": "Fry pointing out that Melllvar wrote his own love scene",
-      "craft_total": 7.25,
-      "impact_score": 6.33,
+      "setup": "Chekov delivers a line in the fan script",
+      "punchline": "Koenig says 'wessel' instead of 'vessel' (his famous accent), but then Shatner as Kirk corrects him in-character with 'Wessel!' \u2014 treating the error as a direction",
+      "craft_total": 7.55,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "A callback to the 'nuclear wessels' gag that pays off differently \u2014 Shatner correcting Koenig with the very mispronunciation he's correcting is a tight piece of absurdist recursion."
+    },
+    {
+      "index": 55,
+      "text": "You're not acting hard enough!",
+      "characters": [
+        "Melllvar"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Melllvar directs the cast through the fan script",
+      "punchline": "The note 'you're not acting hard enough' \u2014 the worst, least specific director's note imaginable, from a fan with no directing experience",
+      "craft_total": 8.31,
+      "impact_score": 8.25,
+      "quotability": 7.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Perfect distillation of bad fandom director energy. 'Act harder' as a note is both a real amateur director clich\u00e9 and a specifically Melllvar piece of feedback \u2014 he wants maximum Trek intensity without being able to articulate it. Extremely economical."
+    },
+    {
+      "index": 56,
+      "text": "Captain, I wope he will welp our vessel. / Wessel!",
+      "characters": [
+        "Chekov/Walter Koenig",
+        "Shatner"
+      ],
+      "joke_types": [
+        "running_gag",
+        "character_comedy"
+      ],
+      "setup": "Chekov delivers a line using his Russian accent",
+      "punchline": "Shatner cuts in with 'Wessel!' \u2014 a callback to Chekov's earlier refusal to say 'nuclear wessels,' now Shatner demands it as a correction/catchphrase-prompt",
+      "craft_total": 7.13,
+      "impact_score": 7.0,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "A callback to the 'nuclear wessels' gag \u2014 now Shatner is so conditioned by convention demands that he automatically corrects Chekov's pronunciation to reinforce the catchphrase. Works as running gag."
+    },
+    {
+      "index": 57,
+      "text": "Melllvar, you have to respect your actors. When I directed Star Trek IV, I got a magnificent performance out of Bill because I respected him. And when I directed Star Trek V, I got a magnificent performance out of me... Because I respected me so much!",
+      "characters": [
+        "Shatner"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Shatner lectures Melllvar on director-actor respect using his Trek films as examples",
+      "punchline": "Star Trek V \u2014 directed by and starring Shatner \u2014 was notoriously terrible. Getting 'a magnificent performance out of me because I respected me so much' is a self-congratulatory account of one of cinema's most criticized vanity projects",
+      "craft_total": 7.92,
+      "impact_score": 7.67,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the best jokes of the episode, possibly the series. The structure is perfect: the parallel construction ('I respected him' / 'I respected me so much') builds naturally, and the pivot to Star Trek V \u2014 which everyone knows was a Shatner-directed disaster \u2014 as evidence of his directing skill is an exquisitely calibrated piece of self-roast comedy. Shatner playing a delusionally self-congratulatory version of himself about his worst professional moment is exceptional character integration. The 'so much' intensifier on self-respect is the perfect cap."
+    },
+    {
+      "index": 58,
+      "text": "Okay! I'm done re-ca-foobelling the energy motron, or whatever!",
+      "characters": [
+        "Scotty/Welshie replacement actor"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "In the fan script, the engineer character completes a technical task",
+      "punchline": "'Or whatever!' \u2014 the fan script's technical dialogue is so meaningless that even the character delivering it can't take it seriously. The made-up tech words dissolve into 'or whatever.'",
+      "craft_total": 7.44,
+      "impact_score": 7.17,
       "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good meta-humor about fan fiction self-insertion. The awkwardness of the scene plus Fry's observation works well."
+      "explanation": "Good meta-commentary on Trek technobabble \u2014 the 're-ca-foobelling the energy motron' is pitch-perfect nonsense dialogue, and 'or whatever' breaks the fourth wall of the fan script by acknowledging it's all meaningless jargon."
     },
     {
-      "index": 41,
+      "index": 59,
+      "text": "My, what a handsome energy creature you are! I love you.",
+      "characters": [
+        "Shatner"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "In the fan script, Kirk encounters Melllvar's character",
+      "punchline": "Kirk immediately falls in love with the alien \u2014 a perfectly calibrated parody of Kirk's famous alien-romance tendencies, but also a joke about fan fiction's wish-fulfillment nature",
+      "craft_total": 7.87,
+      "impact_score": 7.67,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Kirk's romantic impulsiveness parodied through the lens of a fan fiction where the fan writes himself as the love interest. 'I love you' delivered immediately after 'handsome energy creature' is gloriously fast."
+    },
+    {
+      "index": 60,
+      "text": "Hey, you wrote it!",
+      "characters": [
+        "Shatner"
+      ],
+      "joke_types": [
+        "reaction_beat",
+        "irony_sarcasm"
+      ],
+      "setup": "Melllvar appears uncomfortable or disturbed by Kirk's declaration of love",
+      "punchline": "Shatner points out that Melllvar wrote this romantic scenario himself \u2014 deflecting any awkwardness back to the author",
+      "craft_total": 7.73,
+      "impact_score": 7.5,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Four-word perfect comeback. The joke is that Melllvar wrote a romantic scenario for himself and is now embarrassed by it when performed \u2014 Shatner cuts right through the awkwardness. Economy is nearly a 10."
+    },
+    {
+      "index": 61,
       "text": "It's not working! He's drawing strength from our weapons! / Like a balloon, and something bad happens!",
       "characters": [
         "Leela",
@@ -802,390 +1191,577 @@
       ],
       "joke_types": [
         "callback",
-        "escalation"
+        "meta_self_referential"
       ],
-      "setup": "Plan failing, need new analogy",
-      "punchline": "Fry can't complete the balloon analogy properly under pressure",
-      "craft_total": 7.28,
-      "impact_score": 6.83,
-      "quotability": 7.5,
+      "setup": "The plan to overload Melllvar with weapons is failing",
+      "punchline": "Fry's 'like a balloon' callback \u2014 but this time it fails because the analogy was too simple, and Fry can only add 'and something bad happens' as the completion",
+      "craft_total": 8.15,
+      "impact_score": 8.17,
+      "quotability": 8.0,
       "rewatch_bonus": 1,
       "is_callback": 1,
-      "explanation": "Great callback showing Fry breaking down under pressure. The incomplete analogy is perfect character work."
+      "explanation": "Beautiful callback that inverts the earlier joke \u2014 the plan fails and Fry's analogy deteriorates to 'and something bad happens,' which is the realization that his metaphors are useless. The structure echoes the earlier joke exactly but with the punchline being the failure of analogy itself. Extremely well-crafted."
     },
     {
-      "index": 42,
-      "text": "Yeah! In the third season, I kissed Shatner.",
+      "index": 62,
+      "text": "Yep. / So how's rehearsal going? / Lousy. Here I've been admiring a bunch of actors while you, a crew of genuine space heroes, risked your lives to save them.",
       "characters": [
-        "Nichols"
+        "Shatner",
+        "Planet Express Crew"
       ],
       "joke_types": [
-        "meta_self_referential",
+        "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Cast defending their heroic actions",
-      "punchline": "Nichols cites the famous interracial kiss as her heroic act",
-      "craft_total": 7.25,
-      "impact_score": 6.83,
-      "quotability": 7.0,
+      "setup": "The battle with Melllvar has failed; Shatner surveys the situation",
+      "punchline": "Shatner admits he was watching actors while real heroes did the work \u2014 a moment of self-awareness that's undercut by the implicit absurdity of 'genuine space heroes' vs celebrities",
+      "craft_total": 6.2,
+      "impact_score": 5.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional scene-transition joke. Shatner's 'genuine space heroes' vs actors distinction works in context but doesn't have exceptional construction."
+    },
+    {
+      "index": 63,
+      "text": "Hey, we've done heroic things too. / Yeah! In the third season, I kissed Shatner.",
+      "characters": [
+        "Nichelle Nichols"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Comparison between the actual heroes (Planet Express crew) and the Trek actors",
+      "punchline": "'I kissed Shatner' \u2014 listed as a heroic deed, referring to the famous interracial kiss in Trek (one of TV's first), but delivered here as if it were a dangerous physical act",
+      "craft_total": 8.29,
+      "impact_score": 8.17,
+      "quotability": 8.5,
       "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Smart reference to Trek's groundbreaking TV moment. Treating the kiss as a heroic act has nice historical weight."
+      "explanation": "One of the sharpest character-specific jokes in the episode. Only Nichelle Nichols (Uhura) can deliver this \u2014 the famous Kirk/Uhura kiss being listed as a heroic deed is simultaneously a real historical reference (it was considered controversial/brave in 1968) and a joke about Shatner's character/reputation being 'a challenge to kiss.' Character integration is nearly perfect."
     },
     {
-      "index": 43,
-      "text": "Great list, except you forgot episode 66!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Melllvar listing episodes with combat to the death",
-      "punchline": "Fry one-upping him on Trek knowledge during mortal peril",
-      "craft_total": 6.94,
-      "impact_score": 6.17,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect Fry moment - can't resist showing off knowledge even when about to die. Good character priority humor."
-    },
-    {
-      "index": 44,
-      "text": "Great list, except you forgot episode 66!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Melllvar lists episodes with combat",
-      "punchline": "Fry corrects the ultimate fan's incomplete list",
-      "craft_total": 7.04,
-      "impact_score": 6.0,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Shows Fry's deep fan knowledge competing with villain"
-    },
-    {
-      "index": 45,
-      "text": "Can we get on with this? My foot's getting tired.",
-      "characters": [
-        "Leela"
-      ],
-      "joke_types": [
-        "deadpan_understatement",
-        "character_comedy"
-      ],
-      "setup": "Battle to the death being set up dramatically",
-      "punchline": "Leela's mundane complaint about standing around",
-      "craft_total": 7.11,
-      "impact_score": 6.17,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good deflation of dramatic tension. Leela's practical concern about comfort during mortal combat is perfect."
-    },
-    {
-      "index": 46,
-      "text": "You mean Doohan? / Whoever it was, I did it like this. / Ow! My foot's cold.",
-      "characters": [
-        "Nimoy",
-        "Shatner",
-        "Nimoy"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "physical_slapstick"
-      ],
-      "setup": "Shatner remembering throwing his shoe at enemy",
-      "punchline": "Throws shoe at Nimoy, who complains about cold foot",
-      "craft_total": 6.64,
-      "impact_score": 6.17,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Simple slapstick with mundane complaint. The confusion about Doohan adds character detail."
-    },
-    {
-      "index": 47,
-      "text": "And we can use this machine gun to shoot them! / Yee-Haa!",
-      "characters": [
-        "Bender"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Making primitive weapons from nature",
-      "punchline": "Bender finds a machine gun, gets excited about violence",
-      "craft_total": 7.6,
-      "impact_score": 7.33,
-      "quotability": 6.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good escalation from primitive to modern weapons. Bender's enthusiasm for violence is character-appropriate."
-    },
-    {
-      "index": 48,
-      "text": "Just because I'm of Japanese ancestry, you assume I know karate. Have I ever led you to believe I have studied karate? / Well, no. But you never talk about yourself. / Maybe if you showed a little interest.",
-      "characters": [
-        "Sulu",
-        "Kirk",
-        "Sulu"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Sulu being asked to use karate",
-      "punchline": "Reveals hurt feelings about lack of personal interest from crewmates",
-      "craft_total": 7.23,
-      "impact_score": 6.83,
-      "quotability": 7.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Excellent character moment. Addresses stereotyping while revealing deeper emotional issues. Great escalation from offense to hurt."
-    },
-    {
-      "index": 49,
-      "text": "Just because I'm of Japanese ancestry, you assume I know karate. Have I ever led you to believe I have studied karate?",
-      "characters": [
-        "Takei"
-      ],
-      "joke_types": [
-        "observational",
-        "character_comedy"
-      ],
-      "setup": "Asked to use karate in the fight",
-      "punchline": "Takei calls out racial stereotyping",
-      "craft_total": 7.38,
-      "impact_score": 6.75,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Good social commentary delivered through character moment"
-    },
-    {
-      "index": 50,
-      "text": "There's no right way to hit a woman. Then do it the wrong way. Fine.",
+      "index": 64,
+      "text": "Keep them and let us go? / No! To determine who is more worthy of my fanatical devotion... I shall pit you against each other in armed combat... To the death!",
       "characters": [
         "Fry",
-        "Bender"
-      ],
-      "joke_types": [
-        "dark_subversive",
-        "misdirection"
-      ],
-      "setup": "Moral dilemma about fighting women",
-      "punchline": "Bender's amoral solution, Fry's reluctant agreement",
-      "craft_total": 7.45,
-      "impact_score": 6.75,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Dark humor with good character contrast between moral Fry and amoral Bender"
-    },
-    {
-      "index": 51,
-      "text": "There's no right way to hit a woman. / Then do it the wrong way. / Fine.",
-      "characters": [
-        "Fry",
-        "Leela"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "misdirection"
-      ],
-      "setup": "Fry's moral dilemma about fighting Leela",
-      "punchline": "Leela's practical solution using his own logic against him",
-      "craft_total": 7.64,
-      "impact_score": 7.17,
-      "quotability": 8.0,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Brilliant logical trap. Leela using Fry's own moral reasoning to get what she wants is perfect character work."
-    },
-    {
-      "index": 52,
-      "text": "Melllvar! Dinnertime! / But, Mom, I'm playing with my collectibles! / Now!",
-      "characters": [
-        "Melllvar's Mom",
         "Melllvar"
       ],
       "joke_types": [
-        "misdirection",
+        "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Powerful cosmic being in midst of battle",
-      "punchline": "Called to dinner by his mother like a child",
-      "craft_total": 8.35,
-      "impact_score": 8.67,
-      "quotability": 8.0,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Perfect deflation of cosmic villain. The domestic reality cutting through epic battle is brilliantly structured."
-    },
-    {
-      "index": 53,
-      "text": "He's not a child! He's 34!",
-      "characters": [
-        "Nimoy"
-      ],
-      "joke_types": [
-        "escalation",
-        "character_comedy"
-      ],
-      "setup": "Everyone thinking Melllvar is just a child",
-      "punchline": "He's actually a 34-year-old living with his parents",
-      "craft_total": 7.05,
-      "impact_score": 6.67,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Great escalation making the situation more pathetic. Adult fan living with parents is perfectly cringe."
-    },
-    {
-      "index": 54,
-      "text": "We're too heavy! You guys need to lose some weight, fast!",
-      "characters": [
-        "Fry"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "cringe_discomfort"
-      ],
-      "setup": "Ship struggling to escape",
-      "punchline": "Fry tells the elderly actors they need to lose weight",
-      "craft_total": 6.83,
-      "impact_score": 6.25,
-      "quotability": 5.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Awkward moment playing on age/weight sensitivity"
-    },
-    {
-      "index": 55,
-      "text": "Look, Leonard, we're light enough to keep the tapes! Isn't that great? / I'm living in a gefilte-Fish jar.",
-      "characters": [
-        "Shatner",
-        "Nimoy"
-      ],
-      "joke_types": [
-        "visual_gag",
-        "deadpan_understatement"
-      ],
-      "setup": "Successfully escaping with the tapes",
-      "punchline": "Nimoy's underwhelmed response about his cramped conditions",
-      "craft_total": 7.22,
-      "impact_score": 6.67,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Great visual comedy with perfect deadpan delivery. The specific food reference adds cultural flavor."
-    },
-    {
-      "index": 56,
-      "text": "Yes! In mint condition, and you made me take it out of the package!",
-      "characters": [
-        "Melllvar"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Melllvar pursuing them in spaceship",
-      "punchline": "He's upset about removing collectible from packaging",
-      "craft_total": 6.93,
-      "impact_score": 6.17,
-      "quotability": 7.5,
-      "rewatch_bonus": 0,
-      "is_callback": 0,
-      "explanation": "Perfect collector mentality humor. Even in cosmic battle, he's worried about collectible value."
-    },
-    {
-      "index": 57,
-      "text": "Thanks a lot, Takei. Now everybody knows!",
-      "characters": [
-        "Shatner"
-      ],
-      "joke_types": [
-        "meta_self_referential",
-        "character_comedy"
-      ],
-      "setup": "Self-destruct sequence being explained",
-      "punchline": "Shatner breaking character to complain about Takei revealing the code",
-      "craft_total": 7.27,
-      "impact_score": 6.5,
-      "quotability": 7.5,
-      "rewatch_bonus": 1,
-      "is_callback": 0,
-      "explanation": "Great meta moment about revealing plot devices. The actor break from character is perfectly timed."
-    },
-    {
-      "index": 58,
-      "text": "Not just an actor, but a well-Rounded person... With my own friends and credit cards and keys.",
-      "characters": [
-        "Koenig"
-      ],
-      "joke_types": [
-        "character_comedy",
-        "escalation"
-      ],
-      "setup": "Defending his post-Trek career",
-      "punchline": "Lists basic adult accomplishments as major achievements",
-      "craft_total": 7.55,
+      "setup": "Melllvar announces a battle to the death",
+      "punchline": "Fry's hopeful 'Keep them and let us go?' is a completely reasonable solution that Melllvar rejects \u2014 establishing that Melllvar's choice of combat is not the most logical option and that Fry would happily sacrifice the Trek actors",
+      "craft_total": 7.56,
       "impact_score": 7.5,
-      "quotability": 7.0,
+      "quotability": 6.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Great escalation showing how basic adult milestones become achievements for actors. The specificity is perfect."
+      "explanation": "Fry's pragmatic 'Keep them and let us go?' undercuts the dramatic battle announcement perfectly \u2014 he'd completely accept that deal. Shows Fry's limited hero instincts."
     },
     {
-      "index": 59,
-      "text": "Not just an actor, but a well-rounded person... With my own friends and credit cards and keys.",
+      "index": 65,
+      "text": "Where'd you get an idiotic idea like that? / Episodes 19, 46, 56 and 77.",
       "characters": [
-        "Koenig"
+        "Shatner",
+        "Melllvar"
       ],
       "joke_types": [
         "character_comedy",
         "observational"
       ],
-      "setup": "Fry praising Koenig's post-Trek success",
-      "punchline": "Koenig's pathetically basic list of adult accomplishments",
-      "craft_total": 7.59,
+      "setup": "Shatner asks where Melllvar got the idea for armed combat to the death",
+      "punchline": "Melllvar cites specific episode numbers \u2014 demonstrating encyclopedic Trek knowledge applied to violence planning",
+      "craft_total": 8.3,
+      "impact_score": 8.33,
+      "quotability": 7.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Melllvar's episode citations for his plan is a brilliant joke about how intensely fans internalize shows. The comedy comes from the cataloguing \u2014 treating fan knowledge as a manual for real violence. The specificity of the episode numbers elevates this significantly above a generic 'I saw it on TV' joke."
+    },
+    {
+      "index": 66,
+      "text": "Great list, except you forgot episode 66! / I was getting to that one!",
+      "characters": [
+        "Fry",
+        "Melllvar"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Melllvar lists episodes that inspired his battle plan",
+      "punchline": "Fry critiques the list \u2014 not the violent plan, but the incomplete episode citation \u2014 and Melllvar gets defensive",
+      "craft_total": 7.92,
+      "impact_score": 7.83,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect comedy beat immediately following joke #63. Fry's priorities are so completely Trek-focused that he ignores the deadly violence announcement and argues about the episode list instead. Melllvar getting defensive ('I was getting to that one!') humanizes the villain while also making him petty. The two-joke sequence together is excellent \u2014 two nerd combatants debating citations while a battle-to-the-death looms."
+    },
+    {
+      "index": 67,
+      "text": "So Melllvar ordered a battle to the death. I assume no one survived.",
+      "characters": [
+        "Zapp Brannigan"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "irony_sarcasm"
+      ],
+      "setup": "Zapp is hearing testimony about the battle",
+      "punchline": "Zapp assumes no one survived \u2014 which would make the testimony impossible \u2014 demonstrating his complete indifference to logical consistency",
+      "craft_total": 7.08,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Zapp's casual assumption of total death while listening to testimony from someone clearly alive is a clean absurdist beat. His complete lack of interest in the logical contradiction is pure character."
+    },
+    {
+      "index": 68,
+      "text": "Can we get on with this? My foot's getting tired.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Combat is about to begin; Fry is in a battle pose",
+      "punchline": "Fry's complaint about combat delay is about his foot being tired from posing \u2014 anti-heroic and extremely petty given the stakes",
+      "craft_total": 7.27,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "The juxtaposition of 'battle to the death' and 'my foot's getting tired from standing here' is the joke. Fry's complaint is anti-dramatic and perfectly in character \u2014 he's more bothered by foot fatigue than imminent death."
+    },
+    {
+      "index": 69,
+      "text": "Wasn't there an episode where I threw my shoe at the enemy? / You mean Doohan? / Whoever it was, I did it like this. / Ow! My foot's cold.",
+      "characters": [
+        "Shatner",
+        "Leonard Nimoy"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "dark_subversive"
+      ],
+      "setup": "In the fight, Shatner tries to remember a battle tactic from Trek",
+      "punchline": "Nimoy's answer to 'who did I throw my shoe at?' is 'You mean Doohan?' \u2014 implying Shatner threw a shoe at his co-star Jimmy Doohan in reality. Then Shatner throws his shoe and loses it.",
+      "craft_total": 8.39,
+      "impact_score": 8.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Exceptional joke. The setup references Shatner's in-character actions, but Nimoy's response 'You mean Doohan?' implies it was a REAL shoe thrown at a REAL castmate \u2014 weaponizing the famous real-world tensions among the Trek cast. Then Shatner loses his shoe and complains his foot is cold, deflating any dramatic moment. Could only work with Shatner and Nimoy as characters."
+    },
+    {
+      "index": 70,
+      "text": "There, we can make these into spears. We can tie caterpillars together to make bowstrings for bows and arrows. / And we can use this machine gun to shoot them! / Yee-Haa!",
+      "characters": [
+        "Fry",
+        "Bender"
+      ],
+      "joke_types": [
+        "escalation",
+        "absurdist"
+      ],
+      "setup": "The crew improvises weapons from available resources using increasingly primitive methods",
+      "punchline": "Fry and Leela laboriously plan primitive weapons (caterpillar bowstrings), then Bender produces an actual machine gun \u2014 making all the improvisation pointless, celebrated with a gleeful 'Yee-Haa!'",
+      "craft_total": 7.84,
+      "impact_score": 8.0,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Classic escalation joke \u2014 the setup builds elaborate primitive solutions (caterpillar bowstrings is a wonderfully absurd detail) and then Bender immediately renders it all irrelevant with a machine gun. The 'Yee-Haa!' is the perfect Bender punctuation \u2014 pure destructive joy."
+    },
+    {
+      "index": 71,
+      "text": "What if I distract them with my famous fan dance? That's good, good. And then, George, you give them a karate chop. / I find that offensive. Just because I'm of Japanese ancestry, you assume I know karate. Have I ever led you to believe I have studied karate?",
+      "characters": [
+        "Shatner",
+        "George Takei"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Battle planning \u2014 Shatner assigns tactics based on character assumptions",
+      "punchline": "Takei objects to the karate assumption as a Japanese stereotype, then when pressed ('you never talk about yourself') seems to imply through the conversation that he actually does know karate \u2014 while maintaining the principled objection",
+      "craft_total": 7.97,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the strongest character-specific jokes in the episode. Takei's objection to the stereotype is completely valid and the conversation about never talking about himself is sharp social commentary \u2014 and then, of course, he delivers the karate chop. It works on multiple levels: it validates Takei's objection as legitimate, makes Shatner look casually racist, AND has the gag payoff of him actually doing it. Takei's real-life personality (proud, witty about his heritage) is perfectly captured."
+    },
+    {
+      "index": 72,
+      "text": "Well, here goes nothing. / [Nichelle does the fan dance, enemies are distracted, George delivers the karate chop]",
+      "characters": [
+        "Nichelle Nichols",
+        "George Takei"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "irony_sarcasm"
+      ],
+      "setup": "The plan was described in the previous beat \u2014 fan dance distraction + karate chop",
+      "punchline": "The plan actually works \u2014 and Takei delivers the karate chop despite his principled objection to the assumption",
+      "craft_total": 7.7,
+      "impact_score": 7.75,
+      "quotability": 5.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "The visual payoff of Takei actually executing the karate chop is the punchline to the whole stereotype-objection setup. The irony that he does it despite his objection is the joke \u2014 he objected to the assumption but not to actually doing it. The visual gag (inferred from context) would land hard."
+    },
+    {
+      "index": 73,
+      "text": "Hello, boys. [Leela performs fan dance] / Oh! / Hi-Ya! [Takei karate-chops enemies]",
+      "characters": [
+        "Leela",
+        "George Takei"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "physical_slapstick"
+      ],
+      "setup": "The plan is executed \u2014 Leela distracts with the fan dance, Takei is supposed to karate chop",
+      "punchline": "Despite his objection to the karate assumption, Takei does the karate chop anyway \u2014 proving the assumption correct while not invalidating his earlier objection",
+      "craft_total": 8.3,
+      "impact_score": 8.5,
+      "quotability": 6.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Perfect callback payoff. Takei's principled objection to being assumed a karate practitioner is immediately followed by him executing a perfect karate chop. The joke doesn't comment on the contradiction \u2014 it just shows it, which is funnier. The 'Hi-Ya!' is pure delight."
+    },
+    {
+      "index": 74,
+      "text": "There's no right way to hit a woman. / Then do it the wrong way.",
+      "characters": [
+        "Shatner",
+        "Fry"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "irony_sarcasm"
+      ],
+      "setup": "In the fight, someone needs to hit a female enemy combatant",
+      "punchline": "Fry's 'Then do it the wrong way' \u2014 a completely unhinged logical resolution to the dilemma",
+      "craft_total": 7.62,
+      "impact_score": 7.33,
+      "quotability": 8.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Fast, dark, economical. 'No right way / then do it the wrong way' is a tight logical loop that resolves itself by abandoning the premise. Extremely quotable in its economy."
+    },
+    {
+      "index": 75,
+      "text": "Let's see if this actually works. Hmm. / Ow! Ow! Ow! / My face! / Ow! My face too!",
+      "characters": [
+        "Walter Koenig",
+        "Enemy combatants"
+      ],
+      "joke_types": [
+        "physical_slapstick",
+        "escalation"
+      ],
+      "setup": "Koenig experiments with some kind of improvised weapon or tactic",
+      "punchline": "Multiple characters hit in the face in rapid succession \u2014 escalating face damage as a running punchline",
+      "craft_total": 6.87,
+      "impact_score": 6.83,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Pure physical comedy escalation \u2014 'my face!' repeated by multiple characters is a reliable but not especially original slapstick beat. Gets laughs from the rapid escalation but doesn't demonstrate much craft."
+    },
+    {
+      "index": 76,
+      "text": "Leela, please. This is exactly what Melllvar wants. / We're just pawns in his diabolical game of checkers.",
+      "characters": [
+        "Leonard Nimoy",
+        "Fry"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "absurdist"
+      ],
+      "setup": "Leela is fighting; Nimoy appeals for peace; Fry adds philosophical weight",
+      "punchline": "'Diabolical game of checkers' \u2014 Fry uses a chess metaphor but replaces chess with checkers, deflating the gravitas while also being accurate to Melllvar's non-genius",
+      "craft_total": 8.11,
+      "impact_score": 8.17,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'Diabolical game of checkers' is a beautifully precise deflation. The idiom 'pawn in someone's game' expects chess; substituting checkers (which has no pawns and is considered a simpler game) both undercuts the pretension and accurately characterizes Melllvar as a less sophisticated villain than he thinks. Highly quotable, deceptively clever."
+    },
+    {
+      "index": 77,
+      "text": "Melllvar! Dinnertime! / But, Mom, I'm playing with my collectibles! / Now! Uh.",
+      "characters": [
+        "Melllvar's Mom",
+        "Melllvar"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "character_comedy"
+      ],
+      "setup": "Melllvar appears to be an all-powerful cosmic being keeping the cast captive for his entertainment",
+      "punchline": "His mother calls him for dinner \u2014 he's a child/man-child living at home, playing with 'collectibles' (the actual Star Trek actors)",
+      "craft_total": 8.33,
+      "impact_score": 9.17,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Enormous laugh moment. The juxtaposition is perfect: cosmic super-being who has imprisoned the Star Trek cast is revealed to be a basement-dwelling mama's boy called for dinner. 'Playing with my collectibles' is the exact right word \u2014 it's both innocuous (actual collectibles) and horrifying (he means living people). The structure is a near-perfect setup-punchline: everything we knew about Melllvar is subverted in two words. Comparable to strong reference anchors."
+    },
+    {
+      "index": 78,
+      "text": "All this time we thought he was a powerful super being... Yet he was just a child. / He's not a child! He's 34!",
+      "characters": [
+        "Fry",
+        "Leela",
+        "Melllvar's Mom"
+      ],
+      "joke_types": [
+        "setup_punchline",
+        "escalation"
+      ],
+      "setup": "Fry's observation that Melllvar is 'just a child' seems to explain everything",
+      "punchline": "His mom corrects them \u2014 he's 34. An adult. This is deliberate arrested development, not youth.",
+      "craft_total": 8.56,
+      "impact_score": 9.33,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "A two-beat joke that escalates from the mother reveal. The 'just a child' excuse for Melllvar's behavior is immediately demolished by 'He's not a child! He's 34!' \u2014 meaning everything we witnessed was an adult's choice. The specificity of 34 (not 30, not 35 \u2014 34) makes it land harder. The mom's defensive correction is the exact detail that transforms a good reveal into a great one. Among the best jokes of the episode."
+    },
+    {
+      "index": 79,
+      "text": "All right, Koenig! I've wanted to do this for years!",
+      "characters": [
+        "Bender"
+      ],
+      "joke_types": [
+        "dark_subversive",
+        "character_comedy"
+      ],
+      "setup": "Melllvar has left; Bender sees an opportunity with Walter Koenig unguarded",
+      "punchline": "Bender announces he's wanted to assault Koenig for years \u2014 for completely unstated reasons \u2014 with total conviction",
+      "craft_total": 7.24,
       "impact_score": 7.0,
       "quotability": 7.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good character moment showing how low the bar is for 'success'"
+      "explanation": "The joke is the unexplained grudge \u2014 'I've wanted to do this for years' implies Bender has been nursing a specific grievance against Walter Koenig with no context given. Bender's violence as opportunistic and weirdly personal is on-brand."
     },
     {
-      "index": 60,
-      "text": "Well, I guess I could move out of my parent's basement... Maybe get a temp job. Whoa. Whoa! One step at a time.",
+      "index": 80,
+      "text": "We can't use our ship. We have life support, but the engines are wrecked. / Ironic, because our engines work, but our life-support systems don't.",
       "characters": [
-        "Melllvar",
-        "Koenig"
+        "Shatner",
+        "Fry"
       ],
       "joke_types": [
-        "escalation",
-        "character_comedy"
+        "irony_sarcasm",
+        "observational"
       ],
-      "setup": "Melllvar considering life changes",
-      "punchline": "Koenig warning him not to rush into basic adult responsibilities",
-      "craft_total": 7.0,
-      "impact_score": 6.17,
-      "quotability": 6.5,
+      "setup": "The Planet Express ship can't escape; then the Trek ship's situation is explained",
+      "punchline": "The two ships have exactly complementary broken systems \u2014 engines vs. life support \u2014 which is 'ironic' but also immediately solvable, making it a plot convenience disguised as dramatic irony",
+      "craft_total": 6.63,
+      "impact_score": 6.33,
+      "quotability": 5.5,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good escalation showing how basic life goals seem overwhelming"
+      "explanation": "Functional plot-joke \u2014 the complementary damage is both a plot convenience and a light gag about the convenience of it. Not particularly crafted, but it acknowledges the narrative shortcut with a wink."
     },
     {
-      "index": 61,
-      "text": "Episode 10: 'Balance of Terror.' / More like episode nine, loser! / In your face! Victory is mine!",
+      "index": 81,
+      "text": "Hey, if your engines work. / And your life-support systems work. / Stop! You're just going around in circles!",
+      "characters": [
+        "Fry",
+        "Shatner",
+        "Leela"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "escalation"
+      ],
+      "setup": "Fry and Shatner begin stating each other's complementary ship capabilities",
+      "punchline": "Leela's 'Stop! You're just going around in circles!' interrupts before the solution \u2014 the joke being that the solution is obvious but they're being obtuse about it",
+      "craft_total": 7.01,
+      "impact_score": 6.5,
+      "quotability": 5.5,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Mild joke about characters being slow to state the obvious solution. The 'going around in circles' is a double meaning (the sentence structure AND the plan-avoidance). Competent but not exceptional."
+    },
+    {
+      "index": 82,
+      "text": "We're too heavy! You guys need to lose some weight, fast! / [The Trek cast is visually depicted as having slimmed down instantly]",
+      "characters": [
+        "Fry",
+        "Trek Cast"
+      ],
+      "joke_types": [
+        "visual_gag",
+        "absurdist"
+      ],
+      "setup": "Ship is too heavy to achieve escape velocity",
+      "punchline": "The Trek cast immediately loses weight \u2014 presumably through some comedic visual transformation \u2014 as a literal, instantaneous solution",
+      "craft_total": 6.61,
+      "impact_score": 6.33,
+      "quotability": 5.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Functional visual gag \u2014 'lose some weight, fast' is both a physical comedy setup and potentially a Trek cast age/weight joke. The humor depends heavily on the visual execution that can't be fully assessed from the transcript."
+    },
+    {
+      "index": 83,
+      "text": "Look, Leonard, we're light enough to keep the tapes! Isn't that great? / I'm living in a gefilte-fish jar.",
+      "characters": [
+        "Shatner",
+        "Leonard Nimoy"
+      ],
+      "joke_types": [
+        "deadpan_understatement",
+        "character_comedy"
+      ],
+      "setup": "Weight reduction has worked; Shatner celebrates that they can still keep the tapes",
+      "punchline": "Nimoy, as a head in a jar, responds to the good news with 'I'm living in a gefilte-fish jar' \u2014 his existential situation renders Shatner's celebration hollow",
+      "craft_total": 8.5,
+      "impact_score": 8.5,
+      "quotability": 9.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "'I'm living in a gefilte-fish jar' is a brilliantly specific and deeply Jewish piece of absurdism. Nimoy's actual Jewish heritage makes this joke more specific than a random fish product \u2014 gefilte fish has cultural specificity that elevates the line beyond generic 'head in a jar' comedy. Delivered as a dry non-sequitur response to Shatner's enthusiasm, the contrast is perfect. Highly quotable."
+    },
+    {
+      "index": 84,
+      "text": "Melllvar's got a spaceship! / Yes! In mint condition, and you made me take it out of the package!",
+      "characters": [
+        "Fry",
+        "Melllvar"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Melllvar appears in pursuit with a spaceship",
+      "punchline": "'Mint condition, and you made me take it out of the package!' \u2014 Melllvar's spaceship is revealed to be a collector's item still in its original packaging, which he's now been forced to open",
+      "craft_total": 8.51,
+      "impact_score": 8.83,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Possibly the single best joke in the episode and a Futurama classic. The 'out of the package' collector's lament applied to an actual spacecraft is a perfect convergence of nerd culture satire and absurdist comedy. The mint-condition collector who won't open packaging is a deeply specific and recognizable type, and applying it to a SPACESHIP makes it both absurd and a precise character revelation. The joke works because it reveals Melllvar's true nature (he's a collector nerd, not a cosmic villain) in one economical line. Comparable to the highest anchor examples."
+    },
+    {
+      "index": 85,
+      "text": "So I boarded you, huh? What happened next? / You started this stupid court-martial!",
+      "characters": [
+        "Zapp Brannigan",
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "character_comedy"
+      ],
+      "setup": "Zapp arrives to 'save' them by arresting them",
+      "punchline": "In court, Zapp asks what happened after he boarded them \u2014 as if he doesn't know, since he initiated the court-martial being narrated",
+      "craft_total": 7.06,
+      "impact_score": 6.67,
+      "quotability": 6.5,
+      "rewatch_bonus": 0,
+      "is_callback": 1,
+      "explanation": "Good callback to the framing device \u2014 Zapp's self-satisfied 'So I boarded you, huh?' while asking what happened next reveals he has no memory of events he initiated. His complete confusion about the trial he's running is perfect Zapp incompetence."
+    },
+    {
+      "index": 86,
+      "text": "So I boarded you, huh? What happened next? / You started this stupid court-martial!",
+      "characters": [
+        "Zapp Brannigan",
+        "Fry"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Fry has been recounting the story; Zapp has apparently arrested them",
+      "punchline": "Zapp seems confused about his own role in the events he's presiding over; 'You started this stupid court-martial!' breaks the fourth wall of the framing device",
+      "craft_total": 7.13,
+      "impact_score": 7.0,
+      "quotability": 6.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Good Zapp incompetence moment \u2014 he doesn't understand his own legal proceedings. 'You started this stupid court-martial' is Fry breaking the narrative frame, which is a nice meta beat."
+    },
+    {
+      "index": 87,
+      "text": "Like destruct sequence 1-A, 2-B, 3-- / Thanks a lot, Takei. Now everybody knows!",
+      "characters": [
+        "George Takei",
+        "Shatner"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Someone asks if there's a self-destruct code; Takei begins reciting the actual Star Trek self-destruct sequence",
+      "punchline": "Shatner's furious 'Thanks a lot, Takei. Now everybody knows!' \u2014 treating the public self-destruct code announcement as a genuine security breach",
+      "craft_total": 8.12,
+      "impact_score": 8.17,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "The joke works because Shatner treats the public recitation of a fictional self-destruct code as a genuine secret being exposed. The comedy comes from: (1) the self-destruct code being from a TV show everyone's seen, (2) Shatner's outrage being completely real despite the absurdity, (3) 'Now everybody knows!' as if the universe hasn't already seen Star Trek III. Excellent character specificity."
+    },
+    {
+      "index": 88,
+      "text": "Wait! If they mean that much to you, why would you kill them? / Because I. I. / I don't know what I'd do without them.",
+      "characters": [
+        "Fry",
+        "Melllvar"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Melllvar threatens to kill everyone",
+      "punchline": "Fry's logic trap: if you love them enough to keep them, why kill them? Melllvar's stammering reveal: 'I don't know what I'd do without them' \u2014 the possessive fan's ultimate confession",
+      "craft_total": 7.54,
+      "impact_score": 7.17,
+      "quotability": 7.0,
+      "rewatch_bonus": 0,
+      "is_callback": 0,
+      "explanation": "Melllvar's breakdown reveals classic parasocial fan psychology \u2014 the threat to destroy what you love because you can't bear to lose it. The joke is the honesty of the confession, which is simultaneously pathetic and accurate."
+    },
+    {
+      "index": 89,
+      "text": "Look at Walter Koenig. After Star Trek, he became an actor.",
+      "characters": [
+        "Fry"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "observational"
+      ],
+      "setup": "Fry tells Melllvar he can do anything he wants with his life beyond Trek obsession",
+      "punchline": "'After Star Trek, he became an actor' \u2014 implying Koenig wasn't really acting during Trek, or that Trek was separate from acting",
+      "craft_total": 8.52,
+      "impact_score": 8.83,
+      "quotability": 9.5,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "One of the sharpest, most quotable jokes in the episode. The implication that Koenig's work on Trek didn't count as 'acting' is a devastating one-line roast \u2014 but it's delivered by Fry as a compliment/example. The joke lands because it's simultaneously insulting Koenig's Trek work AND complimenting his post-Trek career. Koenig (voice acting himself) delivering this straight is the final layer. Among the best in the episode."
+    },
+    {
+      "index": 90,
+      "text": "Well, I guess I could move out of my parent's basement... Maybe get a temp job. / Whoa. Whoa! One step at a time.",
       "characters": [
         "Melllvar",
         "Fry"
@@ -1194,57 +1770,158 @@
         "character_comedy",
         "escalation"
       ],
-      "setup": "Melllvar making Trek reference",
-      "punchline": "Fry corrects him and celebrates Trek knowledge victory",
-      "craft_total": 6.88,
-      "impact_score": 6.33,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Encouraged by Fry, Melllvar considers life changes",
+      "punchline": "Melllvar's ambitions jump from 'move out of parents' basement' to 'maybe get a temp job' \u2014 which Fry immediately has to slow down ('one step at a time') as if a temp job is an enormous leap",
+      "craft_total": 7.78,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Good fan rivalry moment. Fry's disproportionate celebration over minor trivia correction is character-perfect."
+      "explanation": "Perfect parody of inspirational speech deflation. Fry gives a rousing 'you can do anything' speech, and Melllvar's most ambitious vision is 'temp job' \u2014 which is itself treated by Fry as too ambitious ('one step at a time'). The low ceiling on everyone's expectations is the joke."
     },
     {
-      "index": 62,
-      "text": "A full assortment of rum, both spiced and regular.",
+      "index": 91,
+      "text": "Well, I guess I could move out of my parent's basement... Maybe get a temp job. / Whoa. Whoa! One step at a time.",
       "characters": [
-        "Sulu"
+        "Melllvar",
+        "Fry"
       ],
       "joke_types": [
-        "deadpan_understatement",
-        "character_comedy"
+        "character_comedy",
+        "irony_sarcasm"
       ],
-      "setup": "Listing paradise amenities",
-      "punchline": "Treating basic rum variety as luxury",
-      "craft_total": 6.58,
-      "impact_score": 5.67,
-      "quotability": 6.5,
-      "rewatch_bonus": 0,
+      "setup": "Melllvar is inspired by Koenig's achievements",
+      "punchline": "Melllvar's ambitions \u2014 move out, temp job \u2014 are laughably modest for a godlike being; Fry has to pump the brakes on this, which itself implies even these modest goals are too ambitious",
+      "craft_total": 8.07,
+      "impact_score": 8.0,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
       "is_callback": 0,
-      "explanation": "Modest humor about simple pleasures. The specificity of rum types is mildly amusing but not exceptional."
+      "explanation": "'One step at a time' as a response to 'temp job' is a devastating calibration. Fry \u2014 whose own life aspirations are minimal \u2014 is telling Melllvar to slow down on the temp job ambition. The joke works because both the aspiration and the caution are so small."
     },
     {
-      "index": 63,
-      "text": "And all you had to put up with was one really annoying Star Trek fan. / Let's get the hell out of here.",
+      "index": 92,
+      "text": "You know, you and I are of a kind. In a different reality, I could have called you 'friend.'",
+      "characters": [
+        "Melllvar"
+      ],
+      "joke_types": [
+        "irony_sarcasm",
+        "meta_self_referential"
+      ],
+      "setup": "Melllvar has an emotional moment with Fry as he leaves",
+      "punchline": "'In a different reality, I could have called you friend' \u2014 a direct quote/parody of the famous line from 'Balance of Terror' (Star Trek, episode 14), but Melllvar uses it as genuine dialogue",
+      "craft_total": 8.01,
+      "impact_score": 7.83,
+      "quotability": 7.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Meta-joke where Melllvar, a Trek superfan, unconsciously quotes the show in a genuine emotional moment \u2014 like the van Spock slip earlier. The comedy is in the unselfconsciousness of the citation."
+    },
+    {
+      "index": 93,
+      "text": "Episode 10: 'Balance of Terror.' / More like episode nine, loser! / In your face! Victory is mine!",
       "characters": [
         "Fry",
+        "Melllvar"
+      ],
+      "joke_types": [
+        "character_comedy",
+        "irony_sarcasm"
+      ],
+      "setup": "Melllvar quotes Trek and Fry identifies the episode",
+      "punchline": "Fry corrects Melllvar's episode number with 'More like episode nine, loser!' and celebrates \u2014 completely undermining the touching farewell with a petty trivia win",
+      "craft_total": 8.43,
+      "impact_score": 8.83,
+      "quotability": 8.5,
+      "rewatch_bonus": 1,
+      "is_callback": 1,
+      "explanation": "Brilliant structural joke \u2014 the episode builds toward an emotional farewell, Melllvar quotes Trek poignantly, and Fry completely destroys the moment by correcting the episode number and declaring victory. 'In your face! Victory is mine!' after what was supposed to be a touching goodbye is a perfect tonal subversion. Also a callback to the entire episode's trivia rivalry. Could only come from Fry."
+    },
+    {
+      "index": 94,
+      "text": "He did give us eternal youth. / 24-hour Laundromat. / A full assortment of rum, both spiced and regular.",
+      "characters": [
+        "Shatner",
+        "George Takei",
+        "Nichelle Nichols"
+      ],
+      "joke_types": [
+        "escalation",
+        "deadpan_understatement"
+      ],
+      "setup": "Wondering whether Melllvar was really 'such an evil gas'",
+      "punchline": "The list of things Melllvar provided escalates from 'eternal youth' (cosmic) to '24-hour Laundromat' (mundane) to 'full assortment of rum, both spiced and regular' (weirdly specific and humble)",
+      "craft_total": 7.73,
+      "impact_score": 7.67,
+      "quotability": 8.0,
+      "rewatch_bonus": 1,
+      "is_callback": 0,
+      "explanation": "Classic comedy list structure with perfect descending scale \u2014 eternal youth \u2192 Laundromat \u2192 rum. The specificity of 'both spiced and regular' on the rum is the standout detail that makes the joke. The descending importance of the amenities reveals the characters' actual priorities. The rhythm is excellent."
+    },
+    {
+      "index": 95,
+      "text": "Truly, it was a paradise. / And all you had to put up with was one really annoying Star Trek fan. / Let's get the hell out of here.",
+      "characters": [
+        "Fry",
+        "Leonard Nimoy",
         "Shatner"
       ],
       "joke_types": [
         "irony_sarcasm",
         "character_comedy"
       ],
-      "setup": "Fry pointing out it wasn't so bad",
-      "punchline": "Shatner's immediate desire to escape",
-      "craft_total": 7.51,
-      "impact_score": 7.0,
-      "quotability": 6.5,
+      "setup": "Reflection on Omega 3 as paradise",
+      "punchline": "Nimoy's 'all you had to put up with was one really annoying Star Trek fan' \u2014 describing their obsessive captor as merely 'really annoying' with total deadpan, then Shatner's abrupt 'Let's get the hell out of here'",
+      "craft_total": 8.3,
+      "impact_score": 8.5,
+      "quotability": 7.0,
       "rewatch_bonus": 0,
       "is_callback": 0,
-      "explanation": "Good ending irony. Shatner's quick exit despite the paradise shows his priorities clearly."
+      "explanation": "A good closing beat. 'One really annoying Star Trek fan' as the summary of the villain is a funny understatement, and Shatner's abrupt 'Let's get the hell out of here' is a perfect button \u2014 no sentiment, just evacuation."
+    }
+  ],
+  "air_date": "2002-04-21",
+  "tmdb_overview": "The crew is pitted against the original Star Trek cast to win the devotion of an energy creature.",
+  "still_path": "/5tmNMy5PStVbxuG6HiTZI6HFswG.jpg",
+  "director": [
+    "Pat Shinagawa"
+  ],
+  "writers": [
+    "David A. Goodman"
+  ],
+  "guest_stars": [
+    {
+      "name": "Walter Koenig",
+      "character": "Walter Koenig (voice)",
+      "profile_path": "/zIZQwfxikwkPtZp8BqlzD1Gw2JC.jpg"
+    },
+    {
+      "name": "Leonard Nimoy",
+      "character": "Leonard Nimoy's Head (Voice)",
+      "profile_path": "/9KaiO5eNzJtB4zB2inmNWR0GTRI.jpg"
+    },
+    {
+      "name": "William Shatner",
+      "character": "William Shatner (voice)",
+      "profile_path": "/puzpe91Lh0CzdRKg9iYilQsjoYk.jpg"
+    },
+    {
+      "name": "Jonathan Frakes",
+      "character": "Jonathan Frakes (voice)",
+      "profile_path": "/b1C2FQzQPp4GsY0mGMxfvZCsKam.jpg"
+    },
+    {
+      "name": "Nichelle Nichols",
+      "character": "Nichelle Nichols' Head (voice)",
+      "profile_path": "/AnpsVcvctajCU7X8iJW6ID4GYUK.jpg"
+    },
+    {
+      "name": "George Takei",
+      "character": "George Takei's Head (voice)",
+      "profile_path": "/kfpkgfcuxcOrw2OCoAyQpPamQVv.jpg"
     }
   ],
   "imdb_rating": 8.3,
-  "imdb_votes": 3167,
-  "tmdb_overview": "The crew is pitted against the original Star Trek cast to win the devotion of an energy creature.",
-  "still_path": "/5tmNMy5PStVbxuG6HiTZI6HFswG.jpg"
+  "imdb_votes": 3236
 }

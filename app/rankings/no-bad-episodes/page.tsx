@@ -98,7 +98,7 @@ export default async function NoBadEpisodesPage() {
         </ol>
         <p className="mt-8 text-xs text-brand-text-muted leading-relaxed max-w-3xl">
           Every joke in every episode is scored for craft and impact, and the episode&rsquo;s Humor Index also counts how many jokes it fits in.
-          {' '}{WEAK_EPISODE} is the bottom band on every show page. Clip shows are left out, and so are the four shows still waiting for a rescore.
+          {' '}{WEAK_EPISODE} is the bottom band on every show page. Clip shows are left out, and so are the three shows still waiting for a rescore.
           {' '}See the <Link href="/rankings/funniest-episodes" className="text-brand-gold hover:underline">funniest episodes</Link>, the{' '}
           <Link href="/rankings/worst-episodes" className="text-brand-gold hover:underline">lowest scoring</Link>, or{' '}
           <Link href="/methodology" className="text-brand-gold hover:underline">how we score</Link>.

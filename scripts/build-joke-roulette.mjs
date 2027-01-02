@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DATA = 'public/data';
-const AWAITING = new Set(['curb-your-enthusiasm', 'the-simpsons', 'community', 'futurama', 'taxi', 'the-fresh-prince-of-bel-air']);
+const AWAITING = new Set(['the-simpsons', 'taxi', 'the-fresh-prince-of-bel-air']); // keep in step with lib/scale.ts
 const shows = JSON.parse(readFileSync(join(DATA, 'shows.json'), 'utf8'));
 const ranked = shows.filter((s) => s.humor_index > 0 && !AWAITING.has(s.slug));
 
