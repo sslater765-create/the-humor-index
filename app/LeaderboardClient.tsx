@@ -62,10 +62,14 @@ const SLIDE = { duration: 0.4, ease: [0.2, 0, 0, 1] as [number, number, number, 
 
 function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: number | null; sortKey: SortKey; lo?: number; hi?: number }) {
   const pending = rank === null;
+  // Best 22 view: what the peak covers, and the career Index beside it.
+  const peakSpan = pending || sortKey !== 'peak_22' || show.peak_22 === undefined ? null
+    : show.kind === 'movie' ? `best of ${show.scored_episodes} reels`
+    : (show.scored_episodes ?? 0) >= SHORT_RUN ? `best 22 of ${show.scored_episodes}` : `all ${show.scored_episodes}`;
   return (
     <Link
       href={show.href ?? `/shows/${show.slug}`}
-      className="group grid grid-cols-[2.25rem_1fr_auto] sm:grid-cols-[2.75rem_minmax(0,1fr)_7rem_repeat(4,4.5rem)] items-center gap-x-3 sm:gap-x-4 py-3.5 sm:py-3 border-b border-brand-border/50 hover:bg-brand-surface transition-colors"
+      className="group grid grid-cols-[2.25rem_minmax(0,1fr)_auto] lg:grid-cols-[2.75rem_minmax(0,1fr)_7rem_repeat(4,4.5rem)] items-center gap-x-3 lg:gap-x-4 py-3.5 lg:py-3 border-b border-brand-border/50 hover:bg-brand-surface transition-colors"
     >
       <div>
         {show.adjusted ? (
@@ -76,23 +80,29 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
           <RankBadge rank={rank} />
         )}
       </div>
-      <div className="min-w-0 flex items-center gap-3 sm:gap-5">
-        <div className="min-w-0 flex-1 sm:flex-none sm:w-64 sm:shrink-0">
-          <p className={`font-medium transition-colors group-hover:text-brand-gold ${show.kind === 'movie' ? 'line-clamp-2 leading-snug' : 'line-clamp-2 leading-snug sm:line-clamp-none sm:truncate'} ${pending ? 'text-brand-text-secondary' : 'text-brand-text-primary'}`}>
+      <div className="min-w-0 flex items-center gap-3 lg:gap-5">
+        <div className="min-w-0 flex-1 lg:flex-none lg:w-64 lg:shrink-0">
+          <p className={`font-medium transition-colors group-hover:text-brand-gold ${show.kind === 'movie' ? 'line-clamp-2 leading-snug' : 'line-clamp-2 leading-snug lg:line-clamp-none lg:truncate'} ${pending ? 'text-brand-text-secondary' : 'text-brand-text-primary'}`}>
             {show.name}
           </p>
-          <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
+          <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 [&>*]:max-w-full [&>*]:truncate">
             {show.kind !== 'movie' && <FormatBadge format={show.format} />}
             {show.kind !== 'movie' && <MatchPill slug={show.slug} />}
-            {/* Phones have no room for the metric columns, so the active sort rides here. */}
+            {/* Phones and tablets have no room for the metric columns, so the active sort rides here. */}
             {sortKey !== 'humor_index' && sortKey !== 'match' && sortKey !== 'peak_22' && (
-              <span className="sm:hidden font-mono text-[11px] text-brand-text-muted">
+              <span className="lg:hidden font-mono text-[11px] text-brand-text-muted">
                 {SORT_OPTIONS.find(o => o.key === sortKey)?.label} {show[sortKey].toFixed(1)}
               </span>
             )}
             {show.kind !== 'movie' && show.scored_episodes !== undefined && show.scored_episodes < SHORT_RUN && (
-              <span className="basis-full sm:basis-auto font-mono text-[11px] text-brand-text-muted" title={`Only ${show.scored_episodes} episodes: a short run, so its average carries less proof than a long one.`}>
+              <span className="basis-full lg:basis-auto font-mono text-[11px] text-brand-text-muted" title={`Only ${show.scored_episodes} episodes: a short run, so its average carries less proof than a long one.`}>
                 short run · {show.scored_episodes} eps
+              </span>
+            )}
+            {/* In the score column this line squeezed the name and ran over the badge on phones. */}
+            {peakSpan && (
+              <span className="lg:hidden basis-full !whitespace-normal font-mono text-[11px] text-brand-text-secondary">
+                {peakSpan.replace(' reels', '')} · Index {formatIndex(show.humor_index)}
               </span>
             )}
           </div>
@@ -100,7 +110,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
         {/* Wide backdrop strip, faded at both ends so it melts into the row. */}
         <div
           aria-hidden="true"
-          className="hidden sm:block relative flex-1 min-w-0 h-14 overflow-hidden rounded-md"
+          className="hidden lg:block relative flex-1 min-w-0 h-14 overflow-hidden rounded-md"
           style={{
             maskImage: 'linear-gradient(to right, transparent 0%, black 18%, black 70%, transparent 100%)',
             WebkitMaskImage: 'linear-gradient(to right, transparent 0%, black 18%, black 70%, transparent 100%)',
@@ -111,7 +121,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
               src={`https://image.tmdb.org/t/p/w780${show.backdrop_path}`}
               alt=""
               fill
-              sizes="(min-width: 640px) 420px, 40vw"
+              sizes="(min-width: 1024px) 420px, 40vw"
               className={`object-cover object-[center_30%] transition-ui duration-300 group-hover:scale-105 ${
                 pending ? 'opacity-25 grayscale' : 'opacity-45 group-hover:opacity-70'
               }`}
@@ -119,13 +129,13 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
           )}
         </div>
       </div>
-      <div className="text-right sm:text-left">
-        <span className={`font-mono leading-none text-2xl sm:text-3xl ${pending ? 'text-brand-text-muted' : 'text-brand-gold'}`}>
+      <div className="text-right lg:text-left">
+        <span className={`font-mono leading-none text-2xl lg:text-3xl ${pending ? 'text-brand-text-muted' : 'text-brand-gold'}`}>
           {sortKey === 'peak_22' && show.peak_22 !== undefined ? show.peak_22.toFixed(1) : formatIndex(show.humor_index)}
         </span>
-        {!pending && sortKey === 'peak_22' && show.peak_22 !== undefined && (
-          <span className="mt-1 block font-mono text-[11px] text-brand-text-secondary">
-            {show.kind === 'movie' ? `best of ${show.scored_episodes} reels` : (show.scored_episodes ?? 0) >= SHORT_RUN ? `best 22 of ${show.scored_episodes}` : `all ${show.scored_episodes}`} · Index {formatIndex(show.humor_index)}
+        {peakSpan && (
+          <span className="hidden lg:block mt-1 font-mono text-[11px] text-brand-text-secondary">
+            {peakSpan} · Index {formatIndex(show.humor_index)}
           </span>
         )}
         {!pending && sortKey === 'humor_index' && <Whisker show={show} lo={lo} hi={hi} />}
@@ -138,7 +148,7 @@ function Row({ show, rank, sortKey, lo = 0, hi = 0 }: { show: ShowScore; rank: n
       {COLS.map(c => (
         <div
           key={c.key}
-          className={`hidden sm:block font-mono text-sm ${c.key === sortKey ? 'text-brand-text-primary' : 'text-brand-text-secondary'}`}
+          className={`hidden lg:block font-mono text-sm ${c.key === sortKey ? 'text-brand-text-primary' : 'text-brand-text-secondary'}`}
         >
           {cell(show, c.key)}
         </div>
@@ -233,7 +243,7 @@ export default function LeaderboardClient({ shows: tvShows, movies = [], pending
       </div>
 
       {/* Column heads, desktop only */}
-      <div className="hidden sm:grid grid-cols-[2.75rem_minmax(0,1fr)_7rem_repeat(4,4.5rem)] gap-x-4 pb-2 border-b border-brand-border text-[11px] uppercase tracking-widest text-brand-text-muted">
+      <div className="hidden lg:grid grid-cols-[2.75rem_minmax(0,1fr)_7rem_repeat(4,4.5rem)] gap-x-4 pb-2 border-b border-brand-border text-[11px] uppercase tracking-widest text-brand-text-muted">
         <span>Rank</span>
         <span>{isMovies ? 'Film' : 'Show'}</span>
         <span>Humor Index</span>
