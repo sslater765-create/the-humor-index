@@ -15,3 +15,19 @@ export function characterHref(showSlug: string | undefined | null, name: string 
   const canonical = BY_SHOW[showSlug]?.get(name.trim().toLowerCase());
   return canonical ? `/shows/${showSlug}/characters/${encodeURIComponent(canonical)}/` : null;
 }
+
+/**
+ * The character name from a URL segment. Vercel hands names with a space to the
+ * page encoded twice ("Doug%2520Judy"), a local server once, so decode until
+ * nothing changes. Decoding once made every such page a 404 on the live site.
+ */
+export function decodeName(segment: string): string {
+  let name = segment;
+  for (let i = 0; i < 3; i++) {
+    let next = name;
+    try { next = decodeURIComponent(name); } catch { /* a literal % in the name */ }
+    if (next === name) break;
+    name = next;
+  }
+  return name;
+}

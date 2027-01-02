@@ -13,7 +13,7 @@ import { JOKE_TYPE_LABELS } from '@/lib/scoring';
 import { charImageSrc } from '@/lib/charImage';
 import ScoreCard from '@/components/ui/ScoreCard';
 import { SITE_URL } from '@/lib/site';
-import { characterHref } from '@/lib/characterPages';
+import { characterHref, decodeName } from '@/lib/characterPages';
 
 export const dynamic = 'force-static';
 
@@ -40,7 +40,7 @@ export async function generateMetadata({
   params: { slug: string; name: string };
 }) {
   const show = await getShow(params.slug);
-  const name = decodeURIComponent(params.name);
+  const name = decodeName(params.name);
   if (!show) return {};
 
   const characters = await getCharacters(params.slug);
@@ -107,7 +107,7 @@ export default async function CharacterPage({
 }: {
   params: { slug: string; name: string };
 }) {
-  const characterName = decodeURIComponent(params.name);
+  const characterName = decodeName(params.name);
   const show = await getShow(params.slug);
   if (!show) notFound();
 
