@@ -8,7 +8,7 @@ import { cache } from 'react';
 import { DNA_TYPES, type QuizJoke, type ShowFingerprint } from './comedyDna';
 import { JOKE_CLIPS, type JokeClip } from './jokeClips';
 import { episodeTitle } from './episodeTitles';
-import { getComedyDnaQuiz } from './data';
+import { getComedyDnaQuiz, type AgreeJoke } from './data';
 
 export interface DnaClip { id: string; posted: string; /** TMDB still of the episode */ still?: string }
 
@@ -129,6 +129,58 @@ export const getDnaClips = cache(async (fingerprints: ShowFingerprint[]): Promis
       etitle: ep?.title ? episodeTitle(c.slug, c.s, c.e, ep.title) : undefined, why: brief(hit.explanation),
     });
     clips[id] = { id: c.id, posted: c.posted, still };
+  }
+  return { clips, extras };
+});
+
+// ---- The blind test (/agree) ----
+
+
+/**
+ * Our TikToks for the blind test: which pool jokes have one, plus the TikTok'd
+ * jokes the pool lacks (TV from the episode files, films from the film files),
+ * so most rounds can end with a clip to watch. Scores are the same impact
+ * scores the rest of the pool uses.
+ */
+export const getAgreeClips = cache(async (pool: AgreeJoke[]): Promise<{ clips: Record<number, DnaClip>; extras: AgreeJoke[] }> => {
+  const { getMovieGameJokes, filmTime } = await import('./movies');
+  const { getAllShows } = await import('./data');
+  const showName: Record<string, string> = Object.fromEntries((await getAllShows()).map(s => [s.slug, s.name]));
+  const film = await getMovieGameJokes();
+  const clips: Record<number, DnaClip> = {};
+  const extras: AgreeJoke[] = [];
+  let nextId = 200_000;
+
+  for (const c of JOKE_CLIPS) {
+    const tv = c.s != null && c.e != null;
+    const have = pool.filter(j => j.slug === c.slug && (tv ? j.se === c.s && j.ep === c.e : j.se === 0) && plain(j.t).includes(c.say));
+    if (have.length) { clips[have[0].id] = { id: c.id, posted: c.posted }; continue; }
+    if (tv) {
+      if (CLIP_LINE[c.id] === null || !showName[c.slug]) continue;
+      const ep = episode(c.slug, c.s!, c.e!);
+      const hit = (ep?.jokes ?? [])
+        .filter(j => j.text && plain(j.text).includes(c.say))
+        .sort((a, b) => ((b.craft_total ?? 0) + (b.impact_score ?? 0)) - ((a.craft_total ?? 0) + (a.impact_score ?? 0)))[0];
+      if (!hit?.text || hit.impact_score == null) continue;
+      const text = CLIP_LINE[c.id] ?? hit.text;
+      if (text.length > 200 || /[#¶\[\]]|—|: '/.test(text)) continue;
+      const id = nextId++;
+      extras.push({
+        id, t: text, s: hit.impact_score, c: hit.craft_total ?? null, q: hit.quotability ?? null,
+        who: list(hit.characters)[0] ?? showName[c.slug], show: showName[c.slug], slug: c.slug, se: c.s!, ep: c.e!,
+        et: ep?.title ? episodeTitle(c.slug, c.s!, c.e!, ep.title) : '', jt: list(hit.joke_types)[0] ?? null,
+      });
+      clips[id] = { id: c.id, posted: c.posted };
+    } else {
+      const hit = film.filter(j => j.slug === c.slug && !j.explicit && plain(j.text).includes(c.say)).sort((a, b) => b.score - a.score)[0];
+      if (!hit) continue;
+      const id = nextId++;
+      extras.push({
+        id, t: hit.text, s: hit.impact, c: hit.craft, q: hit.quot, who: hit.who,
+        show: `${hit.movie} (${hit.year})`, slug: hit.slug, se: 0, ep: 0, et: filmTime(hit.t), jt: hit.type,
+      });
+      clips[id] = { id: c.id, posted: c.posted };
+    }
   }
   return { clips, extras };
 });

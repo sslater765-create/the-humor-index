@@ -116,7 +116,7 @@ export default async function HomePage() {
                   </p>
                   <p className="text-[11px] sm:text-xs uppercase tracking-widest text-brand-text-muted mt-2">TV shows scored{analyzedShows.length > rankedCountHero ? ` · ${rankedCountHero} ranked` : ''}</p>
                 </div>
-                <Link href="/movies" className="group">
+                <Link href="/movies" className="group block">
                   <p className="font-serif italic text-3xl sm:text-5xl whitespace-nowrap tabular-nums text-brand-gold leading-none group-hover:underline decoration-1 underline-offset-4">
                     {movies.length}
                   </p>

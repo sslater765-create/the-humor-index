@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import LaughMapMark from '@/components/brand/LaughMapMark';
 import { usePathname } from 'next/navigation';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import AccountMenu from '@/components/auth/AccountMenu';
 
 // Five destinations in the bar; the rest sit under "More" on desktop and in
@@ -30,6 +30,7 @@ export default function Nav() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
+  const hovering = useRef(false);
 
   // Close mobile menu on route change
   useEffect(() => {
@@ -61,11 +62,13 @@ export default function Nav() {
               {l.label}
             </Link>
           ))}
-          <div className="relative" onMouseLeave={() => setMoreOpen(false)}>
+          <div className="relative" onMouseLeave={() => { hovering.current = false; setMoreOpen(false); }}>
             <button
               type="button"
-              onClick={() => setMoreOpen(v => !v)}
-              onMouseEnter={() => setMoreOpen(true)}
+              // Hover opens the menu, so a mouse click on the button must not toggle it
+              // shut again. Keyboard and touch (no hover) still toggle.
+              onClick={() => setMoreOpen(v => (hovering.current ? true : !v))}
+              onPointerEnter={e => { if (e.pointerType === 'mouse') { hovering.current = true; setMoreOpen(true); } }}
               aria-expanded={moreOpen}
               aria-haspopup="true"
               className={`text-sm transition-colors flex items-center gap-1 ${

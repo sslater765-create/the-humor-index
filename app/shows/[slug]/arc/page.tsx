@@ -33,7 +33,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const order = answers.ranked.slice(0, 5).map(s => `S${s.season} (${formatIndex(s.humor_index)})`).join(', ');
   const title = `${show.name} Seasons Ranked: ${seasonNames(answers.best)} ${answers.best.length > 1 ? 'Tie for Best' : 'Is the Best'}`;
   const description = `${answers.ranked.length > 5 ? 'Top five' : 'Best to worst'}: ${order}. ${answers.ranked.length === 2 ? 'Both' : `All ${answers.ranked.length}`} seasons of ${show.name} ranked by scoring every joke, with the best and worst episode of each.`;
-  return { title, description, alternates, openGraph: { title, description } };
+  const images = [`/api/og?title=${encodeURIComponent(title)}&subtitle=${encodeURIComponent('The Humor Index')}`];
+  return { title, description, alternates, openGraph: { title, description, images }, twitter: { card: 'summary_large_image', title, description, images } };
 }
 
 export default async function ArcPage({ params }: { params: { slug: string } }) {

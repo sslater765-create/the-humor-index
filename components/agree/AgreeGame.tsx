@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { syncProfile, saveAgree } from '@/lib/profile/sync';
 import { createClient, supabaseConfigured } from '@/lib/supabase/client';
+import WatchClip from '@/components/ui/WatchClip';
 
 // Kept local (not imported from lib/data) so this client bundle never pulls in fs.
 interface AgreeJoke {
@@ -10,6 +11,8 @@ interface AgreeJoke {
 }
 
 const MIN_GAP = 1.0; // ensure there's a defensible "funnier" answer
+/** Share of rounds that try for two jokes we have a TikTok of. */
+const CLIP_ROUNDS = 0.7;
 
 // Deterministic avatar color per show, drawn from the brand palette.
 const AVATAR_COLORS = ['#378ADD', '#1D9E75', '#D85A30', '#7F77DD', '#D4537E', '#E8B931', '#E24B4A'];
@@ -25,7 +28,11 @@ function initials(who: string): string {
   return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 }
 
-export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; jokeCount: number }) {
+export default function AgreeGame({ pool, jokeCount, clips = {} }: {
+  pool: AgreeJoke[]; jokeCount: number;
+  /** Jokes we have a TikTok of, by joke id. Offered only after the pick: each clip prints the score. */
+  clips?: Record<number, { id: string; posted: string }>;
+}) {
   const [pair, setPair] = useState<[AgreeJoke, AgreeJoke] | null>(null);
   const [picked, setPicked] = useState<number | null>(null);
   const [recent, setRecent] = useState<number[]>([]);
@@ -37,9 +44,17 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
   const draw = useCallback((avoid: number[]) => {
     if (pool.length < 2) return;
     const avoidSet = new Set(avoid.slice(-40));
+    // Most rounds, try for two jokes with a clip that haven't come up this visit.
+    const seen = new Set(avoid);
+    const clipped = pool.filter(j => clips[j.id] && !seen.has(j.id));
+    const from = clipped.length >= 2 && Math.random() < CLIP_ROUNDS ? clipped : pool;
     for (let tries = 0; tries < 400; tries++) {
-      const a = pool[Math.floor(Math.random() * pool.length)];
-      const b = pool[Math.floor(Math.random() * pool.length)];
+      const src = tries < 200 ? from : pool;
+      const a = src[Math.floor(Math.random() * src.length)];
+      // Clip jokes are mostly famous high scorers, so a second one rarely sits a full
+      // point away. Try for two, then settle for one against any joke in the pool.
+      const other = tries < 40 ? src : pool;
+      const b = other[Math.floor(Math.random() * other.length)];
       if (a.id === b.id) continue;
       if (avoidSet.has(a.id) || avoidSet.has(b.id)) continue;
       if (Math.abs(a.s - b.s) < MIN_GAP) continue;
@@ -51,7 +66,7 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
     for (let i = 0; i < pool.length; i++)
       for (let j = i + 1; j < pool.length; j++)
         if (Math.abs(pool[i].s - pool[j].s) >= MIN_GAP) { setPair([pool[i], pool[j]]); return; }
-  }, [pool]);
+  }, [pool, clips]);
 
   useEffect(() => {
     let active = true;
@@ -172,11 +187,11 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
               ? 'border-brand-gold shadow-[0_0_0_1px_#E8B931,0_18px_50px_-20px_rgba(232,185,49,0.55)]'
               : 'border-brand-border opacity-60';
           return (
+            <div key={j.id} className="flex flex-col gap-2">
             <button
-              key={j.id}
               onClick={() => choose(j)}
               disabled={revealed}
-              className={`relative text-left bg-brand-card border rounded-2xl transition-ui flex flex-col min-h-[210px] overflow-hidden ${stateClass}`}
+              className={`relative flex-1 text-left bg-brand-card border rounded-2xl transition-ui flex flex-col min-h-[210px] overflow-hidden ${stateClass}`}
             >
               {revealed && isPick && (
                 <span className="absolute top-3 right-3 text-[11px] font-bold tracking-[0.15em] text-black bg-brand-gold px-2 py-1 rounded-md z-10">
@@ -227,6 +242,10 @@ export default function AgreeGame({ pool, jokeCount }: { pool: AgreeJoke[]; joke
                 )}
               </div>
             </button>
+            {revealed && clips[j.id] && (
+              <WatchClip variant="chip" clip={clips[j.id]} name={j.show} spot="agree" className="self-start" />
+            )}
+            </div>
           );
         })}
       </div>

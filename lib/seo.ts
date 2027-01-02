@@ -16,7 +16,9 @@ export function pageMeta(opts: {
   type?: 'website' | 'article';
 }): Metadata {
   const { title, description, path, ogTitle = title, ogImage, noindex, type = 'website' } = opts;
-  const images = ogImage ? [ogImage] : undefined;
+  // A page's openGraph replaces the site default whole, so a page with no image of
+  // its own would share with no picture at all. Fall back to the title card.
+  const images = [ogImage ?? `/api/og?title=${encodeURIComponent(ogTitle)}&subtitle=${encodeURIComponent('The Humor Index')}`];
   return {
     title,
     description,

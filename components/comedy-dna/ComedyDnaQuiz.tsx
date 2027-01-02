@@ -44,6 +44,8 @@ function decodeChallenge(s: string): ResultPayload | null {
 const CLIP_ROUNDS = 0.75;
 /** Longest line, in characters, for a newcomer's opening pair. */
 const OPENER_MAX = 90;
+/** Mild swearing the clean filter lets through; kept out of a newcomer's first pair only. */
+const SWEARS = /\b(bull)?shit|\bass(hole|es)?\b|\bbitch|\bdamn|\bhell\b|\bcrap|\bpiss|\bdick|\bbastard|\bgod ?damn/i;
 
 export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdrops = {}, clips = {}, extras = [], titleClips = {} }: {
   quiz: QuizData; fingerprints: ShowFingerprint[]; posters?: Record<string, string>; backdrops?: Record<string, string>;
@@ -97,7 +99,7 @@ export default function ComedyDnaQuiz({ quiz, fingerprints, posters = {}, backdr
     const withClip = gamePool.filter(j => clips[j.id] && !seen.has(j.id));
     if (firstDeal.current && d.profile.picks < MIN_PICKS) {
       // A newcomer's first pair: two short, clean lines, so nobody opens on the roughest joke in the pool.
-      const gentle = (j: QuizJoke) => !isEdgy(j) && j.text.length <= OPENER_MAX;
+      const gentle = (j: QuizJoke) => !isEdgy(j) && !SWEARS.test(j.text) && j.text.length <= OPENER_MAX;
       p = nextPair(withClip.filter(j => gentle(j) && clips[j.id].still), d.profile, d.matches, opts)
         ?? nextPair(gamePool.filter(gentle), d.profile, d.matches, opts);
     }

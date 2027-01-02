@@ -2,6 +2,7 @@ import { getAgreePool } from '@/lib/data';
 import { getSiteStats } from '@/lib/siteStats';
 import { pageMeta, breadcrumbJsonLd } from '@/lib/seo';
 import AgreeGame from '@/components/agree/AgreeGame';
+import { getAgreeClips } from '@/lib/dnaClips';
 
 export const dynamic = 'force-static';
 
@@ -15,6 +16,8 @@ export const metadata = pageMeta({
 
 export default async function AgreePage() {
   const [pool, stats] = await Promise.all([getAgreePool(), getSiteStats()]);
+  // Our TikToks: shown after the pick, because each clip prints the joke's score.
+  const { clips, extras } = await getAgreeClips(pool);
 
   return (
     <main className="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
@@ -36,11 +39,11 @@ export default async function AgreePage() {
         <p className="text-sm text-brand-text-secondary max-w-xl mx-auto leading-relaxed">
           Two real jokes, credited by character and show. Pick the funnier one. The scores stay hidden
           until you pick, so the number can’t lean on your answer; then we show which one the Index
-          scored higher and keep a running tally.
+          scored higher and keep a running tally. Where we have a clip of the scene, you can watch it after you pick.
         </p>
       </header>
 
-      <AgreeGame pool={pool} jokeCount={stats.allJokes} />
+      <AgreeGame pool={[...pool, ...extras]} clips={clips} jokeCount={stats.allJokes} />
 
       <p className="text-xs text-brand-text-muted leading-relaxed text-center max-w-xl mx-auto mt-10">
         Every joke here was scored by the same pipeline that powers the rest of the site, graded on

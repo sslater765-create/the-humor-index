@@ -13,7 +13,7 @@ export const metadata = {
   title,
   description,
   alternates: { canonical: `${SITE_URL}/like/` },
-  openGraph: { title, description, url: `${SITE_URL}/like/` },
+  openGraph: { title, description, url: `${SITE_URL}/like/`, images: [`/api/og?title=${encodeURIComponent(title)}&subtitle=${encodeURIComponent('The Humor Index')}`] },
   twitter: { card: 'summary_large_image', title, description },
 };
 
