@@ -10,9 +10,9 @@ import AdSlot from '@/components/ads/AdSlot';
 import LaughMap from '@/components/movies/LaughMap';
 import MatchPill from '@/components/comedy-dna/MatchPill';
 import CrossoverStrip from '@/components/movies/CrossoverStrip';
-import InlineNewsletterCTA from '@/components/ui/InlineNewsletterCTA';
+import ShowAlert from '@/components/ui/ShowAlert';
 import { crossoversForMovie, showsLikeMovie } from '@/lib/crossover';
-import { getMovieStat, directorPageSlugs, placeText, pct } from '@/lib/movieStats';
+import { getMovieStat, directorPageSlugs, placeText, ordinal, pct } from '@/lib/movieStats';
 import { personSlug } from '@/lib/people';
 import { tierName } from '@/lib/boardTiers';
 import MovieDna from '@/components/movies/MovieDna';
@@ -30,8 +30,13 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!m) return {};
   const name = shortTitle(m.title);
   const top = [...m.jokes].filter(featurable).sort((a, b) => b.score - a.score)[0];
-  const title = `Is ${name} Funny? Humor Index ${formatIndex(m.humor_index)}/100, Every Joke Scored`;
-  const description = `We scored all ${m.total_jokes} jokes in ${m.title} (${m.year}) and mapped where it's funniest. Best line: "${top ? bestLine(top).slice(0, 90) : ''}"`;
+  // Answer the question in the title: searches for "is X funny" saw the old one hundreds of times and didn't click.
+  const films = await getMovies();
+  const rank = films.find(f => f.slug === m.slug)?.rank;
+  const title = rank
+    ? `Is ${name} Funny? It Ranks ${ordinal(rank)} of ${films.length} Comedy Films`
+    : `Is ${name} Funny? Humor Index ${formatIndex(m.humor_index)}/100`;
+  const description = `It scores ${formatIndex(m.humor_index)} out of 100. We scored all ${m.total_jokes} jokes in ${m.title} (${m.year}) and mapped where it's funniest. Best line: "${top ? bestLine(top).slice(0, 90) : ''}"`;
   const og = `/api/og?title=${encodeURIComponent(name)}&score=${formatIndex(m.humor_index)}&subtitle=${encodeURIComponent(`${m.total_jokes} jokes scored`)}`;
   return {
     title,
@@ -389,7 +394,7 @@ export default async function MoviePage({ params }: { params: { slug: string } }
           </section>
         )}
 
-        <InlineNewsletterCTA />
+        <ShowAlert source="movie" />
 
         {/* Where to watch */}
         {Object.keys(m.watch).length > 0 && (

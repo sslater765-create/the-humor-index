@@ -72,6 +72,11 @@ export default function PrivacyPage() {
                 entire site without an account; accounts are entirely opt-in.
               </li>
               <li>
+                <strong className="text-brand-text-primary">Score alerts (optional):</strong> If you ask to be told when a show
+                or film is scored, we store your email address with that title, send one email when it is done, and then
+                delete it. It is not added to the newsletter.
+              </li>
+              <li>
                 <strong className="text-brand-text-primary">Public profile (optional, off by default):</strong> If you turn on a
                 public profile, anyone with the link (thehumorindex.com/u/your-handle) can see your handle, display name, bio,
                 diary logs including notes and ratings, and any lists you mark public. Your email address is never shown. Turn

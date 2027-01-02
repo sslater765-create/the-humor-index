@@ -8,14 +8,14 @@ import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import ScrollToTop from '@/components/ui/ScrollToTop';
 import MotionProvider from '@/components/MotionProvider';
-import StickyNewsletterBar from '@/components/ui/StickyNewsletterBar';
+import StickyAlertBar from '@/components/ui/StickyAlertBar';
 import RecentlyViewedTracker from '@/components/ui/RecentlyViewedTracker';
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 import { SITE_URL } from '@/lib/site';
 import { DnaProvider } from '@/components/comedy-dna/DnaProvider';
 import { getComedyDnaFingerprints, getDnaBaseline } from '@/lib/data';
 // NewsletterPopup removed 2026-04-19 — audit found 4 CTAs/page was oppressive.
-// Remaining surfaces: footer form, HeroNewsletterCTA, StickyNewsletterBar, EndOfArticleCTA, InlineNewsletterCTA.
+// Remaining surfaces: footer form, StickyAlertBar and ShowAlert (one email when a show is scored), and the newsletter on the 50-funniest, insider and bracket pages.
 
 // 'optional': if Inter isn't there in the first ~100ms the page keeps the size-matched
 // fallback instead of swapping late and re-wrapping text (a 0.10 layout shift on phones).
@@ -124,7 +124,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         </DnaProvider>
         <Footer />
         <ScrollToTop />
-        <StickyNewsletterBar />
+        <StickyAlertBar />
         <RecentlyViewedTracker />
         <Analytics />
         <SpeedInsights />

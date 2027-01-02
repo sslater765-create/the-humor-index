@@ -6,7 +6,7 @@ import Image from 'next/image';
 import { isAwaitingRescore } from '@/lib/scale';
 import QuickPick from '@/components/comedy-dna/QuickPick';
 import ShowFinder from '@/components/home/ShowFinder';
-import InlineNewsletterCTA from '@/components/ui/InlineNewsletterCTA';
+import ShowAlert from '@/components/ui/ShowAlert';
 import LeaderboardClient from './LeaderboardClient';
 import ThisWeek from '@/components/home/ThisWeek';
 import HeroLoop from '@/components/HeroLoop';
@@ -216,11 +216,7 @@ export default async function HomePage() {
       </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <InlineNewsletterCTA
-          source="home"
-          heading="One email a week: the newest show we scored and the line that topped it."
-          sub="Free. Unsubscribe any time."
-        />
+        <ShowAlert source="home" />
       </div>
 
       {/* The week: bracket round, newest column, fan favorites. */}

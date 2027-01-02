@@ -1,5 +1,6 @@
 'use client';
 import { useState, useEffect } from 'react';
+import { trackEvent } from '@/lib/analytics';
 
 const SUGGESTED_SHOWS = [
   { name: 'Frasier', slug: 'frasier' },
@@ -22,6 +23,7 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
   const [loading, setLoading] = useState(true);
   const [email, setEmail] = useState('');
   const [emailSaved, setEmailSaved] = useState(false);
+  const [alertError, setAlertError] = useState('');
   const [justVoted, setJustVoted] = useState<string | null>(null);
   const [customShow, setCustomShow] = useState('');
   const [customSubmitted, setCustomSubmitted] = useState(false);
@@ -88,6 +90,26 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
         newVoted.delete(slug);
         setVoted(new Set(newVoted));
       }
+    }
+  };
+
+  const pickedNames = SUGGESTED_SHOWS.filter(s => voted.has(s.slug)).map(s => s.name);
+
+  // Used to sign people up for the newsletter and never record which shows they were waiting for.
+  const saveAlert = async () => {
+    if (pickedNames.length === 0) { setAlertError('Vote for a show above first.'); return; }
+    try {
+      const r = await fetch('/api/alert/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, titles: pickedNames }),
+      });
+      if (!r.ok) throw new Error((await r.json().catch(() => null))?.error);
+      try { localStorage.setItem('humor_index_email', email); } catch {}
+      setAlertError(''); setEmailSaved(true);
+      trackEvent('show_alert_signup', { title: pickedNames.join(', ').slice(0, 100), source: 'request' });
+    } catch (e) {
+      setAlertError((e as Error).message || 'That did not save. Try again in a minute.');
     }
   };
 
@@ -222,7 +244,7 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
         )}
       </section>
 
-      {/* Email — newsletter signup */}
+      {/* Email alert for the shows they voted for */}
       <section className="relative bg-gradient-to-br from-brand-surface to-brand-card border border-brand-border rounded-2xl p-6 sm:p-7 overflow-hidden">
         <div className="absolute top-3 left-5 font-serif italic text-brand-gold/15 text-6xl leading-none select-none">&ldquo;</div>
         <div className="relative">
@@ -244,26 +266,16 @@ export default function RequestClient({ completed, upNext }: { completed?: strin
                   aria-label="Email for vote notifications"
                 />
                 <button
-                  onClick={async () => {
-                    if (email && email.includes('@')) {
-                      try { localStorage.setItem('humor_index_email', email); } catch {}
-                      setEmailSaved(true);
-                      try {
-                        await fetch('/api/subscribe', {
-                          method: 'POST',
-                          headers: { 'Content-Type': 'application/json' },
-                          body: JSON.stringify({ email }),
-                        });
-                      } catch { /* silent */ }
-                    }
-                  }}
+                  onClick={saveAlert}
                   className="text-sm font-medium px-5 py-2.5 rounded-lg transition-colors whitespace-nowrap bg-brand-gold text-black hover:bg-brand-gold-dim"
                 >
                   Save
                 </button>
               </div>
               <p className="text-[11px] text-brand-text-muted mt-3">
-                You&apos;ll also get our weekly comedy rankings newsletter. Unsubscribe anytime.
+                {alertError || (pickedNames.length > 0
+                  ? `One email for each show you voted for: ${pickedNames.join(', ')}. No newsletter.`
+                  : 'Vote for a show above first, then save your email here.')}
               </p>
             </>
           )}

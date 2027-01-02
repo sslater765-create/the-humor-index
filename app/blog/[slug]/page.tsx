@@ -6,7 +6,7 @@ import { getMovies } from '@/lib/movies';
 import AdSlot from '@/components/ads/AdSlot';
 import RankedRail from '@/components/ads/RankedRail';
 import SocialShare from '@/components/ui/SocialShare';
-import EndOfArticleCTA from '@/components/ui/EndOfArticleCTA';
+import ShowAlert from '@/components/ui/ShowAlert';
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd';
 import { getAllShows } from '@/lib/data';
 import { rankable } from '@/lib/scale';
@@ -289,7 +289,7 @@ export default async function BlogPost({ params }: { params: { slug: string } })
         })}
       </article>
 
-      <EndOfArticleCTA />
+      <ShowAlert source="blog" />
 
       {/* Explore the rankings — 3 show page links for internal traffic flow */}
       {topShows.length > 0 && (

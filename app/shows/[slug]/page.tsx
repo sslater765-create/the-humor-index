@@ -20,7 +20,8 @@ import ScoreCard from '@/components/ui/ScoreCard';
 import ScoreGauge from '@/components/ui/ScoreGauge';
 import { getShowQuotes } from '@/lib/quotes';
 import FormatBadge from '@/components/ui/FormatBadge';
-import InlineNewsletterCTA from '@/components/ui/InlineNewsletterCTA';
+import ShowAlert from '@/components/ui/ShowAlert';
+import { showVerdictTitle } from '@/lib/verdictTitle';
 import { rankable, isAwaitingRescore, estimateText } from '@/lib/scale';
 import ShowPageClient from './ShowPageClient';
 import { SITE_URL } from '@/lib/site';
@@ -56,10 +57,11 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     };
   }
 
+  const verdict = showVerdictTitle(show, await getAllShows());
   const ogImg = `/api/og?title=${encodeURIComponent(show.name)}&score=${formatIndex(show.humor_index)}&subtitle=${encodeURIComponent(`${show.total_jokes_analyzed.toLocaleString()} jokes analyzed`)}`;
   return {
-    title: `Is ${show.name} Funny? Every Joke Scored, Humor Index ${formatIndex(show.humor_index)}`,
-    description: clip(`Is ${show.name} actually funny? We analyzed ${show.total_jokes_analyzed.toLocaleString()} jokes across ${show.total_seasons} seasons. Humor Index: ${formatIndex(show.humor_index)}. ${show.description}`),
+    title: verdict,
+    description: clip(`We scored ${show.total_jokes_analyzed.toLocaleString()} jokes across ${show.total_seasons} seasons, ${show.avg_jpm.toFixed(1)} a minute. Humor Index: ${formatIndex(show.humor_index)} out of 100. ${show.description}`),
     openGraph: {
       title: `${show.name}: Humor Index ${formatIndex(show.humor_index)}`,
       description: `${show.total_jokes_analyzed.toLocaleString()} jokes analyzed across ${show.total_seasons} seasons. See the data.`,
@@ -117,7 +119,7 @@ export default async function ShowPage({ params }: { params: { slug: string } })
           <p className="text-brand-text-secondary leading-relaxed mb-8">
             {show.name} is in the queue: transcripts collected, waiting on its three AI scoring passes. Once scored, the full Humor Index, every-episode breakdown, and character rankings land here.
           </p>
-          <InlineNewsletterCTA />
+          <ShowAlert source="queued-show" title={show.name} heading={`Want to know how ${show.name} scores?`} sub="We’ll email you once, when it’s done. No newsletter." />
           <p className="mt-8 text-sm text-brand-text-muted">
             Want it scored sooner? <Link href="/request/" className="text-brand-gold hover:underline">Request it</Link> · <Link href="/shows/" className="text-brand-gold hover:underline">browse scored shows</Link>
           </p>
